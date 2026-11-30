@@ -1,0 +1,74 @@
+
+== pvl ==
+  set: pvl
+  chosen_types: ['deckwise1', 'deckwise1', 'deckwise1', 'deckwise1', 'deckwise1', 'deckwise1', 'plain2', 'deckwise1', 'plain2', 'deckwise1']
+  students_mean_p: 0.3268258146083503
+  teacher_mean_p: 0.32312933207795713
+  true_mean_p: 0.3450888652364268
+  gap_closed: 0.8313134087923738
+  passed: True
+  students_minus_refit: -953.5268831176352
+  refit_se: 94.95733586018397
+  refit_z: -10.041634745541057
+  refit_mean_p: 0.3366872524332905
+  best_type: deckwise1
+  dynamical_after_which_more_stop_helping: 4
+  type        dyn.vars   held-out total   minus best      z   chosen
+  plain1            1         -36290.8       -435.2  -5.53      0
+  plain2            2         -36032.1       -176.4  -3.62      2
+  plain3            3         -36009.7       -154.1  -4.20      0
+  plain4            4         -36060.6       -205.0  -6.00      0
+  plain8            8         -36140.4       -284.7  -8.86      0
+  plain12          12         -36173.5       -317.8  -9.56      0
+  plain20          20         -36171.4       -315.8  -9.63      0
+  diagonal4         4         -36097.7       -242.1  -6.82      0
+  deckwise1         4         -35855.6          0.0   0.00      8
+  deckwise2         8         -35994.6       -139.0  -5.04      0
+  deckwise3        12         -36043.5       -187.8  -6.47      0
+
+== nova ==
+  set: nova
+  chosen_types: ['deckwise2', 'deckwise2', 'deckwise1', 'deckwise1', 'deckwise1', 'deckwise3', 'deckwise1', 'deckwise2', 'deckwise1', 'deckwise1']
+  students_mean_p: 0.3480760544536046
+  teacher_mean_p: 0.3418811398293387
+  true_mean_p: 0.3780618580061023
+  gap_closed: 0.8001996083689672
+  passed: True
+  best_type: deckwise1
+  dynamical_after_which_more_stop_helping: 4
+  type        dyn.vars   held-out total   minus best      z   chosen
+  plain1            1         -35652.5      -1820.9 -17.01      0
+  plain2            2         -34761.6       -930.0 -13.41      0
+  plain3            3         -34475.1       -643.5 -11.47      0
+  plain4            4         -34378.6       -547.0  -9.67      0
+  plain8            8         -34455.5       -623.9 -10.71      0
+  plain12          12         -34482.3       -650.6 -11.46      0
+  plain20          20         -34474.0       -642.3 -11.81      0
+  diagonal4         4         -34457.5       -625.8 -10.21      0
+  deckwise1         4         -33831.7          0.0   0.00      6
+  deckwise2         8         -33847.9        -16.2  -0.34      3
+  deckwise3        12         -33971.0       -139.3  -2.75      1
+
+== random ==
+  set: random
+  chosen_types: ['deckwise3', 'plain12', 'deckwise2', 'plain1', 'plain12', 'plain20', 'plain4', 'plain12', 'deckwise3', 'deckwise2']
+  students_mean_p: 0.24980060976748453
+  teacher_mean_p: 0.24978760059012967
+  students_minus_guess: -25.59277164722164
+  se: 7.709570477958143
+  z: -3.319610569796595
+  passed: True
+  best_type: deckwise1
+  dynamical_after_which_more_stop_helping: 1
+  type        dyn.vars   held-out total   minus best      z   chosen
+  plain1            1         -44480.9         -6.6  -1.56      1
+  plain2            2         -44497.7        -23.4  -5.08      0
+  plain3            3         -44499.9        -25.6  -5.11      0
+  plain4            4         -44497.5        -23.2  -4.36      1
+  plain8            8         -44494.9        -20.6  -3.95      0
+  plain12          12         -44494.0        -19.7  -3.76      3
+  plain20          20         -44495.2        -20.9  -4.02      1
+  diagonal4         4         -44497.1        -22.8  -4.42      0
+  deckwise1         4         -44474.3          0.0   0.00      0
+  deckwise2         8         -44481.6         -7.3  -1.89      2
+  deckwise3        12         -44484.5        -10.2  -2.34      2

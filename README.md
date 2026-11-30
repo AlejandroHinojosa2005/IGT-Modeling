@@ -93,6 +93,7 @@ Valence model (Busemeyer & Stout, 2002) and Prospect Valence Learning (PVL; Ahn 
 | `scripts/55`, `stan/hier/` | Hierarchical Stan versions of the eight models |
 | `scripts/56` | The check that VSE's exploration is ORL's perseveration |
 | `scripts/53`, `57`, `centaur/` | The Centaur benchmark |
+| `scripts/61`–`62`, `rnn/` | Paper 3: small recurrent networks (Python, PyTorch), and their check on simulated players |
 | `kodiak/` | Job files for Baylor's Kodiak cluster |
 | `output/` | Saved results and logs, so later scripts don't refit |
 | `notes/lab_notebook.md` | The full notebook of the paper 1 work, with every number (this README until November 23, 2026) |
@@ -103,6 +104,7 @@ R 4.6.1. Package versions are recorded with renv: open the project in RStudio an
 included: download `IGTdata.rdata` from <https://osf.io/8t7rm> (Steingroever et al., 2015) and put it in `data-raw/`.
 Scripts 01–42 are listed, with run times, under *How to run* in `notes/lab_notebook.md`. Everything from script 43 on is
 in `REPLICATION.md`, in the order it was run, along with the commits that show what was written down before it was run.
+Paper 3's network code (`rnn/`) is Python 3 with NumPy and PyTorch (CPU); the commit it was registered at will be listed here.
 
 ## How this project was built
 

@@ -18,3 +18,8 @@ logs/
 codebook.txt
 output/stan/*/*_draws.rds
 *.rds.part
+rnn/.venv/
+__pycache__/
+output/rnn/check/*/*.pkl
+output/rnn/check_quick/
+output/rnn/refit/*.part

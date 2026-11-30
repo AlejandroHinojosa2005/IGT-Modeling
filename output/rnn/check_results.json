@@ -1,0 +1,343 @@
+{
+ "pvl": {
+  "set": "pvl",
+  "chosen_types": [
+   "deckwise1",
+   "deckwise1",
+   "deckwise1",
+   "deckwise1",
+   "deckwise1",
+   "deckwise1",
+   "plain2",
+   "deckwise1",
+   "plain2",
+   "deckwise1"
+  ],
+  "students_mean_p": 0.3268258146083503,
+  "teacher_mean_p": 0.32312933207795713,
+  "true_mean_p": 0.3450888652364268,
+  "gap_closed": 0.8313134087923738,
+  "passed": true,
+  "students_minus_refit": -953.5268831176352,
+  "refit_se": 94.95733586018397,
+  "refit_z": -10.041634745541057,
+  "refit_mean_p": 0.3366872524332905,
+  "best_type": "deckwise1",
+  "dynamical_after_which_more_stop_helping": 4,
+  "types": [
+   {
+    "type": "plain1",
+    "dynamical": 1,
+    "total": -36290.83480645344,
+    "minus_best": -435.2013855567202,
+    "z": -5.534051363471363,
+    "times_chosen": 0
+   },
+   {
+    "type": "plain2",
+    "dynamical": 2,
+    "total": -36032.08135091886,
+    "minus_best": -176.44793002214283,
+    "z": -3.617759100711007,
+    "times_chosen": 2
+   },
+   {
+    "type": "plain3",
+    "dynamical": 3,
+    "total": -36009.73026200384,
+    "minus_best": -154.0968411071226,
+    "z": -4.204822518903524,
+    "times_chosen": 0
+   },
+   {
+    "type": "plain4",
+    "dynamical": 4,
+    "total": -36060.62507813983,
+    "minus_best": -204.99165724311024,
+    "z": -5.996245158689465,
+    "times_chosen": 0
+   },
+   {
+    "type": "plain8",
+    "dynamical": 8,
+    "total": -36140.36691416614,
+    "minus_best": -284.73349326942116,
+    "z": -8.861047326883762,
+    "times_chosen": 0
+   },
+   {
+    "type": "plain12",
+    "dynamical": 12,
+    "total": -36173.4574733302,
+    "minus_best": -317.8240524334833,
+    "z": -9.555619287615118,
+    "times_chosen": 0
+   },
+   {
+    "type": "plain20",
+    "dynamical": 20,
+    "total": -36171.41722801421,
+    "minus_best": -315.78380711749196,
+    "z": -9.628110413287262,
+    "times_chosen": 0
+   },
+   {
+    "type": "diagonal4",
+    "dynamical": 4,
+    "total": -36097.72922863066,
+    "minus_best": -242.09580773394555,
+    "z": -6.821723686723424,
+    "times_chosen": 0
+   },
+   {
+    "type": "deckwise1",
+    "dynamical": 4,
+    "total": -35855.63342089672,
+    "minus_best": 0.0,
+    "z": 0.0,
+    "times_chosen": 8
+   },
+   {
+    "type": "deckwise2",
+    "dynamical": 8,
+    "total": -35994.59710188117,
+    "minus_best": -138.96368098445237,
+    "z": -5.042488615729228,
+    "times_chosen": 0
+   },
+   {
+    "type": "deckwise3",
+    "dynamical": 12,
+    "total": -36043.480135919526,
+    "minus_best": -187.8467150228098,
+    "z": -6.473797666790788,
+    "times_chosen": 0
+   }
+  ]
+ },
+ "nova": {
+  "set": "nova",
+  "chosen_types": [
+   "deckwise2",
+   "deckwise2",
+   "deckwise1",
+   "deckwise1",
+   "deckwise1",
+   "deckwise3",
+   "deckwise1",
+   "deckwise2",
+   "deckwise1",
+   "deckwise1"
+  ],
+  "students_mean_p": 0.3480760544536046,
+  "teacher_mean_p": 0.3418811398293387,
+  "true_mean_p": 0.3780618580061023,
+  "gap_closed": 0.8001996083689672,
+  "passed": true,
+  "best_type": "deckwise1",
+  "dynamical_after_which_more_stop_helping": 4,
+  "types": [
+   {
+    "type": "plain1",
+    "dynamical": 1,
+    "total": -35652.514804486185,
+    "minus_best": -1820.8529640669003,
+    "z": -17.014099840344105,
+    "times_chosen": 0
+   },
+   {
+    "type": "plain2",
+    "dynamical": 2,
+    "total": -34761.61524804123,
+    "minus_best": -929.9534076219425,
+    "z": -13.408612159305118,
+    "times_chosen": 0
+   },
+   {
+    "type": "plain3",
+    "dynamical": 3,
+    "total": -34475.11727304198,
+    "minus_best": -643.4554326226935,
+    "z": -11.474669888949842,
+    "times_chosen": 0
+   },
+   {
+    "type": "plain4",
+    "dynamical": 4,
+    "total": -34378.61773014814,
+    "minus_best": -546.9558897288516,
+    "z": -9.672033696098882,
+    "times_chosen": 0
+   },
+   {
+    "type": "plain8",
+    "dynamical": 8,
+    "total": -34455.53508783225,
+    "minus_best": -623.8732474129647,
+    "z": -10.710556527518186,
+    "times_chosen": 0
+   },
+   {
+    "type": "plain12",
+    "dynamical": 12,
+    "total": -34482.296305486,
+    "minus_best": -650.6344650667161,
+    "z": -11.461481102426697,
+    "times_chosen": 0
+   },
+   {
+    "type": "plain20",
+    "dynamical": 20,
+    "total": -34473.97014713101,
+    "minus_best": -642.3083067117259,
+    "z": -11.809572976255962,
+    "times_chosen": 0
+   },
+   {
+    "type": "diagonal4",
+    "dynamical": 4,
+    "total": -34457.487483592704,
+    "minus_best": -625.8256431734189,
+    "z": -10.21383211519495,
+    "times_chosen": 0
+   },
+   {
+    "type": "deckwise1",
+    "dynamical": 4,
+    "total": -33831.661840419285,
+    "minus_best": 0.0,
+    "z": 0.0,
+    "times_chosen": 6
+   },
+   {
+    "type": "deckwise2",
+    "dynamical": 8,
+    "total": -33847.86573536508,
+    "minus_best": -16.203894945792854,
+    "z": -0.3361082001975738,
+    "times_chosen": 3
+   },
+   {
+    "type": "deckwise3",
+    "dynamical": 12,
+    "total": -33970.97774673905,
+    "minus_best": -139.31590631976724,
+    "z": -2.7497626310131493,
+    "times_chosen": 1
+   }
+  ]
+ },
+ "random": {
+  "set": "random",
+  "chosen_types": [
+   "deckwise3",
+   "plain12",
+   "deckwise2",
+   "plain1",
+   "plain12",
+   "plain20",
+   "plain4",
+   "plain12",
+   "deckwise3",
+   "deckwise2"
+  ],
+  "students_mean_p": 0.24980060976748453,
+  "teacher_mean_p": 0.24978760059012967,
+  "students_minus_guess": -25.59277164722164,
+  "se": 7.709570477958143,
+  "z": -3.319610569796595,
+  "passed": true,
+  "best_type": "deckwise1",
+  "dynamical_after_which_more_stop_helping": 1,
+  "types": [
+   {
+    "type": "plain1",
+    "dynamical": 1,
+    "total": -44480.86576116085,
+    "minus_best": -6.56039822101593,
+    "z": -1.558736246180667,
+    "times_chosen": 1
+   },
+   {
+    "type": "plain2",
+    "dynamical": 2,
+    "total": -44497.664325237274,
+    "minus_best": -23.358962297439575,
+    "z": -5.0785443212242205,
+    "times_chosen": 0
+   },
+   {
+    "type": "plain3",
+    "dynamical": 3,
+    "total": -44499.92753994465,
+    "minus_best": -25.622177004814148,
+    "z": -5.111303243802704,
+    "times_chosen": 0
+   },
+   {
+    "type": "plain4",
+    "dynamical": 4,
+    "total": -44497.49589443207,
+    "minus_best": -23.190531492233276,
+    "z": -4.364126332849282,
+    "times_chosen": 1
+   },
+   {
+    "type": "plain8",
+    "dynamical": 8,
+    "total": -44494.90737211704,
+    "minus_best": -20.602009177207947,
+    "z": -3.9528287939644295,
+    "times_chosen": 0
+   },
+   {
+    "type": "plain12",
+    "dynamical": 12,
+    "total": -44493.96444404125,
+    "minus_best": -19.65908110141754,
+    "z": -3.7580131414785343,
+    "times_chosen": 3
+   },
+   {
+    "type": "plain20",
+    "dynamical": 20,
+    "total": -44495.24286675453,
+    "minus_best": -20.937503814697266,
+    "z": -4.016325519753558,
+    "times_chosen": 1
+   },
+   {
+    "type": "diagonal4",
+    "dynamical": 4,
+    "total": -44497.077256679535,
+    "minus_best": -22.771893739700317,
+    "z": -4.419517804610908,
+    "times_chosen": 0
+   },
+   {
+    "type": "deckwise1",
+    "dynamical": 4,
+    "total": -44474.305362939835,
+    "minus_best": 0.0,
+    "z": 0.0,
+    "times_chosen": 0
+   },
+   {
+    "type": "deckwise2",
+    "dynamical": 8,
+    "total": -44481.57714045048,
+    "minus_best": -7.271777510643005,
+    "z": -1.8873887166705867,
+    "times_chosen": 2
+   },
+   {
+    "type": "deckwise3",
+    "dynamical": 12,
+    "total": -44484.46914231777,
+    "minus_best": -10.163779377937317,
+    "z": -2.3440325593057354,
+    "times_chosen": 2
+   }
+  ]
+ }
+}
