@@ -34,6 +34,10 @@
   true_mean_p: 0.3780618580061023
   gap_closed: 0.8001996083689672
   passed: True
+  students_minus_refit: -216.04572372558522
+  refit_se: 219.61493789698514
+  refit_z: -0.983747853376558
+  refit_mean_p: 0.3504284102975942
   best_type: deckwise1
   dynamical_after_which_more_stop_helping: 4
   type        dyn.vars   held-out total   minus best      z   chosen
