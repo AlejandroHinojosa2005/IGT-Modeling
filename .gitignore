@@ -23,3 +23,8 @@ __pycache__/
 output/rnn/check/*/*.pkl
 output/rnn/check_quick/
 output/rnn/refit/*.part
+output/rnn/real_*.csv
+output/rnn/real/*/*.pkl
+output/rnn/real_quick/
+output/rnn/forward/*.pkl
+output/rnn/forward_quick/
