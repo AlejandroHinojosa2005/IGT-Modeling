@@ -1,0 +1,149 @@
+Paper 3: the registered tests on the real choices. 2026-12-02 07:57 
+R R version 4.6.1 (2026-06-24); loo 2.10.1; platform aarch64-apple-darwin23 
+
+================================================================ horstmann
+check: shrinkage mix of the eight against script 46: largest difference in a participant's total 0 (0.1 min)
+mixes of nine and ten made (0.7 min so far)
+lambda chosen per fold, mix of nine: 0.7 0.7 0.7 0.8 0.7 0.7 0.7 0.8 0.7 0.7; mix of ten: 0.7 0.7 0.7 0.7 0.7 0.6 0.7 0.7 0.7 0.7 (person-folds using the shared weights: 0, 0)
+shared weights of the mix of ten (mean over folds): orl 0.000, variant 0.039, orl_alpha 0.035, variant_alpha 0.129, vse 0.004, vse_split 0.170, eef 0.006, wsls 0.000, nova 0.312, students 0.306 
+
+================================================================ replication438
+check: shrinkage mix of the eight against script 46: largest difference in a participant's total 0 (0.3 min)
+mixes of nine and ten made (1.7 min so far)
+lambda chosen per fold, mix of nine: 0.7 0.7 0.7 0.7 0.7 0.7 0.7 0.7 0.7 0.7; mix of ten: 0.7 0.7 0.7 0.7 0.7 0.7 0.7 0.7 0.7 0.7 (person-folds using the shared weights: 0, 1)
+shared weights of the mix of ten (mean over folds): orl 0.002, variant 0.055, orl_alpha 0.012, variant_alpha 0.101, vse 0.022, vse_split 0.127, eef 0.000, wsls 0.000, nova 0.210, students 0.471 
+
+################################################################ REGISTERED TESTS
+
+N1  students vs NOVA with a group prior (held-out)
+  N1 students - NOVA (group prior), horstmann                   -327.8  SE   89.0  z  -3.68  better for  67 of 162  not met
+  N1 students - NOVA (group prior), replication438              +277.6  SE  148.0  z   1.87  better for 227 of 438  met
+  N1: NOT MET in both samples
+
+N2  students vs the shrinkage mix of nine (held-out)
+  N2 students - mix of nine, horstmann                          -697.2  SE   86.2  z  -8.08  better for  41 of 162  not met
+  N2 students - mix of nine, replication438                     -798.0  SE  153.2  z  -5.21  better for 181 of 438  not met
+  N2: NOT MET in both samples
+
+N3  the mix of ten (the nine and the students) vs the mix of nine (held-out)
+  N3 mix of ten - mix of nine, horstmann                        +281.4  SE   27.9  z  10.09  better for 125 of 162  met
+  N3 mix of ten - mix of nine, replication438                  +1158.5  SE   63.0  z  18.39  better for 350 of 438  met
+  N3: MET in both samples
+
+N4  the loss-stay index, both samples pooled
+  (participants without choices in one of the two situations, left out: 118)
+  N4 loss-stay index (students - NOVA, group prior)             +176.4  SE   21.6  z   8.17  better for 281 of 482  met
+  N4: MET
+
+N5  forward network vs NOVA's forward predictions (each sample scored by networks trained on the other)
+  N5 forward network - NOVA forward, horstmann                  +479.2  SE  110.8  z   4.33  better for  99 of 162  met
+  N5 forward network - NOVA forward, replication438             +323.1  SE  179.3  z   1.80  better for 246 of 438  met
+  N5: MET in both samples
+
+################################################################ ROBUSTNESS CHECKS (described as met or not)
+
+1. Without participants who have a held-out fold below -100 under students, NOVA (group prior) or either mix: horstmann 0, replication438 0 left out
+
+N1  students vs NOVA with a group prior (held-out)
+  N1 students - NOVA (group prior), horstmann                   -327.8  SE   89.0  z  -3.68  better for  67 of 162  not met
+  N1 students - NOVA (group prior), replication438              +277.6  SE  148.0  z   1.87  better for 227 of 438  met
+  N1: NOT MET in both samples
+
+N2  students vs the shrinkage mix of nine (held-out)
+  N2 students - mix of nine, horstmann                          -697.2  SE   86.2  z  -8.08  better for  41 of 162  not met
+  N2 students - mix of nine, replication438                     -798.0  SE  153.2  z  -5.21  better for 181 of 438  not met
+  N2: NOT MET in both samples
+
+N3  the mix of ten (the nine and the students) vs the mix of nine (held-out)
+  N3 mix of ten - mix of nine, horstmann                        +281.4  SE   27.9  z  10.09  better for 125 of 162  met
+  N3 mix of ten - mix of nine, replication438                  +1158.5  SE   63.0  z  18.39  better for 350 of 438  met
+  N3: MET in both samples
+
+N4  the loss-stay index, both samples pooled
+  (participants without choices in one of the two situations, left out: 118)
+  N4 loss-stay index (students - NOVA, group prior)             +176.4  SE   21.6  z   8.17  better for 281 of 482  met
+  N4: MET
+
+N5  forward network vs NOVA's forward predictions (each sample scored by networks trained on the other)
+  N5 forward network - NOVA forward, horstmann                  +479.2  SE  110.8  z   4.33  better for  99 of 162  met
+  N5 forward network - NOVA forward, replication438             +323.1  SE  179.3  z   1.80  better for 246 of 438  met
+  N5: MET in both samples
+
+2. N1 for each student type held fixed across rounds (described, no pass mark)
+  plain1     horstmann         -1592.3  SE  130.0  z -12.25
+  plain1     replication438    -3406.1  SE  216.0  z -15.77
+  plain2     horstmann         -1047.0  SE  112.7  z  -9.29
+  plain2     replication438    -1683.2  SE  167.9  z -10.02
+  plain3     horstmann          -744.3  SE  102.3  z  -7.27
+  plain3     replication438     -961.1  SE  153.6  z  -6.26
+  plain4     horstmann          -705.1  SE  104.2  z  -6.77
+  plain4     replication438     -919.4  SE  164.1  z  -5.60
+  plain8     horstmann          -628.2  SE  101.2  z  -6.21
+  plain8     replication438     -735.1  SE  157.3  z  -4.67
+  plain12    horstmann          -668.0  SE  100.9  z  -6.62
+  plain12    replication438     -787.5  SE  158.8  z  -4.96
+  plain20    horstmann          -631.8  SE  102.0  z  -6.19
+  plain20    replication438     -837.3  SE  163.9  z  -5.11
+  diagonal4  horstmann          -773.8  SE  100.5  z  -7.70
+  diagonal4  replication438     -696.1  SE  156.4  z  -4.45
+  deckwise1  horstmann          -526.0  SE   90.7  z  -5.80
+  deckwise1  replication438     -442.4  SE  138.5  z  -3.19
+  deckwise2  horstmann          -312.3  SE   87.1  z  -3.58
+  deckwise2  replication438     +254.5  SE  135.8  z   1.87
+  deckwise3  horstmann          -312.5  SE   89.3  z  -3.50
+  deckwise3  replication438     +440.2  SE  147.0  z   3.00
+
+3. N2 and N3 with the shared mix in place of the shrinkage mix
+  N2 students - shared mix of nine, horstmann                   -594.5  SE   85.6  z  -6.94  better for  55 of 162  not met
+  N2 students - shared mix of nine, replication438              -517.7  SE  149.0  z  -3.48  better for 194 of 438  not met
+  N2: NOT MET in both samples
+  N3 shared mix of ten - shared mix of nine, horstmann          +295.0  SE   26.9  z  10.98  better for 133 of 162  met
+  N3 shared mix of ten - shared mix of nine, replication438    +1135.2  SE   71.0  z  15.99  better for 351 of 438  met
+  N3: MET in both samples
+
+4. N1 and N4 against NOVA fit to each participant separately, and against ORL + alpha with a group prior
+  N1 students - NOVA (each person alone), horstmann             +126.9  SE  166.1  z   0.76  better for  77 of 162  not met
+  N1 students - NOVA (each person alone), replication438       +1461.8  SE  328.4  z   4.45  better for 255 of 438  met
+  N1: NOT MET in both samples
+  (participants without choices in one of the two situations, left out: 118)
+  N4 loss-stay index vs NOVA (each person alone)                +581.1  SE  167.2  z   3.48  better for 260 of 482  met
+  N1 students - ORL + alpha (group prior), horstmann             -99.0  SE   95.0  z  -1.04  better for  79 of 162  not met
+  N1 students - ORL + alpha (group prior), replication438       +735.6  SE  157.7  z   4.66  better for 250 of 438  met
+  N1: NOT MET in both samples
+  (participants without choices in one of the two situations, left out: 118)
+  N4 loss-stay index vs ORL + alpha (group prior)               +109.6  SE   18.3  z   5.98  better for 265 of 482  met
+
+5. N5 by payoff scheme (described)
+  horstmann       scheme 2    +479.2  SE  110.8  z   4.33  better for 99 of 162
+  replication438  scheme 1     -41.8  SE   76.3  z  -0.55  better for 40 of 75
+  replication438  scheme 2    +332.8  SE  104.1  z   3.20  better for 110 of 168
+  replication438  scheme 3     +32.1  SE  123.3  z   0.26  better for 96 of 195
+
+6. By study (described): mean difference per participant
+     study    N1   N2   N5   n
+ Horstmann -2.02 -4.3 2.96 162
+             study     N1    N2     N5   n
+             Kjome -2.412 -3.49 -2.448  18
+              Maia  1.987 -0.52  2.201  40
+         Premkumar -0.371 -2.09 -2.883  25
+  Steingroever2011  0.750 -1.73  2.573  57
+ SteingroverInPrep  0.692 -1.72  1.018  70
+           Wetzels  1.093 -1.62  2.801  41
+              Wood  1.184 -1.44  0.975 152
+            Worthy -1.864 -4.52 -3.709  35
+
+################################################################ DESCRIBED
+
+Probability given to the choice made (geometric mean over each participant's 99 choices, averaged over participants)
+  horstmann       students 0.375, teacher 0.377, nova_pooled 0.382, nova_unpooled 0.373, orl_alpha_pooled 0.377, mix9 0.391, mix10 0.398
+                  forward: forward 0.379, nova 0.368, plain1 0.303, plain2 0.322, plain3 0.343, plain4 0.352, plain8 0.373, plain12 0.379, plain20 0.378, diagonal4 0.352, deckwise1 0.332, deckwise2 0.356, deckwise3 0.375, plain50 0.379
+  replication438  students 0.384, teacher 0.392, nova_pooled 0.383, nova_unpooled 0.375, orl_alpha_pooled 0.379, mix9 0.392, mix10 0.402
+                  forward: forward 0.370, nova 0.369, plain1 0.301, plain2 0.314, plain3 0.338, plain4 0.350, plain8 0.357, plain12 0.354, plain20 0.361, diagonal4 0.348, deckwise1 0.344, deckwise2 0.356, deckwise3 0.370, plain50 0.353
+
+The teacher, as a rough ceiling for held-out choices (exploratory)
+  teacher - students, horstmann                                  +71.5  SE   65.1  z   1.10  better for  84 of 162
+  teacher - students, replication438                            +770.8  SE  117.4  z   6.56  better for 273 of 438
+  teacher - NOVA (group prior), horstmann                       -256.3  SE  107.8  z  -2.38  better for  66 of 162
+  teacher - NOVA (group prior), replication438                 +1048.3  SE  179.8  z   5.83  better for 262 of 438
+
+saved: output/rnn/real_results.rds

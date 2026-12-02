@@ -28,3 +28,6 @@ output/rnn/real/*/*.pkl
 output/rnn/real_quick/
 output/rnn/forward/*.pkl
 output/rnn/forward_quick/
+output/rnn/real/*_heldout.csv
+output/rnn/forward/*_forward.csv
+output/rnn/real_results.rds

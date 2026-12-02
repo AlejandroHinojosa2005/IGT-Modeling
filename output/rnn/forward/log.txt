@@ -1,0 +1,52 @@
+2026-12-01 20:35  forward, trained on horstmann (162; 32 held back), scored on replication438 (438): stage train, nets plain8, threads 4, torch 2.15.0+cpu
+2026-12-01 20:35  forward, trained on horstmann (162; 32 held back), scored on replication438 (438): stage train, nets plain12, threads 4, torch 2.15.0+cpu
+2026-12-01 20:35  forward, trained on horstmann (162; 32 held back), scored on replication438 (438): stage train, nets deckwise1, threads 4, torch 2.15.0+cpu
+2026-12-01 20:35  forward, trained on horstmann (162; 32 held back), scored on replication438 (438): stage train, nets plain20, threads 4, torch 2.15.0+cpu
+2026-12-01 20:35  forward, trained on horstmann (162; 32 held back), scored on replication438 (438): stage train, nets diagonal4, threads 4, torch 2.15.0+cpu
+2026-12-01 20:35  forward, trained on horstmann (162; 32 held back), scored on replication438 (438): stage train, nets deckwise2, threads 4, torch 2.15.0+cpu
+2026-12-01 20:36  forward, trained on horstmann (162; 32 held back), scored on replication438 (438): stage train, nets deckwise3, threads 4, torch 2.15.0+cpu
+2026-12-01 20:36  forward, trained on replication438 (438; 88 held back), scored on horstmann (162): stage train, nets plain1, threads 4, torch 2.15.0+cpu
+2026-12-01 20:36  forward, trained on horstmann (162; 32 held back), scored on replication438 (438): stage train, nets plain50, threads 4, torch 2.15.0+cpu
+2026-12-01 20:36  forward, trained on replication438 (438; 88 held back), scored on horstmann (162): stage train, nets plain3, threads 4, torch 2.15.0+cpu
+2026-12-01 20:36  forward, trained on replication438 (438; 88 held back), scored on horstmann (162): stage train, nets plain2, threads 4, torch 2.15.0+cpu
+2026-12-01 20:36  forward, trained on replication438 (438; 88 held back), scored on horstmann (162): stage train, nets plain12, threads 4, torch 2.15.0+cpu
+2026-12-01 20:36  forward, trained on replication438 (438; 88 held back), scored on horstmann (162): stage train, nets deckwise1, threads 4, torch 2.15.0+cpu
+2026-12-01 20:36  forward, trained on replication438 (438; 88 held back), scored on horstmann (162): stage train, nets deckwise2, threads 4, torch 2.15.0+cpu
+2026-12-01 20:36  forward, trained on replication438 (438; 88 held back), scored on horstmann (162): stage train, nets plain4, threads 4, torch 2.15.0+cpu
+2026-12-01 20:36  forward, trained on replication438 (438; 88 held back), scored on horstmann (162): stage train, nets plain8, threads 4, torch 2.15.0+cpu
+2026-12-01 20:36  forward, trained on replication438 (438; 88 held back), scored on horstmann (162): stage train, nets diagonal4, threads 4, torch 2.15.0+cpu
+2026-12-01 20:36  forward, trained on replication438 (438; 88 held back), scored on horstmann (162): stage train, nets plain20, threads 4, torch 2.15.0+cpu
+2026-12-01 20:36  forward, trained on replication438 (438; 88 held back), scored on horstmann (162): stage train, nets deckwise3, threads 4, torch 2.15.0+cpu
+2026-12-01 20:36  forward, trained on replication438 (438; 88 held back), scored on horstmann (162): stage train, nets plain50, threads 4, torch 2.15.0+cpu
+2026-12-01 20:36  forward, trained on horstmann (162; 32 held back), scored on replication438 (438): stage train, nets plain2, threads 4, torch 2.15.0+cpu
+2026-12-01 20:36  forward, trained on horstmann (162; 32 held back), scored on replication438 (438): stage train, nets plain3, threads 4, torch 2.15.0+cpu
+2026-12-01 20:36  forward, trained on horstmann (162; 32 held back), scored on replication438 (438): stage train, nets plain4, threads 4, torch 2.15.0+cpu
+2026-12-01 20:36  forward, trained on horstmann (162; 32 held back), scored on replication438 (438): stage train, nets plain1, threads 4, torch 2.15.0+cpu
+  plain8     epochs   899  held-back loss 1.0814  (0.9 min)
+  plain20    epochs   504  held-back loss 1.0693  (0.9 min)
+  plain12    epochs   841  held-back loss 1.0788  (1.1 min)
+  plain50    epochs   393  held-back loss 1.0817  (1.1 min)
+  plain2     epochs  1566  held-back loss 1.1842  (1.0 min)
+  plain4     epochs  1622  held-back loss 1.1101  (1.2 min)
+  plain1     epochs  2718  held-back loss 1.2384  (1.5 min)
+  plain3     epochs  2212  held-back loss 1.1395  (1.6 min)
+  diagonal4  epochs  2800  held-back loss 1.1144  (2.0 min)
+  plain50    epochs   475  held-back loss 0.9167  (2.6 min)
+  plain20    epochs   701  held-back loss 0.9186  (2.7 min)
+  diagonal4  epochs  3203  held-back loss 0.9986  (3.7 min)
+  plain12    epochs  1620  held-back loss 0.9170  (3.8 min)
+  plain4     epochs  4070  held-back loss 0.9870  (4.8 min)
+  deckwise1  epochs  8099  held-back loss 1.1462  (5.7 min)
+  deckwise2  epochs  2795  held-back loss 0.9940  (5.9 min)
+  plain3     epochs  5101  held-back loss 1.0135  (6.0 min)
+  plain1     epochs  9948  held-back loss 1.1639  (7.2 min)
+  deckwise2  epochs  6797  held-back loss 1.0970  (8.1 min)
+  plain2     epochs 10000  held-back loss 1.0555  (10.0 min)
+  plain8     epochs  7119  held-back loss 0.9272  (10.3 min)
+  deckwise1  epochs 10000  held-back loss 1.0376  (12.8 min)
+  deckwise3  epochs  9852  held-back loss 1.0239  (13.1 min)
+  deckwise3  epochs 10000  held-back loss 0.9396  (26.0 min)
+2026-12-01 21:02  forward, trained on horstmann (162; 32 held back), scored on replication438 (438): stage assemble, threads 4, torch 2.15.0+cpu
+  written: output/rnn/forward/horstmann_to_replication438.npz; forward network deckwise3
+2026-12-01 21:02  forward, trained on replication438 (438; 88 held back), scored on horstmann (162): stage assemble, threads 4, torch 2.15.0+cpu
+  written: output/rnn/forward/replication438_to_horstmann.npz; forward network plain50

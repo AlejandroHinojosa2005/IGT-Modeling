@@ -1,0 +1,889 @@
+2026-12-01 20:35  horstmann: 162 participants, stage teacher, rounds 1, threads 4, torch 2.15.0+cpu
+2026-12-01 20:35  horstmann: 162 participants, stage teacher, rounds 6, threads 4, torch 2.15.0+cpu
+2026-12-01 20:35  horstmann: 162 participants, stage teacher, rounds 3, threads 4, torch 2.15.0+cpu
+2026-12-01 20:35  horstmann: 162 participants, stage teacher, rounds 2, threads 4, torch 2.15.0+cpu
+2026-12-01 20:35  horstmann: 162 participants, stage teacher, rounds 5, threads 4, torch 2.15.0+cpu
+2026-12-01 20:35  horstmann: 162 participants, stage teacher, rounds 4, threads 4, torch 2.15.0+cpu
+2026-12-01 20:36  horstmann: 162 participants, stage teacher, rounds 8, threads 4, torch 2.15.0+cpu
+2026-12-01 20:36  horstmann: 162 participants, stage teacher, rounds 9, threads 4, torch 2.15.0+cpu
+2026-12-01 20:36  horstmann: 162 participants, stage teacher, rounds 10, threads 4, torch 2.15.0+cpu
+2026-12-01 20:36  horstmann: 162 participants, stage teacher, rounds 7, threads 4, torch 2.15.0+cpu
+    teacher codes=0 start 0: epochs   415  validation loss 0.9844  (25 s so far)
+    teacher codes=0 start 0: epochs   416  validation loss 1.0284  (23 s so far)
+    teacher codes=0 start 0: epochs   405  validation loss 0.9951  (24 s so far)
+    teacher codes=0 start 0: epochs   422  validation loss 1.0322  (25 s so far)
+    teacher codes=0 start 0: epochs   429  validation loss 1.0514  (25 s so far)
+    teacher codes=0 start 0: epochs   394  validation loss 1.0256  (25 s so far)
+    teacher codes=0 start 0: epochs   478  validation loss 1.0094  (29 s so far)
+    teacher codes=0 start 0: epochs   423  validation loss 1.0060  (27 s so far)
+    teacher codes=0 start 0: epochs   420  validation loss 1.0042  (27 s so far)
+    teacher codes=0 start 0: epochs   457  validation loss 1.0011  (29 s so far)
+    teacher codes=0 start 1: epochs   384  validation loss 1.0353  (42 s so far)
+    teacher codes=0 start 1: epochs   418  validation loss 0.9931  (47 s so far)
+    teacher codes=0 start 1: epochs   403  validation loss 1.0456  (46 s so far)
+    teacher codes=0 start 1: epochs   428  validation loss 0.9999  (46 s so far)
+    teacher codes=0 start 1: epochs   451  validation loss 1.0304  (48 s so far)
+    teacher codes=0 start 1: epochs   413  validation loss 1.0305  (49 s so far)
+    teacher codes=0 start 1: epochs   432  validation loss 1.0073  (52 s so far)
+    teacher codes=0 start 1: epochs   419  validation loss 1.0117  (51 s so far)
+    teacher codes=0 start 1: epochs   444  validation loss 1.0125  (52 s so far)
+    teacher codes=0 start 1: epochs   430  validation loss 1.0081  (54 s so far)
+    teacher codes=0 start 2: epochs   427  validation loss 1.0232  (62 s so far)
+    teacher codes=0 start 2: epochs   402  validation loss 0.9989  (68 s so far)
+    teacher codes=0 start 2: epochs   425  validation loss 1.0013  (68 s so far)
+    teacher codes=0 start 2: epochs   472  validation loss 1.0418  (70 s so far)
+    teacher codes=0 start 2: epochs   456  validation loss 1.0491  (72 s so far)
+    teacher codes=0 start 2: epochs   407  validation loss 1.0329  (72 s so far)
+    teacher codes=0 start 2: epochs   444  validation loss 1.0027  (76 s so far)
+    teacher codes=0 start 2: epochs   427  validation loss 1.0118  (75 s so far)
+    teacher codes=1 start 0: epochs   337  validation loss 1.0614  (80 s so far)
+    teacher codes=0 start 2: epochs   452  validation loss 1.0063  (79 s so far)
+    teacher codes=0 start 2: epochs   489  validation loss 1.0097  (80 s so far)
+    teacher codes=1 start 0: epochs   359  validation loss 1.0201  (89 s so far)
+    teacher codes=1 start 0: epochs   369  validation loss 1.0138  (89 s so far)
+    teacher codes=1 start 0: epochs   366  validation loss 1.0545  (91 s so far)
+    teacher codes=1 start 0: epochs   352  validation loss 1.0952  (91 s so far)
+    teacher codes=1 start 0: epochs   336  validation loss 1.0508  (96 s so far)
+    teacher codes=1 start 0: epochs   363  validation loss 1.0779  (94 s so far)
+    teacher codes=1 start 0: epochs   351  validation loss 1.0386  (96 s so far)
+    teacher codes=1 start 1: epochs   350  validation loss 1.0839  (98 s so far)
+    teacher codes=1 start 0: epochs   344  validation loss 1.0421  (100 s so far)
+    teacher codes=1 start 0: epochs   359  validation loss 1.0444  (101 s so far)
+    teacher codes=1 start 1: epochs   371  validation loss 1.0416  (110 s so far)
+    teacher codes=1 start 1: epochs   357  validation loss 1.0492  (108 s so far)
+    teacher codes=1 start 1: epochs   347  validation loss 1.0806  (110 s so far)
+    teacher codes=1 start 1: epochs   429  validation loss 1.0663  (114 s so far)
+    teacher codes=1 start 1: epochs   359  validation loss 1.0556  (116 s so far)
+    teacher codes=1 start 2: epochs   334  validation loss 1.0720  (115 s so far)
+  round 5: teacher codes=False val=1.0232
+  round 5: partial (some types not trained yet)
+  round 5: teacher saved (1.9 min this run)
+    teacher codes=1 start 1: epochs   356  validation loss 1.0494  (115 s so far)
+    teacher codes=1 start 1: epochs   366  validation loss 1.0408  (118 s so far)
+    teacher codes=1 start 1: epochs   358  validation loss 1.0499  (122 s so far)
+    teacher codes=1 start 1: epochs   355  validation loss 1.0404  (122 s so far)
+    teacher codes=1 start 2: epochs   339  validation loss 1.0126  (129 s so far)
+  round 6: teacher codes=False val=0.9844
+  round 6: partial (some types not trained yet)
+  round 6: teacher saved (2.1 min this run)
+    teacher codes=1 start 2: epochs   385  validation loss 1.0234  (129 s so far)
+  round 4: teacher codes=False val=0.9951
+  round 4: partial (some types not trained yet)
+  round 4: teacher saved (2.2 min this run)
+    teacher codes=1 start 2: epochs   372  validation loss 1.0597  (131 s so far)
+  round 3: teacher codes=False val=1.0304
+  round 3: partial (some types not trained yet)
+  round 3: teacher saved (2.2 min this run)
+    teacher codes=1 start 2: epochs   369  validation loss 1.0777  (135 s so far)
+  round 2: teacher codes=False val=1.0322
+  round 2: partial (some types not trained yet)
+  round 2: teacher saved (2.2 min this run)
+    teacher codes=1 start 2: epochs   320  validation loss 1.0672  (134 s so far)
+  round 10: teacher codes=False val=1.0256
+  round 10: partial (some types not trained yet)
+  round 10: teacher saved (2.2 min this run)
+    teacher codes=1 start 2: epochs   376  validation loss 1.0370  (138 s so far)
+  round 1: teacher codes=False val=1.0027
+  round 1: partial (some types not trained yet)
+  round 1: teacher saved (2.3 min this run)
+    teacher codes=1 start 2: epochs   340  validation loss 1.0338  (138 s so far)
+  round 7: teacher codes=False val=1.0042
+  round 7: partial (some types not trained yet)
+  round 7: teacher saved (2.3 min this run)
+    teacher codes=1 start 2: epochs   327  validation loss 1.0395  (142 s so far)
+  round 9: teacher codes=False val=1.0011
+  round 9: partial (some types not trained yet)
+  round 9: teacher saved (2.4 min this run)
+    teacher codes=1 start 2: epochs   400  validation loss 1.0616  (145 s so far)
+  round 8: teacher codes=False val=1.0060
+  round 8: partial (some types not trained yet)
+  round 8: teacher saved (2.4 min this run)
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 1, types plain1, threads 4, torch 2.15.0+cpu
+  round 1: teacher codes=False val=1.0027
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 1, types plain12, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 3, types diagonal4, threads 4, torch 2.15.0+cpu
+  round 1: teacher codes=False val=1.0027
+  round 3: teacher codes=False val=1.0304
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 3, types plain3, threads 4, torch 2.15.0+cpu
+  round 3: teacher codes=False val=1.0304
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 3, types plain4, threads 4, torch 2.15.0+cpu
+  round 3: teacher codes=False val=1.0304
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 3, types plain20, threads 4, torch 2.15.0+cpu
+  round 3: teacher codes=False val=1.0304
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 3, types plain8, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 3, types plain12, threads 4, torch 2.15.0+cpu
+  round 3: teacher codes=False val=1.0304
+  round 3: teacher codes=False val=1.0304
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 1, types plain4, threads 4, torch 2.15.0+cpu
+  round 1: teacher codes=False val=1.0027
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 1, types plain3, threads 4, torch 2.15.0+cpu
+  round 1: teacher codes=False val=1.0027
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 1, types plain8, threads 4, torch 2.15.0+cpu
+  round 1: teacher codes=False val=1.0027
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 1, types plain2, threads 4, torch 2.15.0+cpu
+  round 1: teacher codes=False val=1.0027
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 1, types diagonal4, threads 4, torch 2.15.0+cpu
+  round 1: teacher codes=False val=1.0027
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 1, types deckwise2, threads 4, torch 2.15.0+cpu
+  round 1: teacher codes=False val=1.0027
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 1, types deckwise1, threads 4, torch 2.15.0+cpu
+  round 1: teacher codes=False val=1.0027
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 1, types plain20, threads 4, torch 2.15.0+cpu
+  round 1: teacher codes=False val=1.0027
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 10, types deckwise2, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 10, types deckwise3, threads 4, torch 2.15.0+cpu
+  round 10: teacher codes=False val=1.0256
+  round 10: teacher codes=False val=1.0256
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 7, types deckwise1, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 7, types deckwise2, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 7, types diagonal4, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 7, types plain20, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 7, types deckwise3, threads 4, torch 2.15.0+cpu
+  round 7: teacher codes=False val=1.0042
+  round 7: teacher codes=False val=1.0042
+  round 7: teacher codes=False val=1.0042
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 7, types plain12, threads 4, torch 2.15.0+cpu
+  round 7: teacher codes=False val=1.0042
+  round 7: teacher codes=False val=1.0042
+  round 7: teacher codes=False val=1.0042
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 8, types plain8, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 8, types plain2, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 8, types plain4, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 8, types plain3, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 8, types plain12, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 8, types plain20, threads 4, torch 2.15.0+cpu
+  round 8: teacher codes=False val=1.0060
+  round 8: teacher codes=False val=1.0060
+  round 8: teacher codes=False val=1.0060
+  round 8: teacher codes=False val=1.0060
+  round 8: teacher codes=False val=1.0060
+  round 8: teacher codes=False val=1.0060
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 8, types plain1, threads 4, torch 2.15.0+cpu
+  round 8: teacher codes=False val=1.0060
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 7, types plain1, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 7, types plain3, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 6, types deckwise2, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 6, types deckwise3, threads 4, torch 2.15.0+cpu
+  round 7: teacher codes=False val=1.0042
+  round 6: teacher codes=False val=0.9844
+  round 7: teacher codes=False val=1.0042
+  round 6: teacher codes=False val=0.9844
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 7, types plain2, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 4, types plain1, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 3, types deckwise2, threads 4, torch 2.15.0+cpu
+  round 7: teacher codes=False val=1.0042
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 7, types plain4, threads 4, torch 2.15.0+cpu
+  round 4: teacher codes=False val=0.9951
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 4, types plain4, threads 4, torch 2.15.0+cpu
+  round 3: teacher codes=False val=1.0304
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 3, types deckwise1, threads 4, torch 2.15.0+cpu
+  round 7: teacher codes=False val=1.0042
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 7, types plain8, threads 4, torch 2.15.0+cpu
+  round 4: teacher codes=False val=0.9951
+  round 3: teacher codes=False val=1.0304
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 4, types plain3, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 4, types plain8, threads 4, torch 2.15.0+cpu
+  round 4: teacher codes=False val=0.9951
+  round 4: teacher codes=False val=0.9951
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 4, types plain2, threads 4, torch 2.15.0+cpu
+  round 4: teacher codes=False val=0.9951
+  round 7: teacher codes=False val=1.0042
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 3, types deckwise3, threads 4, torch 2.15.0+cpu
+  round 3: teacher codes=False val=1.0304
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 4, types plain12, threads 4, torch 2.15.0+cpu
+  round 4: teacher codes=False val=0.9951
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 5, types plain12, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 5, types plain4, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 4, types deckwise1, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 4, types plain20, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 5, types plain2, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 4, types deckwise2, threads 4, torch 2.15.0+cpu
+  round 5: teacher codes=False val=1.0232
+  round 5: teacher codes=False val=1.0232
+  round 5: teacher codes=False val=1.0232
+  round 4: teacher codes=False val=0.9951
+  round 4: teacher codes=False val=0.9951
+  round 4: teacher codes=False val=0.9951
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 4, types deckwise3, threads 4, torch 2.15.0+cpu
+  round 4: teacher codes=False val=0.9951
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 4, types diagonal4, threads 4, torch 2.15.0+cpu
+  round 4: teacher codes=False val=0.9951
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 5, types plain3, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 5, types plain8, threads 4, torch 2.15.0+cpu
+  round 5: teacher codes=False val=1.0232
+  round 5: teacher codes=False val=1.0232
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 5, types plain1, threads 4, torch 2.15.0+cpu
+  round 5: teacher codes=False val=1.0232
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 10, types plain12, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 9, types deckwise3, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 9, types deckwise1, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 10, types plain2, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 10, types diagonal4, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 10, types plain4, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 9, types deckwise2, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 10, types plain8, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 10, types plain3, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 10, types plain20, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 10, types plain1, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 10, types deckwise1, threads 4, torch 2.15.0+cpu
+  round 10: teacher codes=False val=1.0256
+  round 10: teacher codes=False val=1.0256
+  round 10: teacher codes=False val=1.0256
+  round 10: teacher codes=False val=1.0256
+  round 10: teacher codes=False val=1.0256
+  round 10: teacher codes=False val=1.0256
+  round 10: teacher codes=False val=1.0256
+  round 10: teacher codes=False val=1.0256
+  round 9: teacher codes=False val=1.0011
+  round 10: teacher codes=False val=1.0256
+  round 9: teacher codes=False val=1.0011
+  round 9: teacher codes=False val=1.0011
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 8, types diagonal4, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 9, types plain8, threads 4, torch 2.15.0+cpu
+  round 8: teacher codes=False val=1.0060
+  round 9: teacher codes=False val=1.0011
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 9, types plain20, threads 4, torch 2.15.0+cpu
+  round 9: teacher codes=False val=1.0011
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 9, types plain3, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 9, types plain1, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 8, types deckwise2, threads 4, torch 2.15.0+cpu
+  round 8: teacher codes=False val=1.0060
+  round 9: teacher codes=False val=1.0011
+  round 9: teacher codes=False val=1.0011
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 9, types plain4, threads 4, torch 2.15.0+cpu
+  round 9: teacher codes=False val=1.0011
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 9, types plain2, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 8, types deckwise3, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 8, types deckwise1, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 9, types plain12, threads 4, torch 2.15.0+cpu
+  round 9: teacher codes=False val=1.0011
+  round 8: teacher codes=False val=1.0060
+  round 8: teacher codes=False val=1.0060
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 9, types diagonal4, threads 4, torch 2.15.0+cpu
+  round 9: teacher codes=False val=1.0011
+  round 9: teacher codes=False val=1.0011
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 2, types plain20, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 2, types plain3, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 2, types plain8, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 2, types deckwise1, threads 4, torch 2.15.0+cpu
+  round 2: teacher codes=False val=1.0322
+  round 2: teacher codes=False val=1.0322
+  round 2: teacher codes=False val=1.0322
+  round 2: teacher codes=False val=1.0322
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 2, types deckwise3, threads 4, torch 2.15.0+cpu
+  round 2: teacher codes=False val=1.0322
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 2, types plain12, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 2, types plain1, threads 4, torch 2.15.0+cpu
+  round 2: teacher codes=False val=1.0322
+  round 2: teacher codes=False val=1.0322
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 1, types deckwise3, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 2, types diagonal4, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 2, types plain2, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 2, types plain4, threads 4, torch 2.15.0+cpu
+  round 2: teacher codes=False val=1.0322
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 2, types deckwise2, threads 4, torch 2.15.0+cpu
+  round 2: teacher codes=False val=1.0322
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 3, types plain2, threads 4, torch 2.15.0+cpu
+  round 2: teacher codes=False val=1.0322
+  round 1: teacher codes=False val=1.0027
+  round 2: teacher codes=False val=1.0322
+  round 3: teacher codes=False val=1.0304
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 3, types plain1, threads 4, torch 2.15.0+cpu
+  round 3: teacher codes=False val=1.0304
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 6, types plain3, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 6, types deckwise1, threads 4, torch 2.15.0+cpu
+  round 6: teacher codes=False val=0.9844
+  round 6: teacher codes=False val=0.9844
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 6, types plain1, threads 4, torch 2.15.0+cpu
+  round 6: teacher codes=False val=0.9844
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 5, types deckwise2, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 5, types deckwise3, threads 4, torch 2.15.0+cpu
+  round 5: teacher codes=False val=1.0232
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 5, types plain20, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 6, types plain8, threads 4, torch 2.15.0+cpu
+  round 5: teacher codes=False val=1.0232
+  round 5: teacher codes=False val=1.0232
+  round 6: teacher codes=False val=0.9844
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 5, types diagonal4, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 6, types plain12, threads 4, torch 2.15.0+cpu
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 6, types plain20, threads 4, torch 2.15.0+cpu
+  round 5: teacher codes=False val=1.0232
+  round 6: teacher codes=False val=0.9844
+  round 6: teacher codes=False val=0.9844
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 5, types deckwise1, threads 4, torch 2.15.0+cpu
+  round 5: teacher codes=False val=1.0232
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 6, types plain4, threads 4, torch 2.15.0+cpu
+  round 6: teacher codes=False val=0.9844
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 6, types plain2, threads 4, torch 2.15.0+cpu
+  round 6: teacher codes=False val=0.9844
+2026-12-01 20:42  horstmann: 162 participants, stage students, rounds 6, types diagonal4, threads 4, torch 2.15.0+cpu
+  round 6: teacher codes=False val=0.9844
+    plain1     epochs 10000  validation log-prob  -1753.24  failed 0  (293 s)  still improving after 2k/5k/9.8k: 0.53/0.31/0.06
+  round 1: partial (some types not trained yet)
+  round 1: plain1 saved (4.9 min this run)
+    plain1     epochs 10000  validation log-prob  -1563.76  failed 0  (294 s)  still improving after 2k/5k/9.8k: 0.54/0.31/0.07
+  round 10: partial (some types not trained yet)
+  round 10: plain1 saved (4.9 min this run)
+    plain1     epochs 10000  validation log-prob  -1733.87  failed 0  (295 s)  still improving after 2k/5k/9.8k: 0.59/0.30/0.04
+  round 9: partial (some types not trained yet)
+  round 9: plain1 saved (4.9 min this run)
+    plain1     epochs 10000  validation log-prob  -1740.66  failed 0  (311 s)  still improving after 2k/5k/9.8k: 0.56/0.30/0.09
+  round 4: partial (some types not trained yet)
+  round 4: plain1 saved (5.2 min this run)
+    plain1     epochs 10000  validation log-prob  -1725.09  failed 0  (313 s)  still improving after 2k/5k/9.8k: 0.60/0.28/0.08
+  round 8: partial (some types not trained yet)
+  round 8: plain1 saved (5.2 min this run)
+    plain1     epochs 10000  validation log-prob  -1772.65  failed 0  (311 s)  still improving after 2k/5k/9.8k: 0.54/0.34/0.06
+  round 2: partial (some types not trained yet)
+  round 2: plain1 saved (5.2 min this run)
+    plain1     epochs 10000  validation log-prob  -1786.48  failed 0  (311 s)  still improving after 2k/5k/9.8k: 0.49/0.31/0.06
+  round 3: partial (some types not trained yet)
+  round 3: plain1 saved (5.2 min this run)
+    plain1     epochs 10000  validation log-prob  -1752.74  failed 0  (332 s)  still improving after 2k/5k/9.8k: 0.60/0.35/0.07
+  round 7: partial (some types not trained yet)
+  round 7: plain1 saved (5.5 min this run)
+    plain1     epochs 10000  validation log-prob  -1744.29  failed 0  (337 s)  still improving after 2k/5k/9.8k: 0.60/0.32/0.06
+  round 5: partial (some types not trained yet)
+  round 5: plain1 saved (5.6 min this run)
+    plain2     epochs 10000  validation log-prob  -1683.35  failed 0  (351 s)  still improving after 2k/5k/9.8k: 0.54/0.35/0.03
+  round 1: partial (some types not trained yet)
+  round 1: plain2 saved (5.9 min this run)
+    plain1     epochs 10000  validation log-prob  -1683.82  failed 0  (329 s)  still improving after 2k/5k/9.8k: 0.62/0.41/0.07
+  round 6: partial (some types not trained yet)
+  round 6: plain1 saved (5.5 min this run)
+    plain2     epochs 10000  validation log-prob  -1672.86  failed 0  (348 s)  still improving after 2k/5k/9.8k: 0.62/0.36/0.03
+  round 9: partial (some types not trained yet)
+  round 9: plain2 saved (5.8 min this run)
+    plain2     epochs 10000  validation log-prob  -1470.66  failed 0  (350 s)  still improving after 2k/5k/9.8k: 0.62/0.33/0.04
+  round 10: partial (some types not trained yet)
+  round 10: plain2 saved (5.8 min this run)
+    plain2     epochs 10000  validation log-prob  -1659.00  failed 0  (369 s)  still improving after 2k/5k/9.8k: 0.52/0.32/0.03
+  round 8: partial (some types not trained yet)
+  round 8: plain2 saved (6.2 min this run)
+    plain2     epochs 10000  validation log-prob  -1687.60  failed 0  (367 s)  still improving after 2k/5k/9.8k: 0.59/0.33/0.05
+  round 3: partial (some types not trained yet)
+  round 3: plain2 saved (6.1 min this run)
+    plain2     epochs 10000  validation log-prob  -1674.27  failed 0  (371 s)  still improving after 2k/5k/9.8k: 0.60/0.40/0.04
+  round 5: partial (some types not trained yet)
+  round 5: plain2 saved (6.2 min this run)
+    plain2     epochs 10000  validation log-prob  -1721.05  failed 0  (370 s)  still improving after 2k/5k/9.8k: 0.60/0.37/0.04
+  round 2: partial (some types not trained yet)
+  round 2: plain2 saved (6.2 min this run)
+    plain2     epochs 10000  validation log-prob  -1641.80  failed 0  (378 s)  still improving after 2k/5k/9.8k: 0.62/0.42/0.06
+  round 4: partial (some types not trained yet)
+  round 4: plain2 saved (6.3 min this run)
+    plain3     epochs 10000  validation log-prob  -1658.65  failed 0  (389 s)  still improving after 2k/5k/9.8k: 0.63/0.43/0.04
+  round 1: partial (some types not trained yet)
+  round 1: plain3 saved (6.5 min this run)
+    plain3     epochs 10000  validation log-prob  -1495.67  failed 0  (393 s)  still improving after 2k/5k/9.8k: 0.58/0.41/0.03
+  round 10: partial (some types not trained yet)
+  round 10: plain3 saved (6.6 min this run)
+    plain3     epochs 10000  validation log-prob  -1649.21  failed 0  (393 s)  still improving after 2k/5k/9.8k: 0.60/0.41/0.03
+  round 9: partial (some types not trained yet)
+  round 9: plain3 saved (6.6 min this run)
+    plain2     epochs 10000  validation log-prob  -1660.36  failed 0  (405 s)  still improving after 2k/5k/9.8k: 0.62/0.36/0.05
+  round 7: partial (some types not trained yet)
+  round 7: plain2 saved (6.7 min this run)
+    plain4     epochs 10000  validation log-prob  -1683.13  failed 0  (419 s)  still improving after 2k/5k/9.8k: 0.48/0.29/0.02
+  round 1: partial (some types not trained yet)
+  round 1: plain4 saved (7.0 min this run)
+    diagonal4  epochs 10000  validation log-prob  -1472.03  failed 0  (409 s)  still improving after 2k/5k/9.8k: 0.63/0.43/0.07
+  round 10: partial (some types not trained yet)
+  round 10: diagonal4 saved (6.8 min this run)
+    plain3     epochs 10000  validation log-prob  -1642.88  failed 0  (416 s)  still improving after 2k/5k/9.8k: 0.65/0.38/0.05
+  round 8: partial (some types not trained yet)
+  round 8: plain3 saved (6.9 min this run)
+    diagonal4  epochs 10000  validation log-prob  -1644.31  failed 0  (409 s)  still improving after 2k/5k/9.8k: 0.73/0.43/0.04
+  round 8: partial (some types not trained yet)
+  round 8: diagonal4 saved (6.8 min this run)
+    plain3     epochs 10000  validation log-prob  -1674.95  failed 0  (427 s)  still improving after 2k/5k/9.8k: 0.54/0.31/0.02
+  round 3: partial (some types not trained yet)
+  round 3: plain3 saved (7.1 min this run)
+    plain3     epochs 10000  validation log-prob  -1704.45  failed 0  (410 s)  still improving after 2k/5k/9.8k: 0.63/0.36/0.06
+  round 2: partial (some types not trained yet)
+  round 2: plain3 saved (6.8 min this run)
+    diagonal4  epochs 10000  validation log-prob  -1630.54  failed 0  (412 s)  still improving after 2k/5k/9.8k: 0.66/0.43/0.04
+  round 9: partial (some types not trained yet)
+  round 9: diagonal4 saved (6.9 min this run)
+    plain4     epochs 10000  validation log-prob  -1639.48  failed 0  (412 s)  still improving after 2k/5k/9.8k: 0.56/0.36/0.06
+    diagonal4  epochs 10000  validation log-prob  -1630.54  failed 0  (412 s)  still improving after 2k/5k/9.8k: 0.66/0.43/0.04
+  round 9: partial (some types not trained yet)
+  round 9: plain4 saved (6.9 min this run)
+    plain3     epochs 10000  validation log-prob  -1631.77  failed 0  (420 s)  still improving after 2k/5k/9.8k: 0.60/0.40/0.03
+  round 4: partial (some types not trained yet)
+  round 4: plain3 saved (7.0 min this run)
+    plain4     epochs 10000  validation log-prob  -1473.18  failed 0  (414 s)  still improving after 2k/5k/9.8k: 0.56/0.30/0.02
+    diagonal4  epochs 10000  validation log-prob  -1472.03  failed 0  (409 s)  still improving after 2k/5k/9.8k: 0.63/0.43/0.07
+  round 10: partial (some types not trained yet)
+  round 10: plain4 saved (6.9 min this run)
+    diagonal4  epochs 10000  validation log-prob  -1676.86  failed 0  (432 s)  still improving after 2k/5k/9.8k: 0.64/0.43/0.03
+  round 3: partial (some types not trained yet)
+  round 3: diagonal4 saved (7.2 min this run)
+    diagonal4  epochs 10000  validation log-prob  -1665.62  failed 0  (430 s)  still improving after 2k/5k/9.8k: 0.66/0.44/0.02
+  round 1: partial (some types not trained yet)
+  round 1: diagonal4 saved (7.2 min this run)
+    deckwise1  epochs 10000  validation log-prob  -1636.53  failed 0  (416 s)  still improving after 2k/5k/9.8k: 0.57/0.33/0.05
+  round 9: partial (some types not trained yet)
+  round 9: deckwise1 saved (6.9 min this run)
+    plain2     epochs 10000  validation log-prob  -1636.20  failed 0  (404 s)  still improving after 2k/5k/9.8k: 0.63/0.38/0.05
+  round 6: partial (some types not trained yet)
+  round 6: plain2 saved (6.7 min this run)
+    deckwise1  epochs 10000  validation log-prob  -1646.62  failed 0  (418 s)  still improving after 2k/5k/9.8k: 0.60/0.33/0.07
+  round 8: partial (some types not trained yet)
+  round 8: deckwise1 saved (7.0 min this run)
+    deckwise1  epochs 10000  validation log-prob  -1482.20  failed 0  (420 s)  still improving after 2k/5k/9.8k: 0.65/0.38/0.12
+  round 10: partial (some types not trained yet)
+  round 10: deckwise1 saved (7.0 min this run)
+    plain4     epochs 10000  validation log-prob  -1639.03  failed 0  (433 s)  still improving after 2k/5k/9.8k: 0.42/0.23/0.02
+  round 4: partial (some types not trained yet)
+  round 4: plain4 saved (7.2 min this run)
+    plain4     epochs 10000  validation log-prob  -1628.19  failed 0  (438 s)  still improving after 2k/5k/9.8k: 0.50/0.33/0.04
+    diagonal4  epochs 10000  validation log-prob  -1644.31  failed 0  (409 s)  still improving after 2k/5k/9.8k: 0.73/0.43/0.04
+    deckwise1  epochs 10000  validation log-prob  -1646.62  failed 0  (418 s)  still improving after 2k/5k/9.8k: 0.60/0.33/0.07
+  round 8: partial (some types not trained yet)
+  round 8: plain4 saved (7.3 min this run)
+    deckwise1  epochs 10000  validation log-prob  -1693.71  failed 0  (439 s)  still improving after 2k/5k/9.8k: 0.62/0.40/0.11
+  round 3: partial (some types not trained yet)
+  round 3: deckwise1 saved (7.3 min this run)
+    diagonal4  epochs 10000  validation log-prob  -1623.24  failed 0  (434 s)  still improving after 2k/5k/9.8k: 0.65/0.34/0.02
+  round 4: partial (some types not trained yet)
+  round 4: diagonal4 saved (7.2 min this run)
+    plain4     epochs 10000  validation log-prob  -1689.56  failed 0  (434 s)  still improving after 2k/5k/9.8k: 0.56/0.28/0.01
+  round 2: partial (some types not trained yet)
+  round 2: plain4 saved (7.2 min this run)
+    plain3     epochs 10000  validation log-prob  -1640.17  failed 0  (442 s)  still improving after 2k/5k/9.8k: 0.59/0.38/0.03
+  round 7: partial (some types not trained yet)
+  round 7: plain3 saved (7.4 min this run)
+    plain4     epochs 10000  validation log-prob  -1649.70  failed 0  (436 s)  still improving after 2k/5k/9.8k: 0.55/0.35/0.03
+  round 5: partial (some types not trained yet)
+  round 5: plain4 saved (7.3 min this run)
+    plain4     epochs 10000  validation log-prob  -1691.09  failed 0  (453 s)  still improving after 2k/5k/9.8k: 0.52/0.31/0.07
+    diagonal4  epochs 10000  validation log-prob  -1676.86  failed 0  (432 s)  still improving after 2k/5k/9.8k: 0.64/0.43/0.03
+    deckwise1  epochs 10000  validation log-prob  -1693.71  failed 0  (439 s)  still improving after 2k/5k/9.8k: 0.62/0.40/0.11
+  round 3: partial (some types not trained yet)
+  round 3: plain4 saved (7.5 min this run)
+    diagonal4  epochs 10000  validation log-prob  -1697.33  failed 0  (435 s)  still improving after 2k/5k/9.8k: 0.58/0.38/0.05
+  round 2: partial (some types not trained yet)
+  round 2: diagonal4 saved (7.3 min this run)
+    deckwise1  epochs 10000  validation log-prob  -1674.96  failed 0  (438 s)  still improving after 2k/5k/9.8k: 0.69/0.39/0.13
+  round 2: partial (some types not trained yet)
+  round 2: deckwise1 saved (7.3 min this run)
+    deckwise1  epochs 10000  validation log-prob  -1642.66  failed 0  (442 s)  still improving after 2k/5k/9.8k: 0.64/0.39/0.12
+  round 4: partial (some types not trained yet)
+  round 4: deckwise1 saved (7.4 min this run)
+    plain3     epochs 10000  validation log-prob  -1652.52  failed 0  (449 s)  still improving after 2k/5k/9.8k: 0.58/0.36/0.03
+    plain4     epochs 10000  validation log-prob  -1649.70  failed 0  (436 s)  still improving after 2k/5k/9.8k: 0.55/0.35/0.03
+  round 5: partial (some types not trained yet)
+  round 5: plain3 saved (7.5 min this run)
+    plain8     epochs 10000  validation log-prob  -1648.57  failed 0  (474 s)  still improving after 2k/5k/9.8k: 0.25/0.12/0.01
+    diagonal4  epochs 10000  validation log-prob  -1665.62  failed 0  (430 s)  still improving after 2k/5k/9.8k: 0.66/0.44/0.02
+  round 1: partial (some types not trained yet)
+  round 1: plain8 saved (7.9 min this run)
+    diagonal4  epochs 10000  validation log-prob  -1654.64  failed 0  (470 s)  still improving after 2k/5k/9.8k: 0.68/0.43/0.04
+  round 7: partial (some types not trained yet)
+  round 7: diagonal4 saved (7.8 min this run)
+    plain3     epochs 10000  validation log-prob  -1600.66  failed 0  (451 s)  still improving after 2k/5k/9.8k: 0.59/0.40/0.05
+  round 6: partial (some types not trained yet)
+  round 6: plain3 saved (7.5 min this run)
+    deckwise1  epochs 10000  validation log-prob  -1620.95  failed 0  (473 s)  still improving after 2k/5k/9.8k: 0.64/0.42/0.11
+  round 7: partial (some types not trained yet)
+  round 7: deckwise1 saved (7.9 min this run)
+    plain8     epochs 10000  validation log-prob  -1647.40  failed 0  (467 s)  still improving after 2k/5k/9.8k: 0.31/0.16/0.03
+    diagonal4  epochs 10000  validation log-prob  -1630.54  failed 0  (412 s)  still improving after 2k/5k/9.8k: 0.66/0.43/0.04
+    deckwise1  epochs 10000  validation log-prob  -1636.53  failed 0  (416 s)  still improving after 2k/5k/9.8k: 0.57/0.33/0.05
+  round 9: partial (some types not trained yet)
+  round 9: plain8 saved (7.8 min this run)
+    plain8     epochs 10000  validation log-prob  -1673.32  failed 0  (488 s)  still improving after 2k/5k/9.8k: 0.25/0.10/0.04
+    diagonal4  epochs 10000  validation log-prob  -1676.86  failed 0  (432 s)  still improving after 2k/5k/9.8k: 0.64/0.43/0.03
+    deckwise1  epochs 10000  validation log-prob  -1693.71  failed 0  (439 s)  still improving after 2k/5k/9.8k: 0.62/0.40/0.11
+  round 3: partial (some types not trained yet)
+  round 3: plain8 saved (8.1 min this run)
+    plain4     epochs 10000  validation log-prob  -1623.53  failed 0  (479 s)  still improving after 2k/5k/9.8k: 0.59/0.40/0.06
+    diagonal4  epochs 10000  validation log-prob  -1654.64  failed 0  (470 s)  still improving after 2k/5k/9.8k: 0.68/0.43/0.04
+    deckwise1  epochs 10000  validation log-prob  -1620.95  failed 0  (473 s)  still improving after 2k/5k/9.8k: 0.64/0.42/0.11
+  round 7: partial (some types not trained yet)
+  round 7: plain4 saved (8.0 min this run)
+    plain8     epochs 10000  validation log-prob  -1491.72  failed 0  (473 s)  still improving after 2k/5k/9.8k: 0.40/0.24/0.09
+    diagonal4  epochs 10000  validation log-prob  -1472.03  failed 0  (409 s)  still improving after 2k/5k/9.8k: 0.63/0.43/0.07
+    deckwise1  epochs 10000  validation log-prob  -1482.20  failed 0  (420 s)  still improving after 2k/5k/9.8k: 0.65/0.38/0.12
+  round 10: partial (some types not trained yet)
+  round 10: plain8 saved (7.9 min this run)
+    deckwise1  epochs 10000  validation log-prob  -1648.74  failed 0  (488 s)  still improving after 2k/5k/9.8k: 0.60/0.34/0.09
+  round 1: partial (some types not trained yet)
+  round 1: deckwise1 saved (8.1 min this run)
+    diagonal4  epochs 10000  validation log-prob  -1671.24  failed 0  (473 s)  still improving after 2k/5k/9.8k: 0.65/0.45/0.06
+  round 5: partial (some types not trained yet)
+  round 5: diagonal4 saved (7.9 min this run)
+    plain8     epochs 10000  validation log-prob  -1622.09  failed 0  (494 s)  still improving after 2k/5k/9.8k: 0.23/0.09/0.01
+    diagonal4  epochs 10000  validation log-prob  -1644.31  failed 0  (409 s)  still improving after 2k/5k/9.8k: 0.73/0.43/0.04
+    deckwise1  epochs 10000  validation log-prob  -1646.62  failed 0  (418 s)  still improving after 2k/5k/9.8k: 0.60/0.33/0.07
+  round 8: partial (some types not trained yet)
+  round 8: plain8 saved (8.2 min this run)
+    plain8     epochs 10000  validation log-prob  -1692.53  failed 0  (490 s)  still improving after 2k/5k/9.8k: 0.35/0.19/0.07
+    diagonal4  epochs 10000  validation log-prob  -1697.33  failed 0  (435 s)  still improving after 2k/5k/9.8k: 0.58/0.38/0.05
+    deckwise1  epochs 10000  validation log-prob  -1674.96  failed 0  (438 s)  still improving after 2k/5k/9.8k: 0.69/0.39/0.13
+  round 2: partial (some types not trained yet)
+  round 2: plain8 saved (8.2 min this run)
+    plain8     epochs 10000  validation log-prob  -1619.36  failed 0  (503 s)  still improving after 2k/5k/9.8k: 0.30/0.18/0.06
+    diagonal4  epochs 10000  validation log-prob  -1623.24  failed 0  (434 s)  still improving after 2k/5k/9.8k: 0.65/0.34/0.02
+    deckwise1  epochs 10000  validation log-prob  -1642.66  failed 0  (442 s)  still improving after 2k/5k/9.8k: 0.64/0.39/0.12
+  round 4: partial (some types not trained yet)
+  round 4: plain8 saved (8.4 min this run)
+    deckwise1  epochs 10000  validation log-prob  -1600.89  failed 0  (484 s)  still improving after 2k/5k/9.8k: 0.67/0.41/0.12
+  round 6: partial (some types not trained yet)
+  round 6: deckwise1 saved (8.1 min this run)
+    diagonal4  epochs 10000  validation log-prob  -1612.64  failed 0  (485 s)  still improving after 2k/5k/9.8k: 0.60/0.43/0.04
+    deckwise1  epochs 10000  validation log-prob  -1600.89  failed 0  (484 s)  still improving after 2k/5k/9.8k: 0.67/0.41/0.12
+  round 6: partial (some types not trained yet)
+  round 6: diagonal4 saved (8.1 min this run)
+    plain4     epochs 10000  validation log-prob  -1600.71  failed 0  (491 s)  still improving after 2k/5k/9.8k: 0.62/0.37/0.03
+    diagonal4  epochs 10000  validation log-prob  -1612.64  failed 0  (485 s)  still improving after 2k/5k/9.8k: 0.60/0.43/0.04
+    deckwise1  epochs 10000  validation log-prob  -1600.89  failed 0  (484 s)  still improving after 2k/5k/9.8k: 0.67/0.41/0.12
+  round 6: partial (some types not trained yet)
+  round 6: plain4 saved (8.2 min this run)
+    deckwise1  epochs 10000  validation log-prob  -1664.05  failed 0  (498 s)  still improving after 2k/5k/9.8k: 0.64/0.37/0.11
+  round 5: partial (some types not trained yet)
+  round 5: deckwise1 saved (8.3 min this run)
+    plain8     epochs 10000  validation log-prob  -1590.21  failed 0  (514 s)  still improving after 2k/5k/9.8k: 0.31/0.13/0.03
+    diagonal4  epochs 10000  validation log-prob  -1612.64  failed 0  (485 s)  still improving after 2k/5k/9.8k: 0.60/0.43/0.04
+    deckwise1  epochs 10000  validation log-prob  -1600.89  failed 0  (484 s)  still improving after 2k/5k/9.8k: 0.67/0.41/0.12
+  round 6: partial (some types not trained yet)
+  round 6: plain8 saved (8.6 min this run)
+    plain8     epochs 10000  validation log-prob  -1647.29  failed 0  (533 s)  still improving after 2k/5k/9.8k: 0.34/0.17/0.05
+    diagonal4  epochs 10000  validation log-prob  -1671.24  failed 0  (473 s)  still improving after 2k/5k/9.8k: 0.65/0.45/0.06
+    deckwise1  epochs 10000  validation log-prob  -1664.05  failed 0  (498 s)  still improving after 2k/5k/9.8k: 0.64/0.37/0.11
+  round 5: partial (some types not trained yet)
+  round 5: plain8 saved (8.9 min this run)
+    plain8     epochs 10000  validation log-prob  -1616.86  failed 0  (600 s)  still improving after 2k/5k/9.8k: 0.28/0.14/0.03
+    diagonal4  epochs 10000  validation log-prob  -1654.64  failed 0  (470 s)  still improving after 2k/5k/9.8k: 0.68/0.43/0.04
+    deckwise1  epochs 10000  validation log-prob  -1620.95  failed 0  (473 s)  still improving after 2k/5k/9.8k: 0.64/0.42/0.11
+  round 7: partial (some types not trained yet)
+  round 7: plain8 saved (10.0 min this run)
+    plain12    epochs 10000  validation log-prob  -1674.02  failed 0  (646 s)  still improving after 2k/5k/9.8k: 0.38/0.22/0.04
+    diagonal4  epochs 10000  validation log-prob  -1676.86  failed 0  (432 s)  still improving after 2k/5k/9.8k: 0.64/0.43/0.03
+    deckwise1  epochs 10000  validation log-prob  -1693.71  failed 0  (439 s)  still improving after 2k/5k/9.8k: 0.62/0.40/0.11
+  round 3: partial (some types not trained yet)
+  round 3: plain12 saved (10.8 min this run)
+    deckwise2  epochs 10000  validation log-prob  -1611.24  failed 0  (634 s)  still improving after 2k/5k/9.8k: 0.69/0.43/0.10
+  round 9: partial (some types not trained yet)
+  round 9: deckwise2 saved (10.6 min this run)
+    deckwise2  epochs 10000  validation log-prob  -1606.54  failed 0  (634 s)  still improving after 2k/5k/9.8k: 0.70/0.44/0.09
+  round 8: partial (some types not trained yet)
+  round 8: deckwise2 saved (10.6 min this run)
+    deckwise2  epochs 10000  validation log-prob  -1622.34  failed 0  (664 s)  still improving after 2k/5k/9.8k: 0.70/0.43/0.06
+  round 1: partial (some types not trained yet)
+  round 1: deckwise2 saved (11.1 min this run)
+    plain12    epochs 10000  validation log-prob  -1652.53  failed 0  (674 s)  still improving after 2k/5k/9.8k: 0.25/0.15/0.06
+    diagonal4  epochs 10000  validation log-prob  -1665.62  failed 0  (430 s)  still improving after 2k/5k/9.8k: 0.66/0.44/0.02
+    deckwise1  epochs 10000  validation log-prob  -1648.74  failed 0  (488 s)  still improving after 2k/5k/9.8k: 0.60/0.34/0.09
+    deckwise2  epochs 10000  validation log-prob  -1622.34  failed 0  (664 s)  still improving after 2k/5k/9.8k: 0.70/0.43/0.06
+  round 1: partial (some types not trained yet)
+  round 1: plain12 saved (11.2 min this run)
+    plain12    epochs 10000  validation log-prob  -1651.70  failed 0  (657 s)  still improving after 2k/5k/9.8k: 0.40/0.25/0.06
+    diagonal4  epochs 10000  validation log-prob  -1630.54  failed 0  (412 s)  still improving after 2k/5k/9.8k: 0.66/0.43/0.04
+    deckwise1  epochs 10000  validation log-prob  -1636.53  failed 0  (416 s)  still improving after 2k/5k/9.8k: 0.57/0.33/0.05
+    deckwise2  epochs 10000  validation log-prob  -1611.24  failed 0  (634 s)  still improving after 2k/5k/9.8k: 0.69/0.43/0.10
+  round 9: partial (some types not trained yet)
+  round 9: plain12 saved (10.9 min this run)
+    deckwise2  epochs 10000  validation log-prob  -1673.48  failed 0  (666 s)  still improving after 2k/5k/9.8k: 0.61/0.40/0.06
+  round 3: partial (some types not trained yet)
+  round 3: deckwise2 saved (11.1 min this run)
+    plain12    epochs 10000  validation log-prob  -1469.16  failed 0  (665 s)  still improving after 2k/5k/9.8k: 0.55/0.26/0.07
+    diagonal4  epochs 10000  validation log-prob  -1472.03  failed 0  (409 s)  still improving after 2k/5k/9.8k: 0.63/0.43/0.07
+    deckwise1  epochs 10000  validation log-prob  -1482.20  failed 0  (420 s)  still improving after 2k/5k/9.8k: 0.65/0.38/0.12
+  round 10: partial (some types not trained yet)
+  round 10: plain12 saved (11.1 min this run)
+    deckwise2  epochs 10000  validation log-prob  -1611.50  failed 0  (667 s)  still improving after 2k/5k/9.8k: 0.73/0.37/0.08
+  round 4: partial (some types not trained yet)
+  round 4: deckwise2 saved (11.1 min this run)
+    deckwise2  epochs 10000  validation log-prob  -1648.98  failed 0  (667 s)  still improving after 2k/5k/9.8k: 0.67/0.40/0.06
+  round 2: partial (some types not trained yet)
+  round 2: deckwise2 saved (11.1 min this run)
+    deckwise2  epochs 10000  validation log-prob  -1467.96  failed 0  (679 s)  still improving after 2k/5k/9.8k: 0.64/0.36/0.06
+  round 10: partial (some types not trained yet)
+  round 10: deckwise2 saved (11.3 min this run)
+    plain12    epochs 10000  validation log-prob  -1626.94  failed 0  (679 s)  still improving after 2k/5k/9.8k: 0.36/0.18/0.04
+    diagonal4  epochs 10000  validation log-prob  -1623.24  failed 0  (434 s)  still improving after 2k/5k/9.8k: 0.65/0.34/0.02
+    deckwise1  epochs 10000  validation log-prob  -1642.66  failed 0  (442 s)  still improving after 2k/5k/9.8k: 0.64/0.39/0.12
+    deckwise2  epochs 10000  validation log-prob  -1611.50  failed 0  (667 s)  still improving after 2k/5k/9.8k: 0.73/0.37/0.08
+  round 4: partial (some types not trained yet)
+  round 4: plain12 saved (11.3 min this run)
+    plain12    epochs 10000  validation log-prob  -1631.42  failed 0  (687 s)  still improving after 2k/5k/9.8k: 0.38/0.25/0.06
+    diagonal4  epochs 10000  validation log-prob  -1644.31  failed 0  (409 s)  still improving after 2k/5k/9.8k: 0.73/0.43/0.04
+    deckwise1  epochs 10000  validation log-prob  -1646.62  failed 0  (418 s)  still improving after 2k/5k/9.8k: 0.60/0.33/0.07
+    deckwise2  epochs 10000  validation log-prob  -1606.54  failed 0  (634 s)  still improving after 2k/5k/9.8k: 0.70/0.44/0.09
+  round 8: partial (some types not trained yet)
+  round 8: plain12 saved (11.5 min this run)
+    plain12    epochs 10000  validation log-prob  -1690.80  failed 0  (680 s)  still improving after 2k/5k/9.8k: 0.40/0.22/0.06
+    diagonal4  epochs 10000  validation log-prob  -1697.33  failed 0  (435 s)  still improving after 2k/5k/9.8k: 0.58/0.38/0.05
+    deckwise1  epochs 10000  validation log-prob  -1674.96  failed 0  (438 s)  still improving after 2k/5k/9.8k: 0.69/0.39/0.13
+    deckwise2  epochs 10000  validation log-prob  -1648.98  failed 0  (667 s)  still improving after 2k/5k/9.8k: 0.67/0.40/0.06
+  round 2: partial (some types not trained yet)
+  round 2: plain12 saved (11.3 min this run)
+    plain12    epochs 10000  validation log-prob  -1653.32  failed 0  (702 s)  still improving after 2k/5k/9.8k: 0.36/0.19/0.07
+    diagonal4  epochs 10000  validation log-prob  -1671.24  failed 0  (473 s)  still improving after 2k/5k/9.8k: 0.65/0.45/0.06
+    deckwise1  epochs 10000  validation log-prob  -1664.05  failed 0  (498 s)  still improving after 2k/5k/9.8k: 0.64/0.37/0.11
+  round 5: partial (some types not trained yet)
+  round 5: plain12 saved (11.7 min this run)
+    deckwise2  epochs 10000  validation log-prob  -1578.29  failed 0  (710 s)  still improving after 2k/5k/9.8k: 0.69/0.43/0.07
+  round 6: partial (some types not trained yet)
+  round 6: deckwise2 saved (11.8 min this run)
+    deckwise2  epochs 10000  validation log-prob  -1597.20  failed 0  (721 s)  still improving after 2k/5k/9.8k: 0.67/0.37/0.05
+  round 7: partial (some types not trained yet)
+  round 7: deckwise2 saved (12.0 min this run)
+    plain12    epochs 10000  validation log-prob  -1663.90  failed 0  (744 s)  still improving after 2k/5k/9.8k: 0.41/0.25/0.05
+    diagonal4  epochs 10000  validation log-prob  -1654.64  failed 0  (470 s)  still improving after 2k/5k/9.8k: 0.68/0.43/0.04
+    deckwise1  epochs 10000  validation log-prob  -1620.95  failed 0  (473 s)  still improving after 2k/5k/9.8k: 0.64/0.42/0.11
+    deckwise2  epochs 10000  validation log-prob  -1597.20  failed 0  (721 s)  still improving after 2k/5k/9.8k: 0.67/0.37/0.05
+  round 7: partial (some types not trained yet)
+  round 7: plain12 saved (12.4 min this run)
+    deckwise2  epochs 10000  validation log-prob  -1623.79  failed 0  (738 s)  still improving after 2k/5k/9.8k: 0.69/0.48/0.10
+  round 5: partial (some types not trained yet)
+  round 5: deckwise2 saved (12.3 min this run)
+    deckwise3  epochs 10000  validation log-prob  -1603.60  failed 0  (769 s)  still improving after 2k/5k/9.8k: 0.64/0.33/0.02
+  round 8: partial (some types not trained yet)
+  round 8: deckwise3 saved (12.8 min this run)
+    deckwise3  epochs 10000  validation log-prob  -1607.63  failed 0  (782 s)  still improving after 2k/5k/9.8k: 0.76/0.50/0.08
+  round 9: partial (some types not trained yet)
+  round 9: deckwise3 saved (13.0 min this run)
+    deckwise3  epochs 10000  validation log-prob  -1478.24  failed 0  (804 s)  still improving after 2k/5k/9.8k: 0.62/0.44/0.05
+  round 10: partial (some types not trained yet)
+  round 10: deckwise3 saved (13.4 min this run)
+    plain12    epochs 10000  validation log-prob  -1601.91  failed 0  (782 s)  still improving after 2k/5k/9.8k: 0.41/0.26/0.10
+    diagonal4  epochs 10000  validation log-prob  -1612.64  failed 0  (485 s)  still improving after 2k/5k/9.8k: 0.60/0.43/0.04
+    deckwise1  epochs 10000  validation log-prob  -1600.89  failed 0  (484 s)  still improving after 2k/5k/9.8k: 0.67/0.41/0.12
+    deckwise2  epochs 10000  validation log-prob  -1578.29  failed 0  (710 s)  still improving after 2k/5k/9.8k: 0.69/0.43/0.07
+  round 6: partial (some types not trained yet)
+  round 6: plain12 saved (13.0 min this run)
+    deckwise3  epochs 10000  validation log-prob  -1642.26  failed 0  (797 s)  still improving after 2k/5k/9.8k: 0.59/0.40/0.08
+  round 2: partial (some types not trained yet)
+  round 2: deckwise3 saved (13.3 min this run)
+    deckwise3  epochs 10000  validation log-prob  -1612.54  failed 0  (802 s)  still improving after 2k/5k/9.8k: 0.63/0.40/0.04
+  round 4: partial (some types not trained yet)
+  round 4: deckwise3 saved (13.4 min this run)
+    deckwise3  epochs 10000  validation log-prob  -1628.73  failed 0  (814 s)  still improving after 2k/5k/9.8k: 0.63/0.45/0.07
+  round 1: partial (some types not trained yet)
+  round 1: deckwise3 saved (13.6 min this run)
+    deckwise3  epochs 10000  validation log-prob  -1656.60  failed 0  (837 s)  still improving after 2k/5k/9.8k: 0.75/0.43/0.08
+  round 3: partial (some types not trained yet)
+  round 3: deckwise3 saved (13.9 min this run)
+    deckwise3  epochs 10000  validation log-prob  -1588.60  failed 0  (851 s)  still improving after 2k/5k/9.8k: 0.65/0.45/0.06
+  round 6: partial (some types not trained yet)
+  round 6: deckwise3 saved (14.2 min this run)
+    deckwise3  epochs 10000  validation log-prob  -1608.32  failed 0  (883 s)  still improving after 2k/5k/9.8k: 0.65/0.41/0.10
+  round 7: partial (some types not trained yet)
+  round 7: deckwise3 saved (14.7 min this run)
+    plain20    epochs 10000  validation log-prob  -1682.72  failed 0  (940 s)  still improving after 2k/5k/9.8k: 0.43/0.27/0.04
+    diagonal4  epochs 10000  validation log-prob  -1676.86  failed 0  (432 s)  still improving after 2k/5k/9.8k: 0.64/0.43/0.03
+    deckwise1  epochs 10000  validation log-prob  -1693.71  failed 0  (439 s)  still improving after 2k/5k/9.8k: 0.62/0.40/0.11
+    deckwise2  epochs 10000  validation log-prob  -1673.48  failed 0  (666 s)  still improving after 2k/5k/9.8k: 0.61/0.40/0.06
+    deckwise3  epochs 10000  validation log-prob  -1656.60  failed 0  (837 s)  still improving after 2k/5k/9.8k: 0.75/0.43/0.08
+  round 3: partial (some types not trained yet)
+  round 3: plain20 saved (15.7 min this run)
+    deckwise3  epochs 10000  validation log-prob  -1628.70  failed 0  (916 s)  still improving after 2k/5k/9.8k: 0.64/0.34/0.10
+  round 5: partial (some types not trained yet)
+  round 5: deckwise3 saved (15.3 min this run)
+    plain20    epochs 10000  validation log-prob  -1644.60  failed 0  (968 s)  still improving after 2k/5k/9.8k: 0.51/0.28/0.08
+    diagonal4  epochs 10000  validation log-prob  -1630.54  failed 0  (412 s)  still improving after 2k/5k/9.8k: 0.66/0.43/0.04
+    deckwise1  epochs 10000  validation log-prob  -1636.53  failed 0  (416 s)  still improving after 2k/5k/9.8k: 0.57/0.33/0.05
+    deckwise2  epochs 10000  validation log-prob  -1611.24  failed 0  (634 s)  still improving after 2k/5k/9.8k: 0.69/0.43/0.10
+    deckwise3  epochs 10000  validation log-prob  -1607.63  failed 0  (782 s)  still improving after 2k/5k/9.8k: 0.76/0.50/0.08
+  round 9: partial (some types not trained yet)
+  round 9: plain20 saved (16.1 min this run)
+    plain20    epochs 10000  validation log-prob  -1478.52  failed 0  (971 s)  still improving after 2k/5k/9.8k: 0.64/0.36/0.10
+    diagonal4  epochs 10000  validation log-prob  -1472.03  failed 0  (409 s)  still improving after 2k/5k/9.8k: 0.63/0.43/0.07
+    deckwise1  epochs 10000  validation log-prob  -1482.20  failed 0  (420 s)  still improving after 2k/5k/9.8k: 0.65/0.38/0.12
+    deckwise2  epochs 10000  validation log-prob  -1467.96  failed 0  (679 s)  still improving after 2k/5k/9.8k: 0.64/0.36/0.06
+    deckwise3  epochs 10000  validation log-prob  -1478.24  failed 0  (804 s)  still improving after 2k/5k/9.8k: 0.62/0.44/0.05
+  round 10: partial (some types not trained yet)
+  round 10: plain20 saved (16.2 min this run)
+    plain20    epochs 10000  validation log-prob  -1701.73  failed 0  (1004 s)  still improving after 2k/5k/9.8k: 0.51/0.31/0.12
+    diagonal4  epochs 10000  validation log-prob  -1697.33  failed 0  (435 s)  still improving after 2k/5k/9.8k: 0.58/0.38/0.05
+    deckwise1  epochs 10000  validation log-prob  -1674.96  failed 0  (438 s)  still improving after 2k/5k/9.8k: 0.69/0.39/0.13
+    deckwise2  epochs 10000  validation log-prob  -1648.98  failed 0  (667 s)  still improving after 2k/5k/9.8k: 0.67/0.40/0.06
+    deckwise3  epochs 10000  validation log-prob  -1642.26  failed 0  (797 s)  still improving after 2k/5k/9.8k: 0.59/0.40/0.08
+  round 2: partial (some types not trained yet)
+  round 2: plain20 saved (16.7 min this run)
+    plain20    epochs 10000  validation log-prob  -1618.42  failed 0  (1011 s)  still improving after 2k/5k/9.8k: 0.51/0.24/0.08
+    diagonal4  epochs 10000  validation log-prob  -1623.24  failed 0  (434 s)  still improving after 2k/5k/9.8k: 0.65/0.34/0.02
+    deckwise1  epochs 10000  validation log-prob  -1642.66  failed 0  (442 s)  still improving after 2k/5k/9.8k: 0.64/0.39/0.12
+    deckwise2  epochs 10000  validation log-prob  -1611.50  failed 0  (667 s)  still improving after 2k/5k/9.8k: 0.73/0.37/0.08
+    deckwise3  epochs 10000  validation log-prob  -1612.54  failed 0  (802 s)  still improving after 2k/5k/9.8k: 0.63/0.40/0.04
+  round 4: partial (some types not trained yet)
+  round 4: plain20 saved (16.9 min this run)
+    plain20    epochs 10000  validation log-prob  -1631.42  failed 0  (1032 s)  still improving after 2k/5k/9.8k: 0.48/0.22/0.09
+    diagonal4  epochs 10000  validation log-prob  -1644.31  failed 0  (409 s)  still improving after 2k/5k/9.8k: 0.73/0.43/0.04
+    deckwise1  epochs 10000  validation log-prob  -1646.62  failed 0  (418 s)  still improving after 2k/5k/9.8k: 0.60/0.33/0.07
+    deckwise2  epochs 10000  validation log-prob  -1606.54  failed 0  (634 s)  still improving after 2k/5k/9.8k: 0.70/0.44/0.09
+    deckwise3  epochs 10000  validation log-prob  -1603.60  failed 0  (769 s)  still improving after 2k/5k/9.8k: 0.64/0.33/0.02
+  round 8: partial (some types not trained yet)
+  round 8: plain20 saved (17.2 min this run)
+    plain20    epochs 10000  validation log-prob  -1656.56  failed 0  (1045 s)  still improving after 2k/5k/9.8k: 0.50/0.30/0.12
+    diagonal4  epochs 10000  validation log-prob  -1671.24  failed 0  (473 s)  still improving after 2k/5k/9.8k: 0.65/0.45/0.06
+    deckwise1  epochs 10000  validation log-prob  -1664.05  failed 0  (498 s)  still improving after 2k/5k/9.8k: 0.64/0.37/0.11
+    deckwise2  epochs 10000  validation log-prob  -1623.79  failed 0  (738 s)  still improving after 2k/5k/9.8k: 0.69/0.48/0.10
+    deckwise3  epochs 10000  validation log-prob  -1628.70  failed 0  (916 s)  still improving after 2k/5k/9.8k: 0.64/0.34/0.10
+  round 5: partial (some types not trained yet)
+  round 5: plain20 saved (17.4 min this run)
+    plain20    epochs 10000  validation log-prob  -1603.02  failed 0  (1050 s)  still improving after 2k/5k/9.8k: 0.49/0.28/0.11
+    diagonal4  epochs 10000  validation log-prob  -1612.64  failed 0  (485 s)  still improving after 2k/5k/9.8k: 0.60/0.43/0.04
+    deckwise1  epochs 10000  validation log-prob  -1600.89  failed 0  (484 s)  still improving after 2k/5k/9.8k: 0.67/0.41/0.12
+    deckwise2  epochs 10000  validation log-prob  -1578.29  failed 0  (710 s)  still improving after 2k/5k/9.8k: 0.69/0.43/0.07
+    deckwise3  epochs 10000  validation log-prob  -1588.60  failed 0  (851 s)  still improving after 2k/5k/9.8k: 0.65/0.45/0.06
+  round 6: partial (some types not trained yet)
+  round 6: plain20 saved (17.5 min this run)
+    plain20    epochs 10000  validation log-prob  -1643.26  failed 0  (1077 s)  still improving after 2k/5k/9.8k: 0.51/0.31/0.08
+    diagonal4  epochs 10000  validation log-prob  -1654.64  failed 0  (470 s)  still improving after 2k/5k/9.8k: 0.68/0.43/0.04
+    deckwise1  epochs 10000  validation log-prob  -1620.95  failed 0  (473 s)  still improving after 2k/5k/9.8k: 0.64/0.42/0.11
+    deckwise2  epochs 10000  validation log-prob  -1597.20  failed 0  (721 s)  still improving after 2k/5k/9.8k: 0.67/0.37/0.05
+    deckwise3  epochs 10000  validation log-prob  -1608.32  failed 0  (883 s)  still improving after 2k/5k/9.8k: 0.65/0.41/0.10
+  round 7: partial (some types not trained yet)
+  round 7: plain20 saved (18.0 min this run)
+    plain20    epochs 10000  validation log-prob  -1661.37  failed 0  (1090 s)  still improving after 2k/5k/9.8k: 0.39/0.23/0.07
+    diagonal4  epochs 10000  validation log-prob  -1665.62  failed 0  (430 s)  still improving after 2k/5k/9.8k: 0.66/0.44/0.02
+    deckwise1  epochs 10000  validation log-prob  -1648.74  failed 0  (488 s)  still improving after 2k/5k/9.8k: 0.60/0.34/0.09
+    deckwise2  epochs 10000  validation log-prob  -1622.34  failed 0  (664 s)  still improving after 2k/5k/9.8k: 0.70/0.43/0.06
+    deckwise3  epochs 10000  validation log-prob  -1628.73  failed 0  (814 s)  still improving after 2k/5k/9.8k: 0.63/0.45/0.07
+  round 1: partial (some types not trained yet)
+  round 1: plain20 saved (18.2 min this run)
+2026-12-02 01:49  horstmann: 162 participants, stage assemble, rounds 1-10, threads 4, torch 2.15.0+cpu
+  round 1: teacher codes=False val=1.0027
+    plain1     epochs 10000  validation log-prob  -1753.24  failed 0  (293 s)  still improving after 2k/5k/9.8k: 0.53/0.31/0.06
+    plain2     epochs 10000  validation log-prob  -1683.35  failed 0  (351 s)  still improving after 2k/5k/9.8k: 0.54/0.35/0.03
+    plain3     epochs 10000  validation log-prob  -1658.65  failed 0  (389 s)  still improving after 2k/5k/9.8k: 0.63/0.43/0.04
+    plain4     epochs 10000  validation log-prob  -1683.13  failed 0  (419 s)  still improving after 2k/5k/9.8k: 0.48/0.29/0.02
+    plain8     epochs 10000  validation log-prob  -1648.57  failed 0  (474 s)  still improving after 2k/5k/9.8k: 0.25/0.12/0.01
+    plain12    epochs 10000  validation log-prob  -1652.53  failed 0  (674 s)  still improving after 2k/5k/9.8k: 0.25/0.15/0.06
+    plain20    epochs 10000  validation log-prob  -1661.37  failed 0  (1090 s)  still improving after 2k/5k/9.8k: 0.39/0.23/0.07
+    diagonal4  epochs 10000  validation log-prob  -1665.62  failed 0  (430 s)  still improving after 2k/5k/9.8k: 0.66/0.44/0.02
+    deckwise1  epochs 10000  validation log-prob  -1648.74  failed 0  (488 s)  still improving after 2k/5k/9.8k: 0.60/0.34/0.09
+    deckwise2  epochs 10000  validation log-prob  -1622.34  failed 0  (664 s)  still improving after 2k/5k/9.8k: 0.70/0.43/0.06
+    deckwise3  epochs 10000  validation log-prob  -1628.73  failed 0  (814 s)  still improving after 2k/5k/9.8k: 0.63/0.45/0.07
+  round 1: chosen type deckwise2
+  round 1: written, chosen type deckwise2
+  round 2: teacher codes=False val=1.0322
+    plain1     epochs 10000  validation log-prob  -1772.65  failed 0  (311 s)  still improving after 2k/5k/9.8k: 0.54/0.34/0.06
+    plain2     epochs 10000  validation log-prob  -1721.05  failed 0  (370 s)  still improving after 2k/5k/9.8k: 0.60/0.37/0.04
+    plain3     epochs 10000  validation log-prob  -1704.45  failed 0  (410 s)  still improving after 2k/5k/9.8k: 0.63/0.36/0.06
+    plain4     epochs 10000  validation log-prob  -1689.56  failed 0  (434 s)  still improving after 2k/5k/9.8k: 0.56/0.28/0.01
+    plain8     epochs 10000  validation log-prob  -1692.53  failed 0  (490 s)  still improving after 2k/5k/9.8k: 0.35/0.19/0.07
+    plain12    epochs 10000  validation log-prob  -1690.80  failed 0  (680 s)  still improving after 2k/5k/9.8k: 0.40/0.22/0.06
+    plain20    epochs 10000  validation log-prob  -1701.73  failed 0  (1004 s)  still improving after 2k/5k/9.8k: 0.51/0.31/0.12
+    diagonal4  epochs 10000  validation log-prob  -1697.33  failed 0  (435 s)  still improving after 2k/5k/9.8k: 0.58/0.38/0.05
+    deckwise1  epochs 10000  validation log-prob  -1674.96  failed 0  (438 s)  still improving after 2k/5k/9.8k: 0.69/0.39/0.13
+    deckwise2  epochs 10000  validation log-prob  -1648.98  failed 0  (667 s)  still improving after 2k/5k/9.8k: 0.67/0.40/0.06
+    deckwise3  epochs 10000  validation log-prob  -1642.26  failed 0  (797 s)  still improving after 2k/5k/9.8k: 0.59/0.40/0.08
+  round 2: chosen type deckwise3
+  round 2: written, chosen type deckwise3
+  round 3: teacher codes=False val=1.0304
+    plain1     epochs 10000  validation log-prob  -1786.48  failed 0  (311 s)  still improving after 2k/5k/9.8k: 0.49/0.31/0.06
+    plain2     epochs 10000  validation log-prob  -1687.60  failed 0  (367 s)  still improving after 2k/5k/9.8k: 0.59/0.33/0.05
+    plain3     epochs 10000  validation log-prob  -1674.95  failed 0  (427 s)  still improving after 2k/5k/9.8k: 0.54/0.31/0.02
+    plain4     epochs 10000  validation log-prob  -1691.09  failed 0  (453 s)  still improving after 2k/5k/9.8k: 0.52/0.31/0.07
+    plain8     epochs 10000  validation log-prob  -1673.32  failed 0  (488 s)  still improving after 2k/5k/9.8k: 0.25/0.10/0.04
+    plain12    epochs 10000  validation log-prob  -1674.02  failed 0  (646 s)  still improving after 2k/5k/9.8k: 0.38/0.22/0.04
+    plain20    epochs 10000  validation log-prob  -1682.72  failed 0  (940 s)  still improving after 2k/5k/9.8k: 0.43/0.27/0.04
+    diagonal4  epochs 10000  validation log-prob  -1676.86  failed 0  (432 s)  still improving after 2k/5k/9.8k: 0.64/0.43/0.03
+    deckwise1  epochs 10000  validation log-prob  -1693.71  failed 0  (439 s)  still improving after 2k/5k/9.8k: 0.62/0.40/0.11
+    deckwise2  epochs 10000  validation log-prob  -1673.48  failed 0  (666 s)  still improving after 2k/5k/9.8k: 0.61/0.40/0.06
+    deckwise3  epochs 10000  validation log-prob  -1656.60  failed 0  (837 s)  still improving after 2k/5k/9.8k: 0.75/0.43/0.08
+  round 3: chosen type deckwise3
+  round 3: written, chosen type deckwise3
+  round 4: teacher codes=False val=0.9951
+    plain1     epochs 10000  validation log-prob  -1740.66  failed 0  (311 s)  still improving after 2k/5k/9.8k: 0.56/0.30/0.09
+    plain2     epochs 10000  validation log-prob  -1641.80  failed 0  (378 s)  still improving after 2k/5k/9.8k: 0.62/0.42/0.06
+    plain3     epochs 10000  validation log-prob  -1631.77  failed 0  (420 s)  still improving after 2k/5k/9.8k: 0.60/0.40/0.03
+    plain4     epochs 10000  validation log-prob  -1639.03  failed 0  (433 s)  still improving after 2k/5k/9.8k: 0.42/0.23/0.02
+    plain8     epochs 10000  validation log-prob  -1619.36  failed 0  (503 s)  still improving after 2k/5k/9.8k: 0.30/0.18/0.06
+    plain12    epochs 10000  validation log-prob  -1626.94  failed 0  (679 s)  still improving after 2k/5k/9.8k: 0.36/0.18/0.04
+    plain20    epochs 10000  validation log-prob  -1618.42  failed 0  (1011 s)  still improving after 2k/5k/9.8k: 0.51/0.24/0.08
+    diagonal4  epochs 10000  validation log-prob  -1623.24  failed 0  (434 s)  still improving after 2k/5k/9.8k: 0.65/0.34/0.02
+    deckwise1  epochs 10000  validation log-prob  -1642.66  failed 0  (442 s)  still improving after 2k/5k/9.8k: 0.64/0.39/0.12
+    deckwise2  epochs 10000  validation log-prob  -1611.50  failed 0  (667 s)  still improving after 2k/5k/9.8k: 0.73/0.37/0.08
+    deckwise3  epochs 10000  validation log-prob  -1612.54  failed 0  (802 s)  still improving after 2k/5k/9.8k: 0.63/0.40/0.04
+  round 4: chosen type deckwise2
+  round 4: written, chosen type deckwise2
+  round 5: teacher codes=False val=1.0232
+    plain1     epochs 10000  validation log-prob  -1744.29  failed 0  (337 s)  still improving after 2k/5k/9.8k: 0.60/0.32/0.06
+    plain2     epochs 10000  validation log-prob  -1674.27  failed 0  (371 s)  still improving after 2k/5k/9.8k: 0.60/0.40/0.04
+    plain3     epochs 10000  validation log-prob  -1652.52  failed 0  (449 s)  still improving after 2k/5k/9.8k: 0.58/0.36/0.03
+    plain4     epochs 10000  validation log-prob  -1649.70  failed 0  (436 s)  still improving after 2k/5k/9.8k: 0.55/0.35/0.03
+    plain8     epochs 10000  validation log-prob  -1647.29  failed 0  (533 s)  still improving after 2k/5k/9.8k: 0.34/0.17/0.05
+    plain12    epochs 10000  validation log-prob  -1653.32  failed 0  (702 s)  still improving after 2k/5k/9.8k: 0.36/0.19/0.07
+    plain20    epochs 10000  validation log-prob  -1656.56  failed 0  (1045 s)  still improving after 2k/5k/9.8k: 0.50/0.30/0.12
+    diagonal4  epochs 10000  validation log-prob  -1671.24  failed 0  (473 s)  still improving after 2k/5k/9.8k: 0.65/0.45/0.06
+    deckwise1  epochs 10000  validation log-prob  -1664.05  failed 0  (498 s)  still improving after 2k/5k/9.8k: 0.64/0.37/0.11
+    deckwise2  epochs 10000  validation log-prob  -1623.79  failed 0  (738 s)  still improving after 2k/5k/9.8k: 0.69/0.48/0.10
+    deckwise3  epochs 10000  validation log-prob  -1628.70  failed 0  (916 s)  still improving after 2k/5k/9.8k: 0.64/0.34/0.10
+  round 5: chosen type deckwise2
+  round 5: written, chosen type deckwise2
+  round 6: teacher codes=False val=0.9844
+    plain1     epochs 10000  validation log-prob  -1683.82  failed 0  (329 s)  still improving after 2k/5k/9.8k: 0.62/0.41/0.07
+    plain2     epochs 10000  validation log-prob  -1636.20  failed 0  (404 s)  still improving after 2k/5k/9.8k: 0.63/0.38/0.05
+    plain3     epochs 10000  validation log-prob  -1600.66  failed 0  (451 s)  still improving after 2k/5k/9.8k: 0.59/0.40/0.05
+    plain4     epochs 10000  validation log-prob  -1600.71  failed 0  (491 s)  still improving after 2k/5k/9.8k: 0.62/0.37/0.03
+    plain8     epochs 10000  validation log-prob  -1590.21  failed 0  (514 s)  still improving after 2k/5k/9.8k: 0.31/0.13/0.03
+    plain12    epochs 10000  validation log-prob  -1601.91  failed 0  (782 s)  still improving after 2k/5k/9.8k: 0.41/0.26/0.10
+    plain20    epochs 10000  validation log-prob  -1603.02  failed 0  (1050 s)  still improving after 2k/5k/9.8k: 0.49/0.28/0.11
+    diagonal4  epochs 10000  validation log-prob  -1612.64  failed 0  (485 s)  still improving after 2k/5k/9.8k: 0.60/0.43/0.04
+    deckwise1  epochs 10000  validation log-prob  -1600.89  failed 0  (484 s)  still improving after 2k/5k/9.8k: 0.67/0.41/0.12
+    deckwise2  epochs 10000  validation log-prob  -1578.29  failed 0  (710 s)  still improving after 2k/5k/9.8k: 0.69/0.43/0.07
+    deckwise3  epochs 10000  validation log-prob  -1588.60  failed 0  (851 s)  still improving after 2k/5k/9.8k: 0.65/0.45/0.06
+  round 6: chosen type deckwise2
+  round 6: written, chosen type deckwise2
+  round 7: teacher codes=False val=1.0042
+    plain1     epochs 10000  validation log-prob  -1752.74  failed 0  (332 s)  still improving after 2k/5k/9.8k: 0.60/0.35/0.07
+    plain2     epochs 10000  validation log-prob  -1660.36  failed 0  (405 s)  still improving after 2k/5k/9.8k: 0.62/0.36/0.05
+    plain3     epochs 10000  validation log-prob  -1640.17  failed 0  (442 s)  still improving after 2k/5k/9.8k: 0.59/0.38/0.03
+    plain4     epochs 10000  validation log-prob  -1623.53  failed 0  (479 s)  still improving after 2k/5k/9.8k: 0.59/0.40/0.06
+    plain8     epochs 10000  validation log-prob  -1616.86  failed 0  (600 s)  still improving after 2k/5k/9.8k: 0.28/0.14/0.03
+    plain12    epochs 10000  validation log-prob  -1663.90  failed 0  (744 s)  still improving after 2k/5k/9.8k: 0.41/0.25/0.05
+    plain20    epochs 10000  validation log-prob  -1643.26  failed 0  (1077 s)  still improving after 2k/5k/9.8k: 0.51/0.31/0.08
+    diagonal4  epochs 10000  validation log-prob  -1654.64  failed 0  (470 s)  still improving after 2k/5k/9.8k: 0.68/0.43/0.04
+    deckwise1  epochs 10000  validation log-prob  -1620.95  failed 0  (473 s)  still improving after 2k/5k/9.8k: 0.64/0.42/0.11
+    deckwise2  epochs 10000  validation log-prob  -1597.20  failed 0  (721 s)  still improving after 2k/5k/9.8k: 0.67/0.37/0.05
+    deckwise3  epochs 10000  validation log-prob  -1608.32  failed 0  (883 s)  still improving after 2k/5k/9.8k: 0.65/0.41/0.10
+  round 7: chosen type deckwise2
+  round 7: written, chosen type deckwise2
+  round 8: teacher codes=False val=1.0060
+    plain1     epochs 10000  validation log-prob  -1725.09  failed 0  (313 s)  still improving after 2k/5k/9.8k: 0.60/0.28/0.08
+    plain2     epochs 10000  validation log-prob  -1659.00  failed 0  (369 s)  still improving after 2k/5k/9.8k: 0.52/0.32/0.03
+    plain3     epochs 10000  validation log-prob  -1642.88  failed 0  (416 s)  still improving after 2k/5k/9.8k: 0.65/0.38/0.05
+    plain4     epochs 10000  validation log-prob  -1628.19  failed 0  (438 s)  still improving after 2k/5k/9.8k: 0.50/0.33/0.04
+    plain8     epochs 10000  validation log-prob  -1622.09  failed 0  (494 s)  still improving after 2k/5k/9.8k: 0.23/0.09/0.01
+    plain12    epochs 10000  validation log-prob  -1631.42  failed 0  (687 s)  still improving after 2k/5k/9.8k: 0.38/0.25/0.06
+    plain20    epochs 10000  validation log-prob  -1631.42  failed 0  (1032 s)  still improving after 2k/5k/9.8k: 0.48/0.22/0.09
+    diagonal4  epochs 10000  validation log-prob  -1644.31  failed 0  (409 s)  still improving after 2k/5k/9.8k: 0.73/0.43/0.04
+    deckwise1  epochs 10000  validation log-prob  -1646.62  failed 0  (418 s)  still improving after 2k/5k/9.8k: 0.60/0.33/0.07
+    deckwise2  epochs 10000  validation log-prob  -1606.54  failed 0  (634 s)  still improving after 2k/5k/9.8k: 0.70/0.44/0.09
+    deckwise3  epochs 10000  validation log-prob  -1603.60  failed 0  (769 s)  still improving after 2k/5k/9.8k: 0.64/0.33/0.02
+  round 8: chosen type deckwise3
+  round 8: written, chosen type deckwise3
+  round 9: teacher codes=False val=1.0011
+    plain1     epochs 10000  validation log-prob  -1733.87  failed 0  (295 s)  still improving after 2k/5k/9.8k: 0.59/0.30/0.04
+    plain2     epochs 10000  validation log-prob  -1672.86  failed 0  (348 s)  still improving after 2k/5k/9.8k: 0.62/0.36/0.03
+    plain3     epochs 10000  validation log-prob  -1649.21  failed 0  (393 s)  still improving after 2k/5k/9.8k: 0.60/0.41/0.03
+    plain4     epochs 10000  validation log-prob  -1639.48  failed 0  (412 s)  still improving after 2k/5k/9.8k: 0.56/0.36/0.06
+    plain8     epochs 10000  validation log-prob  -1647.40  failed 0  (467 s)  still improving after 2k/5k/9.8k: 0.31/0.16/0.03
+    plain12    epochs 10000  validation log-prob  -1651.70  failed 0  (657 s)  still improving after 2k/5k/9.8k: 0.40/0.25/0.06
+    plain20    epochs 10000  validation log-prob  -1644.60  failed 0  (968 s)  still improving after 2k/5k/9.8k: 0.51/0.28/0.08
+    diagonal4  epochs 10000  validation log-prob  -1630.54  failed 0  (412 s)  still improving after 2k/5k/9.8k: 0.66/0.43/0.04
+    deckwise1  epochs 10000  validation log-prob  -1636.53  failed 0  (416 s)  still improving after 2k/5k/9.8k: 0.57/0.33/0.05
+    deckwise2  epochs 10000  validation log-prob  -1611.24  failed 0  (634 s)  still improving after 2k/5k/9.8k: 0.69/0.43/0.10
+    deckwise3  epochs 10000  validation log-prob  -1607.63  failed 0  (782 s)  still improving after 2k/5k/9.8k: 0.76/0.50/0.08
+  round 9: chosen type deckwise3
+  round 9: written, chosen type deckwise3
+  round 10: teacher codes=False val=1.0256
+    plain1     epochs 10000  validation log-prob  -1563.76  failed 0  (294 s)  still improving after 2k/5k/9.8k: 0.54/0.31/0.07
+    plain2     epochs 10000  validation log-prob  -1470.66  failed 0  (350 s)  still improving after 2k/5k/9.8k: 0.62/0.33/0.04
+    plain3     epochs 10000  validation log-prob  -1495.67  failed 0  (393 s)  still improving after 2k/5k/9.8k: 0.58/0.41/0.03
+    plain4     epochs 10000  validation log-prob  -1473.18  failed 0  (414 s)  still improving after 2k/5k/9.8k: 0.56/0.30/0.02
+    plain8     epochs 10000  validation log-prob  -1491.72  failed 0  (473 s)  still improving after 2k/5k/9.8k: 0.40/0.24/0.09
+    plain12    epochs 10000  validation log-prob  -1469.16  failed 0  (665 s)  still improving after 2k/5k/9.8k: 0.55/0.26/0.07
+    plain20    epochs 10000  validation log-prob  -1478.52  failed 0  (971 s)  still improving after 2k/5k/9.8k: 0.64/0.36/0.10
+    diagonal4  epochs 10000  validation log-prob  -1472.03  failed 0  (409 s)  still improving after 2k/5k/9.8k: 0.63/0.43/0.07
+    deckwise1  epochs 10000  validation log-prob  -1482.20  failed 0  (420 s)  still improving after 2k/5k/9.8k: 0.65/0.38/0.12
+    deckwise2  epochs 10000  validation log-prob  -1467.96  failed 0  (679 s)  still improving after 2k/5k/9.8k: 0.64/0.36/0.06
+    deckwise3  epochs 10000  validation log-prob  -1478.24  failed 0  (804 s)  still improving after 2k/5k/9.8k: 0.62/0.44/0.05
+  round 10: chosen type deckwise2
+  round 10: written, chosen type deckwise2
