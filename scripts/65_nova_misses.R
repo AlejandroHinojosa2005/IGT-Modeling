@@ -55,7 +55,7 @@ p_stay <- p_chosen <- rep(NA, nrow(rows))
 for (f in 1:10) {
   fit <- readRDS(sprintf("output/pooled/cv/%s/nova_fold%02d.rds", data_name, f))$fit
   fit <- fit[order(fit$subj), ]
-  stopifnot(identical(as.integer(fit$subj), 1:n))
+  stopifnot(identical(as.integer(fit$subj), as.integer(d$kept)))   # the source data set's rows, as in script 54b
   for (i in 1:n) {
     P <- nova_probs(unlist(fit[i, par_names]), d$choice[i, ], d$win[i, ], d$loss[i, ])
     k <- which(rows$subj == i & rows$fold == f)
