@@ -100,7 +100,7 @@ show <- function(title, tab) {
 cat("\n", data_name, " (N = ", n, "): ", nrow(x), " held-out choices\n", sep = "")
 cat("stay_obs: share that stayed; stay_nova: NOVA's mean predicted probability of staying (group prior, held-out);\n",
     "gain_stay / gain_switch: students minus NOVA, mean log-probability per choice, on choices that stayed / switched;\n",
-    "gain_total: the summed difference in that situation (the cells add up to N1's Horstmann total).\n", sep = "")
+    "gain_total: the summed difference in that situation (the cells add up to N1's total for this sample).\n", sep = "")
 show("1. By the outcome of the trial before", summarise(x$outcome))
 show("2. By the deck and the outcome of the trial before", summarise(list(x$prev_deck, x$outcome)))
 show("3. By the outcome of the trial before and the third of the session", summarise(list(x$outcome, x$third)))

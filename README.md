@@ -95,6 +95,8 @@ Valence model (Busemeyer & Stout, 2002) and Prospect Valence Learning (PVL; Ahn 
 | `scripts/53`, `57`, `centaur/` | The Centaur benchmark |
 | `scripts/61`–`62`, `rnn/` | Paper 3: small recurrent networks (Python, PyTorch), and their check on simulated players |
 | `scripts/63`, `rnn/run_real.py`, `rnn/run_forward.py`, `kodiak/rnn_real*.sh` | Paper 3 on the real choices: the held-out and forward protocols, split into jobs for Kodiak |
+| `scripts/64`, `rnn/export_real.py` | Paper 3: scoring of the registered tests (N1–N5) and the robustness checks |
+| `scripts/65`–`66c`, `kodiak/nova_variants.sh` | Paper 3, exploratory: where NOVA goes wrong, and NOVA + habit / + loss chaser fit and scored on the build sample |
 | `kodiak/` | Job files for Baylor's Kodiak cluster |
 | `output/` | Saved results and logs, so later scripts don't refit |
 | `notes/lab_notebook.md` | The full notebook of the paper 1 work, with every number (this README until November 23, 2026) |

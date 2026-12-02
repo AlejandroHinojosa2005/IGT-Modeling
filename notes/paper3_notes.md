@@ -119,3 +119,45 @@ Not registered: a Bayesian (Kalman-filter) learner. If added, it is exploratory 
 - Test 2: open IGT data sets outside the many-labs pool, never analyzed by us, listed in the addendum before testing;
   first candidate Chávez-Sánchez et al. (2026; 59 people, 200 choices, with EEG). Test 2 matters most; Test 1 is the
   fallback if good outside data cannot be found.
+
+## What NOVA misses in the replication sample (scripts/65, December 2, 2026)
+
+output/rnn/nova_misses_replication438.txt (the build sample). Observed share that stayed against NOVA's predicted
+probability of staying (group prior, held-out), and the students' edge over NOVA on choices that stayed:
+
+- After a gain .530 vs .518; after a small loss .270 vs .255; after a large loss (deck B's) .286 vs .245. The students'
+  edge on stays: +.032, +.062 and +.264 per choice. This is N4's loss-stay signal: NOVA under-predicts staying after
+  losses, most after deck B's large loss, and it does so in all three payoff schemes (after B's loss: +.044, +.046,
+  +.035).
+- It grows over the session. Early (trials 2-34) NOVA over-predicts staying after losses (small .224 vs .255); in the
+  middle third it under-predicts after large losses (.297 vs .232); in the last third it under-predicts after every
+  outcome: gains .580 vs .551, small losses .316 vs .262, large losses .321 vs .246. The same rise appeared in
+  Horstmann (last third: gains .538 vs .521, losses .240 vs .215).
+- Both samples: people stay on deck A after gains more than NOVA predicts (.415 vs .368 here; .463 vs .413 in
+  Horstmann).
+- Error by loss size is not monotonic (largest after the largest losses, +.041, and the smallest, +.026), so a
+  loss-aversion λ is again not indicated.
+
+Two candidate changes, each giving back NOVA at one setting:
+1. Loss chaser: an extra pull to stay with a deck after a net loss on it.
+2. Habit: a trace of how often each deck has been chosen, so that stickiness builds as people settle on
+   decks (NOVA's perseverance fades after one or two trials and, with a negative weight, is alternation). This would
+   also explain why the miss is largest on deck B, the deck chosen most, and why it grows over the session.
+
+## Fitting the candidates (set December 2, 2026, before any of them is fit)
+
+Code: scripts/66 (the models), 66b (pooled fits), 66c (scoring and the choice rule), kodiak/nova_variants.sh.
+With V_j(t) = EV_j + betaF EF_j + betaP PS_j (NOVA):
+- Habit: + betaH H_j(t), where H_j(t) = (the number of trials before t on which deck j was chosen) / 100: it starts
+  at 0, grows by 1/100 with each choice of deck j and does not fade, so it builds as people settle on decks. (A running
+  share of choices was considered first and dropped before fitting: it is largest right at the start.) 9 parameters.
+- Loss chaser: + betaL L_j(t), where L_j(t) = 1 if deck j was chosen on trial t-1 and its net outcome was below 0.
+  9 parameters.
+- Both: 10 parameters. betaH = betaL = 0 gives back NOVA exactly (checked in script 66). Limits -10 to 10.
+Fitting: as script 54 fit NOVA (group prior, empirical Bayes, the same ten folds), on replication438 only; every
+variant starts from each person's pooled NOVA fit with the new parameters at 0 (starting prior sd 1 on the unbounded
+scale). NOVA itself is refit the same way ("nova_refit") as a baseline.
+The choice rule (scripts/66c): a variant helps if it beats NOVA with a group prior (script 54's fits) on held-out
+choices, z > 1.645. If both single variants help, the combination is chosen only if it also beats the better single
+one, z > 1.645; otherwise the single variant with the larger z. If neither helps, NOVA is not changed. Every result is
+reported. The chosen model then goes into the addendum, before it is fit to Horstmann or to outside data.
