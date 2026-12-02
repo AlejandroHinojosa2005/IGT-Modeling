@@ -1,0 +1,121 @@
+# Notes for paper 3
+
+Things to remember when writing paper 3 (registration: https://doi.org/10.17605/OSF.IO/H3DSB), in the order they
+came up.
+
+## The check on simulated players (before registration; November 29 - December 1, 2026)
+
+Run on code commit 68671da; the NOVA refit and the scored check are in commit 5452124. All three controls passed and no
+setting was changed (output/rnn/check_results.txt).
+
+- PVL-Delta players: students closed 83.1% of the gap between guessing and the true model (.327; guessing .250; true
+  model .345). Students minus refit PVL-Delta −953.5 (SE 95.0, z −10.0; refit .337). Best number of dynamical
+  variables: 4 (deck-wise, one unit per deck, chosen in 8 of 10 rounds).
+- NOVA players: closed 80.0% (.348 vs .378). Students minus refit NOVA −216.0 (SE 219.6, z −0.98; refit .350).
+  Best number of dynamical variables: 4 (deck-wise one unit per deck, 6 of 10 rounds; two units per deck not worse,
+  z −0.34).
+- Random players: students minus guessing −25.6 (SE 7.7, z −3.32): nothing leaks from scored trials into training.
+- Every student type ran the full 10,000 epochs (students of one type train together, each keeping its own best
+  weights, and some network was always still improving); 9-17% of kept students were still improving at 9,800.
+- The teacher stopped after about 400 epochs and used person codes in only 2 of 30 rounds (random players). Students
+  beat their teacher on both model sets (.327 vs .323; .348 vs .342).
+
+## Running on the real choices (December 1-2, 2026)
+
+- Runners written after registration and committed before the full runs (scripts/63, rnn/run_real.py,
+  rnn/run_forward.py, kodiak/rnn_real*.sh), with the training code unchanged. Real-data seeds: set_seed 11 (Horstmann)
+  and 12 (replication438). Disclosed in the README: before that commit, the real choices were used once, in a 30-epoch
+  test of rnn/run_real.py on Horstmann's round 1 in the cloud workspace; the output was deleted without being scored.
+- Replication sample as registered: N = 438 (the second copy of each repeated record left out: Kjome 2/17, Wood
+  298/299).
+- Kodiak: each round split into a teacher job, one job per student type (220), and an assembly step; the forward
+  protocol as 24 jobs. The first submission failed in its first second on every job (libpython3.14.so.1.0 not found:
+  the job script did not load Kodiak's Python module, which the setup used); fixed in commit 2437ea2 by loading the
+  module in kodiak/rnn_real.sh and kodiak/rnn_check.sh, and resubmitted (jobs 301000-301004). Nothing had been saved by
+  the failed run.
+- Speed: forward networks stopped early (plain1: 2,718 epochs, 1.5 min). The slowest student jobs (plain12, plain20 on
+  replication438) took about 35-40 min each. Everything ran overnight. Scoring (scripts/64) took about 2 minutes on
+  the Mac (9 cores), not the 15-30 I had guessed.
+- Scoring check: scripts/64 remakes paper 2's shrinkage mix of the eight models and matched script 46 exactly
+  (largest difference in a participant's total: 0) in both samples.
+
+## Results of the registered tests (output/rnn/real_results.txt, December 2, 2026)
+
+| | Prediction | Horstmann (162) | Replication (438) | Verdict |
+|---|---|---|---|---|
+| N1 | students beat NOVA with a group prior | −327.8, SE 89.0, z −3.68 (67 of 162) | +277.6, SE 148.0, z 1.87 (227 of 438) | not met (needs both) |
+| N2 | students beat the shrinkage mix of nine | −697.2, SE 86.2, z −8.08 | −798.0, SE 153.2, z −5.21 | not met |
+| N3 | the mix of ten beats the mix of nine | +281.4, SE 27.9, z 10.09 (125 of 162) | +1158.5, SE 63.0, z 18.39 (350 of 438) | met |
+| N4 | loss-stay index, both samples pooled | +176.4, SE 21.6, z 8.17 (281 of 482; 118 left out) | | met |
+| N5 | forward network beats NOVA forward | +479.2, SE 110.8, z 4.33 (99 of 162) | +323.1, SE 179.3, z 1.80 (246 of 438) | met |
+
+Conclusions by the registered rules: the networks hold something none of the nine models do (N3); the gap lies in how
+people treat losses on a deck they stay with (N4), where Centaur beat the models in paper 2; the missing structure is
+shared across people (N5); but a tiny network cannot beat NOVA on 80 training choices per person (N1), nor the mix (N2).
+
+## What else the results show (for Results and Discussion)
+
+- The networks are the mix's largest member: mix-of-ten shared weights, students .306 (Horstmann) and .471
+  (replication), NOVA .312 and .210, VSE-split .170 and .127, variant + α .129 and .101. They are right where the
+  models are wrong.
+- Lambda (the personal share) was 0.7 in nearly every fold for both mixes, as in paper 2.
+- Probability given to the choice made (geometric mean, averaged over participants): Horstmann students .375, teacher
+  .377, NOVA (group prior) .382, NOVA alone .373, ORL + α (group prior) .377, mix of nine .391, mix of ten .398.
+  Replication: students .384, teacher .392, NOVA (group prior) .383, NOVA alone .375, ORL + α (group prior) .379,
+  mix of nine .392, mix of ten .402.
+- Sample size seems to matter: everything network-based did better in the larger sample. The teacher beat NOVA (group
+  prior) in replication (+1048.3, SE 179.8, z 5.83) but not in Horstmann (−256.3, SE 107.8, z −2.38), and beat its own
+  students in replication (z 6.56) but not clearly in Horstmann (z 1.10). Exploratory: with 162 people, the networks
+  may lack data.
+- Deck-wise networks win. Chosen type per round: Horstmann deckwise2 ×6, deckwise3 ×4; replication deckwise3 ×9, plain3
+  ×1. Held fixed across rounds (robustness 2), only deckwise2 (z 1.87) and deckwise3 (z 3.00) beat NOVA, and only in
+  the replication sample; every plain type lost in both samples (plain1 worst: z −12.25, −15.77). One shared update
+  rule per deck is the right shape, as in the check.
+- N5 and payoff scheme (robustness 5): the network trained on Horstmann (scheme 2 only) beat NOVA in the replication
+  sample only for scheme 2 participants (+332.8, z 3.20, 110 of 168), not scheme 1 (−41.8, z −0.55) or scheme 3
+  (+32.1, z 0.26). Part of what transfers is the payoff schedule, not only the people; say so plainly. Forward networks
+  chosen: trained on replication438 → plain50 (held-back loss .9167; plain12 .9170 next); trained on Horstmann →
+  deckwise3 (1.0239).
+- Close calls: N1 replication (z 1.87) and N5 replication (z 1.80) only just clear 1.645.
+- Robustness 1 removed nobody (no participant had a held-out fold below −100 under any predictor tested).
+- Robustness 3 (shared mix in place of shrinkage): same verdicts (N2 not met, z −6.94/−3.48; N3 met, z 10.98/15.99).
+- Robustness 4: students against NOVA fit to each person alone: Horstmann +126.9 (z 0.76), replication +1461.8
+  (z 4.45); against ORL + α with a group prior: Horstmann −99.0 (z −1.04), replication +735.6 (z 4.66). The loss-stay
+  index stays positive against both (z 3.48 and 5.98). The group prior is what makes NOVA hard to beat in Horstmann.
+- By study (mean difference per participant, N1/N2/N5): positive N1 in most replication studies; negative in Kjome,
+  Premkumar and Worthy (and Horstmann).
+
+## Next: the exploratory part (registration Q25)
+
+1. Read the networks: phase portraits of the deck-wise network with one unit per deck; dynamical regression for the
+   diagonal and deck-wise networks; the same pictures for NOVA. Note that deckwise2/3, not deckwise1, beat NOVA, so
+   one unit per deck is the clearest picture but not the whole one.
+2. Whether NOVA under-predicts staying after any loss or only after deck B's rare large losses.
+3. Predicted against observed deck rates in blocks of 20 trials (Lin et al., 2022 mispredicted decks A and B).
+4. Students trained without a teacher; students against models carrying as many numbers; the comparison with Centaur
+   on the 104 participants it never saw; the number of dynamical variables after which more stop helping.
+5. Surgery on NOVA: a change suggested by what the networks show, built and chosen on Horstmann only, that gives back
+   NOVA at one setting; registered in a dated addendum before it is fit to the replication sample; report every
+   candidate tried.
+
+Not registered: a Bayesian (Kalman-filter) learner. If added, it is exploratory and labeled post hoc.
+
+## The plan for changing NOVA (set December 2, 2026, before any new model is fit)
+
+- First look (December 2): scripts/65 on Horstmann (output/rnn/nova_misses_horstmann.txt). NOVA's stay predictions
+  are close on average after gains (.522 observed vs .511), small losses (.207 vs .207) and deck B's large loss
+  (.265 vs .261); its error does not grow with the size of the loss, so a loss-aversion λ does not fit. Specific misses:
+  people stay on deck A more than NOVA predicts (after gains .463 vs .413; after small losses .209 vs .182) and leave
+  deck D after its loss more (.204 vs .267); and they grow stickier over the session (last third, after losses .240 vs
+  .215, after gains .538 vs .521). In Horstmann the students' edge on staying after a loss is about the same as after a
+  gain, so N4's loss-stay signal comes mostly from the replication sample.
+- Build on the replication sample (replication438; the "many labs" studies), where the networks' signal is.
+- Lead hypothesis: a "loss chaser" parameter, an extra pull to stay with a deck after a net loss on it; 0 gives back
+  NOVA. At most one or two rivals, suggested by the replication diagnosis; every candidate tried is reported.
+- Register the chosen model and its predictions in a dated addendum (OSF, with a git commit) before it is fit to any
+  test data.
+- Test 1: Horstmann (162). Disclosure: NOVA's misses in Horstmann were seen on December 2 (the first look above);
+  no new model has been fit to Horstmann.
+- Test 2: open IGT data sets outside the many-labs pool, never analyzed by us, listed in the addendum before testing;
+  first candidate Chávez-Sánchez et al. (2026; 59 people, 200 choices, with EEG). Test 2 matters most; Test 1 is the
+  fallback if good outside data cannot be found.
