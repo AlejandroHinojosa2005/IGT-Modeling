@@ -14,7 +14,11 @@
 # Afterwards, on the Mac with output/rnn/check/ copied back: python3 rnn/score_check.py
 # Nothing is committed or pushed from Kodiak.
 cd $PBS_O_WORKDIR
+# The environment was built with Kodiak's Python module (kodiak/rnn_setup.sh); without the module, Python cannot
+# find its own library on the compute nodes.
+module load python 2>/dev/null || true
 source rnn/.venv/bin/activate
+python3 -c "import torch" || { echo "the Python environment did not start" >&2; exit 1; }
 mkdir -p logs
 
 SETS=(pvl nova random)

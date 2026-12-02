@@ -14,7 +14,11 @@
 # Every piece is saved as it finishes and never trained again, so a job that stops can simply be submitted again.
 # Logs: logs/rnn_real_*.log. Nothing is committed or pushed from Kodiak.
 cd $PBS_O_WORKDIR
+# The environment was built with Kodiak's Python module (kodiak/rnn_setup.sh); without the module, Python cannot
+# find its own library on the compute nodes.
+module load python 2>/dev/null || true
 source rnn/.venv/bin/activate
+python3 -c "import torch" || { echo "the Python environment did not start" >&2; exit 1; }
 mkdir -p logs
 
 DATA=(horstmann replication438)
