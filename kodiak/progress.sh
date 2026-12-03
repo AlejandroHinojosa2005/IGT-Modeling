@@ -2,7 +2,7 @@
 # At-a-glance progress of the Kodiak runs: your jobs in the queue, and how much of each run is saved, as bars.
 # Usage, on Kodiak from the project folder:
 #   bash kodiak/progress.sh                  once
-#   watch -n 60 bash kodiak/progress.sh      refreshed every minute until Ctrl-C
+#   while true; do clear; bash kodiak/progress.sh; sleep 60; done     refreshed every minute until Ctrl-C
 cd "$(dirname "$0")/.." || exit 1
 
 bar() {                                   # bar <done> <total> <label> [note]
@@ -24,17 +24,25 @@ else
 fi
 
 echo
-echo "Paper 3, changes to NOVA (replication438, 10 folds each):"
-for M in nova_refit nova_habit nova_chase nova_both; do
-  bar "$(count "output/pooled/cv/replication438/${M}_fold*.rds")" 10 "$M"
+echo "Paper 3, changes to NOVA (10 folds each; Horstmann once its run has started):"
+for D in replication438 horstmann; do
+  if [ "$D" = horstmann ]; then
+    ls logs/nova_variants_horstmann_*.log >/dev/null 2>&1 || continue
+    MS="nova_refit nova_habit"
+  else
+    MS="nova_refit nova_habit nova_chase nova_both"
+  fi
+  for M in $MS; do bar "$(count "output/pooled/cv/$D/${M}_fold*.rds")" 10 "$D $M"; done
 done
 for log in logs/nova_variants_*.log; do
   [ -f "$log" ] || continue
   name=$(basename "$log" .log); name=${name#nova_variants_}
-  out="output/pooled/cv/replication438/$(echo "$name" | sed -E 's/_([0-9]+)$/_fold0\1/; s/fold0([0-9]{2})$/fold\1/').rds"
+  D=replication438
+  case $name in horstmann_*) D=horstmann; name=${name#horstmann_} ;; esac
+  out=$(printf "output/pooled/cv/%s/%s_fold%02d.rds" "$D" "${name%_*}" "${name##*_}")
   [ -f "$out" ] && continue
   last=$(grep '^round' "$log" | tail -n 1)
-  [ -n "$last" ] && printf "    running %-16s %s\n" "$name" "$last"
+  [ -n "$last" ] && printf "    running %-28s %s\n" "$D ${name%_*} ${name##*_}" "$last"
 done
 
 echo

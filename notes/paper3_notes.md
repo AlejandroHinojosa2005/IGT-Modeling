@@ -161,3 +161,49 @@ The choice rule (scripts/66c): a variant helps if it beats NOVA with a group pri
 choices, z > 1.645. If both single variants help, the combination is chosen only if it also beats the better single
 one, z > 1.645; otherwise the single variant with the larger z. If neither helps, NOVA is not changed. Every result is
 reported. The chosen model then goes into the addendum, before it is fit to Horstmann or to outside data.
+
+## Result of the choice rule (December 2, 2026)
+
+output/pooled/nova_variants_replication438.txt (build sample, 438 people, held-out log-likelihood against NOVA with a
+group prior, script 54's fits):
+
+- NOVA + habit: +126.8 (SE 39.9, z 3.18, better for 223 of 438). Against NOVA refit the same way: +148.9, z 4.76.
+- NOVA + loss chaser: −2.3 (SE 31.3, z −0.07). Against the refit: +19.8, z 0.76. No help.
+- NOVA + both: +146.8 (SE 47.0, z 3.12). Not considered by the rule (the loss chaser alone did not help); 20.0 above
+  habit alone, untested.
+- NOVA refit: −22.1 (z −1.00) against script 54's NOVA, so the two NOVA baselines agree within noise.
+- CHOSEN: NOVA + habit (9 parameters). β_H's group mean 1.29 to 1.42 across the ten folds, very stable. β_L was
+  positive in every fold (0.40 to 0.49; 0.58 to 0.70 beside habit) but did not improve prediction.
+- Size, honestly: the mean probability of the choice made goes from .3829 to .3841, about 0.003 nats per held-out
+  choice. Small per choice, consistent across folds and people.
+- For scale: the students beat the same NOVA fits by +277.6 on exactly the same held-out choices (N1; script 66d
+  confirms the totals), so habit alone recovers 46% of the networks' edge with one parameter.
+- Every fit settled well before the 30-round limit (at most 21 rounds).
+- My guess, checked and wrong (script 66d, output/pooled/habit_vs_chaser_replication438.txt): I guessed habit would
+  carry the "stay after a loss" miss and so leave the loss chaser nothing to do. It does not. They do different jobs.
+  - The loss chaser does what it was built for. After deck B's large loss: stayed .286; NOVA .245; chaser .269
+    (closes about 60% of the miss); habit .238 (no help). After small losses it slightly overshoots (.278 vs .270).
+  - But the refit pays for it after gains (83% of choices), predicting less staying there (.514 vs NOVA's .518):
+    +49.5 after losses, -51.7 after gains, net -2.3. It fails the rule not because it is wrong but because it cancels.
+  - Habit gains mostly after gains (+87.9 of +126.8), most on deck B (+36.7) and late in the session (+50.1): the same
+    places the students gained most (B after gains +345; late gains +269). Across people the two gains correlate
+    r .20 (Spearman .24).
+  - The chaser on top of habit: +20.0, SE 26.7, z 0.75 (positive after losses, slightly negative after gains).
+- The bigger finding: a loss's effect on staying reverses over the session. Early (trials 2-34) people stay after a
+  small loss LESS than NOVA predicts (.224 vs .255); late (68-100) MORE (.316 vs .262; after B's large loss .321 vs
+  .246). A constant loss chaser cannot follow a pull that changes sign: it overshoots early (.276) and falls short
+  late. One reading: losses lose their grip with practice, the signature of habit in Dickinson's sense (behavior that
+  stops tracking outcomes), of which the count-habit catches only the stickiness half. Another: who is on which deck
+  changes over the session. Check within person before leaning on the first reading.
+- For the paper and paper 4: this is the fast/slow thread in data. Early choices follow outcomes (the value trace),
+  late choices follow past choices (the choice trace), in the same people within 100 trials. A model in which control
+  shifts from value to habit with experience (Miller, Shenhav & Ludvig, 2019, have this kind of arbitration) is the
+  natural next candidate. Build it on the replication sample and register it before testing; it cannot be "tested"
+  on Horstmann, whose stickier last third has already been seen.
+- What habit is: β_H × (choices of the deck so far / 100). A deck chosen 50 times gets +0.68 on the logit scale over a
+  deck never chosen. NOVA's perseverance is a choice trace that fades in a trial or two; habit is one that never
+  fades. Together, a choice kernel on two time scales. Paper 4 thread: Miller, Shenhav & Ludvig (2019), "Habits
+  without values", use a delta rule on choices (a habit with its own learning rate). Ours is that rule's slow limit.
+  Not part of the registered tests.
+- Next: addendum predictions/paper3_habit.md (T1 Horstmann, T2 outside data, named in a later addendum), committed
+  with the build results, filed on OSF, then Horstmann on Kodiak (qsub -v DATA=horstmann -J 0-19 kodiak/nova_variants.sh).

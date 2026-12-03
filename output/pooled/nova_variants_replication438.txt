@@ -1,0 +1,38 @@
+Paper 3, the changes to NOVA, replication438 2026-12-02 20:02 
+models with all ten folds: nova, nova_refit, nova_habit, nova_chase, nova_both 
+
+Held-out log-likelihood (summed over participants):
+  nova          -43745.4   mean probability of the choice made 0.3829
+  nova_refit    -43767.4   mean probability of the choice made 0.3827
+  nova_habit    -43618.5   mean probability of the choice made 0.3841
+  nova_chase    -43747.6   mean probability of the choice made 0.3827
+  nova_both     -43598.5   mean probability of the choice made 0.3842
+
+Against NOVA (script 54's fits):
+  nova_refit  - nova           -22.1  SE   22.0  z  -1.00  better for 208 of 438
+  nova_habit  - nova          +126.8  SE   39.9  z   3.18  better for 223 of 438
+  nova_chase  - nova            -2.3  SE   31.3  z  -0.07  better for 209 of 438
+  nova_both   - nova          +146.8  SE   47.0  z   3.12  better for 235 of 438
+
+Against NOVA refit the same way as the variants (script 66b):
+  nova_habit  - nova_refit    +148.9  SE   31.3  z   4.76  better for 218 of 438
+  nova_chase  - nova_refit     +19.8  SE   25.8  z   0.76  better for 184 of 438
+  nova_both   - nova_refit    +168.9  SE   41.7  z   4.05  better for 236 of 438
+
+New parameters: group mean in each fold
+  nova_habit  betaH: 1.38 1.31 1.33 1.29 1.30 1.30 1.42 1.40 1.41 1.37
+  nova_chase  betaL: 0.44 0.48 0.44 0.48 0.48 0.49 0.40 0.46 0.46 0.44
+  nova_both   betaH: 1.44 1.42 1.39 1.37 1.37 1.37 1.47 1.44 1.45 1.44
+  nova_both   betaL: 0.61 0.70 0.65 0.62 0.65 0.65 0.58 0.64 0.62 0.62
+
+Rounds of each group-prior fit, folds 1-10 (stops when the largest change is below 0.01, or at 30 rounds):
+  nova        17 15 18 17 20 19 18 21 16 17
+  nova_refit  10 10 12 12 14 13 12 12 13 11
+  nova_habit  10 12 9 12 10 12 11 9 10 10
+  nova_chase  9 9 11 14 13 15 12 14 10 12
+  nova_both   11 17 15 10 11 10 9 9 9 10
+  (30* = stopped at the limit before settling)
+
+The choice rule:
+  habit helps: TRUE (z 3.18); loss chaser helps: FALSE (z -0.07)
+  CHOSEN: nova_habit 

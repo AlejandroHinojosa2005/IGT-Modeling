@@ -3,6 +3,8 @@
 #   - a variant helps if it beats NOVA with a group prior (script 54's fits, used in N1) on held-out choices, z > 1.645;
 #   - if both single variants help, the combination is chosen only if it also beats the better single one, z > 1.645;
 #   - otherwise the single variant with the larger z is chosen; if neither helps, NOVA is not changed.
+# On a test sample (Horstmann; predictions/paper3_habit.md) the chosen model, NOVA + habit, is tested instead: it beats
+# NOVA with a group prior on held-out choices, z > 1.645 (one-sided).
 # Each comparison: participants' summed held-out log-likelihood under the first model minus the second; the sum,
 # SE = sd x sqrt(N), z, and how many participants are better off. Also against NOVA refit by script 66b, and the
 # group means of the new parameters in each fold.
@@ -51,6 +53,19 @@ for (mn in intersect(c("nova_habit", "nova_chase", "nova_both"), names(R))) {
   }
 }
 
+cat("\nRounds of each group-prior fit, folds 1-10 (stops when the largest change is below 0.01, or at 30 rounds):\n")
+for (mn in names(R)) cat(sprintf("  %-11s %s\n", mn, paste(sapply(R[[mn]]$fits, function(r)
+  if (is.null(r$rounds)) "?" else if (r$rounds >= 30 && isTRUE(r$last_change >= 0.01)) "30*" else r$rounds), collapse = " ")))
+cat("  (30* = stopped at the limit before settling)\n")
+
+if (data_name != "replication438") {
+  cat("\nThe test (predictions/paper3_habit.md):\n")
+  if ("nova_habit" %in% names(R)) {
+    cat(sprintf("  NOVA + habit beats NOVA (script 54's fits), z > 1.645: %s (z %.2f)\n",
+                if (z[["nova_habit"]] > 1.645) "MET" else "NOT MET", z[["nova_habit"]]))
+  } else cat("  not yet: NOVA + habit needs all ten folds\n")
+  quit(save = "no")
+}
 cat("\nThe choice rule:\n")
 if (all(c("nova_habit", "nova_chase") %in% names(R))) {
   helps <- z[c("nova_habit", "nova_chase")] > 1.645
