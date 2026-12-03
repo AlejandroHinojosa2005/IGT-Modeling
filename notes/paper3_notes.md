@@ -249,3 +249,58 @@ group prior, script 54's fits):
   - scripts/66h_flip_within.R: the loss flip within person (build sample now, Horstmann after T1).
   - scripts/57 and 57b: a nova_habit option for the Centaur comparison (57b's "habit" saves under its own name, so the
     earlier comparisons are unchanged). Replication participants need Horstmann's habit fits (after T1).
+
+## Results of the HKAR9 tests and checks (December 3, 2026)
+
+- T1 (Horstmann): MET, a close call. NOVA + habit - NOVA +41.5, SE 24.6, z 1.69, better for 85 of 162 (against the
+  refit +30.3, z 1.50). Habit's group mean positive in every fold (1.46 to 1.77). Every fit settled (at most 27 rounds).
+  output/pooled/nova_variants_horstmann.txt
+- T1b (Horstmann): NOT MET. Mix of nine + habit - mix of nine + NOVA (group prior): +1.1, SE 7.3, z 0.16. Described:
+  the shared mixes z 2.72; the replication sample +27.0, z 2.06 (shared z 3.59). output/pooled/habit_stack_*.txt
+- The networks' weight in the mix of ten did not fall when habit was added: Horstmann .306 (no addition), .279 (NOVA
+  added), .292 (habit added); replication .471, .313, .376. The pooled members get little weight (at most .035) next
+  to NOVA fit person by person. Adding a near-duplicate member hurts the personal weights: in replication, the mix of
+  ten with pooled NOVA added was worse than without it (-126.7, z -8.05; lambda moved from 0.7 to 0.8).
+- R1 FAILS (simulated with habit: +19.5, SE 21.2, z 0.92). R2 FAILS on the group mean by 0.007 (1.027 against at least
+  1.034; Spearman .556 passes). R3 PASSES (simulated without habit: z -2.21, habit's group mean 0.002).
+  Registered consequences: T1 stands without the caveat about the fitting procedure (R3 passed); habit's weight is
+  not interpreted person by person (R1, R2 failed). So the sign table and the person counts behind "alternation in
+  the short run, habit in the long run" do not go in the paper as person-level claims; state it about the group.
+  Recovered group means of beta_H sit at 1.0-1.1 in every fold against 1.38 simulated: habit is understated by about a
+  quarter, so the real estimates are conservative. NOVA's own parameters recover at Spearman .31 (alpha) to .94 (betaP).
+  output/pooled/recovery_checks.txt
+- The loss flip within person (described): in the build sample, NOVA's miss on staying after a loss rises from the
+  first third to the last within the same people: +0.090, SE 0.015, z 5.87, rising for 61% of 387 people; with habit
+  +0.080, z 5.22. After gains +0.034, z 3.55. Horstmann: +0.043, z 1.67 (54% of 127); with habit +0.033. So the flip is
+  people changing over the session, not who sits on which deck, and habit barely touches it: the case for the paper 4
+  model in which control moves from outcomes to habit. output/pooled/flip_within_*.txt
+- The R1 puzzle: real people give habit bigger gains (+126.8 build, +41.5 Horstmann) than people simulated from NOVA +
+  habit itself (+19.5). Exploratory follow-up, no fitting: scripts/66i_habit_ppc.R (fixed decks? too little habit in
+  the model? too little variety between simulated people?).
+
+## The R1 puzzle, followed up (December 3, 2026; exploratory, no fitting)
+
+output/pooled/habit_ppc_replication438.txt (scripts/66i_habit_ppc.R): real build-sample people against 20 samples
+simulated from their own NOVA + habit fits and 20 from their NOVA fits.
+- A. The decks: fixed card sequences in the scheme 1 and 3 studies (Kjome, Maia, Premkumar, Wood, Worthy: 270 of 438
+  people; agreement 0.99-1.00); shuffled in the scheme 2 studies (SteingroverInPrep, Steingroever2011, Wetzels).
+  Dealing the cards in order in the simulation fits early staying after gains better (.457 against real .464) but does
+  not produce the late stickiness. Not the explanation.
+- C. Variety between people: simulated people differ as much as real ones (spread of the top-deck share in the last
+  block .223 against .220; of the stay rate .255 against .250). Not the explanation.
+- B. The model makes too little change over the session. Real people stay LESS early and MORE late than people
+  simulated from their own fits, after gains and after losses:
+    stay after a gain: real .464, .547, .580 by third; simulated with habit .481, .541, .558
+    stay after a loss: real .229, .273, .317; simulated with habit .212, .242, .266 (NOVA alone .223, .256, .259)
+    mean run on one deck, trials 68-100: real 5.19; simulated with habit 4.39 [3.99, 4.86]
+  They also settle on a top deck later (trials 21-40: real .485 against .521) but end at the same concentration.
+  Returning to a favorite after leaving it matches (.661 against .654).
+- Reading: real people explore early and exploit late more than NOVA (with or without habit) can produce. Habit gains
+  more in real people than in simulated ones because in real data the count partly stands in for that change, and in
+  data simulated from the model there is nothing for it to stand in for. This also fits the within-person flip.
+- A general candidate (not tested): choices that grow more consistent with experience, like the trial-dependent
+  sensitivity of the expectancy-valence model (theta(t) = (t/10)^c; Busemeyer & Stout, 2002). One parameter, gives back
+  NOVA at c = 0, and not specific to the IGT. Rival to the shifting-control model (paper 4): growing consistency
+  predicts sticking with the best-valued deck; shifting control predicts sticking with the most-chosen deck whatever
+  its value. They can be pitted against each other. Any such model is built on the replication sample and registered
+  before it is tested.

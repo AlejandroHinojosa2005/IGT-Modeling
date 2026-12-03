@@ -1,0 +1,15 @@
+Paper 3, the loss flip within person, horstmann 2026-12-03 12:47 
+check, recomputed held-out log-probabilities against the saved ones (largest difference): nova 9e-16, nova_habit 9e-16 
+
+After a loss (late third minus early third, within each person with at least three in each):
+  share that stayed (no model)           people 127  mean +0.0767  SE 0.0280  z   2.75  rises for  48 (38%)
+  NOVA's miss (stayed - predicted)       people 127  mean +0.0430  SE 0.0258  z   1.67  rises for  69 (54%)
+  NOVA + habit's miss (stayed - predicted) people 127  mean +0.0329  SE 0.0256  z   1.28  rises for  65 (51%)
+
+After a gain (late third minus early third, within each person with at least three in each):
+  share that stayed (no model)           people 162  mean +0.0285  SE 0.0195  z   1.46  rises for  90 (56%)
+  NOVA's miss (stayed - predicted)       people 162  mean +0.0037  SE 0.0141  z   0.26  rises for  87 (54%)
+  NOVA + habit's miss (stayed - predicted) people 162  mean -0.0109  SE 0.0143  z  -0.76  rises for  78 (48%)
+
+A positive miss rise means the model under-predicts staying more late than early in the same people. If NOVA's
+rises after losses within people, the flip is people changing over the session, not who sits on which deck.

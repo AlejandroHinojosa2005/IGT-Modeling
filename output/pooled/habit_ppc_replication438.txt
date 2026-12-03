@@ -1,0 +1,68 @@
+Paper 3, exploratory: habit in real and simulated people (replication438) 2026-12-03 12:55 
+
+Part 1. Are the decks fixed sequences? Agreement = share of people whose k-th card from the deck matches the most
+common k-th card, averaged over draw numbers k with at least 5 people (1 = a fixed sequence).
+                      A     B     C     D people scheme
+Kjome             1.000 0.991 1.000 1.000     18      3
+Maia              1.000 1.000 1.000 1.000     40      1
+SteingroverInPrep 0.480 0.897 0.570 0.895     70      2
+Premkumar         1.000 1.000 1.000 1.000     25      3
+Wood              1.000 1.000 1.000 1.000    152      3
+Worthy            1.000 1.000 1.000 1.000     35      1
+Steingroever2011  0.497 0.897 0.595 0.900     57      2
+Wetzels           0.487 0.899 0.562 0.893     41      2
+studies whose decks look like fixed sequences (agreement > .9 on every deck): Kjome, Maia, Premkumar, Wood, Worthy 
+
+Part 2. Real people against people simulated from their own fits (20 simulated samples each: mean, and the
+range of the middle 95%). * = the real value lies outside the NOVA + habit range.
+                                                    real                habit
+stay after a gain, third 1                         0.464 0.481 [0.475, 0.487]
+stay after a loss, third 1                         0.229 0.212 [0.199, 0.230]
+stay after a gain, third 2                         0.547 0.541 [0.530, 0.550]
+stay after a loss, third 2                         0.273 0.242 [0.229, 0.257]
+stay after a gain, third 3                         0.580 0.558 [0.552, 0.569]
+stay after a loss, third 3                         0.317 0.266 [0.255, 0.285]
+share on own top deck, trials 1-20                 0.460 0.454 [0.449, 0.461]
+share on own top deck, trials 21-40                0.485 0.521 [0.512, 0.533]
+share on own top deck, trials 41-60                0.533 0.544 [0.534, 0.556]
+share on own top deck, trials 61-80                0.556 0.556 [0.547, 0.567]
+share on own top deck, trials 81-100               0.573 0.570 [0.558, 0.581]
+  spread across people (sd), trials 81-100         0.220 0.223 [0.215, 0.231]
+spread across people of the stay rate (sd)         0.250 0.255 [0.250, 0.260]
+back to the favorite within 3 trials of leaving it 0.661 0.654 [0.645, 0.663]
+mean run on one deck, trials 68-100                5.185 4.387 [3.985, 4.861]
+                                                                   nova
+stay after a gain, third 1                         0.494 [0.485, 0.504]
+stay after a loss, third 1                         0.223 [0.206, 0.239]
+stay after a gain, third 2                         0.545 [0.537, 0.556]
+stay after a loss, third 2                         0.256 [0.239, 0.275]
+stay after a gain, third 3                         0.553 [0.541, 0.563]
+stay after a loss, third 3                         0.259 [0.252, 0.273]
+share on own top deck, trials 1-20                 0.468 [0.460, 0.480]
+share on own top deck, trials 21-40                0.532 [0.521, 0.541]
+share on own top deck, trials 41-60                0.546 [0.538, 0.554]
+share on own top deck, trials 61-80                0.553 [0.540, 0.567]
+share on own top deck, trials 81-100               0.556 [0.544, 0.569]
+  spread across people (sd), trials 81-100         0.216 [0.206, 0.223]
+spread across people of the stay rate (sd)         0.255 [0.250, 0.259]
+back to the favorite within 3 trials of leaving it 0.644 [0.633, 0.653]
+mean run on one deck, trials 68-100                4.073 [3.664, 4.344]
+                                                   habit_decks_in_order out
+stay after a gain, third 1                         0.457 [0.449, 0.463]   *
+stay after a loss, third 1                         0.232 [0.217, 0.248]    
+stay after a gain, third 2                         0.528 [0.520, 0.538]    
+stay after a loss, third 2                         0.247 [0.235, 0.254]   *
+stay after a gain, third 3                         0.556 [0.549, 0.561]   *
+stay after a loss, third 3                         0.258 [0.243, 0.273]   *
+share on own top deck, trials 1-20                 0.443 [0.438, 0.448]    
+share on own top deck, trials 21-40                0.494 [0.486, 0.506]   *
+share on own top deck, trials 41-60                0.528 [0.520, 0.540]   *
+share on own top deck, trials 61-80                0.547 [0.540, 0.557]    
+share on own top deck, trials 81-100               0.564 [0.554, 0.574]    
+  spread across people (sd), trials 81-100         0.219 [0.211, 0.228]    
+spread across people of the stay rate (sd)         0.255 [0.253, 0.258]   *
+back to the favorite within 3 trials of leaving it 0.645 [0.631, 0.657]    
+mean run on one deck, trials 68-100                4.322 [4.074, 4.834]   *
+
+habit = simulated from NOVA + habit; nova = simulated from NOVA; habit_decks_in_order = NOVA + habit with each
+deck dealt in its study's order (only for studies whose decks are fixed sequences).

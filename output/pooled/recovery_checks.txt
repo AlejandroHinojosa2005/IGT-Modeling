@@ -1,0 +1,19 @@
+Paper 3, checks on simulated data (HKAR9: R1-R3) 2026-12-03 12:45 
+
+Simulated from NOVA + habit (sim_habit), held-out log-likelihood:
+  NOVA + habit - NOVA                   +19.5  SE   21.2  z   0.92  better for 201 of 438
+R1  NOVA + habit beats NOVA, z > 1.645: FAILS (z 0.92)
+R2  recovered against simulated beta_H (fold 1): Spearman 0.556 (needs >= .5); group mean 1.027 against 1.379 (needs within 25%, 1.034 to 1.724): FAILS
+  recovered group mean of beta_H, folds 1-10: 1.03 1.10 0.97 1.09 1.03 1.08 1.03 1.01 1.07 0.99 
+  every parameter, recovered (fold 1) against simulated, Spearman: Arew 0.73, Apun 0.66, Kprime 0.55, betaF 0.77, betaP 0.94, alpha 0.31, Q0 0.68, D 0.51, betaH 0.56 
+  recovered beta_H against recovered beta_P (habit against NOVA's short-term perseverance), fold 1: Pearson -0.10, Spearman -0.11
+  (the same in the build sample's own fit, fold 1: Pearson -0.29, Spearman -0.30)
+
+Simulated from NOVA (sim_nova), held-out log-likelihood:
+  NOVA + habit - NOVA                   -20.9  SE    9.5  z  -2.21  better for 204 of 438
+R3  NOVA + habit does not beat NOVA (z -2.21, needs <= 1.645); group mean of beta_H 0.002 (needs within +-0.25 of 0): PASSES
+  recovered group mean of beta_H, folds 1-10: 0.00 0.02 0.04 -0.04 0.03 0.05 0.07 0.09 0.05 0.04 
+  NOVA's parameters, recovered (fold 1) against simulated, Spearman: Arew 0.76, Apun 0.68, Kprime 0.58, betaF 0.81, betaP 0.93, alpha 0.40, Q0 0.61, D 0.48 
+
+If R3 fails, a win for NOVA + habit in T1 could come from the fitting procedure rather than from people, and T1
+is reported with that caveat. If R1 or R2 fails, beta_H is not interpreted person by person.
