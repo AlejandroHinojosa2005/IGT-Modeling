@@ -304,3 +304,37 @@ simulated from their own NOVA + habit fits and 20 from their NOVA fits.
   predicts sticking with the best-valued deck; shifting control predicts sticking with the most-chosen deck whatever
   its value. They can be pitted against each other. Any such model is built on the replication sample and registered
   before it is tested.
+
+## A leaner Seldon (script 66j; exploratory, not registered; Dec 3)
+
+Question: how far can the mix of ten (the eight, NOVA fit per person, the students) be trimmed? The ladder was fixed in
+the build sample (replication438): drop the member with the smallest shared weight, refit, repeat. Order dropped: WSLS,
+EEF, ORL, ORL + alpha, VSE, ORL variant, variant + alpha, VSE-split, NOVA (last one standing: the students). Horstmann's
+choices played no part in the ladder, so Horstmann is the check. Script committed before running; not registered on
+purpose (side question, and the idea came from seeing both samples' weights in the mix of ten).
+output/pooled/lean_stack_{horstmann,replication438}.txt
+
+| members | Horstmann vs ten | replication vs ten | Horstmann vs old Seldon (mix of nine) | replication vs old Seldon |
+|---|---|---|---|---|
+| 9 (no WSLS) | +10.7, z 2.15 | +19.6, z 2.25 | +292.0, z 10.6 | +1178.1, z 18.5 |
+| 4 (NOVA, students, VSE-split, variant + alpha) | +0.5, z 0.04 | -70.2, z -3.49 | +281.8, z 8.9 | +1088.3, z 15.7 |
+| 2 (NOVA, students) | -128.5, z -4.33 | -313.5, z -6.52 | +152.8, z 3.4 (105 of 162) | +845.0, z 9.5 (306 of 438) |
+| 1 (students) | -978.5, z -14.4 | -1956.5, z -18.1 | -697.2, z -8.1 | -798.0, z -5.2 |
+
+- Shared mixes (no personal weights): the four beat the ten in both samples (+10.3, z 2.29; +24.1, z 2.91). So the
+  group does not need the six small members; some people do. With personal weights, the ten keep an edge in the larger,
+  more mixed replication sample (eight studies), and not in Horstmann.
+- NOVA + the networks alone beat the old Seldon (paper 2's nine) in both samples. Two members, one written from theory
+  and one learned from data. The networks alone do not (N2).
+- The gap from two members to one is the distance a single model has to close before Seldon can be a model and not a
+  stacking protocol (the paper 4 target). The gap from two to ten (z -4.3, -6.5) is what the small members still add.
+- The personal share fell as members were dropped: lambda .7 (ten), .6 (four), .3-.5 (two). A guess, not tested: the
+  more each member already fits each person (NOVA per person, the networks), the less the personal weights have to do.
+  If that holds, it is the path from protocol to model.
+- Paper 2's five with the students (chosen in advance): vs ten -16.0, z -1.46 (Horstmann); -52.9, z -3.04
+  (replication); shared mixes beat the ten (z 2.31, 2.86).
+- The four with NOVA + habit (group prior) in place of NOVA: worse (-58.7, z -4.11; -118.1, z -5.15). This swaps two
+  things at once, habit and the group prior, and paper 2 (Q3) already found group-prior fits hurt in the mix. So it
+  says the mix wants NOVA fit per person; it says nothing new about habit.
+- Geometric mean probability of the choice made: Horstmann ten .3977, four .3979, two .3949, students .3751, old Seldon
+  .3909; replication ten .4021, four .4015, two .3990, students .3843, old Seldon .3924.

@@ -1,0 +1,99 @@
+Paper 3, exploratory: a leaner Seldon, horstmann 2026-12-03 16:38 
+
+The ladder (fixed in the build sample, replication438): shared weights fit to all of its held-out choices; at each
+step the member with the smallest weight is dropped and the weights refit.
+  10 members: orl 0.000, variant 0.052, orl_alpha 0.006, variant_alpha 0.098, vse 0.031, vse_split 0.119, eef 0.000, wsls 0.000, nova 0.223, students 0.469
+   9 members: orl 0.000, variant 0.037, orl_alpha 0.001, variant_alpha 0.079, vse 0.017, vse_split 0.186, eef 0.000, nova 0.226, students 0.454
+   8 members: orl 0.000, variant 0.015, orl_alpha 0.000, variant_alpha 0.112, vse 0.000, vse_split 0.153, nova 0.262, students 0.458
+   7 members: variant 0.000, orl_alpha 0.000, variant_alpha 0.096, vse 0.000, vse_split 0.171, nova 0.290, students 0.443
+   6 members: variant 0.000, variant_alpha 0.096, vse 0.000, vse_split 0.170, nova 0.288, students 0.446
+   5 members: variant 0.000, variant_alpha 0.094, vse_split 0.169, nova 0.288, students 0.448
+   4 members: variant_alpha 0.094, vse_split 0.169, nova 0.288, students 0.449
+   3 members: vse_split 0.201, nova 0.341, students 0.458
+   2 members: nova 0.493, students 0.507
+   1 member:  students
+
+mixes made (1.5 min)
+check: the mixes of nine and ten against script 64's: largest difference in a participant's total 0, 0
+
+Probability given to the choice made (geometric mean, averaged over participants):
+  ladder10               0.3977
+  ladder09               0.3980
+  ladder08               0.3981
+  ladder07               0.3981
+  ladder06               0.3981
+  ladder05               0.3980
+  ladder04               0.3979
+  ladder03               0.3970
+  ladder02               0.3949
+  ladder01               0.3751
+  mix9                   0.3909
+  paper2_five_students   0.3975
+  four_habit             0.3962 
+
+Each step of the ladder against the mix of ten (shrinkage mixes):
+  9 members - ten                         +10.7  SE    5.0  z   2.15  better for 102 of 162
+  8 members - ten                         +15.1  SE    6.9  z   2.19  better for 105 of 162
+  7 members - ten                         +13.8  SE    8.4  z   1.64  better for 106 of 162
+  6 members - ten                         +13.6  SE    9.0  z   1.52  better for  96 of 162
+  5 members - ten                          +8.2  SE   10.3  z   0.80  better for  98 of 162
+  4 members - ten                          +0.5  SE   11.7  z   0.04  better for  92 of 162
+  3 members - ten                         -35.8  SE   16.5  z  -2.17  better for  85 of 162
+  2 members - ten                        -128.5  SE   29.7  z  -4.33  better for  64 of 162
+  1 members - ten                        -978.5  SE   68.0  z -14.38  better for  12 of 162
+
+Each step against the old Seldon, the mix of nine (the eight and NOVA; shrinkage mixes):
+  10 members - nine                      +281.4  SE   27.9  z  10.09  better for 125 of 162
+  9 members - nine                       +292.0  SE   27.5  z  10.64  better for 132 of 162
+  8 members - nine                       +296.5  SE   28.9  z  10.25  better for 129 of 162
+  7 members - nine                       +295.1  SE   29.6  z   9.97  better for 128 of 162
+  6 members - nine                       +295.0  SE   30.0  z   9.82  better for 126 of 162
+  5 members - nine                       +289.6  SE   30.8  z   9.41  better for 127 of 162
+  4 members - nine                       +281.8  SE   31.6  z   8.91  better for 125 of 162
+  3 members - nine                       +245.5  SE   34.9  z   7.04  better for 119 of 162
+  2 members - nine                       +152.8  SE   44.7  z   3.42  better for 105 of 162
+  1 members - nine                       -697.2  SE   86.2  z  -8.08  better for  41 of 162
+
+Paper 2's five with the students (chosen in advance):
+  five + students - ten                   -16.0  SE   10.9  z  -1.46  better for  78 of 162
+  five + students - nine                 +265.4  SE   31.2  z   8.50  better for 117 of 162
+
+The ladder's four with NOVA + habit (group prior) in place of NOVA (variant_alpha, vse_split, nova_habit, students):
+  four with habit - four                  -58.7  SE   14.3  z  -4.11  better for  71 of 162
+  four with habit - ten                   -58.3  SE   15.8  z  -3.68  better for  70 of 162
+
+The same, shared mixes in place of the shrinkage mixes:
+  9 members - ten (shared)                 +8.0  SE    3.2  z   2.51  better for  95 of 162
+  8 members - ten (shared)                 +9.0  SE    4.0  z   2.26  better for  95 of 162
+  7 members - ten (shared)                 +9.1  SE    4.2  z   2.15  better for  95 of 162
+  6 members - ten (shared)                +10.2  SE    4.4  z   2.35  better for  96 of 162
+  5 members - ten (shared)                 +9.8  SE    4.4  z   2.22  better for  93 of 162
+  4 members - ten (shared)                +10.3  SE    4.5  z   2.29  better for  95 of 162
+  3 members - ten (shared)                 -5.5  SE   11.0  z  -0.50  better for  77 of 162
+  2 members - ten (shared)                -54.2  SE   21.7  z  -2.50  better for  68 of 162
+  five + students - ten (shared)          +11.0  SE    4.8  z   2.31  better for  92 of 162
+  four with habit - four (shared)         -62.3  SE   16.5  z  -3.79  better for  62 of 162
+
+Shared weights (mean over the ten folds) in the smaller mixes:
+  ladder02               nova 0.578, students 0.422
+  ladder03               vse_split 0.218, nova 0.415, students 0.367
+  ladder04               variant_alpha 0.147, vse_split 0.163, nova 0.340, students 0.349
+  ladder05               variant 0.004, variant_alpha 0.148, vse_split 0.163, nova 0.337, students 0.349
+  ladder06               variant 0.004, variant_alpha 0.145, vse 0.000, vse_split 0.165, nova 0.337, students 0.348
+  paper2_five_students   nova 0.328, variant_alpha 0.140, vse_split 0.176, eef 0.002, wsls 0.000, students 0.354
+  four_habit             variant_alpha 0.220, vse_split 0.209, nova_habit 0.228, students 0.343
+
+lambda chosen per fold:
+  ladder10               0.7 0.7 0.7 0.7 0.7 0.6 0.7 0.7 0.7 0.7
+  ladder09               0.7 0.6 0.7 0.6 0.6 0.6 0.6 0.7 0.6 0.6
+  ladder08               0.6 0.6 0.6 0.6 0.6 0.6 0.6 0.7 0.6 0.6
+  ladder07               0.6 0.6 0.6 0.6 0.6 0.6 0.6 0.6 0.6 0.6
+  ladder06               0.6 0.6 0.6 0.6 0.6 0.6 0.6 0.6 0.6 0.6
+  ladder05               0.6 0.6 0.6 0.6 0.6 0.6 0.6 0.6 0.6 0.6
+  ladder04               0.6 0.6 0.6 0.6 0.6 0.6 0.6 0.6 0.6 0.6
+  ladder03               0.6 0.5 0.5 0.5 0.5 0.5 0.5 0.6 0.5 0.5
+  ladder02               0.3 0.4 0.4 0.3 0.4 0.3 0.3 0.4 0.3 0.3
+  mix9                   0.7 0.7 0.7 0.8 0.7 0.7 0.7 0.8 0.7 0.7
+  paper2_five_students   0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.6 0.5 0.5
+  four_habit             0.6 0.6 0.6 0.6 0.6 0.6 0.6 0.6 0.6 0.6
+person-folds using the shared weights: ladder10 0, ladder09 0, ladder08 0, ladder07 0, ladder06 0, ladder05 0, ladder04 0, ladder03 0, ladder02 0, ladder01 0, mix9 0, paper2_five_students 0, four_habit 0 
