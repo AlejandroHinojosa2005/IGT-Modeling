@@ -1,7 +1,8 @@
 # Paper 3, changing NOVA: NOVA + habit (predictions)
 
 Written December 2, 2026, after the build sample was scored and before NOVA + habit has been fit to Horstmann or to
-any outside data. Committed together with the build results (`output/pooled/nova_variants_replication438.txt`,
+any outside data; extended the same evening (T1b, the checks on simulated data, more described comparisons), still
+before anything was fit to Horstmann. Committed together with the build results (`output/pooled/nova_variants_replication438.txt`,
 `output/pooled/habit_vs_chaser_replication438.txt`, `output/pooled/cv/replication438/nova_*_fold*.rds`) and the scripts
 that fit and score the model (`scripts/66_nova_variants.R`, `66b_nova_variants_cv.R`, `66c_nova_variants_score.R`,
 `66d_habit_vs_chaser.R`, `kodiak/nova_variants.sh`).
@@ -68,19 +69,58 @@ per-participant differences × √n; z = difference / SE. Each prediction is dir
 | | Prediction | Met if |
 |---|---|---|
 | T1 | In Horstmann (N = 162), NOVA + habit beats NOVA with a group prior (script 54's fits) on held-out choices | z > 1.645 |
+| T1b | In Horstmann, the shrinkage mix of nine with NOVA + habit added beats the same mix with NOVA (group prior) added, on held-out choices | z > 1.645 |
 | T2 | In each outside IGT data set, NOVA + habit beats NOVA with a group prior on held-out choices | z > 1.645 |
 
 T1 fitting, exactly as on the build sample: script 66b, Horstmann's ten folds (script 54's), each person starting
 from their pooled NOVA fit for that fold with β_H = 0; starting prior for β_H mean 0, sd 1 on the unbounded scale;
 rounds until the largest change in the group prior is below 0.01, at most 30. Nothing is tuned on Horstmann.
 
+T1b: the mix of nine is H3DSB's (the eight models fit to each participant, script 46, and NOVA fit to each
+participant), made as in script 64: stacking of held-out predictions, weights never fit on the fold being scored,
+shrinkage λ chosen for each fold on the other nine. A tenth member is added to it: either NOVA with a group prior
+(script 54) or NOVA + habit with a group prior (T1's fits), and the two mixes are compared. This asks whether habit
+adds something the stack does not already carry.
+
 T2: outside data sets (never analyzed by us, outside the many-labs pool) will be named in a further dated addendum
 before any of them is fit, with any fitting detail a different number of trials or payoff scheme needs. First
 candidate: Chávez-Sánchez et al. (2026; 59 people, 200 choices). T2 matters most; T1 is the fallback if good outside
 data cannot be found.
 
-Described, not tested: β_H's group mean in each fold; NOVA + habit against NOVA refit the same way (fit beside it as a
-baseline); script 66d's tables on Horstmann, for NOVA and NOVA + habit.
+## Checks on simulated data (set before they are run)
+
+A new parameter should be recoverable, and should not win when it is absent. Two simulated samples of 438 people, one
+per build-sample participant: choices drawn trial by trial from the model with that participant's fold-1 fit, each
+outcome drawn from the outcomes observed on the chosen deck in that participant's own study (as in scripts 02–06),
+with fixed seeds. Each sample is fit with NOVA (as script 54) and NOVA + habit (as script 66b) in the same ten folds,
+and scored as in script 66c.
+
+| | Check | Passes if |
+|---|---|---|
+| R1 | Simulated from NOVA + habit (build fits): NOVA + habit beats NOVA on held-out choices | z > 1.645 |
+| R2 | Same sample: each person's recovered β_H (fold 1) against the β_H that simulated them | Spearman ρ ≥ .5, and the recovered group mean within 25% of the simulated one |
+| R3 | Simulated from NOVA (script 54's fits): NOVA + habit does not beat NOVA | z ≤ 1.645, and the recovered group mean of β_H within ±0.25 of 0 |
+
+Also reported: the correlation between recovered β_H and β_P (habit against NOVA's short-term perseverance). If R3
+fails, a T1 win could come from the fitting procedure rather than from people, and T1 is reported with that caveat. If
+R1 or R2 fails, β_H is not interpreted person by person.
+
+## Described, not tested
+
+- β_H's group mean in each fold; NOVA + habit against NOVA refit the same way (fit beside it as a baseline); script
+  66d's tables on Horstmann, for NOVA and NOVA + habit.
+- The stack, further: in both samples, the mix of ten (the nine and the student networks) with NOVA + habit added
+  against the same mix with NOVA added, and the students' shared weight in each. If the students' weight falls when
+  habit is in the mix, habit has taken over part of what only the networks carried. In the replication sample, T1b's
+  comparison too (the build sample, so described).
+- Centaur: NOVA + habit's forward predictions (refit after every choice under the other sample's group prior, as
+  script 57 did for NOVA; the replication participants need Horstmann's habit fit, so after T1) on the 104
+  participants Centaur never trained on (17 Horstmann, 47 replication, 40 from Maia's study), against Centaur, NOVA
+  and the mixes, as in paper 2: how much of the gap to Centaur habit closes.
+- The loss flip within person: for each person with at least three losses in both trials 2–34 and trials 68–100,
+  NOVA's miss on staying after a loss (share stayed minus predicted) in the late third minus the early third; the
+  mean across people, its SE and z, and how many people show a rise; the same with NOVA + habit. In the build sample
+  now, in Horstmann after T1. Described, because the pattern was seen in both samples' totals before this was written.
 
 ## What was known before
 
@@ -89,6 +129,7 @@ baseline); script 66d's tables on Horstmann, for NOVA and NOVA + habit.
   predicts (last third), one of the patterns habit was built for. So T1 is not blind to that pattern; T2 will be.
 - In Horstmann the student networks did not beat NOVA (N1: −327.8, SE 89.0, z −3.68), and NOVA's stay predictions were
   close on average after gains and losses.
+- No simulation of NOVA + habit has been run.
 - The build results above.
 
 ## How to run
@@ -107,4 +148,6 @@ Rscript scripts/66c_nova_variants_score.R horstmann > output/pooled/nova_variant
 Rscript scripts/66d_habit_vs_chaser.R horstmann > output/pooled/habit_vs_chaser_horstmann.txt
 ```
 
-Any change to the scripts or these predictions after the commit will be reported as a deviation.
+The scripts for T1b, the checks on simulated data and the described comparisons are not written yet; each will be
+committed before it is run, and its commit reported. Any change to the scripts or these predictions after the commit
+will be reported as a deviation.
