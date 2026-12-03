@@ -200,6 +200,10 @@ group prior, script 54's fits):
   shifts from value to habit with experience (Miller, Shenhav & Ludvig, 2019, have this kind of arbitration) is the
   natural next candidate. Build it on the replication sample and register it before testing; it cannot be "tested"
   on Horstmann, whose stickier last third has already been seen.
+- Decision (December 2): paper 3 reports the flip in its exploratory results (outline: "Losses Lose Their Grip Over the
+  Session") and touches on where it could lead in Future Directions ("From Value to Habit: Fast and Slow as One
+  Computation"). The tests go in paper 4 (paper 4 plan, "Fast and slow as one computation": within-person check,
+  a shifting-control model, the DisRNNs, time pressure in a planning task, the compulsivity dimension).
 - What habit is: β_H × (choices of the deck so far / 100). A deck chosen 50 times gets +0.68 on the logit scale over a
   deck never chosen. NOVA's perseverance is a choice trace that fades in a trial or two; habit is one that never
   fades. Together, a choice kernel on two time scales. Paper 4 thread: Miller, Shenhav & Ludvig (2019), "Habits
