@@ -229,3 +229,23 @@ group prior, script 54's fits):
   Not part of the registered tests.
 - Next: addendum predictions/paper3_habit.md (T1 Horstmann, T2 outside data, named in a later addendum), committed
   with the build results, filed on OSF, then Horstmann on Kodiak (qsub -v DATA=horstmann -J 0-19 kodiak/nova_variants.sh).
+
+## The addendum HKAR9 and the scripts that run it (December 3, 2026)
+
+- Registered as https://doi.org/10.17605/OSF.IO/HKAR9 (open-ended registration started from scratch, with
+  predictions/paper3_habit.md attached; its text is commit 81f3acf). Submitted late on December 2, approved December 3.
+  The first attempt, registered from the paper 3 project, failed on OSF ("errors copying files to the registration");
+  registering from scratch avoided copying the project. The repository copy of predictions/paper3_habit.md is left
+  exactly as registered.
+- T1 submitted on Kodiak on December 3 at 09:29 (array 301686, 20 jobs: NOVA refit and NOVA + habit on Horstmann).
+- Scripts written after the registration and before any of them was run:
+  - scripts/66e_recovery.R, kodiak/recovery.sh, kodiak/recovery_submit.sh: R1-R3. Details the addendum left open,
+    fixed here before running: NOVA on simulated people starts everyone at the build fit's group mean for the same
+    fold, with that fit's prior as the starting prior (script 54 starts from unpooled fits, which simulated people do
+    not have); R2's and R3's group means are fold 1's, on the parameter's own scale; the "simulated" group mean is the
+    build fit's own. Fits save a checkpoint every round, so Kodiak's 12-hour limit only pauses them.
+  - scripts/66g_habit_stack.R: T1b (Horstmann) and the described stack comparisons (both samples). Copies script 64's
+    mixing code unchanged and checks its mixes of nine and ten against script 64's.
+  - scripts/66h_flip_within.R: the loss flip within person (build sample now, Horstmann after T1).
+  - scripts/57 and 57b: a nova_habit option for the Centaur comparison (57b's "habit" saves under its own name, so the
+    earlier comparisons are unchanged). Replication participants need Horstmann's habit fits (after T1).

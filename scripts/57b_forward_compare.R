@@ -15,21 +15,25 @@
 #     centaur_scores.csv: the output of score_centaur.py (columns sample, subj, split, trial, deck, lp_token, lp_4);
 #                         lp_4, Centaur's probability renormalized over the four decks, is compared with our models
 #     quick: use script 57's quick output, for testing
+#     habit: include paper 3's NOVA + habit (script 57 with model nova_habit); saved under its own name (_habit), so
+#            the comparisons without it stay as they are
 library(loo)
 args <- commandArgs(trailingOnly = TRUE)
 data_name <- args[1]
 quick <- "quick" %in% args
+with_habit <- "habit" %in% args
 prior <- sub("^prior=", "", grep("^prior=", args, value = TRUE)[1])
-centaur_file <- setdiff(args[-1], c("quick", grep("^prior=", args, value = TRUE)))
+centaur_file <- setdiff(args[-1], c("quick", "habit", grep("^prior=", args, value = TRUE)))
 source("scripts/43_prereg_data.R")
 source("scripts/50_hybrid_model.R")
 other <- if (!is.na(prior)) prior else if (data_name == "horstmann") "replication" else "horstmann"
 fw_dir <- if (!is.na(prior)) paste0(data_name, "_prior-", prior) else cv_source(data_name)
 tag <- if (!is.na(prior)) paste0(data_name, "_prior-", prior) else data_name
+if (with_habit) tag <- paste0(tag, "_habit")
 if (length(centaur_file)) tag <- paste0(tag, "_centaur")       # keep the comparison without Centaur (all participants) as it is
 
 # Our models' forward predictions (all parts), on the participants every model has been scored on
-fw_names <- c(names(models), "nova", "wsls")
+fw_names <- c(names(models), "nova", "wsls", if (with_habit) "nova_habit")
 load_fw <- function(mn) {
   files <- Sys.glob(sprintf("output/forward/%s/%s_part*.rds", fw_dir, mn))
   files <- files[grepl("_quick", files) == quick]

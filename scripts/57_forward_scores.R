@@ -12,7 +12,9 @@
 # Usage (from the project folder):
 #   Rscript scripts/57_forward_scores.R <data> <model> [part=P parts=N] [every=k] [who=file.csv] [prior=NAME] [quick]
 #     data: horstmann or replication
-#     model: orl, variant, orl_alpha, variant_alpha, vse, vse_split, eef, nova, wsls
+#     model: orl, variant, orl_alpha, variant_alpha, vse, vse_split, eef, nova, wsls, or nova_habit (paper 3: NOVA +
+#            habit, scripts 66 and 66b, with the group prior from 66b's fits on the other sample; for the comparison
+#            with Centaur registered in predictions/paper3_habit.md)
 #     part=P parts=N: run the P-th of N groups of participants (to run several at once)
 #     every=k: refit every k trials instead of every trial (faster; predictions still use only earlier trials)
 #     who=file.csv: only the participants in the file (columns sample and subj; rows with split = train are skipped),
@@ -71,7 +73,10 @@ if (model == "wsls") {
     }
   }
 } else {
-  m <- if (model == "nova") hybrid_models$hybrid else models[[model]]
+  m <- if (model == "nova") hybrid_models$hybrid else if (model == "nova_habit") {
+    source("scripts/66_nova_variants.R")                  # paper 3's NOVA + habit
+    nova_variants$nova_habit
+  } else models[[model]]
   stopifnot(!is.null(m))
   lo <- m$lower; hi <- m$upper
   to_x <- function(p) qlogis(pmin(pmax((p - lo) / (hi - lo), 1e-4), 1 - 1e-4))   # as script 54

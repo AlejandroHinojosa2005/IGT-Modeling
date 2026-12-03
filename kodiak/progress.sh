@@ -45,6 +45,23 @@ for log in logs/nova_variants_*.log; do
   [ -n "$last" ] && printf "    running %-28s %s\n" "$D ${name%_*} ${name##*_}" "$last"
 done
 
+if [ -d output/sim ] || ls logs/recovery_*.log >/dev/null 2>&1; then
+  echo
+  echo "Paper 3, checks on simulated data (10 folds each):"
+  for S in sim_habit sim_nova; do
+    for M in nova nova_habit; do bar "$(count "output/pooled/cv/$S/${M}_fold*.rds")" 10 "$S $M"; done
+  done
+  for log in logs/recovery_sim_*.log; do
+    [ -f "$log" ] || continue
+    name=$(basename "$log" .log); name=${name#recovery_}
+    S=$(echo "$name" | cut -d_ -f1-2); rest=${name#${S}_}
+    out=$(printf "output/pooled/cv/%s/%s_fold%02d.rds" "$S" "${rest%_*}" "${rest##*_}")
+    [ -f "$out" ] && continue
+    last=$(grep '^round' "$log" | tail -n 1)
+    [ -n "$last" ] && printf "    running %-28s %s\n" "$S ${rest%_*} ${rest##*_}" "$last"
+  done
+fi
+
 echo
 echo "Paper 3, the networks on the real choices:"
 bar "$(count 'output/rnn/real/*/round_*.npz')" 20 "held-out rounds"
