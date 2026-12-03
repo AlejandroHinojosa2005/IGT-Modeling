@@ -195,15 +195,17 @@ group prior, script 54's fits):
   late. One reading: losses lose their grip with practice, the signature of habit in Dickinson's sense (behavior that
   stops tracking outcomes), of which the count-habit catches only the stickiness half. Another: who is on which deck
   changes over the session. Check within person before leaning on the first reading.
-- For the paper and paper 4: this is the fast/slow thread in data. Early choices follow outcomes (the value trace),
-  late choices follow past choices (the choice trace), in the same people within 100 trials. A model in which control
-  shifts from value to habit with experience (Miller, Shenhav & Ludvig, 2019, have this kind of arbitration) is the
-  natural next candidate. Build it on the replication sample and register it before testing; it cannot be "tested"
-  on Horstmann, whose stickier last third has already been seen.
+- For the paper and paper 4: if it holds within people, early choices follow outcomes (the trace fed outcomes) and
+  late choices follow past choices (the trace fed choices): the same rule fed two inputs, with the weight shifting
+  over the session ("The equation at the limit"). Not a fast/slow (Kahneman) story: both traces are fast and
+  automatic, and the IGT has no deliberation in it (that framing was considered and cut, December 2). A model in
+  which control shifts from value to habit with experience (Miller, Shenhav & Ludvig, 2019, have this kind of
+  arbitration) is the natural next candidate. Build it on the replication sample and register it before testing; it
+  cannot be "tested" on Horstmann, whose stickier last third has already been seen.
 - Decision (December 2): paper 3 reports the flip in its exploratory results (outline: "Losses Lose Their Grip Over the
-  Session") and touches on where it could lead in Future Directions ("From Value to Habit: Fast and Slow as One
-  Computation"). The tests go in paper 4 (paper 4 plan, "Fast and slow as one computation": within-person check,
-  a shifting-control model, the DisRNNs, time pressure in a planning task, the compulsivity dimension).
+  Session") and touches on where it could lead in Future Directions ("From Outcomes to Habit Within a
+  Session"). The tests go in paper 4 (paper 4 plan, "Losses lose their grip": within-person check, a shifting-control
+  model, the DisRNNs, the compulsivity dimension).
 - What habit is: β_H × (choices of the deck so far / 100). A deck chosen 50 times gets +0.68 on the logit scale over a
   deck never chosen. NOVA's perseverance is a choice trace that fades in a trial or two; habit is one that never
   fades. Together, a choice kernel on two time scales. Paper 4 thread: Miller, Shenhav & Ludvig (2019), "Habits
