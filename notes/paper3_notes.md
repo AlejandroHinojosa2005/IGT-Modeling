@@ -206,6 +206,22 @@ group prior, script 54's fits):
   Session") and touches on where it could lead in Future Directions ("From Outcomes to Habit Within a
   Session"). The tests go in paper 4 (paper 4 plan, "Losses lose their grip": within-person check, a shifting-control
   model, the DisRNNs, the compulsivity dimension).
+- Habit and perseverance, one trace (December 2): NOVA's perseverance and habit are one choice trace,
+  C_j(t+1) = d C_j(t) + s 1[deck j chosen on trial t], at two settings: fast forgetting (d = 1/(1 + K)) and usually a
+  negative weight (alternation, which paper 2 showed is VSE's exploration bonus); no forgetting (d = 1, s = 1/100) and a
+  positive weight (habit). For the paper: "Same equation, two time scales, opposite pulls" and "alternation in the short
+  run, habit in the long run" (outline: Discussion).
+- Signs of the two weights, replication438 fold-1 fits (rows betaP, columns betaH): -/- 33, -/+ 193, +/- 62, +/+ 150.
+  Habit positive for 343 of 438; opposite signs for 255 (58%); the largest group (193) alternates short-term and
+  settles long-term. Shrunken estimates: signs near zero mean little; count people clearly away from zero before
+  quoting this in the paper. So the quip fits most people, not everyone (212 persevere short-term).
+- Power-law forgetting, to try in paper 4 (paper 4 plan, "The equation at the limit"): one choice memory that fades fast
+  at first but never quite to zero (Anderson & Schooler, 1991) in place of K, betaP and betaH. The sign table argues
+  against it as a full replacement (one weight, one sign); test it against alternation + habit across tasks, and a
+  variant with power-law habit (slow but fading) in place of the count.
+- The loss chaser is ruled out (choice rule, z -0.07; on top of habit z 0.75) and does not come back in paper 3. What
+  stays open is the flip it exposed: that is the shifting-control model in paper 4 (outcomes losing their grip), not a
+  loss chaser.
 - What habit is: β_H × (choices of the deck so far / 100). A deck chosen 50 times gets +0.68 on the logit scale over a
   deck never chosen. NOVA's perseverance is a choice trace that fades in a trial or two; habit is one that never
   fades. Together, a choice kernel on two time scales. Paper 4 thread: Miller, Shenhav & Ludvig (2019), "Habits
