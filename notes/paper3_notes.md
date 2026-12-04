@@ -505,3 +505,17 @@ coupling) as the encoder that maps EEG onto the latents of a readable network fi
 (emotion, seizures, sleep; two surveys, 2023-2024); what looked less explored in a quick search is using a behavior-fit
 interpretable network to define the state space EEG is decoded into. Needs a proper literature search before any
 novelty claim. First data: Chavez-Sanchez et al. (2026), kept unseen.
+
+## Reading the networks: the run (Dec 4)
+
+rnn/read_networks.py retrains the forward networks H3DSB's plan names (deckwise1, deckwise2, diagonal4; one network
+shared by everyone in a sample) with run_forward.py's code, seeds and settings (Kodiak, 4 threads, as the originals),
+keeping every start's weights, and checks the reproduction against the saved predictions (0 = the same network). Then
+it writes the update maps (h_next against h for a deck chosen or not, by outcome) and the dynamical regression (change
+in a deck's centered logit against its logit, by input), for all three starts and both samples, so a finding has to
+hold across starts and samples, not just in one run. If reproduction is not exact (different CPU on the node), that is
+reported with the size of the difference. Note: these are the shared networks, not the per-person students in the mix.
+Caution to address when writing: a 2025 commentary on Ji-An et al. argues that tiny networks can track a person's
+quirks within a session and that students inherit this from teachers (bioRxiv 10.1101/2025.10.30.685524); the shared
+networks are less exposed than the students.
+Literature review for paper 5 (EEG decoding of behavior-fit latents): https://claude.ai/artifact/3eLwog6WJLkZTowE6CHfNu
