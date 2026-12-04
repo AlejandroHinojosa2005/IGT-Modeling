@@ -1,0 +1,74 @@
+Paper 3, outside data: Ahn et al. (2014) 2026-12-04 14:44 
+participants: 125 (amphetamine 36, control 47, heroin 42)
+check, NOVA, each participant:            refit held-out predictions against the saved totals: largest difference 7.1e-15
+check, NOVA, group prior:                 refit held-out predictions against the saved totals: largest difference 3.6e-15
+check, NOVA + habit, group prior:         refit held-out predictions against the saved totals: largest difference 3.6e-15
+check, NOVA refit as the variants:        refit held-out predictions against the saved totals: largest difference 5.3e-15
+mixes made (1.3 min)
+
+The registered tests (predictions/paper3_outside.md):
+  T2  NOVA + habit - NOVA (group priors)            +38.4  SE   20.5  z   1.87  better for  65 of 125
+  S1  mix of ten - mix of nine                     +340.1  SE   32.8  z  10.36  better for 109 of 125
+  S2  NOVA and the students - mix of nine          +255.8  SE   46.0  z   5.57  better for  90 of 125
+T2: MET (z 1.87)
+S1: MET (z 10.36)
+S2: MET (z 5.57)
+
+Described, not tested. The tests within each group:
+ control (47):
+  T2  NOVA + habit - NOVA (group priors)             -1.3  SE   12.2  z  -0.10  better for  18 of  47
+  S1  mix of ten - mix of nine                     +138.6  SE   21.4  z   6.47  better for  41 of  47
+  S2  NOVA and the students - mix of nine           +91.4  SE   31.1  z   2.94  better for  31 of  47
+ amphetamine (36):
+  T2  NOVA + habit - NOVA (group priors)            +21.5  SE   12.2  z   1.77  better for  23 of  36
+  S1  mix of ten - mix of nine                      +83.2  SE   16.6  z   5.01  better for  30 of  36
+  S2  NOVA and the students - mix of nine           +68.5  SE   25.6  z   2.68  better for  27 of  36
+ heroin (42):
+  T2  NOVA + habit - NOVA (group priors)            +18.1  SE   11.0  z   1.65  better for  24 of  42
+  S1  mix of ten - mix of nine                     +118.3  SE   18.7  z   6.32  better for  38 of  42
+  S2  NOVA and the students - mix of nine           +95.9  SE   22.8  z   4.20  better for  32 of  42
+
+Probability given to the choice made (geometric mean, averaged over participants), all and by group:
+               all control amphetamine heroin
+mix9        0.3098  0.3065      0.3079 0.3150
+mix10       0.3182  0.3156      0.3149 0.3240
+mix2        0.3160  0.3124      0.3137 0.3220
+mix4        0.3180  0.3155      0.3154 0.3232
+nova        0.2985  0.2949      0.2980 0.3029
+nova_pooled 0.3015  0.2971      0.3000 0.3079
+nova_habit  0.3025  0.2970      0.3020 0.3092
+students    0.3049  0.3005      0.3010 0.3133
+teacher     0.3116  0.3088      0.3055 0.3199
+forward     0.3043  0.3029      0.2990 0.3105
+
+The networks against NOVA with a group prior:
+  students - NOVA (group prior)                    +150.3  SE   74.2  z   2.03  better for  73 of 125
+[1] 2.02537
+  teacher - NOVA (group prior)                     +387.7  SE   86.3  z   4.49  better for  89 of 125
+[1] 4.494727
+  pretrained network alone - NOVA (group prior)     +66.6  SE   98.8  z   0.67  better for  68 of 125
+[1] 0.6740855
+  teacher - pretrained network alone               +321.1  SE   46.8  z   6.86  better for  91 of 125
+[1] 6.855313
+
+The mixes:
+  mix of four - mix of ten                           -5.5  SE    9.2  z  -0.60  better for  66 of 125
+[1] -0.5978746
+  mix of four - mix of nine                        +334.6  SE   36.4  z   9.19  better for 102 of 125
+[1] 9.194935
+  ten + NOVA + habit - ten + NOVA (group priors)    +10.6  SE    5.2  z   2.03  better for  71 of 125
+[1] 2.025878
+  mix9         lambda by fold 0.6 0.7 0.7 0.7 0.7 0.7 0.7 0.7 0.7 0.7 | shared weights orl 0.080, variant 0.046, orl_alpha 0.034, variant_alpha 0.090, vse 0.035, vse_split 0.287, eef 0.100, wsls 0.056, nova 0.273
+  mix10        lambda by fold 0.6 0.7 0.6 0.7 0.7 0.7 0.6 0.7 0.7 0.7 | shared weights orl 0.004, variant 0.046, orl_alpha 0.036, variant_alpha 0.065, vse 0.001, vse_split 0.218, eef 0.000, wsls 0.000, nova 0.176, students 0.455
+  mix2         lambda by fold 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 0.4 | shared weights nova 0.478, students 0.522
+  mix4         lambda by fold 0.5 0.6 0.5 0.5 0.5 0.6 0.5 0.5 0.5 0.5 | shared weights nova 0.221, students 0.454, vse_split 0.244, variant_alpha 0.081
+  mix10_nova   lambda by fold 0.7 0.8 0.7 0.8 0.7 0.8 0.8 0.7 0.8 0.7 | shared weights orl 0.001, variant 0.059, orl_alpha 0.026, variant_alpha 0.063, vse 0.007, vse_split 0.268, eef 0.018, wsls 0.001, nova 0.250, students 0.309, nova_pooled 0.000
+  mix10_habit  lambda by fold 0.8 0.8 0.7 0.8 0.8 0.8 0.8 0.8 0.8 0.8 | shared weights orl 0.004, variant 0.060, orl_alpha 0.029, variant_alpha 0.071, vse 0.007, vse_split 0.290, eef 0.001, wsls 0.000, nova 0.219, students 0.319, nova_habit 0.000
+  person-folds using the shared weights: mix9 0, mix10 0, mix2 0, mix4 0, mix10_nova 0, mix10_habit 0 
+
+NOVA + habit against NOVA refit the same way, and betaH's group mean by fold:
+  NOVA + habit - NOVA refit                         +68.2  SE   20.4  z   3.35  better for  75 of 125
+[1] 3.346605
+  NOVA refit - NOVA (script 54)                     -29.9  SE   13.3  z  -2.24  better for  55 of 125
+[1] -2.240687
+  betaH: 2.52 2.36 2.70 2.26 2.35 2.56 2.61 2.62 2.21 2.36 

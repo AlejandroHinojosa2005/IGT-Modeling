@@ -1,0 +1,5 @@
+2026-12-04 09:56  pretraining on the 600 (120 held back), threads 4, torch 2.15.0+cpu
+  start 0: epochs   452  held-back loss 0.9743  (1.3 min)
+  start 1: epochs   496  held-back loss 0.9716  (1.2 min)
+  start 2: epochs   463  held-back loss 0.9756  (1.2 min)
+  saved: output/rnn/outside/pretrained_600.pt (start 1, held-back loss 0.9716)

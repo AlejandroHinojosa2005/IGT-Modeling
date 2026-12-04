@@ -450,3 +450,36 @@ Checked on the registration page: registered Dec 4, 2026 at 9:16 am (Central); f
 but the authors have not observed them"; predictions/paper3_outside.md attached. The files were downloaded and
 unzipped into data-raw/ahn2014/ at 9:21-9:22 am, after registration; before the loader, only ReadMe.txt and each
 file's first line (the column names) and line count were read.
+
+## KVMXS results: Ahn et al. (2014), 125 people (Dec 4)
+
+Loader: 129 people, 4 left out for short sessions (94-97 trials; 3.1%), none repeated; kept 125 (47 controls, 36
+amphetamine, 42 heroin). Fits on Kodiak (all 140 + 10 + 30 files), networks pretrained on the 600 and trained on each
+round's training choices (all 10 rounds improved on the pretrained network, best at epochs 18-40). All refit checks
+about 1e-15; no person-fold fell back to the shared weights. output/outside/ahn2014_results.txt, ahn2014_networks.txt
+
+| | Test | Result | Verdict |
+|---|---|---|---|
+| T2 | NOVA + habit vs NOVA (group priors) | +38.4, SE 20.5, z 1.87, better for 65 of 125 | met |
+| S1 | mix of ten vs mix of nine | +340.1, SE 32.8, z 10.36, 109 of 125 | met |
+| S2 | NOVA + networks vs mix of nine | +255.8, SE 46.0, z 5.57, 90 of 125 | met |
+
+Described:
+- S1 and S2 hold in every group (S1 z 6.47 controls, 5.01 amphetamine, 6.32 heroin; S2 z 2.94, 2.68, 4.20).
+- Habit's gain sits in the two substance groups, not the controls: T2 within groups, controls -1.3 (z -0.10, 18 of
+  47), amphetamine +21.5 (z 1.77), heroin +18.1 (z 1.65). Not tested and not registered; the group difference itself
+  has no test yet. It fits the old idea that addiction shifts control from goals to habits (Everitt & Robbins), so it
+  is worth a registered test in new clinical data, not a claim here. R1/R2 failed, so betaH is not read person by
+  person; any test should compare held-out gains by group, not betaH.
+- betaH group mean 2.2-2.7 by fold (Horstmann 1.5-1.8): positive, habit again.
+- NOVA + habit vs NOVA refit the same way: +68.2, z 3.35. NOVA refit was worse than script 54's NOVA (z -2.24), so T2
+  was tested against the stronger baseline.
+- The mix of four (NOVA, networks, VSE-split, variant + alpha) matched the mix of ten (-5.5, z -0.60) and beat the mix
+  of nine (z 9.19): the third sample where four is about as good as ten.
+- Habit added to the mix of ten: +10.6, z 2.03 against NOVA (group prior) added, though both get shared weight 0; the
+  gain comes through the personal weights. (In Horstmann, T1b with the mix of nine: z 0.16.)
+- Networks: the teacher beat NOVA (group prior) (z 4.49), the students did too (z 2.03); the pretrained network alone
+  did not (z 0.67); the teacher beat the pretrained network (z 6.86). The 600 gave a start; the sample's own choices
+  mattered. The networks were the mix of ten's largest member (shared weight .455).
+- Lambda again fell with fewer members: ten .6-.7, four .5-.6, two .4.
+- Everything is harder to predict in this version: mix of ten .318 per choice (pool .398-.402), chance .25.

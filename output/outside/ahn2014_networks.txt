@@ -1,0 +1,14 @@
+Pretrained on the 600: held-back loss by start 0.9743, 0.9716, 0.9756; kept start 1 (496 epochs, best at 295)
+
+ahn2014: round, validation loss of the pretrained network, after training on the sample, best epoch, type chosen
+  round  1: 1.2206  1.1823  epoch    35  plain12
+  round  2: 1.2079  1.1775  epoch    36  plain20
+  round  3: 1.1572  1.1409  epoch    36  plain8
+  round  4: 1.2277  1.1808  epoch    21  plain12
+  round  5: 1.2488  1.2214  epoch    18  deckwise3
+  round  6: 1.1874  1.1650  epoch    31  plain12
+  round  7: 1.1931  1.1592  epoch    33  diagonal4
+  round  8: 1.2133  1.1778  epoch    29  plain3
+  round  9: 1.1824  1.1637  epoch    40  deckwise2
+  round 10: 1.2092  1.1895  epoch    23  plain3
+rounds that kept the pretrained weights: 0
