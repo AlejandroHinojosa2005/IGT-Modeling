@@ -338,3 +338,27 @@ output/pooled/lean_stack_{horstmann,replication438}.txt
   says the mix wants NOVA fit per person; it says nothing new about habit.
 - Geometric mean probability of the choice made: Horstmann ten .3977, four .3979, two .3949, students .3751, old Seldon
   .3909; replication ten .4021, four .4015, two .3990, students .3843, old Seldon .3924.
+
+## Why the personal share fell (script 66k; exploratory; Dec 3)
+
+The guess (written in the script before running): the better each member predicts each person, the less the personal
+weights add. Test: all 165 mixes of two and three of the ten members; G = what the personal weights add (shrinkage mix
+minus shared mix, per participant), Q = how good the members are, H = how much people differ in which member suits
+them. The guess needed a negative coefficient for Q in G ~ Q + H + size.
+output/pooled/lambda_test_{horstmann,replication438}.txt (and .rds with every mix)
+
+- The guess failed. Q's coefficient was positive in both samples (Horstmann +0.97, 95% interval [-0.05, +6.36];
+  replication +1.92, [+0.52, +5.98]). H's was positive in both, as the rival predicted.
+- But the test was weak: Q and H were nearly the same axis (Spearman -0.91 and -0.93 in Horstmann, -0.79 and -0.77 in
+  replication), because H as built (root mean square) is dominated by VSE's few collapsed folds. The raw correlation of
+  G with Q also flipped sign between samples (-0.29 Horstmann, +0.26 replication, pairs). A better H would be robust
+  (ranks, or the share of people whose best member differs from the group's).
+- What the lists show instead (looked at after the fact, a new guess): two good members can still leave a lot for the
+  personal weights (NOVA + variant + alpha: G .307 and .281, lambda .6). What keeps them low is the networks paired with
+  one ORL-type model (NOVA + students G .091 and .181, lambda .34 and .46; variant + alpha + students .109). Swapping the
+  students in for NOVA lowered G in the reference pairs in both samples (VSE-split + NOVA .354 vs VSE-split + students
+  .258; .209 vs .171). WSLS mixes are also low (WSLS gets little weight, so nothing to personalize).
+- New guess: the networks are shared across people but adapt to each person through their running state, so they
+  already do part of what the personal weights do. If so, the path from protocol to model is a member that personalizes
+  itself, not just a better member. Next check: G ~ which members are in the mix + size, from the saved .rds (no new
+  mixing).

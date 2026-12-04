@@ -1,0 +1,64 @@
+Paper 3, exploratory: why the personal share fell as Seldon was trimmed, horstmann 2026-12-03 17:00 
+mixes: 165 (0 already saved)
+mixes made (2.4 min)
+
+Each member alone: held-out log-probability per choice, averaged over participants
+  orl            -1.0403
+  variant        -1.0281
+  orl_alpha      -1.0260
+  variant_alpha  -1.0260
+  vse            -1.4725
+  vse_split      -1.2483
+  eef            -1.2646
+  wsls           -1.1078
+  nova           -1.0295
+  students       -1.0216 
+
+Spearman correlations across mixes, within each size:
+  2 members ( 45 mixes): G with Q -0.29, G with H +0.35, lambda with Q -0.10, lambda with H +0.09, Q with H -0.91
+  3 members (120 mixes): G with Q -0.28, G with H +0.38, lambda with Q -0.19, lambda with H +0.23, Q with H -0.93
+
+G ~ Q + H + size (all 165 mixes). G is in log-probability per participant; Q and H per choice.
+  Q: +0.97  bootstrap 95% interval [-0.05, +6.36]  standardized +0.59  share of bootstrap samples below 0: 0.035
+  H: +0.14  bootstrap 95% interval [+0.03, +1.99]  standardized +0.95  share of bootstrap samples above 0: 0.992
+  R squared: G ~ size 0.16 | + H 0.32 | + Q and H 0.39
+lambda ~ Q + H + size (point estimates only; lambda is not resampled): Q +0.52, H +0.08, R squared 0.13
+The guess predicts Q < 0 for G (better members, less for the personal weights to do, with H held fixed); the
+rival predicts Q near 0 and H > 0.
+
+The ten mixes where the personal weights add most:
+   mix                         Q     H      G     G_z  lambda
+1  variant + vse + nova        -1.18 2.2531 0.646 5.16 0.70  
+2  variant + vse_split + nova  -1.10 0.9188 0.608 4.85 0.70  
+3  variant + orl_alpha + vse   -1.18 2.2532 0.587 4.07 0.70  
+4  variant + orl_alpha + eef   -1.11 1.3316 0.565 4.38 0.70  
+5  variant + orl_alpha + nova  -1.03 0.0598 0.554 5.10 0.70  
+6  orl + vse + students        -1.18 2.2552 0.546 4.77 0.61  
+7  orl_alpha + vse + vse_split -1.25 2.3567 0.540 4.53 0.71  
+8  variant + eef + nova        -1.11 1.3316 0.539 4.47 0.69  
+9  orl + eef + students        -1.11 1.3336 0.539 4.49 0.61  
+10 variant + vse + students    -1.17 2.2551 0.534 4.59 0.60  
+
+The ten where they add least:
+   mix                             Q     H      G      G_z   lambda
+1  variant_alpha + students        -1.02 0.0465 0.1088 1.871 0.38  
+2  variant_alpha + wsls + students -1.05 0.0629 0.1034 1.786 0.33  
+3  wsls + nova + students          -1.05 0.0777 0.1017 1.877 0.31  
+4  nova + students                 -1.03 0.0657 0.0910 1.660 0.34  
+5  orl + variant                   -1.03 0.0249 0.0901 1.886 0.43  
+6  variant + students              -1.02 0.0380 0.0845 1.655 0.33  
+7  eef + wsls                      -1.19 1.4185 0.0756 1.495 0.32  
+8  wsls + nova                     -1.07 0.0807 0.0611 1.439 0.29  
+9  vse + wsls                      -1.29 2.3960 0.0396 1.047 0.26  
+10 vse_split + wsls                -1.18 0.9761 0.0364 0.999 0.20  
+
+Some mixes for reference:
+  mix                         Q     H      G     G_z  lambda
+1 variant_alpha + vse_split   -1.14 0.9750 0.274 2.89 0.59  
+2 variant_alpha + nova        -1.03 0.0537 0.307 3.48 0.61  
+3 vse_split + nova            -1.14 0.9736 0.354 3.87 0.62  
+4 vse_split + students        -1.13 0.9754 0.258 3.12 0.50  
+5 nova + students             -1.03 0.0657 0.091 1.66 0.34  
+6 vse_split + nova + students -1.10 0.9198 0.363 3.65 0.52  
+
+person-folds using the shared weights (all mixes): 0
