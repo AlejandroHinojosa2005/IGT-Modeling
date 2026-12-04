@@ -1,0 +1,25 @@
+Paper 3, outside data: loading Ahn et al. (2014), 2026-12-04 09:45 
+
+The files:
+  control      IGTdata_healthy_control.txt   4797 rows; columns trial, deck, gain, loss, subjID
+  amphetamine  IGTdata_amphetamine.txt       3792 rows; columns trial, deck, gain, loss, subjID
+  heroin       IGTdata_heroin.txt            4294 rows; columns trial, deck, gain, loss, subjID
+
+Missing or impossible values (rows):
+  missing: trial 0, deck 0, gain 0, loss 0, subjID 0
+  deck not 1-4: 0; trial not a whole number from 1 to 100: 0; gain below 0: 0
+  how losses are stored: as negative numbers (kept)
+
+People per group, and trials per person:
+  control       48 people; trials per person: 97 (1), 100 (47)
+  amphetamine   38 people; trials per person: 95 (1), 97 (1), 100 (36)
+  heroin        43 people; trials per person: 94 (1), 100 (42)
+
+Left out (not 100 valid choices): 4 of 129 (3.1%)
+  control      subject 118: 97 rows
+  amphetamine  subject 188: 95 rows
+  amphetamine  subject 289: 97 rows
+  heroin       subject 332: 94 rows
+Left out as repeats of another record: 0
+
+Kept: 125 people (control 47, amphetamine 36, heroin 42). Written: data-raw/ahn2014/ahn2014.rds and output/rnn/real_ahn2014.csv
