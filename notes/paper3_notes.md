@@ -438,3 +438,15 @@ Set before any DisRNN is trained; each to be registered with its own pass rule.
 6. The bar. A single model counts as Seldon becoming a model only if it matches NOVA + the networks (the two-member
    mix) on held-out choices, and the mix of ten for the strong version.
 Not added: a separate habit question (folded into 3), a payoff-scheme question (a robustness check, not a question).
+
+## The outside-data addendum registered (Dec 4)
+
+predictions/paper3_outside.md (commit b16f1f8) registered on OSF as the second addendum to H3DSB:
+https://doi.org/10.17605/OSF.IO/KVMXS ("Addendum to H3DSB: outside data, habit and the new Seldon (December 4,
+2026)"). Data named: Ahn et al. (2014), Figshare rawData.zip (https://doi.org/10.6084/m9.figshare.1101324): one text
+file per group (IGTdata_healthy_control.txt, IGTdata_amphetamine.txt, IGTdata_heroin.txt) and a ReadMe. Downloaded only
+after registration.
+Checked on the registration page: registered Dec 4, 2026 at 9:16 am (Central); foreknowledge answered "data exist
+but the authors have not observed them"; predictions/paper3_outside.md attached. The files were downloaded and
+unzipped into data-raw/ahn2014/ at 9:21-9:22 am, after registration; before the loader, only ReadMe.txt and each
+file's first line (the column names) and line count were read.

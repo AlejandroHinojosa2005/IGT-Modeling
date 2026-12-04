@@ -9,6 +9,10 @@
 #   "replication438": the replication sample without the two records that repeat another participant (see
 #                     duplicate_rows below; an exploratory check, not part of the registration).
 #   "sim_switch", "sim_types": exploratory data WITH switching, made by script 44b (N = 162 each).
+#   "ahn2014":       Ahn et al. (2014), outside the pool (paper 3's outside-data addendum, predictions/paper3_outside.md,
+#                    https://doi.org/10.17605/OSF.IO/KVMXS): the people script 67 kept, read from
+#                    data-raw/ahn2014/ahn2014.rds (also $group: control, amphetamine or heroin; scheme 4 = that study's
+#                    version, in which the decks change over blocks of 10 cards).
 # Payoff schemes as described in the data paper (Steingroever et al., 2015): 1 = the original IGT, 2 = the variant with
 # a constant loss on deck C and shuffled outcomes, 3 = the Bechara and Damasio scheme in which the decks change over blocks.
 scheme_of <- c(Horstmann = 2, Kjome = 3, Maia = 1, Premkumar = 3, SteingroverInPrep = 2,
@@ -16,6 +20,7 @@ scheme_of <- c(Horstmann = 2, Kjome = 3, Maia = 1, Premkumar = 3, SteingroverInP
 
 load_set <- function(name) {
   if (name == "simulated") return(readRDS("output/prereg/null_sim_data.rds"))
+  if (name == "ahn2014") return(readRDS("data-raw/ahn2014/ahn2014.rds"))
   if (name %in% c("sim_switch", "sim_types")) return(readRDS(sprintf("output/prereg/%s_data.rds", name)))
   e <- new.env()
   load("data-raw/IGTdata.rdata", envir = e)
@@ -69,6 +74,7 @@ load_kept <- function(name) {
   d[c("choice", "win", "loss")] <- lapply(d[c("choice", "win", "loss")], function(x) x[k, , drop = FALSE])
   d$study <- d$study[k]
   d$scheme <- d$scheme[k]
+  if (!is.null(d$group)) d$group <- d$group[k]
   d$kept <- which(k)
   d
 }

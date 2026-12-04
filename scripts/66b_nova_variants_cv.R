@@ -8,6 +8,7 @@
 #     spread cannot be used, and a prior with no spread would hold them at 0).
 # "nova_refit" fits NOVA itself the same way, as a baseline for the variants.
 # Build sample: replication438 (notes/paper3_notes.md). Horstmann is the test sample, fit only after the addendum.
+# Outside data: ahn2014 (predictions/paper3_outside.md, https://doi.org/10.17605/OSF.IO/KVMXS), fit as Horstmann was.
 # Saves output/pooled/cv/<data>/<model>_foldXX.rds in script 54's format.
 # Usage (from the project folder): Rscript scripts/66b_nova_variants_cv.R <data> <model> <fold> [quick]
 #   model: nova_refit, nova_habit, nova_chase or nova_both; quick: the first 12 participants and 3 rounds (a test)
@@ -16,7 +17,7 @@ data_name <- args[1]
 model <- args[2]
 fold <- as.integer(args[3])
 quick <- "quick" %in% args
-stopifnot(data_name %in% c("replication438", "horstmann"), fold %in% 1:10)
+stopifnot(data_name %in% c("replication438", "horstmann", "ahn2014"), fold %in% 1:10)
 
 source("scripts/43_prereg_data.R")
 source("scripts/66_nova_variants.R")                     # also loads scripts 50 and 43b; checks the variants
