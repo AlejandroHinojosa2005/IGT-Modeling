@@ -483,3 +483,25 @@ Described:
   mattered. The networks were the mix of ten's largest member (shared weight .455).
 - Lambda again fell with fewer members: ten .6-.7, four .5-.6, two .4.
 - Everything is harder to predict in this version: mix of ten .318 per choice (pool .398-.402), chance .25.
+
+## Added to the paper 4 questions, and an open item for paper 3 (Dec 4)
+
+7. Habit in addiction (from KVMXS, described only): habit's held-out gain over NOVA was in the substance users
+   (amphetamine z 1.77, heroin z 1.65), not the controls (z -0.10). Paper 4 registers a test of the group difference on
+   new clinical IGT data: per-person held-out gain of the habit model over the same model without it, users against
+   controls (not betaH, which R1/R2 showed cannot be read person by person). Theory: addiction shifts control from
+   goal-directed choice to habit (Everitt & Robbins, 2005). The DisRNN version of the same question: does a slow
+   choice-trace latent carry more weight in users?
+
+Open for paper 3, before writing it: reading the networks. H3DSB's exploratory plan (item 1 under "Next: the
+exploratory part") listed phase portraits of the deck-wise network with one unit per deck, dynamical regression for the
+diagonal and deck-wise networks, and the same pictures for NOVA. Not done yet: paper 3 so far used what the networks
+predict (N1-N5, the mixes, where they beat NOVA), not what is inside them. No trained weights were saved (the rounds
+keep only held-out predictions), so this needs one more training run that saves them: deckwise1 and deckwise2 trained
+as one shared network on a sample, as rnn/run_forward.py does, small enough for the Mac.
+
+Paper 5 (Dec 4): a graph network over the EEG electrodes (nodes = electrodes, edges = neighbors or measured
+coupling) as the encoder that maps EEG onto the latents of a readable network fit to behavior. GNNs on EEG are common
+(emotion, seizures, sleep; two surveys, 2023-2024); what looked less explored in a quick search is using a behavior-fit
+interpretable network to define the state space EEG is decoded into. Needs a proper literature search before any
+novelty claim. First data: Chavez-Sanchez et al. (2026), kept unseen.
