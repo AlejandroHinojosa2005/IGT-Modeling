@@ -362,3 +362,79 @@ output/pooled/lambda_test_{horstmann,replication438}.txt (and .rds with every mi
   already do part of what the personal weights do. If so, the path from protocol to model is a member that personalizes
   itself, not just a better member. Next check: G ~ which members are in the mix + size, from the saved .rds (no new
   mixing).
+
+## Do the networks do the personal weights' job? (script 66l; exploratory; Dec 3)
+
+Second guess (written before running): the networks adapt to each person through their running state, so they already
+do part of what the personal weights do. Check: matched swaps over the same 165 mixes (36 matched mixes per swap).
+output/pooled/network_swap_{horstmann,replication438}.txt
+
+- The guess failed. The networks in place of NOVA, the variant + alpha and ORL + alpha: Horstmann z -0.76, -0.35,
+  -0.86; replication z +1.37, +1.12, +0.33 (the wrong way). The swaps among the three ORL-type models moved G about as
+  much (z up to 1.83). Member effects: the networks -0.046 [-0.163, +0.082] (Horstmann), +0.054 [-0.028, +0.145]
+  (replication). The pairs I read in 66k were a fluke.
+- The one member that reliably leaves the personal weights less to do is WSLS (-0.150 and -0.128; it gets almost no
+  weight, so there is nothing to personalize).
+- The networks are the best single member for more people than any other (replication 35.6%, Horstmann 21.6%, tied
+  with NOVA), and they differ more from the ORL-type models in whom they suit (spread .08) than those models differ from
+  one another (.03-.06).
+- Where this leaves the lambda pattern: the plainest account is probably right. Fewer members, fewer ways for a person
+  to differ from the group, less for the personal weights to do. With the 66j result (the ten beat the four only with
+  personal weights, in replication), the personal weights earn their keep by reaching for members the group ignores,
+  for the few people who need them. A single model has no personal weights, so whatever those people need has to live
+  in its own parameters or state. That is the paper 4 target, without a mechanism claimed here.
+- Two guesses, both failed, both reported.
+- Correction (Dec 3, evening): the 66l guess (and its script header) described the students as shared across people,
+  adapting through their running state. Wrong: the students are fit to each person (taught by a shared teacher); the
+  shared network is the teacher. The guess failed either way.
+- Lead: the teacher, one network shared by everyone, matched the old Seldon in replication (.392 vs .392; it beat NOVA
+  with a group prior, z 5.83) but not in Horstmann (.377 vs .391; less data). Not yet checked: whether it used its
+  person codes on the real data. If it did not, one learner with different histories matched a personalized mix of
+  nine models, which bears on the learner-types question (paper 2) and on Seldon becoming a model.
+
+## New data (Dec 3)
+
+T2 in HKAR9 already promises outside data, named in a dated addendum before any is fit. Candidates found:
+- Chavez-Sanchez, Torres-Ramos, Roman-Godinez & Salido-Ruiz (2026), Scientific Data: 59 students, 200 choices (two
+  blocks of 100), Bechara 1994 rewards, decisions, wins, losses and reaction times per trial, with EEG. Mendeley Data,
+  https://doi.org/10.17632/2pw2m39yct.1 (license to check on the Mendeley page).
+- Ahn et al. (2014), Frontiers in Psychology: 129 people (48 controls, 38 amphetamine, 43 heroin, in protracted
+  abstinence), 100 trials, a Bechara 2001-style version with escalating losses, in dollars. Figshare 1101324.
+- Ligneul (2019) used the many-labs pool, so it is not new. The many-labs pool and Psych-101's IGT overlap ours.
+
+## The teacher's person codes (checked Dec 3, from the saved rounds)
+
+Each round's teacher was trained twice: with and without a code for each person (8 learned numbers fed in on every
+trial, so the network can treat people differently beyond their history), and the one with the lower validation loss
+was used. The coded teacher lost in all 20 rounds (10 Horstmann, 10 replication): validation loss higher by .019 to
+.038 per choice in Horstmann (mean .030) and .037 to .064 in replication (mean .047), and it stopped earlier on average
+(358 against 429 epochs in Horstmann, 414 against 462 in replication), the sign of a network fitting the codes to noise. So every teacher used was one network
+with nothing about the person but their history of choices and outcomes, and in replication it matched the old Seldon
+(.392 vs .392).
+- What it does not show: that people do not differ. The codes had nothing holding them back (no shrinkage, unlike the
+  personal weights, which needed a 30% pull toward the group), and 80 training choices per person are few to learn 8
+  numbers from. The fair reading: free person codes cost more than they gave; history alone went far.
+- For paper 4: give the person codes a bottleneck (shrink them toward zero, as the DisRNN does its latents), so a code
+  is used only when it pays for itself. That is the learner-types question asked properly.
+- For the outside data: no person codes (they never won, and new people have none in a pretrained network).
+
+## Questions paper 3 hands to paper 4 (Dec 3)
+
+Set before any DisRNN is trained; each to be registered with its own pass rule.
+1. Learner types. A DisRNN with a code for each person, the code shrunk toward zero: is the code used, and if so, do
+   people fall into clusters (types), spread along a few dimensions (styles), or barely differ (one learner with
+   different histories)? The unshrunk codes lost all 20 rounds (above).
+2. Sharpening. Does one latent change slowly with experience, making choices more consistent late (explore early,
+   exploit late)? The posterior predictive checks showed NOVA + habit cannot produce how much real people do this.
+3. The choice trace at two time scales. Does one latent (or a pair) carry the choice trace, pulling away in the short
+   run (alternation; VSE's exploration bonus = ORL's perseverance with a negative weight) and toward in the long run
+   (habit)? Paper 3 found both at group level only.
+4. Losses. Where the networks beat the models (N4: staying with a deck after a loss), and whether loss frequency and
+   loss size are carried apart, as ORL's expected-frequency term assumes, or as one net outcome, as NOVA does.
+5. Switching. Paper 2's switching model beat the fixed mix only with choices in their real order, and simulations of
+   switchers gave smaller gains than the real data. Does a DisRNN latent jump between a few states (strategy
+   switching), or drift smoothly (which would also favor switching over a fixed blend)? This is the mechanism behind
+   Seldon's third part.
+6. The bar. A single model counts as Seldon becoming a model only if it matches NOVA + the networks (the two-member
+   mix) on held-out choices, and the mix of ten for the strong version.
+Not added: a separate habit question (folded into 3), a payoff-scheme question (a robustness check, not a question).

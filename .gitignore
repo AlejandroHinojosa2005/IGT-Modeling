@@ -33,3 +33,6 @@ output/rnn/forward/*_forward.csv
 output/rnn/real_results.rds
 output/rnn/nova_misses*.csv
 output/sim/checkpoints/
+output/rnn/outside/*/*.pkl
+output/rnn/outside_quick/
+output/rnn/outside/*_heldout.csv
