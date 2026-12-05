@@ -627,3 +627,15 @@ candidates.txt, edge_teacher.txt, edge_students.txt, switch_targets.txt.
 - Registered December 5, 2026: https://doi.org/10.17605/OSF.IO/ETR4G (third addendum to H3DSB; the file attached is
   predictions/paper3_pingpong.md at commit f1fec35, which stays as registered). The Kodiak build (kodiak/pingpong.sh,
   replication438, 20 jobs) was submitted after the registration.
+- December 5, the first Kodiak submission of the build (job 303452) did not run any fit: Kodiak's job environment
+  already sets DATA (to /data/hinojosas), so kodiak/pingpong.sh's default (DATA=${DATA:-replication438}) never applied
+  and every job stopped at the log redirect, before R started. Nothing was fit or saved. Resubmitted with the data set
+  named, qsub -v DATA=replication438 kodiak/pingpong.sh (the same run; the script is unchanged, as registered). For
+  Ahn's data the registered command already names it (-v DATA=ahn2014). Air, same day: both long reruns of fold 1
+  (replication) are unusable by the registered rule: NOVA group R-hat 1.559 (20.4 h), ORL + alpha 1.0504 (19.7 h).
+- Hierarchical fits (paper 2, December 5): stopped. Every registered prediction (S1a-S5) is not tested in both samples
+  under predictions/hierarchical.md's rule 3 (NOVA and ORL + alpha each have a fit still failing at the group level
+  after its rerun; S4's mix includes ORL + alpha), so no remaining fit could change a verdict. Written into paper 2's
+  Results (Hierarchical Fits, with tbl-hierarchical), Methods (the rule), Preregistration (stopped early) and the
+  Discussion. Notation to settle in paper 3: paper 2 calls NOVA's decay of unchosen decks rho, and ETR4G calls the
+  choice trace's rate rho.
