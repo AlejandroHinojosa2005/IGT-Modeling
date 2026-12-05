@@ -657,3 +657,33 @@ log-likelihood, replication438, against NOVA + habit (script 66b's fits):
 - Reading: the flip pushes away from every deck just left, after gains too, but the return miss was mostly after a
   loss on that deck (ratio 0.70-0.75 after a loss, 0.87-0.94 after a gain). So the miss looks like a lasting effect of
   the loss on that deck's value, not a choice trace. A lead for paper 4, not a test here.
+
+## Before writing: the last analyses (set December 5, 2026, before any of them is run)
+
+Checked against H3DSB's planned exploratory analyses (section "Next: the exploratory part"), HKAR9's described
+comparisons and KVMXS. Everything else registered is done. Three things are owed; each script is committed before it
+is run, and each is described only (nothing is tested):
+
+1. NOVA + habit against Centaur, each choice predicted from the earlier ones only (HKAR9, "Described, not tested"):
+   script 57 with model nova_habit, the other sample's NOVA + habit group prior (Horstmann people: replication438's;
+   replication people: Horstmann's), all participants, then script 57b with "habit", with and without Centaur's scores.
+   Kodiak: qsub kodiak/forward_habit.sh (8 jobs; FW_SET, not DATA, because Kodiak sets DATA). The headline: how much
+   of NOVA's gap to Centaur habit closes on the 104 people Centaur never trained on.
+2. Deck shares in blocks of 20 trials, observed against simulated (H3DSB item 3; Lin et al., 2022): scripts/
+   69_block_rates.R on the Mac. ORL + alpha, NOVA and NOVA + habit, each person's fold-1 fit with a group prior, 20
+   simulations each, decks dealt in order where a study's decks are fixed sequences (script 66i's rule). Both
+   samples; the replication sample also by payoff scheme. Seen before: script 66i's "share on own top deck" by block
+   (replication only), not the shares by deck.
+3. H3DSB item 4, the three parts that need no new runs: rnn/network_size.py. Part 1, per-person networks by number of
+   variables against NOVA + habit and NOVA (held out); Part 2, forward networks by type against forward NOVA and
+   NOVA + habit; Part 3, on the 104, forward networks against Centaur and forward NOVA / NOVA + habit. Seen before
+   (December 4, rnn/edge_breakdown.py work): Part 1's totals of each type against NOVA + habit and NOVA, and the
+   forward types against NOVA + habit's held-out scores (not against forward NOVA). Parts 2 and 3 not seen.
+   Dropped: item 4's "students trained without a teacher" (new code and a Kodiak run; the teacher already beats its
+   students where data allow, and it would change no conclusion). The paper says it was planned and not run.
+
+Moved to paper 4 (not tested in paper 3): why people avoid a deck they left after a loss (the lead after Ping Pong:
+the loss keeping that deck's value down, not a choice trace); habit in addiction (users vs controls on new clinical
+data); losses losing their grip over the session; deck A's stickiness; DisRNN / learner types (questions 1-7); a
+Bayesian (Kalman) learner. Not pursued: the neighbour-deck pattern (replication only, some studies; the task layout).
+The paper 3 skeleton has a heading and a comment for each of these.
