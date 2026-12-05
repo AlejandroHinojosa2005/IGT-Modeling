@@ -639,3 +639,21 @@ candidates.txt, edge_teacher.txt, edge_students.txt, switch_targets.txt.
   Results (Hierarchical Fits, with tbl-hierarchical), Methods (the rule), Preregistration (stopped early) and the
   Discussion. Notation to settle in paper 3: paper 2 calls NOVA's decay of unchosen decks rho, and ETR4G calls the
   choice trace's rate rho.
+
+## Ping Pong (ETR4G): the build result (December 5, 2026)
+
+output/pooled/pingpong_replication438.txt (script 68c; Kodiak job resubmitted with -v DATA=replication438). Held-out
+log-likelihood, replication438, against NOVA + habit (script 66b's fits):
+- choice kernel: -11.8 (SE 64.0, z -0.18, better for 244 of 438). Ping Pong: -518.5 (SE 136.4, z -3.80, better for
+  225 of 438). Ping Pong against the kernel: -506.7 (z -4.82). Against NOVA: kernel +115.1 (z 1.48), Ping Pong -391.6.
+- Group means in every fold: kernel rho 0.60-0.62, betaT -0.01 to 0.07; Ping Pong rho 0.58-0.60, betaT 0.84-0.89.
+  All fits settled (9 to 13 rounds).
+- The registered rule: neither helps, so NOVA + habit is not changed, T3 is not run on Ahn's data, and P1-P3 are not
+  run (they were for the chosen candidate). Reported as a registered negative result.
+- Looked at afterwards (exploratory): Ping Pong's loss is broad, not a few people (median person +0.10, but 8 people
+  below -20 and -228.1 even without the worst 10). The kernel's weight is near 0 on average but spread from -4.1 to
+  3.1 across people (5th-95th, fold 1): some alternate, some stick; swapping NOVA's perseverance for it changes nothing
+  in total.
+- Reading: the flip pushes away from every deck just left, after gains too, but the return miss was mostly after a
+  loss on that deck (ratio 0.70-0.75 after a loss, 0.87-0.94 after a gain). So the miss looks like a lasting effect of
+  the loss on that deck's value, not a choice trace. A lead for paper 4, not a test here.
