@@ -624,3 +624,6 @@ candidates.txt, edge_teacher.txt, edge_students.txt, switch_targets.txt.
   build-sample people, Ping Pong, fold 1, 3 rounds; it printed their group means (rho 0.70, betaT -0.04) and no
   held-out score. The Kodiak build waits for the registration (if already submitted, its output is not opened
   until then).
+- Registered December 5, 2026: https://doi.org/10.17605/OSF.IO/ETR4G (third addendum to H3DSB; the file attached is
+  predictions/paper3_pingpong.md at commit f1fec35, which stays as registered). The Kodiak build (kodiak/pingpong.sh,
+  replication438, 20 jobs) was submitted after the registration.
