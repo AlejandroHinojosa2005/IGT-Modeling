@@ -1,0 +1,241 @@
+trained_on,scored_on,net,start,kept,deck,outcome,bin,logit_before,logit_change,n
+replication438,horstmann,deckwise2,0,0,chosen,net gain,1,-0.608374,1.167361,1378
+replication438,horstmann,deckwise2,0,0,chosen,net gain,2,-0.210183,0.666342,1377
+replication438,horstmann,deckwise2,0,0,chosen,net gain,3,-0.03836,0.57373,1378
+replication438,horstmann,deckwise2,0,0,chosen,net gain,4,0.126033,0.500329,1377
+replication438,horstmann,deckwise2,0,0,chosen,net gain,5,0.324107,0.402552,1377
+replication438,horstmann,deckwise2,0,0,chosen,net gain,6,0.612172,0.349296,1378
+replication438,horstmann,deckwise2,0,0,chosen,net gain,7,0.958717,0.343504,1377
+replication438,horstmann,deckwise2,0,0,chosen,net gain,8,1.426308,0.34202,1378
+replication438,horstmann,deckwise2,0,0,chosen,net gain,9,2.099916,0.15612,1377
+replication438,horstmann,deckwise2,0,0,chosen,net gain,10,2.739345,0.024291,1378
+replication438,horstmann,deckwise2,0,0,chosen,net loss,1,-0.868848,0.703984,227
+replication438,horstmann,deckwise2,0,0,chosen,net loss,2,-0.392696,0.22321,226
+replication438,horstmann,deckwise2,0,0,chosen,net loss,3,-0.229645,0.116921,226
+replication438,horstmann,deckwise2,0,0,chosen,net loss,4,-0.082399,0.012498,226
+replication438,horstmann,deckwise2,0,0,chosen,net loss,5,0.117192,-0.134056,226
+replication438,horstmann,deckwise2,0,0,chosen,net loss,6,0.400369,-0.275342,227
+replication438,horstmann,deckwise2,0,0,chosen,net loss,7,0.736257,-0.405387,226
+replication438,horstmann,deckwise2,0,0,chosen,net loss,8,1.120913,-0.524499,226
+replication438,horstmann,deckwise2,0,0,chosen,net loss,9,1.653461,-0.699768,226
+replication438,horstmann,deckwise2,0,0,chosen,net loss,10,2.47398,-1.243853,227
+replication438,horstmann,deckwise2,0,0,not chosen,net gain,1,-1.342404,0.013087,4133
+replication438,horstmann,deckwise2,0,0,not chosen,net gain,2,-0.942262,-0.026092,4132
+replication438,horstmann,deckwise2,0,0,not chosen,net gain,3,-0.665685,-0.058206,4133
+replication438,horstmann,deckwise2,0,0,not chosen,net gain,4,-0.468699,-0.079812,4132
+replication438,horstmann,deckwise2,0,0,not chosen,net gain,5,-0.31457,-0.073025,4132
+replication438,horstmann,deckwise2,0,0,not chosen,net gain,6,-0.185214,-0.088235,4045
+replication438,horstmann,deckwise2,0,0,not chosen,net gain,7,-0.059918,-0.109474,4219
+replication438,horstmann,deckwise2,0,0,not chosen,net gain,8,0.097829,-0.125427,4134
+replication438,horstmann,deckwise2,0,0,not chosen,net gain,9,0.346324,-0.200407,4132
+replication438,horstmann,deckwise2,0,0,not chosen,net gain,10,1.055184,-0.760452,4133
+replication438,horstmann,deckwise2,0,0,not chosen,net loss,1,-1.209796,0.641692,679
+replication438,horstmann,deckwise2,0,0,not chosen,net loss,2,-0.739934,0.378202,679
+replication438,horstmann,deckwise2,0,0,not chosen,net loss,3,-0.507972,0.252429,679
+replication438,horstmann,deckwise2,0,0,not chosen,net loss,4,-0.353233,0.181187,679
+replication438,horstmann,deckwise2,0,0,not chosen,net loss,5,-0.233132,0.13231,678
+replication438,horstmann,deckwise2,0,0,not chosen,net loss,6,-0.123144,0.069605,679
+replication438,horstmann,deckwise2,0,0,not chosen,net loss,7,-0.01373,0.025107,679
+replication438,horstmann,deckwise2,0,0,not chosen,net loss,8,0.129147,-0.037555,679
+replication438,horstmann,deckwise2,0,0,not chosen,net loss,9,0.362259,-0.158949,679
+replication438,horstmann,deckwise2,0,0,not chosen,net loss,10,1.045797,-0.741629,679
+replication438,replication438,deckwise2,0,0,chosen,net gain,1,-0.583768,1.121421,3611
+replication438,replication438,deckwise2,0,0,chosen,net gain,2,-0.223281,0.601335,3610
+replication438,replication438,deckwise2,0,0,chosen,net gain,3,-0.071059,0.516917,3610
+replication438,replication438,deckwise2,0,0,chosen,net gain,4,0.065214,0.465805,3610
+replication438,replication438,deckwise2,0,0,chosen,net gain,5,0.222423,0.415599,3610
+replication438,replication438,deckwise2,0,0,chosen,net gain,6,0.491196,0.341578,3610
+replication438,replication438,deckwise2,0,0,chosen,net gain,7,0.884906,0.351161,3610
+replication438,replication438,deckwise2,0,0,chosen,net gain,8,1.451144,0.368302,3610
+replication438,replication438,deckwise2,0,0,chosen,net gain,9,2.137717,0.123112,3610
+replication438,replication438,deckwise2,0,0,chosen,net gain,10,2.802256,0.016708,3611
+replication438,replication438,deckwise2,0,0,chosen,net loss,1,-0.723433,0.492638,726
+replication438,replication438,deckwise2,0,0,chosen,net loss,2,-0.348496,0.199143,726
+replication438,replication438,deckwise2,0,0,chosen,net loss,3,-0.193928,0.121543,726
+replication438,replication438,deckwise2,0,0,chosen,net loss,4,-0.063228,0.048105,726
+replication438,replication438,deckwise2,0,0,chosen,net loss,5,0.098238,-0.097592,726
+replication438,replication438,deckwise2,0,0,chosen,net loss,6,0.299332,-0.17699,726
+replication438,replication438,deckwise2,0,0,chosen,net loss,7,0.593582,-0.252303,726
+replication438,replication438,deckwise2,0,0,chosen,net loss,8,0.984578,-0.367236,716
+replication438,replication438,deckwise2,0,0,chosen,net loss,9,1.675515,-0.652666,735
+replication438,replication438,deckwise2,0,0,chosen,net loss,10,2.547898,-1.087387,727
+replication438,replication438,deckwise2,0,0,not chosen,net gain,1,-1.246516,0.007355,10831
+replication438,replication438,deckwise2,0,0,not chosen,net gain,2,-0.866325,-0.031394,10830
+replication438,replication438,deckwise2,0,0,not chosen,net gain,3,-0.602622,-0.058919,10831
+replication438,replication438,deckwise2,0,0,not chosen,net gain,4,-0.416784,-0.069843,10830
+replication438,replication438,deckwise2,0,0,not chosen,net gain,5,-0.27858,-0.069768,10831
+replication438,replication438,deckwise2,0,0,not chosen,net gain,6,-0.165548,-0.083268,10831
+replication438,replication438,deckwise2,0,0,not chosen,net gain,7,-0.055152,-0.100683,10830
+replication438,replication438,deckwise2,0,0,not chosen,net gain,8,0.073703,-0.114919,10822
+replication438,replication438,deckwise2,0,0,not chosen,net gain,9,0.265081,-0.181762,10839
+replication438,replication438,deckwise2,0,0,not chosen,net gain,10,0.900252,-0.737396,10831
+replication438,replication438,deckwise2,0,0,not chosen,net loss,1,-1.152369,0.525107,2178
+replication438,replication438,deckwise2,0,0,not chosen,net loss,2,-0.696606,0.321002,2178
+replication438,replication438,deckwise2,0,0,not chosen,net loss,3,-0.461496,0.202099,2178
+replication438,replication438,deckwise2,0,0,not chosen,net loss,4,-0.311269,0.143252,2178
+replication438,replication438,deckwise2,0,0,not chosen,net loss,5,-0.200213,0.102421,2178
+replication438,replication438,deckwise2,0,0,not chosen,net loss,6,-0.102531,0.055568,2178
+replication438,replication438,deckwise2,0,0,not chosen,net loss,7,0.003321,0.013369,2178
+replication438,replication438,deckwise2,0,0,not chosen,net loss,8,0.12134,-0.036039,2178
+replication438,replication438,deckwise2,0,0,not chosen,net loss,9,0.292398,-0.121509,2178
+replication438,replication438,deckwise2,0,0,not chosen,net loss,10,0.8805,-0.612845,2178
+replication438,horstmann,deckwise2,1,0,chosen,net gain,1,-0.611557,1.086699,1378
+replication438,horstmann,deckwise2,1,0,chosen,net gain,2,-0.224364,0.607778,1377
+replication438,horstmann,deckwise2,1,0,chosen,net gain,3,-0.049265,0.539628,1378
+replication438,horstmann,deckwise2,1,0,chosen,net gain,4,0.113685,0.507645,1377
+replication438,horstmann,deckwise2,1,0,chosen,net gain,5,0.309511,0.437238,1377
+replication438,horstmann,deckwise2,1,0,chosen,net gain,6,0.596318,0.384739,1378
+replication438,horstmann,deckwise2,1,0,chosen,net gain,7,0.954146,0.315064,1377
+replication438,horstmann,deckwise2,1,0,chosen,net gain,8,1.356212,0.269668,1378
+replication438,horstmann,deckwise2,1,0,chosen,net gain,9,1.899897,0.185269,1377
+replication438,horstmann,deckwise2,1,0,chosen,net gain,10,2.785926,0.068541,1378
+replication438,horstmann,deckwise2,1,0,chosen,net loss,1,-0.839651,0.726278,227
+replication438,horstmann,deckwise2,1,0,chosen,net loss,2,-0.433968,0.146549,226
+replication438,horstmann,deckwise2,1,0,chosen,net loss,3,-0.265931,0.068547,226
+replication438,horstmann,deckwise2,1,0,chosen,net loss,4,-0.10854,-0.053604,226
+replication438,horstmann,deckwise2,1,0,chosen,net loss,5,0.075614,-0.232308,226
+replication438,horstmann,deckwise2,1,0,chosen,net loss,6,0.365239,-0.356721,227
+replication438,horstmann,deckwise2,1,0,chosen,net loss,7,0.736202,-0.480436,226
+replication438,horstmann,deckwise2,1,0,chosen,net loss,8,1.159079,-0.534394,226
+replication438,horstmann,deckwise2,1,0,chosen,net loss,9,1.563777,-0.592506,226
+replication438,horstmann,deckwise2,1,0,chosen,net loss,10,2.389276,-0.965438,227
+replication438,horstmann,deckwise2,1,0,not chosen,net gain,1,-1.199058,0.007502,4133
+replication438,horstmann,deckwise2,1,0,not chosen,net gain,2,-0.884594,-0.024051,4132
+replication438,horstmann,deckwise2,1,0,not chosen,net gain,3,-0.660314,-0.035649,4133
+replication438,horstmann,deckwise2,1,0,not chosen,net gain,4,-0.477445,-0.045003,4132
+replication438,horstmann,deckwise2,1,0,not chosen,net gain,5,-0.335211,-0.047495,4132
+replication438,horstmann,deckwise2,1,0,not chosen,net gain,6,-0.207391,-0.061252,4133
+replication438,horstmann,deckwise2,1,0,not chosen,net gain,7,-0.075163,-0.109893,4132
+replication438,horstmann,deckwise2,1,0,not chosen,net gain,8,0.081349,-0.141986,4133
+replication438,horstmann,deckwise2,1,0,not chosen,net gain,9,0.336276,-0.216416,4132
+replication438,horstmann,deckwise2,1,0,not chosen,net gain,10,1.044529,-0.793144,4133
+replication438,horstmann,deckwise2,1,0,not chosen,net loss,1,-1.092461,0.478853,679
+replication438,horstmann,deckwise2,1,0,not chosen,net loss,2,-0.729846,0.324893,679
+replication438,horstmann,deckwise2,1,0,not chosen,net loss,3,-0.518155,0.250621,679
+replication438,horstmann,deckwise2,1,0,not chosen,net loss,4,-0.36821,0.188369,679
+replication438,horstmann,deckwise2,1,0,not chosen,net loss,5,-0.25124,0.158057,678
+replication438,horstmann,deckwise2,1,0,not chosen,net loss,6,-0.141522,0.094429,679
+replication438,horstmann,deckwise2,1,0,not chosen,net loss,7,-0.021942,0.042569,679
+replication438,horstmann,deckwise2,1,0,not chosen,net loss,8,0.129456,-0.021223,679
+replication438,horstmann,deckwise2,1,0,not chosen,net loss,9,0.379245,-0.120255,679
+replication438,horstmann,deckwise2,1,0,not chosen,net loss,10,1.06673,-0.63831,679
+replication438,replication438,deckwise2,1,0,chosen,net gain,1,-0.581322,1.031596,3610
+replication438,replication438,deckwise2,1,0,chosen,net gain,2,-0.232912,0.56312,3611
+replication438,replication438,deckwise2,1,0,chosen,net gain,3,-0.080142,0.492102,3610
+replication438,replication438,deckwise2,1,0,chosen,net gain,4,0.05422,0.465258,3610
+replication438,replication438,deckwise2,1,0,chosen,net gain,5,0.21844,0.433992,3610
+replication438,replication438,deckwise2,1,0,chosen,net gain,6,0.512899,0.377422,3610
+replication438,replication438,deckwise2,1,0,chosen,net gain,7,0.909439,0.314976,3610
+replication438,replication438,deckwise2,1,0,chosen,net gain,8,1.387261,0.276881,3610
+replication438,replication438,deckwise2,1,0,chosen,net gain,9,2.039195,0.171211,3610
+replication438,replication438,deckwise2,1,0,chosen,net gain,10,3.008755,0.05256,3611
+replication438,replication438,deckwise2,1,0,chosen,net loss,1,-0.747121,0.558876,726
+replication438,replication438,deckwise2,1,0,chosen,net loss,2,-0.382933,0.125515,726
+replication438,replication438,deckwise2,1,0,chosen,net loss,3,-0.220773,0.02463,726
+replication438,replication438,deckwise2,1,0,chosen,net loss,4,-0.082372,-0.043396,726
+replication438,replication438,deckwise2,1,0,chosen,net loss,5,0.06338,-0.141135,726
+replication438,replication438,deckwise2,1,0,chosen,net loss,6,0.284946,-0.245393,726
+replication438,replication438,deckwise2,1,0,chosen,net loss,7,0.618907,-0.279449,726
+replication438,replication438,deckwise2,1,0,chosen,net loss,8,1.05819,-0.369379,726
+replication438,replication438,deckwise2,1,0,chosen,net loss,9,1.622823,-0.548975,726
+replication438,replication438,deckwise2,1,0,chosen,net loss,10,2.608346,-0.779915,726
+replication438,replication438,deckwise2,1,0,not chosen,net gain,1,-1.196164,0.000889,10831
+replication438,replication438,deckwise2,1,0,not chosen,net gain,2,-0.856759,-0.027797,10830
+replication438,replication438,deckwise2,1,0,not chosen,net gain,3,-0.615001,-0.036146,10831
+replication438,replication438,deckwise2,1,0,not chosen,net gain,4,-0.438169,-0.036451,10826
+replication438,replication438,deckwise2,1,0,not chosen,net gain,5,-0.302811,-0.042698,10835
+replication438,replication438,deckwise2,1,0,not chosen,net gain,6,-0.185426,-0.060794,10831
+replication438,replication438,deckwise2,1,0,not chosen,net gain,7,-0.070205,-0.096764,10830
+replication438,replication438,deckwise2,1,0,not chosen,net gain,8,0.061034,-0.128805,10811
+replication438,replication438,deckwise2,1,0,not chosen,net gain,9,0.267573,-0.213465,10850
+replication438,replication438,deckwise2,1,0,not chosen,net gain,10,0.923417,-0.750813,10831
+replication438,replication438,deckwise2,1,0,not chosen,net loss,1,-1.084113,0.346184,2178
+replication438,replication438,deckwise2,1,0,not chosen,net loss,2,-0.699398,0.269491,2178
+replication438,replication438,deckwise2,1,0,not chosen,net loss,3,-0.487993,0.203029,2178
+replication438,replication438,deckwise2,1,0,not chosen,net loss,4,-0.34066,0.161869,2178
+replication438,replication438,deckwise2,1,0,not chosen,net loss,5,-0.224739,0.117622,2178
+replication438,replication438,deckwise2,1,0,not chosen,net loss,6,-0.118552,0.077883,2178
+replication438,replication438,deckwise2,1,0,not chosen,net loss,7,-0.009109,0.035237,2178
+replication438,replication438,deckwise2,1,0,not chosen,net loss,8,0.114436,-0.013395,2178
+replication438,replication438,deckwise2,1,0,not chosen,net loss,9,0.309944,-0.098741,2178
+replication438,replication438,deckwise2,1,0,not chosen,net loss,10,0.932386,-0.532971,2178
+replication438,horstmann,deckwise2,2,1,chosen,net gain,1,-0.621738,1.40577,1378
+replication438,horstmann,deckwise2,2,1,chosen,net gain,2,-0.211793,0.625874,1377
+replication438,horstmann,deckwise2,2,1,chosen,net gain,3,-0.028436,0.4251,1378
+replication438,horstmann,deckwise2,2,1,chosen,net gain,4,0.119221,0.384959,1377
+replication438,horstmann,deckwise2,2,1,chosen,net gain,5,0.281307,0.332942,1377
+replication438,horstmann,deckwise2,2,1,chosen,net gain,6,0.497195,0.326234,1378
+replication438,horstmann,deckwise2,2,1,chosen,net gain,7,0.842829,0.439033,1377
+replication438,horstmann,deckwise2,2,1,chosen,net gain,8,1.521024,0.370681,1378
+replication438,horstmann,deckwise2,2,1,chosen,net gain,9,2.138704,0.124193,1377
+replication438,horstmann,deckwise2,2,1,chosen,net gain,10,2.708014,0.054257,1378
+replication438,horstmann,deckwise2,2,1,chosen,net loss,1,-0.822176,0.420311,227
+replication438,horstmann,deckwise2,2,1,chosen,net loss,2,-0.457659,0.160765,226
+replication438,horstmann,deckwise2,2,1,chosen,net loss,3,-0.222562,-0.032947,226
+replication438,horstmann,deckwise2,2,1,chosen,net loss,4,-0.066256,-0.073741,226
+replication438,horstmann,deckwise2,2,1,chosen,net loss,5,0.103461,-0.150192,226
+replication438,horstmann,deckwise2,2,1,chosen,net loss,6,0.343018,-0.2091,227
+replication438,horstmann,deckwise2,2,1,chosen,net loss,7,0.622209,-0.318364,226
+replication438,horstmann,deckwise2,2,1,chosen,net loss,8,1.092823,-0.629134,226
+replication438,horstmann,deckwise2,2,1,chosen,net loss,9,1.880746,-1.095029,226
+replication438,horstmann,deckwise2,2,1,chosen,net loss,10,2.50255,-1.222227,227
+replication438,horstmann,deckwise2,2,1,not chosen,net gain,1,-1.047076,0.031463,4133
+replication438,horstmann,deckwise2,2,1,not chosen,net gain,2,-0.862776,-0.006128,4132
+replication438,horstmann,deckwise2,2,1,not chosen,net gain,3,-0.707907,-0.038319,4133
+replication438,horstmann,deckwise2,2,1,not chosen,net gain,4,-0.538949,-0.075859,4132
+replication438,horstmann,deckwise2,2,1,not chosen,net gain,5,-0.36271,-0.092817,4132
+replication438,horstmann,deckwise2,2,1,not chosen,net gain,6,-0.197582,-0.092955,4133
+replication438,horstmann,deckwise2,2,1,not chosen,net gain,7,-0.052898,-0.111831,4132
+replication438,horstmann,deckwise2,2,1,not chosen,net gain,8,0.094494,-0.128022,4133
+replication438,horstmann,deckwise2,2,1,not chosen,net gain,9,0.292966,-0.191924,4132
+replication438,horstmann,deckwise2,2,1,not chosen,net gain,10,0.966809,-0.789973,4133
+replication438,horstmann,deckwise2,2,1,not chosen,net loss,1,-1.001058,0.416397,679
+replication438,horstmann,deckwise2,2,1,not chosen,net loss,2,-0.771052,0.348538,679
+replication438,horstmann,deckwise2,2,1,not chosen,net loss,3,-0.578813,0.28871,679
+replication438,horstmann,deckwise2,2,1,not chosen,net loss,4,-0.389293,0.219883,679
+replication438,horstmann,deckwise2,2,1,not chosen,net loss,5,-0.232442,0.150935,678
+replication438,horstmann,deckwise2,2,1,not chosen,net loss,6,-0.109365,0.104331,679
+replication438,horstmann,deckwise2,2,1,not chosen,net loss,7,0.003318,0.065229,679
+replication438,horstmann,deckwise2,2,1,not chosen,net loss,8,0.124992,0.025262,679
+replication438,horstmann,deckwise2,2,1,not chosen,net loss,9,0.312949,-0.056096,679
+replication438,horstmann,deckwise2,2,1,not chosen,net loss,10,0.981168,-0.513137,679
+replication438,replication438,deckwise2,2,1,chosen,net gain,1,-0.612723,1.316722,3611
+replication438,replication438,deckwise2,2,1,chosen,net gain,2,-0.212649,0.558239,3610
+replication438,replication438,deckwise2,2,1,chosen,net gain,3,-0.054479,0.396124,3610
+replication438,replication438,deckwise2,2,1,chosen,net gain,4,0.074727,0.351953,3610
+replication438,replication438,deckwise2,2,1,chosen,net gain,5,0.210643,0.316545,3610
+replication438,replication438,deckwise2,2,1,chosen,net gain,6,0.421121,0.33134,3610
+replication438,replication438,deckwise2,2,1,chosen,net gain,7,0.799725,0.457837,3610
+replication438,replication438,deckwise2,2,1,chosen,net gain,8,1.543334,0.336006,3610
+replication438,replication438,deckwise2,2,1,chosen,net gain,9,2.176928,0.110573,3610
+replication438,replication438,deckwise2,2,1,chosen,net gain,10,2.773583,0.046746,3611
+replication438,replication438,deckwise2,2,1,chosen,net loss,1,-0.710942,0.336991,726
+replication438,replication438,deckwise2,2,1,chosen,net loss,2,-0.34333,0.07034,726
+replication438,replication438,deckwise2,2,1,chosen,net loss,3,-0.178184,-0.016056,726
+replication438,replication438,deckwise2,2,1,chosen,net loss,4,-0.057106,-0.020697,726
+replication438,replication438,deckwise2,2,1,chosen,net loss,5,0.104014,-0.09225,726
+replication438,replication438,deckwise2,2,1,chosen,net loss,6,0.286618,-0.160668,726
+replication438,replication438,deckwise2,2,1,chosen,net loss,7,0.547891,-0.274828,726
+replication438,replication438,deckwise2,2,1,chosen,net loss,8,1.019569,-0.506806,726
+replication438,replication438,deckwise2,2,1,chosen,net loss,9,1.853703,-0.992515,726
+replication438,replication438,deckwise2,2,1,chosen,net loss,10,2.589024,-1.081634,726
+replication438,replication438,deckwise2,2,1,not chosen,net gain,1,-1.042744,0.013988,10831
+replication438,replication438,deckwise2,2,1,not chosen,net gain,2,-0.84171,-0.016591,10830
+replication438,replication438,deckwise2,2,1,not chosen,net gain,3,-0.662961,-0.043237,10831
+replication438,replication438,deckwise2,2,1,not chosen,net gain,4,-0.479532,-0.075924,10831
+replication438,replication438,deckwise2,2,1,not chosen,net gain,5,-0.305119,-0.088269,10830
+replication438,replication438,deckwise2,2,1,not chosen,net gain,6,-0.162446,-0.08163,10831
+replication438,replication438,deckwise2,2,1,not chosen,net gain,7,-0.043335,-0.101096,10830
+replication438,replication438,deckwise2,2,1,not chosen,net gain,8,0.08272,-0.12245,10831
+replication438,replication438,deckwise2,2,1,not chosen,net gain,9,0.246856,-0.182187,10830
+replication438,replication438,deckwise2,2,1,not chosen,net gain,10,0.8348,-0.709997,10831
+replication438,replication438,deckwise2,2,1,not chosen,net loss,1,-1.002261,0.379682,2178
+replication438,replication438,deckwise2,2,1,not chosen,net loss,2,-0.74922,0.300256,2178
+replication438,replication438,deckwise2,2,1,not chosen,net loss,3,-0.538463,0.251383,2178
+replication438,replication438,deckwise2,2,1,not chosen,net loss,4,-0.345822,0.170694,2178
+replication438,replication438,deckwise2,2,1,not chosen,net loss,5,-0.199256,0.114738,2178
+replication438,replication438,deckwise2,2,1,not chosen,net loss,6,-0.087227,0.081444,2178
+replication438,replication438,deckwise2,2,1,not chosen,net loss,7,0.013589,0.053184,2178
+replication438,replication438,deckwise2,2,1,not chosen,net loss,8,0.120854,0.020859,2178
+replication438,replication438,deckwise2,2,1,not chosen,net loss,9,0.262729,-0.029974,2178
+replication438,replication438,deckwise2,2,1,not chosen,net loss,10,0.821324,-0.429558,2178

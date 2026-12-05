@@ -519,3 +519,103 @@ Caution to address when writing: a 2025 commentary on Ji-An et al. argues that t
 quirks within a session and that students inherit this from teachers (bioRxiv 10.1101/2025.10.30.685524); the shared
 networks are less exposed than the students.
 Literature review for paper 5 (EEG decoding of behavior-fit latents): https://claude.ai/artifact/3eLwog6WJLkZTowE6CHfNu
+
+## Paper 5 planning: EEG signals worth looking for in the IGT (Dec 4, ideas, not yet checked against the literature)
+
+Each finding from papers 3-4 points at a signal. To check with a proper search before any of it is planned:
+- Exploration / alternation, and the explore-early, exploit-late drift: frontal midline theta (reported to rise with
+  uncertainty and exploratory choices in bandits; Cavanagh and colleagues). Prediction: pre-choice theta fades over the
+  session as exploration fades.
+- Losses losing their grip over the session (paper 3) and the N4 gap (staying after a loss): the feedback-locked
+  response to losses (reward positivity; frontal theta on losses, Hoy et al. 2021). Prediction: within a person, the
+  loss response shrinks across the session, most in those who keep choosing the deck.
+- Habit against value at the moment of choice: value in pre-choice valuation signals (e.g. Giustiniani's
+  decision-preceding negativity), habit in motor preparation (lateralized readiness, beta suppression). A guess.
+- Feedback anticipation (stimulus-preceding negativity) as a readout of the network's uncertainty.
+- MMN fits the IGT poorly (no repeated sensory standard); the P3 to feedback is in play (Giustiniani analyzed it).
+Data plan: start with one or two datasets, then all three (Chavez-Sanchez, Giustiniani, Campbell & Cavanagh); keep the
+two IGT sets unseen until the paper 5 registration.
+
+## Paper 2 edit progress (Dec 4)
+Alejandro has read through Results "Preregistered Predictions" and approved everything up to it. Next to go through:
+"Switching Without Switching" onward.
+
+## Reading the networks: results, and candidates after habit (December 4, 2026; exploratory)
+
+Code (numpy only, runs anywhere): rnn/npload.py and rnn/rds.py (read .pt and .rds without torch or R),
+rnn/read_common.py, rnn/read_candidates.py, rnn/edge_breakdown.py, rnn/switch_targets.py. Output in output/rnn/read/:
+candidates.txt, edge_teacher.txt, edge_students.txt, switch_targets.txt.
+
+- Reproduction: all six networks retrained on Kodiak matched the December 1 originals bit for bit (largest difference
+  0; same epochs, held-back losses and kept starts). The numpy unrolls match the original forward predictions
+  (largest difference 2e-05) and NOVA rebuilt in numpy matches the saved held-out log-probabilities (1e-15).
+- The networks read here (deckwise1, deckwise2, diagonal4) predict worse than NOVA + habit: no network type beats
+  NOVA + habit in Horstmann (per person or forward), and in the replication sample only the teacher (+921.5,
+  z 5.09) and per-person deckwise3 (+313.4, z 2.15) do; students +150.7 (z 1.04). In Horstmann the teacher and the
+  students both lose to NOVA + habit (-297.8, z -2.78; -369.3, z -4.22). So the small networks cannot show what
+  NOVA + habit lacks: they know less.
+- The commentary caution, met in practice: against NOVA with each person's own fit (not group means), most readout
+  patterns are NOVA's own. Example: the learning rate seen in the logit falls with experience of a deck and over
+  the session in every network, but per-person NOVA shows the same fall (it comes from who chooses which deck, not
+  from a new rule). With group-mean NOVA as the reference this looked like a finding; it is not. Rule for the paper:
+  a readout means something only next to the same measure on the cognitive model, person by person, on the same
+  choices. Forgetting among unchosen decks and the cross-deck effects differed between starts (not reliable).
+- Where NOVA + habit still misses (held-out probabilities against what people did; switch_targets.txt):
+  1. Going back to the deck just left (X, Y, X): fewer than predicted in both samples and in all eight replication
+     studies (ratio 0.91 Horstmann, 0.84 replication); after a loss on X, 0.75 and 0.71. NOVA's negative
+     perseveration weight predicts ping-pong; people move on.
+  2. Runs: once on a deck two or more times in a row, people stay more than predicted, in both samples (runs of 2-3:
+     .576 vs .548 Horstmann, .553 vs .525 replication; 4-7 in replication .761 vs .711; 16+: .942 vs .917, .954 vs
+     .932). NOVA's trace resets at each choice and habit counts all choices; neither grows with a run.
+  3. Losses losing their grip, still there after habit, in both samples: stays after a loss over-predicted early
+     (trials 2-34: .195 vs .220; .252 vs .284) and under-predicted late (68-100: .378 vs .331; .451 vs .404).
+     Overlaps with 2 (late in the session people are in longer runs).
+  4. Decks never chosen before are tried more than predicted (ratio 1.22 Horstmann, 1.11 replication): NOVA's start
+     value Q0 fades with D even for decks not yet tried. Few choices, so little to gain.
+  5. Replication sample only, and only in some studies (Wood 1.21, Steingroever in prep. 1.28, Kjome 1.18, Premkumar
+     1.14; not Horstmann, Steingroever 2011, Wetzels, Worthy, Maia): switches to the neighbouring deck (A to B 1.24,
+     C to D 1.14, D to C 1.10) more than predicted and far switches less (A to D 0.78, A to C 0.82). Most of the
+     teacher's remaining edge sits here (+583 on A to B, +410 on C to D). Probably the task's layout and response
+     (how decks are shown and clicked), not learning.
+  6. Deck A stickier than predicted in both samples (after A's gains .463 vs .408 and .415 vs .368), first seen on
+     December 2; no clear mechanism yet.
+- Candidate parameters, each giving back NOVA + habit at 0 (none fit yet):
+  (a) avoid the deck just left: a trace on the deck switched away from, with its own weight and decay (for 1);
+  (b) a choice kernel that builds with a run (Wilson & Collins, 2019), in place of or beside NOVA's reset trace (for 2;
+      a and b together read as "commit, then move on", close to patch leaving in foraging);
+  (c) loss sensitivity that fades over the session or with experience of the deck (for 3);
+  (d) a start value that does not fade until the deck is tried (for 4);
+  (e) a neighbour bonus as a nuisance term (for 5), useful for the stack, not as a claim about learning.
+- Test data: both samples have now been looked at for these patterns, so neither is a clean test. Ahn et al. (2014)
+  has not been looked at for any of them (only the registered KVMXS tests were run on it): do not look at its switch
+  patterns until any candidate is registered. Build on replication438 as with habit.
+
+## Ping Pong: the plan (set December 4, 2026, before any of it is fit)
+
+- Why: of NOVA + habit's misses (section above), two hold in both samples and point at one thing, how a choice keeps
+  pulling on the next few: people rarely go back to the deck they just left, and they stay more the longer they have
+  been on a deck. NOVA's perseverance (a trace that resets at each choice, fades fast, negative weight in most people)
+  predicts ping-pong between two decks; people do not play it. Habit counts all choices and cannot see a run.
+- Decision (Alejandro, December 4): replace NOVA's perseverance outright instead of adding terms on top. Habit stays
+  (registered in HKAR9, held in KVMXS). The parameter count stays at nine.
+- Candidates (scripts/68_pingpong.R), each with NOVA + habit's nine parameters, the trace's rate rho and weight betaT
+  in place of perseverance's K and betaP:
+  1. Choice kernel (Wilson & Collins, 2019): after each choice, every trace fades by (1 - rho) and the chosen deck's
+     grows by rho. Builds over a run, fades once the deck is left. The textbook form.
+  2. Ping Pong: the same, except that the deck just left changes sign: what pulled toward it while on it pushes away
+     from going back, as strongly as the run built it, and fades at the same rate. Our own construct.
+  A single kernel cannot give both patterns: with a positive weight it builds runs but also pulls back to the deck
+  just left; with a negative weight the reverse. That is why the sign change is the thing being tested.
+- Dropped before fitting, with reasons: fading loss sensitivity (overlaps with runs; whether a trace removes the miss
+  is described instead), novelty that does not fade (about 2% of choices, too few to estimate per person), a neighbour
+  bonus (replication sample only, some studies, probably the task layout), deck A (no mechanism).
+- Fitting: script 68b on replication438 only, as script 66b fit NOVA + habit (group prior, same ten folds), starting
+  from each person's NOVA + habit fit for that fold with rho = 0.5 and betaT = 0; starting prior sd 1 for both.
+  Kodiak: qsub kodiak/pingpong.sh (20 jobs).
+- Choice rule (script 68c): a candidate helps if it beats NOVA + habit (script 66b's fits) on held-out choices,
+  z > 1.645. If both help, Ping Pong is chosen only if it also beats the kernel, z > 1.645; otherwise the kernel. If
+  one helps, it is chosen. If neither helps, NOVA + habit is not changed, and that is reported.
+- Then: the chosen model and its predictions go into predictions/paper3_pingpong.md (the third addendum to H3DSB),
+  registered on OSF before anything is fit to Ahn et al. (2014). Ahn's switch and stay patterns stay unexamined
+  until then. The name: Alejandro's ("NOVA plays ping-pong; people don't").
+- Not now: Ping Pong without habit (eight parameters), if a slow trace could also do habit's job. Only after this.

@@ -1,0 +1,30 @@
+2026-12-04 16:37  horstmann diagonal4: epochs 2800 (original 2800), held-back loss 1.114394 (original 1.114394), start 1 (original 1); largest difference from the original predictions 0 (2.1 min, torch 2.15.0+cpu, threads 4)
+2026-12-04 16:38  replication438 diagonal4: epochs 3203 (original 3203), held-back loss 0.998564 (original 0.998564), start 0 (original 0); largest difference from the original predictions 0 (3.6 min, torch 2.15.0+cpu, threads 4)
+2026-12-04 16:40  replication438 deckwise2: epochs 2795 (original 2795), held-back loss 0.993971 (original 0.993971), start 2 (original 2); largest difference from the original predictions 0 (5.6 min, torch 2.15.0+cpu, threads 4)
+2026-12-04 16:41  horstmann deckwise1: epochs 8099 (original 8099), held-back loss 1.146201 (original 1.146201), start 2 (original 2); largest difference from the original predictions 0 (5.8 min, torch 2.15.0+cpu, threads 4)
+2026-12-04 16:43  horstmann deckwise2: epochs 6797 (original 6797), held-back loss 1.096997 (original 1.096997), start 1 (original 1); largest difference from the original predictions 0 (7.3 min, torch 2.15.0+cpu, threads 4)
+2026-12-04 16:48  replication438 deckwise1: epochs 10000 (original 10000), held-back loss 1.037555 (original 1.037555), start 2 (original 2); largest difference from the original predictions 0 (12.4 min, torch 2.15.0+cpu, threads 4)
+horstmann deckwise1 start 0: step function against the network, largest logit difference 0
+horstmann deckwise1 start 1: step function against the network, largest logit difference 0
+horstmann deckwise1 start 2 (kept): step function against the network, largest logit difference 0
+horstmann deckwise1: written (4242 map rows, 240 regression rows)
+horstmann deckwise2 start 0: step function against the network, largest logit difference 0
+horstmann deckwise2 start 1 (kept): step function against the network, largest logit difference 0
+horstmann deckwise2 start 2: step function against the network, largest logit difference 0
+horstmann deckwise2: written (18522 map rows, 240 regression rows)
+horstmann diagonal4 start 0: step function against the network, largest logit difference 5e-06
+horstmann diagonal4 start 1 (kept): step function against the network, largest logit difference 1.4e-05
+horstmann diagonal4 start 2: step function against the network, largest logit difference 8.9e-06
+horstmann diagonal4: written (0 map rows, 240 regression rows)
+replication438 deckwise1 start 0: step function against the network, largest logit difference 0
+replication438 deckwise1 start 1: step function against the network, largest logit difference 0
+replication438 deckwise1 start 2 (kept): step function against the network, largest logit difference 0
+replication438 deckwise1: written (4242 map rows, 240 regression rows)
+replication438 deckwise2 start 0: step function against the network, largest logit difference 0
+replication438 deckwise2 start 1: step function against the network, largest logit difference 0
+replication438 deckwise2 start 2 (kept): step function against the network, largest logit difference 0
+replication438 deckwise2: written (18522 map rows, 240 regression rows)
+replication438 diagonal4 start 0 (kept): step function against the network, largest logit difference 6e-06
+replication438 diagonal4 start 1: step function against the network, largest logit difference 5.7e-06
+replication438 diagonal4 start 2: step function against the network, largest logit difference 1.1e-05
+replication438 diagonal4: written (0 map rows, 240 regression rows)

@@ -1,0 +1,119 @@
+Paper 3, exploratory: where the teacher still beats NOVA + habit (rnn/edge_breakdown.py teacher)
+Held-out log-probability of each choice, trials 2-100; edge = network minus NOVA + habit. Kinds are known before the choice.
+z: the edge summed within each person, over people. stays | switches: the edge on choices that stayed on the deck before
+and on those that switched (where the network leans).
+
+========================================================================================================
+horstmann: 162 people, 16038 choices. teacher - NOVA + habit -297.8 (z -2.78, better for 63 of 162); teacher - NOVA -256.3
+========================================================================================================
+
+deck and outcome on the trial before:
+                              n     edge  /choice      z      stays | switches   share stayed
+  A gain                   1120     -9.3  -0.0083  -0.38      +86.8 |    -96.1          0.463
+  A loss                   1218    -27.1  -0.0223  -0.96      +27.9 |    -55.0          0.209
+  B gain                   5015    +55.8  +0.0111   1.22     +107.9 |    -52.1          0.577
+  B loss                    555    -55.8  -0.1006  -2.83      -26.3 |    -29.5          0.265
+  C gain                   1598    -46.9  -0.0294  -1.94      -31.9 |    -15.0          0.528
+  C loss                   1627    -84.3  -0.0518  -2.90      +68.4 |   -152.6          0.390
+  D gain                   4415    -86.5  -0.0196  -1.95      -83.3 |     -3.2          0.522
+  D loss                    490    -43.6  -0.0891  -2.91      -42.2 |     -1.4          0.204
+
+third of the session:
+                              n     edge  /choice      z      stays | switches   share stayed
+  trials 2-34              5346    -73.0  -0.0137  -1.35      +88.0 |   -161.0          0.455
+  trials 35-67             5346   -179.6  -0.0336  -3.96       -5.9 |   -173.7          0.480
+  trials 68-100            5346    -45.2  -0.0085  -0.82      +25.1 |    -70.3          0.504
+
+run on the deck before (times in a row):
+                              n     edge  /choice      z      stays | switches   share stayed
+  1                        8430   -175.2  -0.0208  -2.14      +71.3 |   -246.5          0.303
+  2-3                      3929   -142.1  -0.0362  -3.26      +25.7 |   -167.7          0.576
+  4-7                      2076    -17.2  -0.0083  -0.64      -14.3 |     -2.9          0.713
+  8+                       1603    +36.6  +0.0228   1.68      +24.5 |    +12.1          0.871
+
+last two outcomes, same deck:
+                              n     edge  /choice      z      stays | switches   share stayed
+  deck changed             8430   -175.2  -0.0208  -2.14      +71.3 |   -246.5          0.303
+  gain then gain           5161    -40.0  -0.0077  -0.89      -41.0 |     +1.0          0.724
+  gain then loss           1328   -102.8  -0.0774  -3.96      -24.9 |    -77.9          0.413
+  loss then gain            728    +16.6  +0.0228   1.21      +73.0 |    -56.4          0.819
+  loss then loss            391     +3.5  +0.0090   0.30      +28.7 |    -25.2          0.660
+
+decks tried so far:
+                              n     edge  /choice      z      stays | switches   share stayed
+  1 of 4                    322     -9.3  -0.0290  -0.67       +4.1 |    -13.4          0.497
+  2 of 4                    308    -39.7  -0.1289  -3.27      -12.3 |    -27.4          0.370
+  3 of 4                    469    +17.0  +0.0362   1.08      +13.1 |     +3.9          0.461
+  4 of 4                  14939   -265.8  -0.0178  -2.56     +102.3 |   -368.1          0.482
+
+rank of the deck before by choices so far:
+                              n     edge  /choice      z      stays | switches   share stayed
+  rank 0                   8181    -33.6  -0.0041  -0.54      +49.4 |    -83.0          0.554
+  rank 1                   4507   -133.7  -0.0297  -2.75       +9.2 |   -143.0          0.422
+  rank 2                   2287    -96.9  -0.0424  -2.39      +35.7 |   -132.6          0.380
+  rank 3                   1063    -33.6  -0.0316  -1.68      +12.9 |    -46.5          0.367
+
+study:
+                              n     edge  /choice      z      stays | switches   share stayed
+  Horstmann               16038   -297.8  -0.0186  -2.78     +107.2 |   -405.0          0.480
+
+========================================================================================================
+replication438: 438 people, 43362 choices. teacher - NOVA + habit +921.5 (z 5.09, better for 257 of 438); teacher - NOVA +1048.3
+========================================================================================================
+
+deck and outcome on the trial before:
+                              n     edge  /choice      z      stays | switches   share stayed
+  A gain                   3161   +131.5  +0.0416   3.29     +194.6 |    -63.2          0.415
+  A loss                   3528   +128.8  +0.0365   2.67      +23.4 |   +105.4          0.224
+  B gain                  11723   +381.2  +0.0325   5.43     +233.5 |   +147.8          0.554
+  B loss                   1406     +9.4  +0.0067   0.36      +52.2 |    -42.8          0.286
+  C gain                   5077    +49.6  +0.0098   1.19      -35.8 |    +85.4          0.526
+  C loss                   5766    +87.0  +0.0151   1.73      +98.2 |    -11.2          0.467
+  D gain                  11468   +172.6  +0.0150   2.68     +249.8 |    -77.2          0.553
+  D loss                   1233    -38.6  -0.0313  -1.72      -28.3 |    -10.3          0.339
+
+third of the session:
+                              n     edge  /choice      z      stays | switches   share stayed
+  trials 2-34             14454   +435.1  +0.0301   4.49      -25.2 |   +460.3          0.426
+  trials 35-67            14454   +141.0  +0.0098   1.91     +257.8 |   -116.8          0.498
+  trials 68-100           14454   +345.4  +0.0239   4.09     +555.0 |   -209.6          0.537
+
+run on the deck before (times in a row):
+                              n     edge  /choice      z      stays | switches   share stayed
+  1                       22493   +700.4  +0.0311   4.82      +13.8 |   +686.5          0.286
+  2-3                      9585    -11.0  -0.0012  -0.17     +246.8 |   -257.8          0.553
+  4-7                      5421   +135.6  +0.0250   3.49     +322.5 |   -186.9          0.761
+  8+                       5863    +96.6  +0.0165   3.07     +204.4 |   -107.8          0.896
+
+last two outcomes, same deck:
+                              n     edge  /choice      z      stays | switches   share stayed
+  deck changed            22493   +700.4  +0.0311   4.82      +13.8 |   +686.5          0.286
+  gain then gain          12373    +79.7  +0.0064   1.39     +327.6 |   -247.8          0.756
+  gain then loss           4266    +23.7  +0.0056   0.55      +72.9 |    -49.2          0.490
+  loss then gain           2649    +64.2  +0.0242   2.38     +250.3 |   -186.2          0.780
+  loss then loss           1581    +53.5  +0.0338   2.30     +122.9 |    -69.4          0.740
+
+decks tried so far:
+                              n     edge  /choice      z      stays | switches   share stayed
+  1 of 4                   1381    -68.1  -0.0493  -3.10      -31.8 |    -36.3          0.684
+  2 of 4                   1213     +1.8  +0.0015   0.07      +14.7 |    -12.9          0.505
+  3 of 4                   1391    +53.7  +0.0386   2.29      -13.8 |    +67.4          0.498
+  4 of 4                  39377   +934.1  +0.0237   5.49     +818.4 |   +115.7          0.479
+
+rank of the deck before by choices so far:
+                              n     edge  /choice      z      stays | switches   share stayed
+  rank 0                  22892   +431.4  +0.0188   4.10     +413.4 |    +17.9          0.560
+  rank 1                  10943   +228.7  +0.0209   2.94     +219.7 |     +9.0          0.439
+  rank 2                   6373   +161.2  +0.0253   2.83     +100.0 |    +61.2          0.362
+  rank 3                   3154   +100.3  +0.0318   2.55      +54.4 |    +45.9          0.375
+
+study:
+                              n     edge  /choice      z      stays | switches   share stayed
+  Kjome                    1782    -30.1  -0.0169  -0.77      +53.6 |    -83.7          0.370
+  Maia                     3960    +43.9  +0.0111   1.10       -9.9 |    +53.8          0.606
+  Premkumar                2475    -15.6  -0.0063  -0.52       +2.3 |    -17.9          0.512
+  Steingroever2011         5643   +160.3  +0.0284   2.54      +84.3 |    +76.0          0.598
+  SteingroverInPrep        6930   +187.3  +0.0270   2.41      +51.6 |   +135.7          0.573
+  Wetzels                  4059    +30.0  +0.0074   0.48      +72.5 |    -42.6          0.485
+  Wood                    15048   +571.9  +0.0380   4.83     +442.2 |   +129.8          0.412
+  Worthy                   3465    -26.2  -0.0075  -0.62      +91.0 |   -117.2          0.370
