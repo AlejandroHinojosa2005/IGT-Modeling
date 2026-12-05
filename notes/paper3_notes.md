@@ -619,3 +619,8 @@ candidates.txt, edge_teacher.txt, edge_students.txt, switch_targets.txt.
   registered on OSF before anything is fit to Ahn et al. (2014). Ahn's switch and stay patterns stay unexamined
   until then. The name: Alejandro's ("NOVA plays ping-pong; people don't").
 - Not now: Ping Pong without habit (eight parameters), if a slow trace could also do habit's job. Only after this.
+- Later on December 4: register before the build rather than after it (predictions/paper3_pingpong.md, final), so the
+  choice between the two candidates is registered as well as T3. Only fit so far: a code test of script 68b on 12
+  build-sample people, Ping Pong, fold 1, 3 rounds; it printed their group means (rho 0.70, betaT -0.04) and no
+  held-out score. The Kodiak build waits for the registration (if already submitted, its output is not opened
+  until then).
