@@ -1,0 +1,32 @@
+models: orl variant orl_alpha variant_alpha vse vse_split eef nova wsls nova_habit 
+people: 162 
+people Centaur scored: 17 
+                  total per_choice probability
+centaur       -1386.150     -0.824       0.439
+mix_five_nova -1596.487     -0.949       0.387
+nova_habit    -1608.807     -0.956       0.384
+mix_eight     -1610.536     -0.957       0.384
+nova          -1627.364     -0.967       0.380
+variant       -1661.665     -0.987       0.373
+variant_alpha -1665.449     -0.990       0.372
+eef           -1665.977     -0.990       0.372
+wsls          -1682.024     -0.999       0.368
+orl_alpha     -1682.779     -1.000       0.368
+orl           -1700.483     -1.010       0.364
+vse           -1780.048     -1.058       0.347
+vse_split     -2009.070     -1.194       0.303
+chance        -2333.133     -1.386       0.250
+each against centaur 
+                diff    se    z better_for
+orl           -314.3  39.4 -8.0          0
+variant       -275.5  37.0 -7.4          0
+orl_alpha     -296.6  37.5 -7.9          0
+variant_alpha -279.3  37.2 -7.5          0
+vse           -393.9  56.9 -6.9          0
+vse_split     -622.9 117.3 -5.3          0
+eef           -279.8  47.2 -5.9          0
+nova          -241.2  38.5 -6.3          0
+wsls          -295.9  45.3 -6.5          1
+nova_habit    -222.7  40.3 -5.5          0
+mix_eight     -224.4  38.9 -5.8          0
+mix_five_nova -210.3  39.1 -5.4          0

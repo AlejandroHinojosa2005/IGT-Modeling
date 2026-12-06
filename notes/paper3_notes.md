@@ -720,3 +720,23 @@ Paper 2 (December 6): abstract and impact statement drafted into paper/paper2.qm
   vectors". Script 57's nova_habit branch sourced script 66 after loading the data, and sourcing the model scripts
   runs script 10, whose check assigns a global d, overwriting the data. Fixed by loading script 66 before the data;
   nothing else in script 57 changes, and paper 2's forward runs (no nova_habit) were not affected. Resubmitted.
+
+## NOVA + habit forward, and against Centaur (HKAR9 described; December 6, 2026)
+
+Script 57 (fixed) on Kodiak, script 57b on the Mac (output/forward/log57b_*_habit*.txt, compare_*_habit*.rds);
+rnn/network_size.py re-run with these (output/rnn/network_size.txt). Each choice predicted from the earlier ones only,
+group prior from the other sample.
+- NOVA + habit against NOVA, all participants: Horstmann +131.9 (SE 16.4, z 8.05, better for 121 of 162);
+  replication438 +296.4 (SE 31.2, z 9.51, 298 of 438). Much larger than habit's held-out gain (T1: +41.5, z 1.69):
+  habit helps most when the next choice has to be predicted from the past.
+- Against the mixes: NOVA + habit alone ties the mix of eight in Horstmann (-0.1, z 0.00) and closes 45% of NOVA's gap
+  to it in replication (-652.7 to -356.3, z -4.78); still below the mix of five (z -2.20 and -8.47).
+- Against Centaur, on the 104 (registered as described: how much of the gap habit closes): habit closes 7.7% of
+  NOVA's gap in Horstmann (+18.6 of 241.2; z 3.12, 14 of 17) and 5.6% in replication (+53.9 of 962.2; z 3.94, 62 of
+  87). Centaur stays far ahead (NOVA + habit - Centaur: -222.7, z -5.53; -908.2, z -10.67).
+- Against the forward networks (N5's comparison with habit added): in replication, the network trained on Horstmann
+  (deckwise3) no longer beats NOVA + habit (+26.7, z 0.15; against NOVA it was +323.1, z 1.80): habit takes over
+  92% of that edge. In Horstmann, the network trained on replication (plain50) still does (+347.3, z 3.10; against
+  NOVA +479.2): habit takes 28%. On the 104, the networks' edge over NOVA + habit is small or none (Horstmann plain50
+  +56.7, z 1.89; replication deckwise3 -25.5, z -0.35).
+All of paper 3's analyses before writing are now done.
