@@ -687,3 +687,36 @@ the loss keeping that deck's value down, not a choice trace); habit in addiction
 data); losses losing their grip over the session; deck A's stickiness; DisRNN / learner types (questions 1-7); a
 Bayesian (Kalman) learner. Not pursued: the neighbour-deck pattern (replication only, some studies; the task layout).
 The paper 3 skeleton has a heading and a comment for each of these.
+
+## Before writing: results (December 6, 2026)
+
+Deck shares in blocks of 20 (scripts/69_block_rates.R, output/pooled/block_rates.txt). ORL + alpha, NOVA and NOVA +
+habit share two misses, both samples:
+- Early, people choose deck B more than any model simulates (trials 1-20: .369 vs .30-.32 Horstmann; .360 vs .30-.31
+  replication), and in the replication sample deck D less (.228 vs .28). The models start every deck equal, so they
+  cannot produce an early pull toward the big-win deck.
+- Late, people keep moving to deck C and the models plateau (trials 81-100: replication .305 vs .24-.26; scheme 1 .374
+  vs .22-.26); NOVA keeps people on B too long. Habit makes the late miss slightly worse (Horstmann C .195 vs .230):
+  it holds people to early favourites. The same kind of miss as Lin et al. (2022) on decks A and B. Paper 4 lead: the
+  late drift to C (learning that keeps going under habit), with "losses lose their grip".
+
+The networks by size and against Centaur (rnn/network_size.py; NOVA + habit's forward lines still to come):
+- Part 1 (per person, held out): structure matters more than size. Plain networks of any size lose to NOVA + habit in
+  both samples, and stop improving past 3-4 units (plain4 to plain20 all about -700 to -1000). Deck-wise networks
+  improve from one to two units per deck; in Horstmann two and three are equal (-354), in replication three is better
+  (+313.4 over NOVA + habit, z 2.15). With as many numbers as NOVA (12), deckwise3 beats NOVA in replication (+440.2,
+  z 3.00) but not in Horstmann (-312.5, z -3.50); plain12 loses in both. The teacher (50) is the only one far ahead,
+  replication only.
+- Part 2 (forward, shared, trained on the other sample): Horstmann people, plain8 and up and deckwise3 beat forward
+  NOVA (plain12 +482.9, z 3.95; deckwise3 +387.8, z 4.18; plain50 +479.2 = N5); replication people, only deckwise3
+  (+323.1, z 1.80 = N5); every other type loses. A network trained on 162 people transfers only with the deck-wise shape.
+- Part 3 (the 104): Centaur beats every network and NOVA for almost everyone (Horstmann 17: networks -146 to -177,
+  NOVA -241; replication 87: deckwise3 -933.7, NOVA -962.2). The networks close part of NOVA's gap in Horstmann
+  (plain12 +95.7 over NOVA, about 40% of it) and almost none in replication (deckwise3 +28.5, 3%).
+- NOVA + habit forward: the first copy back found no files; checking the Kodiak jobs.
+
+Paper 2 (December 6): abstract and impact statement drafted into paper/paper2.qmd.
+- NOVA + habit forward, first run (December 6): every job stopped with "d$choice: $ operator is invalid for atomic
+  vectors". Script 57's nova_habit branch sourced script 66 after loading the data, and sourcing the model scripts
+  runs script 10, whose check assigns a global d, overwriting the data. Fixed by loading script 66 before the data;
+  nothing else in script 57 changes, and paper 2's forward runs (no nova_habit) were not affected. Resubmitted.

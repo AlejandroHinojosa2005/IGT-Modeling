@@ -40,6 +40,9 @@ quick <- "quick" %in% args
 
 source("scripts/43_prereg_data.R")
 source("scripts/50_hybrid_model.R")                       # also loads script 43b (the eight models)
+# NOVA + habit is loaded here, before the data: sourcing the model scripts runs script 10, whose check assigns a
+# global d (fixed December 6, 2026: loading it inside the model branch, after the data, overwrote d)
+if (model == "nova_habit") source("scripts/66_nova_variants.R")
 d <- load_set(data_name)
 n <- nrow(d$choice)
 other <- opt("prior", if (data_name == "horstmann") "replication" else "horstmann")
@@ -74,8 +77,7 @@ if (model == "wsls") {
   }
 } else {
   m <- if (model == "nova") hybrid_models$hybrid else if (model == "nova_habit") {
-    source("scripts/66_nova_variants.R")                  # paper 3's NOVA + habit
-    nova_variants$nova_habit
+    nova_variants$nova_habit                              # paper 3's NOVA + habit (script 66, loaded above)
   } else models[[model]]
   stopifnot(!is.null(m))
   lo <- m$lower; hi <- m$upper
