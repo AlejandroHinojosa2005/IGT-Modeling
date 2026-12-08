@@ -48,7 +48,10 @@ Alejandro Hinojosa, Baylor (Rowatt lab). Computational models of the Iowa Gambli
 - Paper 5 (EEG): do not frame EEG as tied to the IGT. Piray goes only in future directions.
 
 ## Where the work is
-- Start each session by reading the newest sections of notes/paper3_notes.md.
+- Start each session by reading paper/HANDOFF.md (the state of every paper and the open tasks; it is gitignored),
+  then the newest sections of notes/paper3_notes.md. Exported copies of the docs below, if present, are in paper/docs/.
+- When a task is done or a decision is made, update paper/HANDOFF.md so the next session starts from it.
+- Paper 3 in brief (methods and results): https://claude.ai/artifact/C1S76peA2h5CSGoq6MSGLQ
 - Paper 3 outline: https://claude.ai/artifact/NzhqZ1FfcBDHq2sDgxqKd1
 - Paper 4 plan: https://claude.ai/artifact/AxC2FBihVGcEEFVCtdNEHd
 - EEG literature review (paper 5): https://claude.ai/artifact/3eLwog6WJLkZTowE6CHfNu
