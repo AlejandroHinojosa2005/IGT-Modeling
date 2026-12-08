@@ -740,3 +740,18 @@ group prior from the other sample.
   NOVA +479.2): habit takes 28%. On the 104, the networks' edge over NOVA + habit is small or none (Horstmann plain50
   +56.7, z 1.89; replication deckwise3 -25.5, z -0.35).
 All of paper 3's analyses before writing are now done.
+
+## Website figure: how a network pointed to habit (December 8, 2026; described, not registered)
+
+rnn/habit_widget.py makes the research page's habit.json (run on the staged project files; numpy only). Held-out
+four-deck probabilities for NOVA and NOVA + habit rebuilt fold by fold match the saved held-out scores (largest
+difference 1.8e-15); totals match the notes (students - NOVA +277.6, z 1.87; habit +126.8, z 3.18; Horstmann students
+- NOVA -327.8, z -3.68; habit +41.5, z 1.69).
+- By how many times the chosen deck was picked before (replication438, students - NOVA): 0-4 -0.5 (z -0.01); 5-9
+  -246.4 (z -4.09); 10-19 +39.0 (0.51); 20-29 +224.2 (4.72); 30-44 +221.7 (6.73); 45+ +39.5 (1.94). Habit - NOVA:
+  +82.7 (4.95); -111.3 (-6.38); -156.9 (-7.19); +27.4 (1.92); +162.4 (9.07); +122.5 (7.11). So the network's edge
+  sits on decks picked 20 or more times; habit catches 30+, not 20-29, and costs a little at 5-19.
+- Check that this is not only the late session: trials 68-100 alone, students - NOVA at 20-29 +125.3 (z 3.04), 30-44
+  +215.1 (6.88); trials 35-67 alone, 20-29 +98.2 (3.93), 30-44 +7.1 (0.58). Largely holds.
+- Horstmann: the students lose to NOVA overall, and by count only 20-29 and 30-44 are positive (z 1.57, 1.24).
+- Replay: 24 replication438 people drawn at random (seed 20261208).
