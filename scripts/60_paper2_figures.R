@@ -92,9 +92,10 @@ per_of <- function(name) {
 }
 # A forest of z values: Horstmann (open, above) and the replication (filled, below), each with z +/- 1.96 (the 95%
 # interval of the difference, in SE units); labels on the left, the replication's numbers on the right
-forest <- function(zh, zr, left, tests, xlim, threshold = 1.645, both_sides = FALSE, codes = NULL) {
+forest <- function(zh, zr, left, tests, xlim, threshold = 1.645, both_sides = FALSE, codes = NULL, exact = FALSE) {
   k <- length(zr); y <- k:1
-  xlim <- c(floor(xlim[1] / 2) * 2, ceiling(xlim[2] / 2) * 2)   # end on ticks, so the shaded rows end where the axis does
+  # end on ticks, so the shaded rows end where the axis does; exact = TRUE keeps xlim as given (ticks stay on even numbers)
+  if (!exact) xlim <- c(floor(xlim[1] / 2) * 2, ceiling(xlim[2] / 2) * 2)
   plot(NA, xlim = xlim, ylim = c(0.5, k + 0.5), axes = FALSE, xlab = "", ylab = "", xaxs = "i")
   abline(h = y, col = band, lwd = 9)
   abline(v = 0, col = rule)
@@ -104,8 +105,9 @@ forest <- function(zh, zr, left, tests, xlim, threshold = 1.645, both_sides = FA
   points(zh, y + off, pch = 21, bg = "white", col = brown_light, cex = 1.1, lwd = 1.4)
   segments(zr - 1.96, y - off, zr + 1.96, y - off, col = brown, lwd = 1.4)
   points(zr, y - off, pch = 19, col = brown, cex = 1.1)
-  at <- seq(xlim[1], xlim[2], 2)
-  axis(1, at = at, labels = ticks(at), cex.axis = 0.9)
+  at <- seq(ceiling(xlim[1] / 2) * 2, floor(xlim[2] / 2) * 2, 2)
+  axis(1, at = xlim, labels = FALSE, lwd.ticks = 0)                 # the axis line runs the full width
+  axis(1, at = at, labels = ticks(at), cex.axis = 0.9, lwd = 0, lwd.ticks = 1)
   mtext(quote(italic(z) ~ "(with its 95% interval)"), side = 1, line = 1.7, cex = 0.75)
   mtext(labs(left), side = 2, at = y, line = 0.5, adj = 1, cex = 0.75)
   if (!is.null(codes)) mtext(codes, side = 2, at = y, line = par("mar")[2] - 0.3, adj = 0, cex = 0.75, font = 2)
@@ -428,7 +430,7 @@ figure("fig6_nova.png", 5.2, function() {
   panel_label("A", "NOVA gets the largest weight")
   # B: the comparisons
   par(mar = c(3, 15, 3.4, 8.6))
-  forest(nt_h[, "z"], nt_r[, "z"], lapply(nova_tests, `[[`, 1), nt_r, c(-11, 9), both_sides = TRUE,
+  forest(nt_h[, "z"], nt_r[, "z"], lapply(nova_tests, `[[`, 1), nt_r, c(-11, 11), both_sides = TRUE, exact = TRUE,
          codes = c("P1", "Q2", "P2", "P3", "Q5"))
   panel_label("B", "NOVA alone and in the mix", line = 2)
   forest_key(5.62)
