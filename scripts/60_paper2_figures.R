@@ -7,6 +7,8 @@
 #   Figure 5  VSE's exploration bonus is ORL's perseverance with a negative weight
 #   Figure 6  NOVA: more useful in the mix than alone
 #   Figure 7  How predictable are choices? Our models against Centaur
+# December 14, 2026: Figures 1, 3 and 5 redrawn in a plainer style (white background, little text inside the figures,
+# the same colours); the ORL variant is now called ORL-split, and "blend" is now "mix", as in the paper.
 # Each figure is 6.5 inches wide (full page width) at 300 dpi, with text at about 9 points, as script 40 does for
 # paper 1. Greek letters and minus signs are drawn with R's plotmath, so they come out the same on any computer.
 # Written to output/figures/paper2/ and copied to paper/figures/paper2/ for paper/paper2.qmd, which gives each figure its
@@ -37,8 +39,8 @@ dir.create(out_dir, showWarnings = FALSE, recursive = TRUE)
 ink <- "#33312E"; muted <- "#8C877F"; rule <- "#DAD6CE"; band <- "#F1EEE8"
 brown <- "#6B4423"; brown_light <- "#C4A484"; brown_dark <- "#2E1C0E"; brick <- "#A9533F"
 model_names <- c("orl", "variant", "orl_alpha", "variant_alpha", "vse", "vse_split", "eef", "wsls")
-model_label <- list(orl = "ORL", variant = "Variant", orl_alpha = quote("ORL +" ~ alpha),
-                    variant_alpha = quote("Variant +" ~ alpha), vse = "VSE", vse_split = "VSE-split", eef = "EEF",
+model_label <- list(orl = "ORL", variant = "ORL-split", orl_alpha = quote("ORL +" ~ alpha),
+                    variant_alpha = quote("ORL-split +" ~ alpha), vse = "VSE", vse_split = "VSE-split", eef = "EEF",
                     wsls = "WSLS", nova = "NOVA")
 labs <- function(x) as.expression(unname(x))                   # a list of labels (strings or plotmath) for mtext/axis
 # Model families share a hue: ORL and its extensions in browns, VSE in olives, EEF in slate, WSLS in grey
@@ -169,66 +171,57 @@ cat("\nFigure 1: participant", ex, "(", repl$st$study[ex], "), expected switches
     "(median", round(median(switches), 2), "); delta", round(delta, 3), "; lambda", lam, "\n")
 print(round(rbind(shared = repl$st$w_group, personal = w_personal), 3))
 
-figure("fig1_seldon.png", 3.9, function() {
-  look(); par(mar = c(0, 0, 0, 0))
-  plot.new(); plot.window(xlim = c(0, 130), ylim = c(1, 79), xaxs = "i", yaxs = "i")
-  panel <- function(x0, y0, x1, y1) rect(x0, y0, x1, y1, col = "#F8F6F1", border = rule)
-  head <- function(x, y, num, txt) text(x, y, bquote(bold(.(num)) ~ ~ .(txt)), adj = c(0, 1), cex = 0.98)
-  say <- function(x, y, lines, cex = 0.8, grey_from = Inf) {   # lines of text, each a string or plotmath; the
-    for (k in seq_along(lines))                                 # lines naming the tests in grey
-      text(x, y - (k - 1) * 2.7, lines[[k]], adj = c(0, 1), cex = cex, col = if (k >= grey_from) "#6F6A63" else ink)
-  }
-  stack <- function(x0, x1, y0, y1, w) {                        # a bar split by the models' weights
-    e <- x0 + (x1 - x0) * cumsum(c(0, w))
-    rect(e[-9], y0, e[-1], y1, col = model_col[model_names], border = "white", lwd = 0.6)
-  }
-  # 1: hold out each fold in turn
-  panel(1, 2, 35, 78)
-  head(2.5, 76.5, "1", "Hold out choices")
-  pitch <- 2.95; sz <- 2.5; gx <- 3.6; gy <- 68
-  text(gx + (1:10 - 1) * pitch + sz / 2, gy + 1.6, 1:10, cex = 0.62, col = muted)
-  for (r in 0:9) for (cc in 1:10) {
-    t <- 10 * r + cc
-    fill <- if (t == 1) "white" else if (cc == fold_shown) brown else "#E4D8C4"
-    rect(gx + (cc - 1) * pitch, gy - r * pitch - sz, gx + (cc - 1) * pitch + sz, gy - r * pitch, col = fill, border = rule,
-         lwd = 0.5)
-  }
-  say(2.5, 36, list("100 choices, 10 to a row; each", "column is a fold. Fit each model to", "nine folds, predict the tenth (dark),",
-                    "and repeat for all ten."))
-  # 2: every model predicts the held-out choices
-  panel(39, 2, 76, 78)
-  head(40.5, 76.5, "2", "Predict them")
-  yr <- 68 - (0:7) * 5.3
-  for (m in 1:8) {
-    rect(40.8, yr[m] - 1.2, 42.3, yr[m] + 1.2, col = model_col[model_names[m]], border = NA)
-    text(43.2, yr[m], model_label[[model_names[m]]], adj = c(0, 0.5), cex = 0.78)
-    segments(55, yr[m] - 2, 75, yr[m] - 2, col = rule, lwd = 0.6)
-    xb <- 55.3 + (0:9) * 2
-    rect(xb, yr[m] - 2, xb + 1.4, yr[m] - 2 + 4 * P_shown[, m], col = brown, border = NA)
-  }
-  say(40.5, 26.5, list("Each bar: the probability a model", "gave the deck chosen, on the ten", "choices of the dark fold."))
-  # 3: three ways to combine the predictions
-  dstr <- sub("^0", "", sprintf("%.3f", delta))
-  panel(80, 57, 129, 78)
-  head(81.5, 76.5, "3a", "Shared mix")
-  stack(82, 127, 68.5, 72, repl$st$w_group)
-  say(81.5, 66.5, list("One set of weights for everyone.", quote("Tested against ORL +" ~ alpha ~ "(H1, H1b)")), grey_from = 2)
-  panel(80, 33, 129, 54)
-  head(81.5, 52.5, "3b", "Personal weights")
-  stack(82, 127, 44.5, 48, w_personal)
-  say(81.5, 42.5, list(bquote(.(sub("^0", "", lam)) %*% "own weights" + .(sub("^0", "", 1 - lam)) %*% "shared weights"),
-                       "Tested against the shared mix (H2)"), grey_from = 2)
-  panel(80, 2, 129, 30)
-  head(81.5, 28.5, "3c", "Switching")
-  xe <- seq(82, 127, length.out = 100)
-  rect(xe[-100], 20.5, xe[-1], 24, col = model_col[model_names[in_charge_top]], border = NA)
-  say(81.5, 18.5, list("One model in charge at a time (bar),",
-                       bquote("redrawn after each choice with probability" ~ delta * "."),
-                       "Tested against a fixed blend (H3), shuffled", "trials (H4) and drifting weights (H7);",
-                       "personal switching (H5)"), grey_from = 3)
-  # arrows
-  arrows(35.4, 50, 38.6, 50, length = 0.05, col = ink, lwd = 1)
-  for (y in c(67.5, 43.5, 16)) arrows(76.4, 50, 79.6, y, length = 0.05, col = ink, lwd = 1)
+figure("fig1_seldon.png", 3.4, function() {
+  # four plain panels: A the folds, B each model's probability for the held-out choices of one fold, C the weights of
+  # the shared and the personal mix, D the model most likely in charge of each choice; the models' colours once, below
+  start(matrix(c(1, 2, 3, 1, 2, 4, 5, 5, 5), 3, byrow = TRUE), widths = c(0.95, 1.25, 1.45), heights = c(1, 1, 0.32))
+  title_at <- function(letter, txt, at, line = 2.3)
+    mtext(bquote(bold(.(letter)) ~ ~ .(txt)), side = 3, line = line, adj = 0, cex = 0.85, at = at, col = ink)
+  # A: 100 trials, 10 to a row; the held-out fold is the dark column; trial 1 (grey) is never scored
+  par(mar = c(1.5, 3.2, 3.6, 0.6))
+  plot(NA, xlim = c(0.5, 10.5), ylim = c(10.5, 0.5), axes = FALSE, xlab = "", ylab = "", asp = 1)
+  for (r in 1:10) for (cc in 1:10)
+    rect(cc - 0.45, r - 0.45, cc + 0.45, r + 0.45, col = if (cc == fold_shown) brown else "white", border = rule, lwd = 0.6)
+  rect(0.55, 0.55, 1.45, 1.45, col = rule, border = rule, lwd = 0.6)
+  text(c(1, fold_shown, 5, 10), -0.2, c(1, fold_shown, 5, 10), cex = 0.75, xpd = NA)
+  text(-0.1, c(1, 4, 7, 10), c(1, 31, 61, 91), adj = 1, cex = 0.75, xpd = NA)
+  text(-2.2, 5.5, "Trial", srt = 90, cex = 0.8, xpd = NA)
+  title_at("A", "Folds", par("usr")[1])
+  # B: the probability each model gave the deck chosen, on the ten held-out choices of the fold
+  ramp <- colorRampPalette(c("white", brown_light, brown, brown_dark))
+  par(mar = c(3, 5.4, 3.6, 0.6))
+  image(1:10, 1:8, P_shown[, 8:1], col = ramp(50), zlim = c(0, 1), axes = FALSE, xlab = "", ylab = "")
+  box(col = rule, lwd = 0.6)
+  axis(1, at = c(1, 4, 7, 10), labels = fold_shown + 10 * c(0, 3, 6, 9), cex.axis = 0.75, tcl = -0.2, mgp = c(2, 0.3, 0))
+  axis(2, at = 8:1, labels = labs(model_label[model_names]), cex.axis = 0.75, tick = FALSE, line = -0.3)
+  mtext(sprintf("Held-out trial (fold %d)", fold_shown), side = 1, line = 1.5, cex = 0.8)
+  title_at("B", "Each model's prediction", par("usr")[1] - 3.3)
+  u <- par("usr"); x0 <- u[1] + 0.45 * diff(u[1:2]); x1 <- u[2] - 0.6; kk <- seq(0, 1, length = 50)
+  rect(x0 + (x1 - x0) * kk[-50], u[4] + 0.2, x0 + (x1 - x0) * kk[-1], u[4] + 0.5, col = ramp(49), border = NA, xpd = NA)
+  text(c(x0, x1), u[4] + 0.9, c("0", "1"), cex = 0.9, xpd = NA)
+  text(x0 - 0.2, u[4] + 0.35, "Probability", adj = 1, cex = 0.9, xpd = NA)
+  # C: the weights of the shared mix and of this participant's personal mix
+  par(mar = c(2.4, 4.6, 3.6, 0.6))
+  plot(NA, xlim = c(0, 1), ylim = c(0.45, 2.55), axes = FALSE, xlab = "", ylab = "", xaxs = "i")
+  bar <- function(w, y) { e <- c(0, cumsum(w)); rect(e[-9], y - 0.3, e[-1], y + 0.3, col = model_col[model_names],
+                                                    border = "white", lwd = 0.5) }
+  bar(repl$st$w_group, 2); bar(w_personal, 1)
+  axis(2, at = 2:1, labels = c("Shared", "Personal"), tick = FALSE, line = -0.4, cex.axis = 0.75)
+  axis(1, at = c(0, 0.5, 1), labels = c("0", ".5", "1"), cex.axis = 0.75, tcl = -0.2, mgp = c(2, 0.3, 0))
+  mtext("Weight", side = 1, line = 1.2, cex = 0.8)
+  title_at("C", "Mix weights", -0.36)
+  # D: the model most likely in charge of each of this participant's choices (trials 2-100)
+  par(mar = c(3, 4.6, 1.6, 0.6))
+  plot(NA, xlim = c(1.5, 100.5), ylim = c(0.45, 1.55), axes = FALSE, xlab = "", ylab = "", xaxs = "i")
+  tt <- 2:100
+  rect(tt - 0.5, 0.7, tt + 0.5, 1.3, col = model_col[model_names[in_charge_top]], border = NA)
+  axis(1, at = c(2, 25, 50, 75, 100), cex.axis = 0.75, tcl = -0.2, mgp = c(2, 0.3, 0))
+  mtext("Trial", side = 1, line = 1.5, cex = 0.8)
+  title_at("D", "Switching: model in charge", -33, line = 0.4)
+  # the models' colours, once
+  par(mar = c(0, 0, 0, 0)); plot.new()
+  legend("center", legend = labs(model_label[model_names]), fill = model_col[model_names], border = NA, ncol = 8,
+         bty = "n", cex = 0.75, x.intersp = 0.4, text.width = NA)
 })
 
 # ---- Figure 2: the registered predictions -------------------------------------------------------------------------
@@ -236,7 +229,7 @@ hyps <- list(
   H1  = list("shared_mix", "orl_alpha", quote("Shared mix vs. ORL +" ~ alpha)),
   H1b = list("shared_mix", "orl_alpha_hedged", quote("Shared mix vs. ORL +" ~ alpha * ", hedged")),
   H2  = list("shrink_mix", "shared_mix", "Personal weights vs. shared mix"),
-  H3  = list("switching", "blend", "Switching vs. a fixed blend"),
+  H3  = list("switching", "blend", "Switching vs. a fixed mix"),
   H4  = list("switching", "shuffled", "Switching vs. shuffled trials"),
   H5  = list("personal_switching", "shrink_mix", "Personal switching vs. weights"),
   H7  = list("switching", "drift_curve", "Switching vs. drifting weights"))
@@ -270,15 +263,14 @@ figure("fig3_by_person.png", 3.2, function() {
     f <- fig3[[j]]; better <- f[, "ratio"] > 1
     stopifnot(all(f[, "ratio"] > 0.9 & f[, "ratio"] < 1.9))
     plot(NA, xlim = c(0, 1), ylim = c(0.9, 1.9), axes = FALSE, xlab = "", ylab = "")
-    abline(h = 1, col = muted, lty = 2)
-    points(f[, "x"], f[, "ratio"], pch = 16, cex = 0.65,
-           col = ifelse(better, adjustcolor(brown, 0.55), adjustcolor(muted, 0.7)))
+    abline(h = 1, col = muted, lty = 2); abline(v = 0.25, col = muted, lty = 3)          # no gain; chance
+    points(f[, "x"], f[, "ratio"], pch = ifelse(better, 19, 1), cex = 0.55,
+           col = ifelse(better, adjustcolor(brown, 0.75), "grey60"))
     xt <- seq(0, 1, 0.2); yt <- seq(0.9, 1.9, 0.1)
     axis(1, at = xt, labels = c("0", sub("^0", "", sprintf("%.1f", xt[2:5])), "1"), cex.axis = 0.9)
     axis(2, at = yt, labels = c(".9", "1", sprintf("%.1f", yt[3:11])), cex.axis = 0.9)
     mtext(quote("Probability ORL +" ~ alpha ~ "gave the choice made"), side = 1, line = 1.7, cex = 0.72)
     mtext("Times as likely under the mix", side = 2, line = 2.4, cex = 0.72, las = 0)
-    text(1, 1.9, sprintf("Mix better for %d of %d", sum(better), length(better)), adj = c(1, 1), cex = 0.85)
     panel_label(LETTERS[j], sprintf("%s (N = %d)", names(fig3)[j], nrow(f)))
   }
 })
@@ -291,7 +283,7 @@ sim <- per_of("simulated"); sws <- per_of("sim_switch"); swt <- readRDS("output/
 gain_sets <- list(`Horstmann (162)` = hors, `Replication (440)` = repl$per, `Simulated, no switching (324)` = sim$per,
                   `Simulated, switching (162)` = sws$per)
 set_col <- c(brown_light, brown, "#9AA7B0", "#4F6575")
-gain_defs <- list(H6a = list("switching", "blend", "vs. a fixed blend"),
+gain_defs <- list(H6a = list("switching", "blend", "vs. a fixed mix"),
                   H6b = list("switching", "shuffled", "vs. shuffled trials"),
                   H6c = list("personal_switching", "shrink_mix", "personal switching"))
 gains <- lapply(gain_defs, function(g) t(sapply(gain_sets, function(p) {
@@ -357,25 +349,22 @@ figure("fig4_simulations.png", 4.4, function() {
 etas <- c(0.1, 0.3, 0.6)
 figure("fig5_identity.png", 2.8, function() {
   start()
-  par(mar = c(3.1, 3.8, 0.8, 13.2))
+  par(mar = c(3.1, 3.8, 0.8, 1))
   lags <- 1:15; cols <- c(brown_light, brown, brown_dark)
   plot(NA, xlim = c(1, 15), ylim = c(-1.03, 0.03), xlab = "", ylab = "", axes = FALSE)
   abline(h = 0, col = rule)
   for (j in seq_along(etas)) {
     eta <- etas[j]; K <- eta / (1 - eta)
-    lines(lags, -(1 - eta)^(lags - 1), col = adjustcolor(cols[j], 0.35), lwd = 7)        # VSE
-    points(lags, -(1 + K) * (1 + K)^(-lags), pch = 19, cex = 0.6, col = cols[j])          # ORL
+    lines(lags, -(1 - eta)^(lags - 1), col = cols[j], lwd = 1.6)                             # VSE
+    points(lags, -(1 + K) * (1 + K)^(-lags), pch = 19, cex = 0.5, col = ink)                 # ORL
   }
   axis(1, at = c(1, 5, 10, 15), cex.axis = 0.9)
   axis(2, at = c(-1, -0.5, 0), labels = expression(-1, -.5, 0), cex.axis = 0.9)
   mtext("Trials since the deck was chosen", side = 1, line = 1.7, cex = 0.75)
-  mtext("Pull toward the deck", side = 2, line = 2.4, cex = 0.75, las = 0)
-  x0 <- grconvertX(grconvertX(par("usr")[2], "user", "inches") + 0.15, "inches", "user")
-  legend(x0, 0.05, c("VSE: exploration bonus", "ORL: perseverance,", "    negative weight"), lwd = c(7, NA, NA),
-         pch = c(NA, 19, NA), pt.cex = 0.7, col = c(adjustcolor(brown, 0.35), brown, NA), bty = "n", cex = 0.8, xpd = NA,
-         seg.len = 1.6)
-  legend(x0, -0.5, as.expression(lapply(etas, function(e) bquote(eta == .(sub("^0", "", e)) * "," ~ ~ K == .(sprintf("%.2f", e / (1 - e)))))),
-         lwd = 2.5, col = cols, bty = "n", cex = 0.8, xpd = NA, seg.len = 1.6)
+  mtext("Term in the deck's value", side = 2, line = 2.4, cex = 0.75, las = 0)
+  legend(9.2, -0.45, as.expression(lapply(etas, function(e) bquote(eta == .(sub("^0", "", e)) * "," ~ ~ italic(K) == .(sprintf("%.2f", e / (1 - e)))))),
+         lwd = 1.6, col = cols, bty = "n", cex = 0.8, title = "VSE: exploration term (lines)", title.adj = 0, seg.len = 1.6)
+  legend(9.2, -0.85, "ORL: perseverance term (points)", pch = 19, pt.cex = 0.5, col = ink, bty = "n", cex = 0.8)
 })
 
 # ---- Figure 6: NOVA -----------------------------------------------------------------------------------------------
@@ -428,8 +417,8 @@ figure("fig6_nova.png", 5.2, function() {
   mtext("Weight in the shared mix of nine", side = 1, line = 1.6, cex = 0.75)
   legend("bottomright", c("Horstmann", "Replication"), fill = c(brown_light, brown), border = NA, bty = "n", cex = 0.8)
   panel_label("A", "NOVA gets the largest weight")
-  # B: the comparisons
-  par(mar = c(3, 15, 3.4, 8.6))
+  # B: the comparisons (a wider left margin, so the code Q5 does not touch its long label)
+  par(mar = c(3, 16, 3.4, 8.6))
   forest(nt_h[, "z"], nt_r[, "z"], lapply(nova_tests, `[[`, 1), nt_r, c(-11, 11), both_sides = TRUE, exact = TRUE,
          codes = c("P1", "Q2", "P2", "P3", "Q5"))
   panel_label("B", "NOVA alone and in the mix", line = 2)
