@@ -9,6 +9,7 @@
 #   Figure 7  How predictable are choices? Our models against Centaur
 # December 14, 2026: Figures 1, 3 and 5 redrawn in a plainer style (white background, little text inside the figures,
 # the same colours); the ORL variant is now called ORL-split, and "blend" is now "mix", as in the paper.
+# December 14, later: Figure 1 shows fold 10 (trials 10, 20, ..., 100), and in panel D trial 1 is grey, as in panel A.
 # Each figure is 6.5 inches wide (full page width) at 300 dpi, with text at about 9 points, as script 40 does for
 # paper 1. Greek letters and minus signs are drawn with R's plotmath, so they come out the same on any computer.
 # Written to output/figures/paper2/ and copied to paper/figures/paper2/ for paper/paper2.qmd, which gives each figure its
@@ -163,7 +164,7 @@ ex <- order(switches)[ceiling(n_r / 2)]
 lam <- unique(repl$st$lambda_chosen)
 stopifnot(length(lam) == 1)                                     # the same lambda in every fold
 w_personal <- lam * repl$st$w_person[ex, ] + (1 - lam) * repl$st$w_group
-fold_shown <- 3                                                 # the fold drawn as held out: trials 3, 13, ..., 93
+fold_shown <- 10                                                # the fold drawn as held out: every tenth trial, 10, 20, ..., 100
 stopifnot(all(repl$st$rows$fold[repl$st$rows$subj == ex & repl$st$rows$trial %in% seq(fold_shown, 100, 10)] == fold_shown))
 P_shown <- exp(L[ex, seq(fold_shown, 100, 10) - 1, ])           # 10 choices x 8 models
 in_charge_top <- max.col(hmm_all[[ex]]$in_charge, "first")      # the most probable model in charge of each choice
@@ -183,7 +184,8 @@ figure("fig1_seldon.png", 3.4, function() {
   for (r in 1:10) for (cc in 1:10)
     rect(cc - 0.45, r - 0.45, cc + 0.45, r + 0.45, col = if (cc == fold_shown) brown else "white", border = rule, lwd = 0.6)
   rect(0.55, 0.55, 1.45, 1.45, col = rule, border = rule, lwd = 0.6)
-  text(c(1, fold_shown, 5, 10), -0.2, c(1, fold_shown, 5, 10), cex = 0.75, xpd = NA)
+  top <- sort(unique(c(1, 5, 10, fold_shown)))
+  text(top, -0.2, top, cex = 0.75, xpd = NA)
   text(-0.1, c(1, 4, 7, 10), c(1, 31, 61, 91), adj = 1, cex = 0.75, xpd = NA)
   text(-2.2, 5.5, "Trial", srt = 90, cex = 0.8, xpd = NA)
   title_at("A", "Folds", par("usr")[1])
@@ -192,7 +194,8 @@ figure("fig1_seldon.png", 3.4, function() {
   par(mar = c(3, 5.4, 3.6, 0.6))
   image(1:10, 1:8, P_shown[, 8:1], col = ramp(50), zlim = c(0, 1), axes = FALSE, xlab = "", ylab = "")
   box(col = rule, lwd = 0.6)
-  axis(1, at = c(1, 4, 7, 10), labels = fold_shown + 10 * c(0, 3, 6, 9), cex.axis = 0.75, tcl = -0.2, mgp = c(2, 0.3, 0))
+  axis(1, at = 1:10, labels = FALSE, tcl = -0.2)                 # a tick for each of the ten held-out choices
+  axis(1, at = c(1, 5, 10), labels = fold_shown + 10 * c(0, 4, 9), cex.axis = 0.75, tick = FALSE, mgp = c(2, 0.3, 0))
   axis(2, at = 8:1, labels = labs(model_label[model_names]), cex.axis = 0.75, tick = FALSE, line = -0.3)
   mtext(sprintf("Held-out trial (fold %d)", fold_shown), side = 1, line = 1.5, cex = 0.8)
   title_at("B", "Each model's prediction", par("usr")[1] - 3.3)
@@ -210,12 +213,13 @@ figure("fig1_seldon.png", 3.4, function() {
   axis(1, at = c(0, 0.5, 1), labels = c("0", ".5", "1"), cex.axis = 0.75, tcl = -0.2, mgp = c(2, 0.3, 0))
   mtext("Weight", side = 1, line = 1.2, cex = 0.8)
   title_at("C", "Mix weights", -0.36)
-  # D: the model most likely in charge of each of this participant's choices (trials 2-100)
+  # D: the model most likely in charge of each of this participant's choices; trial 1 (grey, as in A) is not scored
   par(mar = c(3, 4.6, 1.6, 0.6))
-  plot(NA, xlim = c(1.5, 100.5), ylim = c(0.45, 1.55), axes = FALSE, xlab = "", ylab = "", xaxs = "i")
+  plot(NA, xlim = c(0.5, 100.5), ylim = c(0.45, 1.55), axes = FALSE, xlab = "", ylab = "", xaxs = "i")
   tt <- 2:100
+  rect(0.5, 0.7, 1.5, 1.3, col = rule, border = NA)
   rect(tt - 0.5, 0.7, tt + 0.5, 1.3, col = model_col[model_names[in_charge_top]], border = NA)
-  axis(1, at = c(2, 25, 50, 75, 100), cex.axis = 0.75, tcl = -0.2, mgp = c(2, 0.3, 0))
+  axis(1, at = c(1, 25, 50, 75, 100), cex.axis = 0.75, tcl = -0.2, mgp = c(2, 0.3, 0))
   mtext("Trial", side = 1, line = 1.5, cex = 0.8)
   title_at("D", "Switching: model in charge", -33, line = 0.4)
   # the models' colours, once
