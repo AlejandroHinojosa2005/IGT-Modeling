@@ -1,0 +1,50 @@
+Paper 3, data for Figure 3 (scripts/70a_paper3_fig3_data.R) 2026-12-17 22:21 
+Gain per choice on NOVA (log-probability of the choice made), mean over people with a 95% interval
+
+horstmann (162 people)
+check, summed over all held-out choices: students - NOVA -327.8 (N1); NOVA + habit - NOVA +41.5 (T1 / build)
+
+students - NOVA
+                         mean      lo     hi people
+After a gain, stayed   0.1112  0.0657 0.1567    161
+After a gain, switched 0.0443 -0.0121 0.1008    162
+After a loss, stayed   0.5332  0.3237 0.7426    121
+After a loss, switched 0.0039 -0.0600 0.0679    162
+
+NOVA + habit - NOVA
+                          mean      lo     hi people
+After a gain, stayed    0.0050  0.0005 0.0095    161
+After a gain, switched  0.0035 -0.0080 0.0149    162
+After a loss, stayed   -0.0268 -0.0630 0.0094    121
+After a loss, switched  0.0152  0.0058 0.0246    162
+
+choices in each situation:
+
+  After a gain, stayed After a gain, switched   After a loss, stayed 
+                  7191                   6584                    501 
+After a loss, switched 
+                  1762 
+
+replication438 (438 people)
+check, summed over all held-out choices: students - NOVA +277.6 (N1); NOVA + habit - NOVA +126.8 (T1 / build)
+
+students - NOVA
+                         mean      lo     hi people
+After a gain, stayed   0.1393  0.1093 0.1693    433
+After a gain, switched 0.0917  0.0537 0.1296    436
+After a loss, stayed   0.4525  0.3555 0.5496    363
+After a loss, switched 0.0093 -0.0301 0.0487    436
+
+NOVA + habit - NOVA
+                          mean      lo      hi people
+After a gain, stayed    0.0003 -0.0063  0.0068    433
+After a gain, switched  0.0074  0.0007  0.0141    436
+After a loss, stayed   -0.0254 -0.0474 -0.0034    363
+After a loss, switched  0.0178  0.0100  0.0256    436
+
+choices in each situation:
+
+  After a gain, stayed After a gain, switched   After a loss, stayed 
+                 19139                  16963                   1983 
+After a loss, switched 
+                  5277 
