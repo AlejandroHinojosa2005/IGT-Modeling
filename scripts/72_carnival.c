@@ -1,0 +1,82 @@
+/* The Carnival, fast part (called by scripts/72_carnival.py): the log-probability of one player's choices under
+ * NOVA + habit (scripts/66_nova_variants.R, nova_plus_lp) for many parameter sets at once.
+ * Additions to script 66, used only in the games that need them:
+ *   forced trial   (forced[t] = 1): the game picks the deck and shows no outcome. The choice is not scored; EV and EF
+ *                  stay as they are; perseverance and habit count it.
+ *   complete feedback (full = 1): every deck's outcome is learned as the chosen deck's is (own sign, own rate).
+ * par: 9 rows (Arew Apun Kprime betaF betaP alpha Q0 D betaH) x K; x: outcomes / 100, T x 4; choice 0-3.
+ * out: ncp x K, the running log-likelihood after trial cp[i]. */
+#include <math.h>
+#include <string.h>
+#include <stdint.h>
+#define B 512
+static inline float fexp(float x){           /* Cephes polynomial, relative error about 1e-7 */
+  x = x > 80.f ? 80.f : x; x = x < -80.f ? -80.f : x;
+  float n = floorf(x*1.44269504088896341f + 0.5f);
+  x -= n*0.693359375f; x -= n*-2.12194440e-4f;
+  float z = x*x;
+  float y = ((((1.9875691500E-4f*x+1.3981999507E-3f)*x+8.3334519073E-3f)*x+4.1665795894E-2f)*x+1.6666665459E-1f)*x+5.0000001201E-1f;
+  y = y*z + x + 1.f;
+  union{int32_t i; float f;} u; u.i = ((int32_t)n + 127) << 23;
+  return y*u.f;
+}
+static inline float flog(float v){
+  union{float f; int32_t i;} u; u.f = v;
+  int32_t e = ((u.i >> 23) & 255) - 126; u.i = (u.i & 0x007fffff) | 0x3f000000;
+  float m = u.f, fe = (float)e; int s = m < 0.707106781186547524f;
+  fe -= s ? 1.f : 0.f; m = (s ? m + m : m) - 1.f;
+  float z = m*m;
+  float y = ((((((((7.0376836292E-2f*m-1.1514610310E-1f)*m+1.1676998740E-1f)*m-1.2420140846E-1f)*m+1.4249322787E-1f)*m
+     -1.6668057665E-1f)*m+2.0000714765E-1f)*m-2.4999993993E-1f)*m+3.3333331174E-1f)*m*z;
+  y += -2.12194440e-4f*fe - 0.5f*z;
+  return m + y + 0.693359375f*fe;
+}
+void carnival_ll(const float *par, long K, const float *x, const int *choice, const int *forced, int T, int full,
+                 const int *cp, int ncp, float *out){
+  for (long k0 = 0; k0 < K; k0 += B){
+    int n = (int)(K - k0 < B ? K - k0 : B);
+    float Ev[4][B], EF[4][B], PS[4][B], H[4] = {0,0,0,0}, ll[B], f[B];
+    const float *Ar=par+k0,*Ap=par+K+k0,*Kp=par+2*K+k0,*bF=par+3*K+k0,*bP=par+4*K+k0,*al=par+5*K+k0,*Q0=par+6*K+k0,
+                *D=par+7*K+k0,*bH=par+8*K+k0;
+    memset(EF,0,sizeof EF); memset(PS,0,sizeof PS); memset(ll,0,sizeof ll);
+    for (int d=0; d<4; d++) for (int k=0;k<n;k++) Ev[d][k]=Q0[k];
+    for (int k=0;k<n;k++) f[k]=fexp(-Kp[k]*1.09861228866811f);          /* 1 / (1 + K) = 3^-Kprime */
+    int ic = 0;
+    for (int t=0; t<T; t++){
+      int j = choice[t];
+      if (!forced[t]){
+        int a=(j+1)&3,b=(j+2)&3,c=(j+3)&3;
+        float ha=H[a]-H[j],hb=H[b]-H[j],hc=H[c]-H[j];
+        for (int k=0;k<n;k++){
+          float vj = Ev[j][k]+EF[j][k]*bF[k]+PS[j][k]*bP[k];
+          float s = 1.f + fexp(Ev[a][k]+EF[a][k]*bF[k]+PS[a][k]*bP[k]+ha*bH[k]-vj)
+                        + fexp(Ev[b][k]+EF[b][k]*bF[k]+PS[b][k]*bP[k]+hb*bH[k]-vj)
+                        + fexp(Ev[c][k]+EF[c][k]*bF[k]+PS[c][k]*bP[k]+hc*bH[k]-vj);
+          ll[k] -= flog(s);
+        }
+        for (int d=0; d<4; d++){
+          if (d!=j && !full) continue;
+          float xx = x[4*t+d], ax = fabsf(xx), lx = ax>0 ? logf(ax) : -1e9f, sg = xx>0?1.f:(xx<0?-1.f:0.f);
+          const float *A = xx>=0 ? Ar : Ap;
+          for (int k=0;k<n;k++){
+            float u = sg*fexp(al[k]*lx);
+            Ev[d][k] += A[k]*(u-Ev[d][k]);
+            EF[d][k] += A[k]*(sg-EF[d][k]);
+          }
+        }
+        if (!full){
+          float xx = x[4*t+j], sg = xx>0?1.f:(xx<0?-1.f:0.f);
+          const float *U = xx>=0 ? Ap : Ar;
+          for (int d=0; d<4; d++) if (d!=j) for (int k=0;k<n;k++){
+            Ev[d][k] *= D[k];
+            EF[d][k] += U[k]*(-sg/3.f-EF[d][k]);
+          }
+        }
+      }
+      for (int d=0; d<4; d++) for (int k=0;k<n;k++) PS[d][k]*=f[k];
+      for (int k=0;k<n;k++) PS[j][k]=f[k];
+      H[j]+=0.01f;
+      if (ic<ncp && cp[ic]==t+1){ memcpy(out+(long)ic*K+k0, ll, n*sizeof(float)); ic++; }
+    }
+  }
+}
