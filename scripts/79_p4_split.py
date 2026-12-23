@@ -5,6 +5,9 @@ Written December 22, 2026, before any network was trained on people. Every perso
 a fixed seed: 60% training, 20% validation, 20% test. A person who plays several tasks (Witte et al.) has the same group in all.
 Everyone gets a group, also people who will be excluded later, so a change in the exclusion rules cannot move anyone.
 Bahrami & Navajas is split within each of its payoff schedules (payoff_group), so that every schedule is in every group.
+Witte et al. is split within three layers: played both sessions, played only the first, and no task data in the files (left out by the
+authors). Added after the first look (December 22, 21:17; nothing was locked): 357 people are listed, but only 236 have choices, and a
+split of all 357 at once would leave the number of players in each group to chance.
 
 It reads only who the people are, the payoff schedule, and whether a choice is there or missing. It does not look at what
 anyone chose or earned. One fact about the tasks is printed too: whether any payoff on offer is below zero (are there losses?).
@@ -41,7 +44,7 @@ def bahrami():
     return out, [f"DataAllSubjectsRewards.csv; payoffs below zero: {'yes' if loss else 'no'}"]
 def witte():
     """Everyone in any of the task files, both sessions. The three tasks share their ids."""
-    out, seen = {}, []
+    out, seen, played = {}, [], {1: set(), 2: set()}
     for p in find("witte_2025/**/data/exclusions*.csv") + find("witte_2025/**/data/final*.csv"):          # the first list everyone who took part
         ids, loss, offer = {}, False, False
         for r in rows(p):
@@ -50,7 +53,10 @@ def witte():
             c = next((x for x in r if x and x.lower() in ("chosen", "choice")), None); n, v = ids.get(r[k], (0, 0)); ids[r[k]] = (n + 1, v + (c is None or r[c] not in MISSING)); loss = loss or below(r); offer = offer or "reward1" in r
         seen.append(f"{os.path.basename(p)}: " + (f"{len(ids)} people, {sum(n for n, _ in ids.values())} rows" + (f"; payoffs below zero: {'yes' if loss else 'no'}" if offer else "") if ids else "no id column, left out"))
         for i, (n, v) in ids.items(): a, b, c_ = out.get(i, ("", 0, 0)); out[i] = ("", b + n, c_ + v)
-    return out, seen
+        m = re.search(r"final(2armedBandit|Horizon|Restless)Session([12])\.csv$", p)
+        if m: played[int(m.group(2))] |= set(ids)
+    layer = lambda i: "no task data" if i not in played[1] | played[2] else "both sessions" if i in played[1] and i in played[2] else "one session"
+    return {i: (layer(i), b, c_) for i, (_, b, c_) in out.items()}, seen
 def dubois():
     """One file per person; only the file names are read."""
     out = {re.search(r"user_(\d+)\.mat$", p).group(1): ("", 0, 0) for p in find("dubois_hauser_2022/**/raw/user_*.mat")}
@@ -73,7 +79,7 @@ def main():
         for s in seen: say(f"    {s}")
         layers = sorted({v[0] for v in info.values()})
         if len(layers) > 1:
-            for l in layers: say(f"    schedule {l}: " + ", ".join(f"{k} {sum(info[i][0] == l and g[i] == k for i in g)}" for k, _ in SHARES))
+            for l in layers: say(f"    {'schedule ' if name == 'bahrami' else ''}{l}: " + ", ".join(f"{k} {sum(info[i][0] == l and g[i] == k for i in g)}" for k, _ in SHARES))
         if any(n for _, n, _ in info.values()): say(f"    fewer than 80% of their choices there: {sum(v < .8 * n for _, n, v in info.values() if n)} people (they keep their group; the exclusion comes later)")
         lines += [(name, i, g[i]) for i in sorted(g)]
     text = "data,id,group\n" + "".join(f"{a},{b},{c}\n" for a, b, c in lines); test = "".join(f"{a},{b}\n" for a, b, c in lines if c == "test"); h = lambda t: hashlib.sha256(t.encode()).hexdigest()
