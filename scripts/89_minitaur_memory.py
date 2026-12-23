@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Does Minitaur remember the Iowa Gambling Task players it was trained on? (exploratory; decides if H8 of paper 4 makes sense)
 
-Written December 23, 2026, before Minitaur was run on any of these 498 people. The idea of H8: a small network that copies Minitaur's probabilities may
-learn more than one trained on people's choices. The copy would learn from the 498 IGT players in Psych-101's training half, and Minitaur was trained on those same
+Written December 23, 2026, before Minitaur was run on any of these 496 people. The idea of H8: a small network that copies Minitaur's probabilities may
+learn more than one trained on people's choices. The copy would learn from the 496 IGT players in Psych-101's training half, and Minitaur was trained on those same
 players. If it partly remembers their choices, its probabilities are close to the choices themselves, and copying them teaches little that is new. (Memory cannot
 make H8 come out true by mistake, because H8 is scored on other people. It can make a "no" meaningless.)
 
@@ -10,7 +10,8 @@ Everyone's first 100 choices are scored three times, each choice from the ones b
   original      the transcript as it stands in Psych-101
   new letters   the same game, with four other deck letters
   new amounts   the same new letters, and every amount doubled
-People: the 498 it was trained on ("seen"), and the 64 from the same studies that it was not ("unseen"). The 64 show what new letters and amounts do by
+People: the 496 it was trained on ("seen"; the match file has 498 rows, because two people are in our data twice, and paper 2 dropped
+those second records), and the 64 from the same studies that it was not ("unseen"). The 64 show what new letters and amounts do by
 themselves; only what the seen people lose beyond that is memory.
 
   1  memory of the exact text        (original - new letters), seen minus unseen
@@ -52,7 +53,9 @@ def retell(text, new=None, times=1):
 
 def people():
     """key, study, seen or not, transcript. From Psych-101's own files, through the match of centaur/match_psych101.py."""
-    match = {(m["experiment"], m["participant"]): m for m in csv.DictReader(open("centaur/psych101_igt_match.csv")) if m["split"] in ("train", "test")}; out = []
+    match = {}; out = []
+    for m in csv.DictReader(open("centaur/psych101_igt_match.csv")):
+        if m["split"] in ("train", "test"): match.setdefault((m["experiment"], m["participant"]), m)          # the first record of a person, as in paper 2
     for half in ("train", "test"):
         with open(f"data-raw/psych101/{half}.jsonl") as f:
             for line in f:
@@ -131,7 +134,7 @@ def main():
     need = ["data-raw/igt_trials.csv", "data-raw/psych101/train.jsonl", "data-raw/psych101/test.jsonl", "centaur/psych101_igt_match.csv", *OLD.values()]; missing = [p for p in need if not os.path.exists(p)]
     if missing: sys.exit("Missing: " + ", ".join(missing))
     todo = people(); n = Counter(p[2] for p in todo); print(f"found {n[True]} seen and {n[False]} unseen people", flush=True)
-    if (n[True], n[False]) != (498, 64): sys.exit("Expected 498 and 64. Nothing was run. Show Claude.")
+    if (n[True], n[False]) != (496, 64): sys.exit("Expected 496 and 64. Nothing was run. Show Claude.")
     if a.limit: todo = [p for p in todo if p[2]][:a.limit // 2] + [p for p in todo if not p[2]][:a.limit - a.limit // 2]
     path = "centaur/minitaur8b_memory_test.csv" if a.limit else "centaur/minitaur8b_memory.csv"
     if a.limit and os.path.exists(path): os.remove(path)
