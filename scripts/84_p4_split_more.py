@@ -29,13 +29,27 @@ def table(path, who, choice):
         for r in csv.DictReader(f, delimiter="\t" if tab else ","): n, v = out.get(r[who], (0, 0)); out[r[who]] = (n + 1, v + (r[choice].strip() not in m.MISSING))
     return out
 def fan():
-    """In the two files a person is a number or a code. The same code in both would be one person; the same number would not."""
-    E = [table(m.find(f"fan_2023/**/exp{k}_bandit_task_scale.csv")[0], "sub", "C") for k in (1, 2)]; both = set(E[0]) & set(E[1]); number = all(re.fullmatch(r"[\d.]+", i) for e in E for i in e); out = {}
+    """In both files a person is a number, and many numbers are in both. The same number is the same person only if age and gender agree too: that is
+    tested here (for different people they agree by chance about one time in twenty). The paper does not say if anyone could take part in both."""
+    import csv
+    E = []
+    for k in (1, 2):
+        out = {}
+        with open(m.find(f"fan_2023/**/exp{k}_bandit_task_scale.csv")[0], newline="", encoding="utf-8-sig") as f:
+            r = csv.reader(f); h = next(r); who, c, age, sex = (h.index(x) for x in ("sub", "C", "age", "gender"))
+            for x in r: n, v, *a = out.get(x[who], (0, 0, x[age], x[sex])); out[x[who]] = (n + 1, v + (x[c].strip() not in m.MISSING), *a)
+        E.append(out)
+    def agree(a, b):
+        try: return abs(float(a[2]) - float(b[2])) <= 1 and a[3] == b[3]
+        except ValueError: return False
+    both = sorted(set(E[0]) & set(E[1])); hit = sum(agree(E[0][i], E[1][i]) for i in both) / max(1, len(both)); luck = sum(agree(E[0][i], E[1][j]) for i in both for j in both if i != j) / max(1, len(both) * (len(both) - 1))
+    if .3 < hit < .7: sys.exit(f"STOP: age and gender agree for {hit:.0%} of the numbers that are in both of Fan's files, which is not clear. Nothing was written. Tell Claude.")
+    same = hit >= .7; out = {}
     for k, e in enumerate(E, 1):
-        for i, (n, v) in e.items():
-            if number: out[f"{k}-{i}"] = (f"experiment {k}", n, v)
-            else: g, a, b = out.get(i, (f"experiment {k}", 0, 0)); out[i] = ("both experiments" if i in both else g, a + n, b + v)
-    return out, [f"exp{k}_bandit_task_scale.csv: {len(e)} people, {sum(n for n, _ in e.values())} rows" for k, e in enumerate(E, 1)] + [f"people are {'numbers' if number else 'codes'}; in both files: {len(both)}" + (" (numbers used twice, not the same people)" if number and both else "")]
+        for i, (n, v, *_) in e.items():
+            if same: g, a, b = out.get(i, ("", 0, 0)); out[i] = ("both experiments" if i in E[2 - k] else f"experiment {k}", a + n, b + v)
+            else: out[f"{k}-{i}"] = (f"experiment {k}", n, v)
+    return out, [f"exp{k}_bandit_task_scale.csv: {len(e)} people, {sum(x[0] for x in e.values())} rows" for k, e in enumerate(E, 1)] + [f"numbers in both files: {len(both)}; age and gender agree for {hit:.0%} of them (by chance: {luck:.0%}) -> {'the SAME people: kept together' if same else 'different people'}"]
 def aylward():
     out, seen = {}, []
     for g, label in (("Anx", "symptoms"), ("HC", "healthy")):
@@ -45,9 +59,10 @@ def aylward():
         seen.append(f"{label}: {len(T['Safe'])} people, {sum(n for t in T.values() for n, _ in t.values())} rows, safe and threat")
     return out, seen
 def mkrtchian():
-    """Files are named by session and person: 1001.mat and 2001.mat are person 001. Only the names are read."""
-    S = [{os.path.basename(p)[1:-4] for p in m.find(f"mkrtchian_2023/**/BanditTask/session{k}/{k}[0-9][0-9][0-9].mat")} for k in (1, 2)]
-    return {i: ("both sessions" if i in S[0] & S[1] else "one session", 0, 0) for i in S[0] | S[1]}, [f"session {k}: {len(x)} files" for k, x in enumerate(S, 1)]
+    """Files are named by session and person: 1001.mat and 2001.mat are person 001. Person 054 has 2054 and 3054. The authors marked three people
+    "_excluded"; they get a group too. Only the names are read."""
+    S = [{re.search(r"[123](\d{3})(_excluded)?\.mat$", p).group(1): "_excluded" in p for p in m.find(f"mkrtchian_2023/**/BanditTask/session{k}/*.mat")} for k in (1, 2)]
+    return {i: ("both sessions" if i in S[0] and i in S[1] else "one session", 0, 0) for i in {**S[0], **S[1]}}, [f"session {k}: {len(x)} people, {sum(x.values())} marked as excluded by the authors" for k, x in enumerate(S, 1)]
 def bavard():
     from scipy.io import loadmat
     out, seen = {}, []
