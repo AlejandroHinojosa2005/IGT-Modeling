@@ -5,8 +5,8 @@ Written December 22, 2026, before any network was trained on people. Every perso
 a fixed seed: 60% training, 20% validation, 20% test. A person who plays several tasks (Witte et al.) has the same group in all.
 Everyone gets a group, also people who will be excluded later, so a change in the exclusion rules cannot move anyone.
 Bahrami & Navajas is split within each of its payoff schedules (payoff_group), so that every schedule is in every group.
-Witte et al. is split within three layers: played both sessions, played only the first, and no task data in the files (left out by the
-authors). Added after the first look (December 22, 21:17; nothing was locked): 357 people are listed, but only 236 have choices, and a
+Witte et al. is split within three layers: played both sessions, played only one, and no task data in the files (left out by the
+authors). Added after the first look (December 22, 21:17; nothing was locked): 357 people are listed, but only 238 have choices, and a
 split of all 357 at once would leave the number of players in each group to chance.
 
 It reads only who the people are, the payoff schedule, and whether a choice is there or missing. It does not look at what
