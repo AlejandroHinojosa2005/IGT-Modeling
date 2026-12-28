@@ -1,0 +1,19 @@
+Paper 4: the first free choice of the Horizon game, 2026-12-28 01:50. Training and validation people, session 1; test people were not read.
+The 48 validation people were shown 80 different games in 3840 games played: everyone saw the same games.
+
+  random: both seen twice, the option with the lower average is chosen. curious: seen once against three times, the option seen once is chosen. 1 left -> 6 left (z; share of people or games that go up)
+                                                                          random                             curious
+  people, training                              16.3% -> 16.3% (z  -0.1; 38% of 141)  52.1% -> 50.7% (z  -1.4; 29% of 141)
+  people, validation                            13.1% -> 11.2% (z  -1.4; 29% of 48)  53.0% -> 52.6% (z  -0.2; 33% of 48)
+  told, everything else the same:
+  our network, price 0.0003                     15.9% -> 17.7% (z   3.2; 78% of 40)  50.5% -> 52.3% (z   2.5; 62% of 40)
+  one network for all games, price 0.0003       16.8% -> 18.2% (z   1.9; 68% of 40)  49.0% -> 52.7% (z   3.3; 70% of 40)
+  our network, price 0.001                      17.5% -> 17.5% (z   2.0; 55% of 40)  50.3% -> 50.3% (z   0.4; 45% of 40)
+  one network for all games, price 0.001        20.9% -> 19.3% (z  -2.4; 52% of 40)  45.9% -> 48.5% (z   4.1; 75% of 40)
+  our network, price 0.003                      22.2% -> 22.2% (z   4.1; 75% of 40)  48.3% -> 48.3% (z  -0.7; 42% of 40)
+  one network for all games, price 0.003        24.4% -> 24.1% (z  -5.8; 20% of 40)  45.7% -> 45.7% (z  -1.0; 55% of 40)
+  our network, price 0.01                       25.0% -> 25.0% (z  -5.8; 28% of 40)  47.0% -> 47.0% (z  -2.6; 48% of 40)
+  one network for all games, price 0.01         38.9% -> 38.9% (z  -0.6; 55% of 40)  38.0% -> 38.0% (z   5.3; 82% of 40)
+  the smallest rule of job 12                   15.6% -> 15.6% (z   nan; 0% of 40)  51.7% -> 51.7% (z   nan; 0% of 40)
+  Wilson's model                                23.0% -> 24.5% (z   5.0; 78% of 40)  51.3% -> 51.3% (z   0.0; 45% of 40)
+  Wilson's model, six kinds                     16.4% -> 18.0% (z   2.1; 72% of 40)  50.4% -> 52.5% (z   2.9; 65% of 40)

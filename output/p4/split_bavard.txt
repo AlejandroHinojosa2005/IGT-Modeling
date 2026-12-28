@@ -1,0 +1,10 @@
+Paper 4: the split of bavard, locked 2026-12-23 11:17 by scripts/84_p4_split_more.py
+
+bavard: 60 people -> train 36, validation 12, test 12
+    Data_expe1.mat: 20 people (named by their place in the file)
+    Data_expe2.mat: 40 people (named by their place in the file)
+    experiment 1: train 12, validation 4, test 4
+    experiment 2: train 24, validation 8, test 8
+    SHA-256 of the list of test people: c7ee6191cee227873b084fa341ffaa665a9292791ee0d7c2c0aa66ad69159433
+    SHA-256 of the whole split:          ac092908b3d116685ab6aabd7b11dbdd9489224b2a164c3b73fae5c1115a702e
+seed 20261222

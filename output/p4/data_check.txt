@@ -1,0 +1,4 @@
+Paper 4, what the loader gives, 2026-12-23 17:25. Counts only.
+fan, train: 591 people, 177300 choices, 17730 rows of 10; outcomes above zero 66%, below zero 30%; divided by 10.51 points; largest after that 5.0; cues on the screen: 4
+fan, validation: 197 people, 59100 choices, 5910 rows of 10; outcomes above zero 66%, below zero 30%; divided by 10.51 points; largest after that 4.2; cues on the screen: 4
+  fan: test people are refused, as they should be

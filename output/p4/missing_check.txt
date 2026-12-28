@@ -1,0 +1,17 @@
+Paper 4: does the search find the part that is missing? Made-up players of Fan's game, 591 to learn from, 197 to choose with, 197 to test on, 5 repeats, 2026-12-27 12:00. No person's data.
+With every part switched off the model is the four copies: largest difference 0e+00 -> PASS
+
+player          4 copies find  after the search  right part first  found at all   parts added, each repeat
+one copy               100.0%             99.9%                 -             -   PASS: none | none | none | none | none
+three copies            99.9%             99.9%                 -             -   PASS: none | none | none | none | none
+slows down              98.9%            100.0%              100%          100%   PASS: slowing | slowing | slowing | slowing | slowing
+compares                99.5%            100.0%              100%          100%   PASS: comparing | comparing | comparing | comparing | comparing
+replays                 99.5%            100.0%              100%          100%   PASS: replaying | replaying | replaying | replaying | replaying
+two speeds              99.2%             99.8%              100%          100%   PASS: speeds | speeds | speeds | speeds | speeds
+bent outcomes           95.1%             99.9%              100%          100%   PASS: shape | shape | shape | shape | shape
+lapses                  97.2%            100.0%              100%          100%   PASS: lapses | lapses | lapses | lapses | lapses
+settles                 97.2%            100.0%              100%          100%   PASS: settling | settling | settling | settling | settling
+curious                 99.9%             99.8%                0%            0%   inside the rule already: none | none | none | none | none
+others learn           100.0%            100.0%                0%            0%   inside the rule already: none | none | none | none | none
+
+4 minutes. ALL CHECKS PASSED

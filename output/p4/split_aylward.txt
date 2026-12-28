@@ -1,0 +1,11 @@
+Paper 4: the split of aylward, locked 2026-12-23 11:17 by scripts/84_p4_split_more.py
+
+aylward: 132 people -> train 79, validation 27, test 26
+    symptoms: 44 people, 17600 rows, safe and threat
+    healthy: 88 people, 35200 rows, safe and threat
+    healthy: train 53, validation 18, test 17
+    symptoms: train 26, validation 9, test 9
+    fewer than 80% of their choices there: 0 people (they keep their group; the exclusion comes later)
+    SHA-256 of the list of test people: 97457e178158837b2f8340f028fe515dea4e8a3264c3f0bbad54be64f15daff6
+    SHA-256 of the whole split:          0202bf49f1ea191fcd2dcb4ea92bea6620679f47d6764f7c2f33dbe69a96513a
+seed 20261222

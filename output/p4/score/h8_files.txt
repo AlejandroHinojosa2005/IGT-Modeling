@@ -1,0 +1,2 @@
+Paper 4, H8: a copy of Minitaur against a copy of people, 2026-12-28 01:32
+PASS: Minitaur's probabilities for 496 people to learn from and 104 others to be scored, 100 choices each; fingerprint of the two lists f75bcdd96fe4e42d

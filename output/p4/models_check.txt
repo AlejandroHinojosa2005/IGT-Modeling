@@ -1,0 +1,33 @@
+Paper 4: does each standard model find its own rule? Made-up players, 2026-12-27 16:09. No person's data. Share of what the players' own rule predicts above chance.
+Everyone the same: the model must find at least 98%. Everyone different: described; here the version with six kinds should do better in the long games.
+
+bahrami (0.605 nats per choice to find)
+    last outcome only                      everyone the same  69.9%   everyone different  66.3%   
+    Kalman filter                          everyone the same  98.8%   everyone different  90.9%   
+    Kalman filter +                        everyone the same 100.0%   everyone different  92.1%   PASS
+    Kalman filter, six kinds               everyone the same  98.7%   everyone different  94.9%   
+    Kalman filter +, six kinds             everyone the same 100.0%   everyone different  96.6%   
+restless (0.622 nats per choice to find)
+    last outcome only                      everyone the same  70.3%   everyone different  64.9%   
+    Kalman filter                          everyone the same  98.7%   everyone different  90.5%   
+    Kalman filter +                        everyone the same  99.9%   everyone different  90.9%   PASS
+    Kalman filter, six kinds               everyone the same  98.7%   everyone different  95.1%   
+    Kalman filter +, six kinds             everyone the same  99.8%   everyone different  96.1%   
+two-armed (0.341 nats per choice to find)
+    last outcome only                      everyone the same  55.6%   everyone different  55.3%   
+    Gershman's hybrid                      everyone the same  99.9%   everyone different  98.4%   PASS
+    Gershman's hybrid, six kinds           everyone the same 100.0%   everyone different  98.4%   
+fan (0.341 nats per choice to find)
+    last outcome only                      everyone the same  54.7%   everyone different  55.8%   
+    Gershman's hybrid                      everyone the same 100.0%   everyone different  98.1%   PASS
+    Gershman's hybrid, six kinds           everyone the same 100.0%   everyone different  98.1%   
+horizon (0.372 nats per choice to find)
+    last outcome only                      everyone the same  33.6%   everyone different  31.1%   
+    Wilson's model                         everyone the same  99.9%   everyone different  92.4%   PASS
+    Wilson's model, six kinds              everyone the same  99.7%   everyone different  93.1%   
+four-losses (0.218 nats per choice to find)
+    last outcome only                      everyone the same  62.4%   everyone different  51.5%   
+    wins and losses apart                  everyone the same 100.0%   everyone different  89.4%   PASS
+    wins and losses apart, six kinds       everyone the same  99.9%   everyone different  95.8%   
+
+1 minutes. ALL CHECKS PASSED

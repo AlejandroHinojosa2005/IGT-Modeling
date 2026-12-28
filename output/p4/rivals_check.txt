@@ -1,0 +1,20 @@
+Paper 4, H6b: are the rivals caught? Made-up players, 10 repeats, 2026-12-27 11:13. No person's data.
+For each rival: how often it wins, its middle z against the four copies, and how much more it finds (percent of what the player's own rule predicts)
+
+The short game: 30 games of 10 choices, two options, half of them drift (as in Fan et al. and in Witte et al.). 591 players to learn from, 197 to choose with, 197 to test on
+player         4 copies find                   slowing                 comparing                 replaying   the right one
+one copy              100.0%         0%  z -0.5 -0.00%          0%  z 0.9 +0.01%         0%  z -0.4 -0.01%   none: PASS
+three copies           99.9%          0%  z 0.4 +0.00%          0%  z 0.2 +0.00%         0%  z -1.3 -0.03%   none: PASS
+slows down             98.9%        100%  z 9.2 +1.07%          0%  z 0.7 +0.01%         0%  z -0.1 -0.00%   slowing: PASS
+compares               99.5%         50%  z 4.2 +0.24%        100%  z 6.2 +0.46%         0%  z -0.8 -0.02%   comparing: PASS
+replays                99.5%          0%  z 0.2 +0.00%          0%  z 3.2 +0.04%        100%  z 6.3 +0.47%   replaying: PASS
+
+The long game: one game of 150 choices, four options that all drift (as in Bahrami & Navajas). 579 players to learn from, 193 to choose with, 193 to test on
+player         4 copies find                   slowing                 comparing                 replaying   the right one
+one copy              100.0%          0%  z 0.7 +0.01%          0%  z 0.3 +0.00%          0%  z 0.1 +0.00%   none: PASS
+three copies          100.0%          0%  z 0.0 +0.00%         0%  z -0.5 -0.00%         0%  z -1.2 -0.01%   none: PASS
+slows down             97.1%       100%  z 15.0 +2.05%          0%  z 0.4 +0.01%         0%  z -0.0 +0.00%   slowing: PASS
+compares               98.5%          0%  z 2.1 +0.04%       100%  z 12.5 +1.50%          0%  z 1.8 +0.04%   comparing: PASS
+replays                97.2%         10%  z 5.0 +0.10%          0%  z 2.0 +0.05%       100%  z 12.4 +2.75%   replaying: PASS
+
+2 minutes. ALL CHECKS PASSED

@@ -1,0 +1,8 @@
+Paper 4: the split of vrizzi, locked 2026-12-23 11:17 by scripts/84_p4_split_more.py
+
+vrizzi: 169 people -> train 101, validation 34, test 34
+    df.csv: 169 people, 54080 rows
+    fewer than 80% of their choices there: 0 people (they keep their group; the exclusion comes later)
+    SHA-256 of the list of test people: e7260f3b81429b53bb7feb01fca86e8cd83ac0c4e77f8ab42d56ba860d44d5b7
+    SHA-256 of the whole split:          cd8bd598f752b3a44e38442efce418ddfb64ab9f8540ef749e9ee37c557d6441
+seed 20261222

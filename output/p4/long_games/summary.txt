@@ -1,0 +1,39 @@
+Paper 4: the network's lead in the long games, 2026-12-28 05:52. Judged on validation people; test people were not read.
+
+1. NEW PAYOFFS, Bahrami's game. Learned from 371 to 383 people; judged on 63, 62, 64 people of the sets 2, 3, 4. Loss per choice
+                                      payoffs seen   new payoffs
+  our network                               0.6694        0.6781
+  its smallest rule (job 12's parts)        0.7032        0.7095
+  four copies                               0.7725        0.7775
+  standard model, six kinds                 0.7636        0.7679
+  the network's lead over the rule, payoffs seen: +0.0338 per choice, z = 7.1
+  the network's lead over the rule, payoffs new: +0.0314 per choice, z = 7.1
+  part of the lead that is left on new payoffs: 93% -> THE LEAD IS REAL
+
+2. WHAT CLOSES THE GAP in the long games? Loss per choice; how much of the gap to our network is closed (z against the same rule without the addition). EXPLAINS: at least half, with z > 1.645
+  bahrami: our network 0.6678
+    the smallest rule   0.6948, gap +0.0270; + ten past outcomes -21% (z -4.0); + three kinds of player 63% (z 6.9) EXPLAINS; + both 58% (z 6.0) EXPLAINS
+    all parts           0.6984, gap +0.0306; + ten past outcomes -9% (z -3.0); + three kinds of player 65% (z 5.7) EXPLAINS; + both 56% (z 4.6) EXPLAINS
+  restless: our network 0.6434
+    the smallest rule   0.6933, gap +0.0499; + ten past outcomes 9% (z 1.9); + three kinds of player 63% (z 4.6) EXPLAINS; + both 67% (z 4.7) EXPLAINS
+    all parts           0.6864, gap +0.0430; + ten past outcomes -1% (z -0.4); + three kinds of player 62% (z 5.5) EXPLAINS; + both 62% (z 5.2) EXPLAINS
+  four-losses: our network 1.1357
+    the smallest rule   1.1592, gap +0.0235; + ten past outcomes -8% (z -0.6); + three kinds of player 51% (z 3.1) EXPLAINS; + both 33% (z 1.9)
+    all parts           1.1621, gap +0.0263; + ten past outcomes -2% (z -0.2); + three kinds of player 67% (z 5.6) EXPLAINS; + both 45% (z 2.8)
+
+3. SWAPPED LISTS. Rows: whose list of parts; columns: the game that it is fitted to, with new numbers. Share of the best model here
+                 parts      bahrami     restless    two-armed      horizon          fan  four-losses
+  bahrami            9      [96.2%]        93.8%        96.6%        98.0%        99.8%        92.2%
+  restless           7        94.9%      [93.3%]        98.4%        98.3%        99.8%        90.0%
+  two-armed          8        95.0%        93.9%      [99.1%]        97.9%       100.0%        88.9%
+  horizon            7        93.4%        92.3%        96.8%      [97.2%]        99.3%        87.9%
+  fan                6        93.0%        91.3%        95.7%        99.3%      [98.8%]        87.8%
+  four-losses        5        92.5%        91.3%        96.4%        98.4%        99.6%      [90.6%]
+  none               0        85.6%        85.7%        77.8%        93.4%        95.5%        68.6%
+  all parts         15        95.7%        94.2%        97.6%        98.0%        99.9%        89.5%
+  other lists lose, points          2.5          0.8          2.3         -1.1         -0.9          1.3
+  worst list for it     four-losses          fan          fan    two-armed      horizon          fan
+    z, own list better          8.4          4.1          4.8         -1.7         -2.5          2.1
+  On average the lists of other games are 0.8 points behind the game's own (limit 1.0): THE LISTS CAN BE SWAPPED: one common rule is possible, but which part a game needs cannot be said
+
+43 minutes.

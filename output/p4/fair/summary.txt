@@ -1,0 +1,72 @@
+Paper 4: was the test between one network for all games and one for each game fair? 2026-12-28 05:09. Judged on validation people; test people were not read.
+Loss of a choice: the average over the starts, as in the registered scoring.
+
+Loss per choice
+                                         bahrami    restless   two-armed     horizon         fan four-losses     average
+  own, job 12                             0.6678      0.6434      0.4420      0.2916      0.3508      1.1357      0.5886
+  own, 9,000                              0.6597      0.6483      0.4399      0.2893      0.3486      1.1347      0.5868
+  own, price 0.0001                       0.6662      0.6512      0.4416      0.2901      0.3484      1.1373      0.5891
+  all, job 12                             0.7036      0.6925      0.4732      0.3002      0.3716      1.1674      0.6181
+  all, 3,000 each                         0.6824      0.6743      0.4631      0.2969      0.3666      1.1454      0.6048
+  all, 3,000 each, price 0.0001           0.6790      0.6686      0.4584      0.2923      0.3642      1.1494      0.6020
+  all, wide                               0.6637      0.6399      0.4541      0.2924      0.3625      1.1285      0.5902
+  standard model, six kinds               0.7613      0.7240      0.4615      0.2961      0.3617      1.2287
+  ceiling                                 0.6877      0.6619      0.4441      0.2899      0.3460      1.1643
+
+Share of what the best model here predicts above chance
+                                         bahrami    restless   two-armed     horizon         fan four-losses     average
+  own, job 12                              98.9%       99.5%       99.2%       99.4%       98.6%       97.2%       98.8%
+  own, 9,000                              100.0%       98.9%      100.0%      100.0%       99.2%       97.6%       99.3%
+  own, price 0.0001                        99.1%       98.5%       99.3%       99.8%       99.3%       96.6%       98.8%
+  all, job 12                              94.0%       92.9%       86.8%       97.3%       92.6%       84.9%       91.4%
+  all, 3,000 each                          96.9%       95.4%       90.8%       98.1%       94.1%       93.4%       94.8%
+  all, 3,000 each, price 0.0001            97.3%       96.1%       92.7%       99.2%       94.7%       91.9%       95.3%
+  all, wide                                99.5%      100.0%       94.4%       99.2%       95.2%      100.0%       98.1%
+
+The network of all games against the game's own: nats per choice (lower limit; H1a asked for more than -0.0100), and the share of the own network's prediction that it keeps (lower limit)
+  all, job 12 against own, job 12
+    bahrami      -0.0358 (-0.0411)    95.0% (94.2%);  own is better with z = 11.6;  all against the standard model with six kinds: z = 13.2
+    restless     -0.0491 (-0.0583)    93.4% (91.8%);  own is better with z = 9.0;  all against the standard model with six kinds: z = 3.3
+    two-armed    -0.0313 (-0.0362)    87.6% (85.6%);  own is better with z = 10.0;  all against the standard model with six kinds: z = -2.4
+    horizon      -0.0086 (-0.0109)    97.9% (97.1%);  own is better with z = 6.2;  all against the standard model with six kinds: z = -2.3
+    fan          -0.0208 (-0.0240)    93.9% (92.9%);  own is better with z = 10.7;  all against the standard model with six kinds: z = -5.7
+    four-losses  -0.0317 (-0.0370)    87.4% (83.4%);  own is better with z = 10.3;  all against the standard model with six kinds: z = 4.5
+  all, 3,000 each against own, job 12
+    bahrami      -0.0146 (-0.0174)    98.0% (97.6%);  own is better with z = 8.5;  all against the standard model with six kinds: z = 18.8
+    restless     -0.0309 (-0.0382)    95.8% (94.7%);  own is better with z = 7.0;  all against the standard model with six kinds: z = 4.8
+    two-armed    -0.0211 (-0.0251)    91.6% (90.1%);  own is better with z = 8.3;  all against the standard model with six kinds: z = -0.4
+    horizon      -0.0053 (-0.0071)    98.7% (98.2%);  own is better with z = 5.0;  all against the standard model with six kinds: z = -0.5
+    fan          -0.0158 (-0.0187)    95.4% (94.5%);  own is better with z = 8.7;  all against the standard model with six kinds: z = -2.8
+    four-losses  -0.0097 (-0.0140)    96.1% (94.0%);  own is better with z = 3.8;  all against the standard model with six kinds: z = 6.3
+  all, wide against own, job 12
+    bahrami      +0.0041 (+0.0012)   100.6% (100.2%);  own is better with z = -2.3;  all against the standard model with six kinds: z = 21.4
+    restless     +0.0036 (-0.0014)   100.5% (99.8%);  own is better with z = -1.2;  all against the standard model with six kinds: z = 7.3
+    two-armed    -0.0121 (-0.0154)    95.2% (94.0%);  own is better with z = 5.5;  all against the standard model with six kinds: z = 1.8
+    horizon      -0.0008 (-0.0018)    99.8% (99.5%);  own is better with z = 1.2;  all against the standard model with six kinds: z = 3.1
+    fan          -0.0117 (-0.0145)    96.6% (95.8%);  own is better with z = 6.9;  all against the standard model with six kinds: z = -0.5
+    four-losses  +0.0072 (+0.0016)   102.9% (100.7%);  own is better with z = -2.1;  all against the standard model with six kinds: z = 8.0
+  all, 3,000 each against own, 9,000
+    bahrami      -0.0227 (-0.0259)    96.9% (96.4%);  own is better with z = 11.7;  all against the standard model with six kinds: z = 18.8
+    restless     -0.0260 (-0.0337)    96.5% (95.3%);  own is better with z = 5.4;  all against the standard model with six kinds: z = 4.8
+    two-armed    -0.0232 (-0.0275)    90.8% (89.3%);  own is better with z = 8.7;  all against the standard model with six kinds: z = -0.4
+    horizon      -0.0077 (-0.0100)    98.1% (97.5%);  own is better with z = 5.5;  all against the standard model with six kinds: z = -0.5
+    fan          -0.0180 (-0.0210)    94.8% (93.9%);  own is better with z = 9.9;  all against the standard model with six kinds: z = -2.8
+    four-losses  -0.0107 (-0.0155)    95.7% (93.3%);  own is better with z = 3.8;  all against the standard model with six kinds: z = 6.3
+  all, wide against own, 9,000
+    bahrami      -0.0040 (-0.0067)    99.5% (99.1%);  own is better with z = 2.3;  all against the standard model with six kinds: z = 21.4
+    restless     +0.0085 (+0.0009)   101.1% (100.1%);  own is better with z = -1.7;  all against the standard model with six kinds: z = 7.3
+    two-armed    -0.0142 (-0.0176)    94.4% (93.2%);  own is better with z = 6.4;  all against the standard model with six kinds: z = 1.8
+    horizon      -0.0031 (-0.0043)    99.2% (98.9%);  own is better with z = 4.1;  all against the standard model with six kinds: z = 3.1
+    fan          -0.0139 (-0.0167)    96.0% (95.1%);  own is better with z = 8.3;  all against the standard model with six kinds: z = -0.5
+    four-losses  +0.0061 (+0.0009)   102.4% (100.4%);  own is better with z = -1.8;  all against the standard model with six kinds: z = 8.0
+
+The game's own network against the standard model with six kinds: z (nats per choice)
+  own, job 12                          22.7 (+0.093)    7.8 (+0.081)    5.1 (+0.020)    3.4 (+0.005)    9.1 (+0.011)    7.1 (+0.093)
+  own, 9,000                           23.1 (+0.102)    7.8 (+0.076)    5.7 (+0.022)    4.7 (+0.007)   10.3 (+0.013)    7.3 (+0.094)
+
+The rules set before the run
+  Longer training for the network of all games: +0.0133 nats per choice better -> the registered networks get the longer training
+  Own networks with 9,000 steps: +0.0018 better -> 3,000 steps are enough
+  Price 0.0001: +0.6% of what can be predicted -> the list of prices stays
+
+150 minutes.

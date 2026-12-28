@@ -1,0 +1,8 @@
+Paper 4: the split of mkrtchian, locked 2026-12-23 11:17 by scripts/84_p4_split_more.py
+
+mkrtchian: 50 people -> train 30, validation 10, test 10
+    session 1: 50 people, 3 marked as excluded by the authors
+    session 2: 50 people, 3 marked as excluded by the authors
+    SHA-256 of the list of test people: 1c051082fee7e5d25f33dab1fb0716f04d402f04ea280bf3da91545619e35fb6
+    SHA-256 of the whole split:          5cb2ea15d7971d6779b14cab9b33a5174386096515399aa59a5fbb69ea9bea29
+seed 20261222

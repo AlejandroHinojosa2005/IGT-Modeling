@@ -1,0 +1,22 @@
+Paper 4, exploration: which part is missing from the one rule on Fan's players? 2026-12-27 12:01
+591 people to learn from, 197 validation people to judge and to choose the parts. Test people were not read. Shares are of what the ceiling (GRU, 16 units) predicts above chance.
+
+The four copies: 94.8%. Adding: lapses +0.63% (z 6.2), replaying +0.41% (z 3.5), speeds +0.36% (z 4.2), bend +0.31% (z 3.9), shape +0.13% (z 1.9), mood +0.11% (z 1.2), slowing +0.07% (z 1.6), settling +0.07% (z 1.6), start +0.06% (z 1.6), comparing +0.06% (z 1.4), others +0.05% (z 1.1), looks -0.00% (z -0.1)
+The four copies + lapses: 95.4%. Adding: mood +0.37% (z 2.5), replaying +0.37% (z 2.9), settling +0.25% (z 4.1), speeds +0.21% (z 3.6), bend +0.19% (z 2.5), start +0.08% (z 2.8), shape +0.07% (z 1.4), comparing +0.05% (z 1.7), slowing +0.05% (z 0.9), looks +0.05% (z 2.1), others +0.05% (z 1.1)
+
+model                                                   loss    share of best (90% interval)  z: best beats it
+ceiling                                               0.3474            100.0% (100.0-100.0)               0.0
+4 copies                                              0.3654               94.8% (93.6-95.9)               8.4
+4 copies + lapses                                     0.3632               95.4% (94.2-96.5)               7.2
+4 copies + all parts                                  0.3518               98.7% (98.1-99.3)               3.9
+
+All parts but one. What is lost without it: speeds +0.72% (z 5.0), others +0.38% (z 3.4), replaying +0.36% (z 3.2), slowing +0.31% (z 3.1), bend +0.26% (z 2.4), start +0.18% (z 1.8), lapses +0.11% (z 2.2), comparing +0.07% (z 0.9), shape +0.01% (z 0.3), settling -0.02% (z -0.7), looks -0.03% (z -1.0), mood -0.05% (z -1.3)
+
+The last model of the search, its numbers: w [[-1.46, 2.63, -2.42, 0.85], [1.34, -0.28, -0.66, -1.92], [4.95, 1.37, 3.83, 0.5], [-1.29, -1.89, -1.27, -0.12]]; speeds when chosen [0.85, 0.1, 0.28, 0.93], when not [0.17, 0.18, 1.0, 0.75]; lapses: lapse -2.99
+
+Where the ceiling is better, in thousandths of a nat per choice (first the four copies, then the last model)
+  by choice within a game: 1: 23/23, 2: 6/6, 3: 33/28, 4: 15/12, 5: 29/24, 6: 19/16, 7: 13/10, 8: 18/16, 9: 14/13, 10: 11/11
+  by what came before: after a gain, stayed: -1/-2 (52% of choices); after a gain, switched: 113/112 (7% of choices); after a loss, stayed: 52/60 (14% of choices); after a loss, switched: 2/-16 (13% of choices)
+  when the four copies say that the right option has this chance -> how often it was chosen: 2% -> 3%, 4% -> 5%, 10% -> 9%, 25% -> 22%, 45% -> 38%, 52% -> 59%, 76% -> 79%, 90% -> 90%, 95% -> 95%, 98% -> 97%
+
+2 minutes.

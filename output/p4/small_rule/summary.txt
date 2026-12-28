@@ -1,0 +1,60 @@
+Paper 4: how far does a small rule go, and is H1a fair now? 2026-12-28 12:17. Judged on validation people; test people were not read.
+
+1. ROOM. Loss per choice, the average over the starts
+                                                     bahrami      restless     two-armed       horizon           fan   four-losses
+  own network, small                                  0.6678        0.6434        0.4420        0.2916        0.3508        1.1357
+  own network, more room                              0.6541        0.6458        0.4400        0.2902        0.3498        1.1348
+  one network for all games, more room                0.6637        0.6399        0.4541        0.2924        0.3625        1.1285
+  standard model, six kinds                           0.7613        0.7240        0.4615        0.2961        0.3617        1.2287
+  More room makes the own networks +0.0028 better on average (limit 0.002) -> ALL REGISTERED NETWORKS GET MORE ROOM
+  H1a: shared against own, nats per choice           -0.0096       +0.0059       -0.0141       -0.0021       -0.0127       +0.0063
+    lower limit (must be above -0.0100)           -0.0124 NO   -0.0014 yes    -0.0174 NO   -0.0032 yes    -0.0155 NO   +0.0019 yes
+    part of the own network's prediction kept          98.7%        100.8%         94.4%         99.5%         96.3%        102.5%
+  H1b: own against six kinds, z                         23.5           6.7           5.6           5.4           9.5           7.3
+
+2. RULES. Share of what the best network predicts (numbers in the rule). More than 100%: better than every network
+                                                     bahrami      restless     two-armed       horizon           fan   four-losses
+  1 copy + habits, 1 kind                         83.1% (10)    91.5% (10)     73.0% (8)     92.8% (8)     94.1% (8)    84.0% (10)
+  1 copy + habits, 3 kinds                        88.5% (33)    94.5% (33)    88.6% (27)    96.3% (27)    97.7% (27)    91.9% (33)
+  1 copy + habits, 6 kinds                        90.4% (66)    96.2% (66)    90.7% (54)    96.8% (54)    98.7% (54)    95.4% (66)
+  2 copies + habits, 1 kind                       88.7% (16)    91.9% (16)    76.9% (14)    93.3% (14)    95.4% (14)    87.6% (16)
+  2 copies + habits, 3 kinds                      91.7% (51)    96.2% (51)    90.6% (45)    96.7% (45)    98.6% (45)    94.9% (51)
+  2 copies + habits, 6 kinds                     92.9% (102)   97.2% (102)    92.5% (90)    96.9% (90)    99.4% (90)   97.0% (102)
+  4 copies + habits, 1 kind                       90.0% (28)    92.4% (28)    79.6% (26)    94.1% (26)    96.0% (26)    89.7% (28)
+  4 copies + habits, 3 kinds                      93.0% (87)    97.0% (87)    92.8% (81)    96.9% (81)    99.0% (81)    96.8% (87)
+  4 copies + habits, 6 kinds                     93.7% (174)   97.6% (174)   94.8% (162)   97.3% (162)   99.7% (162)   97.2% (174)
+  4 copies, no habits, 1 kind                     84.0% (24)    85.4% (24)    77.9% (24)    93.2% (24)    95.4% (24)    68.0% (24)
+  4 copies, no habits, 3 kinds                    89.4% (75)    90.6% (75)    91.8% (75)    96.4% (75)    98.8% (75)    82.2% (75)
+  4 copies, no habits, 6 kinds                   91.4% (150)   92.0% (150)   93.7% (150)   96.8% (150)   99.7% (150)   84.1% (150)
+  the common rule, 1 kind                         94.1% (99)    95.4% (99)    97.1% (97)    95.7% (97)    99.4% (97)    93.2% (99)
+  the common rule, 3 kinds                       96.9% (300)   99.3% (300)   98.8% (294)   99.4% (294)  100.5% (294)   99.8% (300)
+  the common rule, 6 kinds                       97.8% (600)   99.7% (600)   99.6% (588)   99.9% (588)  100.8% (588)  100.9% (600)
+  standard model, six kinds                            85.4%         88.7%         91.5%         98.5%         96.5%         61.1%
+
+  The small rule (4 copies + habits) with three kinds of player
+    z, the best network is better                       17.4           4.6           8.8           7.0           4.5           1.2
+    z, better than the standard model, six kinds          13.9           6.5           0.9          -3.4           8.0           7.2
+    z, better than without the habits                    7.2           6.8           2.7           2.0           1.5           6.3
+    verdict                                       not enough   COMES CLOSE    not enough   COMES CLOSE        ENOUGH   COMES CLOSE
+
+  H6c for the common rule: three kinds of player against one
+    z                                                    6.3           4.7           3.3          10.0           6.4           3.8
+    part of the gap to the best network closed           48%           85%           60%           86%          194%           98%
+  In the long games: H6c CAN STAND
+
+3. A LOOK AT THE KINDS (1 copy + habits, three kinds; described only). value: what a gain, a loss, a win as such, and being chosen add to the memory; speed: of that memory when chosen and when not; stay and route: pull and speed
+  bahrami: rows sorted to a kind with a chance above 90%: 84%
+     44% of rows: gain +4.44, chosen -5.76; speed 0.73 and 0.00; stay +2.05 at 0.73; route +0.66 at 0.19
+     29% of rows: gain +4.63, chosen -5.73; speed 1.00 and 0.09; stay +3.64 at 0.18; route +1.46 at 0.30
+     27% of rows: gain +2.44, chosen -3.30; speed 1.00 and 0.34; stay +5.69 at 0.26; route +2.41 at 0.21
+  restless: rows sorted to a kind with a chance above 90%: 83%
+     39% of rows: gain +4.83, chosen -5.50; speed 0.74 and 0.11; stay +4.78 at 0.14; route +2.31 at 0.19
+     31% of rows: gain +9.03, chosen -10.64; speed 1.00 and 0.12; stay +5.28 at 0.34; route +2.02 at 0.14
+     30% of rows: gain +7.80, chosen -9.04; speed 1.00 and 0.08; stay +4.11 at 0.06; route +2.12 at 0.17
+  four-losses: rows sorted to a kind with a chance above 90%: 89%
+     48% of rows: gain +1.67, loss -1.48, won or lost -0.89, chosen -0.68; speed 0.86 and 0.19; stay +4.16 at 0.15; route +1.98 at 0.18
+     35% of rows: gain +0.49, loss -0.53, won or lost -0.10, chosen -1.83; speed 1.00 and 0.26; stay +4.98 at 0.19; route +1.61 at 0.14
+     17% of rows: gain +0.62, loss -1.25, won or lost +1.03, chosen -1.25; speed 0.99 and 0.27; stay +5.21 at 0.17; route +1.81 at 0.21
+    27 people played twice: the same kind in both 89%, by chance 38%
+
+49 minutes.

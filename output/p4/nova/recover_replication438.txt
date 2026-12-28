@@ -1,0 +1,25 @@
+Can the test be fooled? Made-up players, one for each person of replication438, with that person's numbers. 2026-12-27 16:06
+
+Players who follow habit:
+  habit+momentum                   against NOVA + habit    -67.1, z  -4.89, better for 29%
+  habit+gearstay                   against NOVA + habit     -0.4, z  -0.04, better for 43%
+  habit+side                       against NOVA + habit     -3.2, z  -0.26, better for 41%
+  habit+average                    against NOVA + habit    -70.0, z  -6.90, better for 29%
+
+Players who follow habit+momentum:
+  habit+momentum                   against NOVA + habit  +1009.1, z  11.70, better for 64%
+  habit+gearstay                   against NOVA + habit   +780.9, z  10.44, better for 64%
+  numbers found back (rank correlation over people; group true, group found): Arew 0.65 (0.61, 0.60); Apun 0.65 (0.30, 0.28); Kprime 0.53 (0.27, 0.24); betaF 0.78 (0.81, 0.81); betaP 0.84 (-2.37, -2.35); alpha 0.38 (0.46, 0.58); Q0 0.54 (0.37, 0.21); D 0.43 (0.97, 0.97); betaH 0.45 (1.55, 1.41); bm 0.68 (2.63, 2.63); tau 0.55 (0.24, 0.24)
+
+Players who follow habit+gearstay:
+  habit+momentum                   against NOVA + habit   +813.2, z   8.94, better for 58%
+  habit+gearstay                   against NOVA + habit  +1245.6, z  11.45, better for 67%
+  numbers found back (rank correlation over people; group true, group found): Arew 0.69 (0.54, 0.51); Apun 0.63 (0.28, 0.25); Kprime 0.50 (0.36, 0.31); betaF 0.80 (1.05, 1.14); betaP 0.81 (-2.85, -2.67); alpha 0.40 (0.47, 0.60); Q0 0.53 (1.21, 0.99); D 0.40 (0.98, 0.98); betaH 0.47 (1.79, 1.63); bg 0.77 (2.27, 2.05); p12 0.17 (0.05, 0.05); p21 0.42 (0.02, 0.01)
+
+Players who follow habit+momentum+side+average:
+  habit+momentum                   against NOVA + habit  +1106.7, z  11.60, better for 69%
+  habit+momentum+side              against NOVA + habit  +1168.4, z  11.98, better for 68%
+  habit+momentum+side+average      against NOVA + habit  +1470.1, z  15.19, better for 77%
+  numbers found back (rank correlation over people; group true, group found): Arew 0.51 (0.70, 0.63); Apun 0.56 (0.25, 0.22); Kprime 0.55 (0.25, 0.25); betaF 0.74 (0.72, 0.87); betaP 0.81 (-2.66, -2.85); alpha 0.48 (0.52, 0.69); Q0 0.50 (1.12, 0.41); D 0.33 (0.95, 0.95); betaH 0.48 (0.45, 0.52); bm 0.67 (2.77, 2.88); tau 0.56 (0.23, 0.21); pA 0.44 (0.13, 0.01); pB 0.49 (0.08, 0.10); pC 0.62 (0.11, 0.10); bA 0.69 (0.66, 0.44)
+
+People, replication438: momentum minus gears +63.6, z 1.08

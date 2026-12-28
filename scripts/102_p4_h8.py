@@ -5,6 +5,7 @@ Two copies of the option-wise DisRNN (script 80), trained on the same 496 IGT pl
   from people      learns the deck that the person chose
   from Minitaur    learns the four probabilities that Minitaur gave before each of those choices (transcripts with new letters for the decks, script 89)
 Everything else is the same: the people, the 80/20 split into training and validation (by person), the settings, the starts, the order of the batches, the scale of the outcomes.
+The network has more room than script 80's first size: 6 variables for each option, 3 for the task, layers of 16 units, as every registered network (script 113; changed December 28, 2026).
 Prices 0.0003, 0.001, 0.003, 0.01 and three starts. Each copy gets its own price by the plan's rule: the largest that keeps 98% of what the best price predicts above chance, on the validation
 people, about the thing that this copy learns.
 H8: on the 104 IGT players that neither Centaur nor Minitaur was trained on, choices 2 to 100, the copy from Minitaur predicts the person's choices better: z > 1.645, paired over people. The loss
@@ -23,7 +24,7 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); RES = os.path.join(ROOT, "output", "p4", "score")
 def load(name, file): s = importlib.util.spec_from_file_location(name, os.path.join(HERE, file)); m = importlib.util.module_from_spec(s); sys.modules[name] = m; s.loader.exec_module(m); return m
 N = load("p4soft", "80_p4_network.py"); import jax, jax.numpy as jnp
-PRICES, STARTS, STEPS, KEEP, Z95, BITS = [3e-4, 1e-3, 3e-3, 1e-2], [0, 1, 2], 3000, .98, 1.645, 1 / np.log(2); COPIES = ("from people", "from Minitaur"); D = {}
+PRICES, STARTS, STEPS, KEEP, Z95, BITS = [3e-4, 1e-3, 3e-3, 1e-2], [0, 1, 2], 3000, .98, 1.645, 1 / np.log(2); COPIES = ("from people", "from Minitaur"); D = {}; WIDE = dict(D=6, E=3, hidden=16)
 def objective(p, d, K, key, beta):
     """Script 80's, with a target for every option (the person's choice as 0 0 1 0, or four probabilities)."""
     lp, kl, _ = N.run(p, d, K, key, True); ll = (d["target"] * lp).sum(-1); return -(ll * d["score"]).sum() / d["score"].sum() + beta * sum(k.sum() for k in kl)
@@ -33,7 +34,7 @@ def lps(p, d): return np.concatenate([np.asarray(N.run(p, N.take(d, slice(a, a +
 def job(a):
     copy, price, start, steps, out = a; f = os.path.join(out, f"{copy.replace(' ', '_')}_{price}_{start}.pkl")
     if os.path.exists(f): return a, 0.
-    t0 = time.time(); tr, va = D[copy]; p, _ = N.train([tr], [va], price, seed=start, steps=steps, warmup=steps // 4, every=steps); r = dict(p=jax.tree_util.tree_map(np.asarray, p), loss=float(-(va["target"] * lps(p, va)).sum() / va["score"].sum()), info=[np.asarray(q) for q in N.information(p, va)]); pickle.dump(r, open(f + ".tmp", "wb")); os.replace(f + ".tmp", f); return a, (time.time() - t0) / 60
+    t0 = time.time(); tr, va = D[copy]; p, _ = N.train([tr], [va], price, seed=start, steps=steps, warmup=steps // 4, every=steps, **WIDE); r = dict(p=jax.tree_util.tree_map(np.asarray, p), loss=float(-(va["target"] * lps(p, va)).sum() / va["score"].sum()), info=[np.asarray(q) for q in N.information(p, va)]); pickle.dump(r, open(f + ".tmp", "wb")); os.replace(f + ".tmp", f); return a, (time.time() - t0) / 60
 def ready(d): D.update(d)
 def pack(choice, win, loss, scale, target=None):
     n, T = choice.shape; f = lambda v: np.asarray(v, np.float32); one = np.ones((n, T)); reset = 0 * one; reset[:, 0] = 1; return dict(choice=choice.astype(np.int32), gain=f(win / scale), loss=f(loss / scale), left=f(0 * one), reset=f(reset), score=f(one), seen=f(one), target=f(np.eye(4)[choice] if target is None else target), n_options=4, batch=64)
@@ -48,9 +49,9 @@ def train(people, teacher, out, prices, starts, steps, say):
         say(f"  {c:14s} predicted above chance, by price (nats per choice): " + ", ".join(f"{p:g}: {v:.4f}" for p, v in g.items()) + f" -> price {price:g}")
     return chosen, scale
 def reading(chosen, say):
-    IN, GIN = N.IN + ["h1", "h2", "h3", "h4", "g1", "g2"], N.GIN + ["h1", "h2", "h3", "h4", "g1", "g2"]; say("\nWhat each copy carries from trial to trial (exploratory): numbers of an option (h) and of the task (g) above 0.1 nats, in bits, and what they are updated with")
+    own = [f"h{j + 1}" for j in range(WIDE["D"])] + [f"g{j + 1}" for j in range(WIDE["E"])]; IN, GIN = N.IN + own, N.GIN + own; say("\nWhat each copy carries from trial to trial (exploratory): numbers of an option (h) and of the task (g) above 0.1 nats, in bits, and what they are updated with")
     for c in COPIES:
-        for s, r in enumerate(chosen[c]): I = r["info"]; h = [j for j in range(4) if I[0][j] > .1]; e = [j for j in range(2) if I[1][j] > .1]; into = sorted({IN[k] for j in h for k in range(10) if I[2][j][k] > .1} | {GIN[k] for j in e for k in range(9) if I[3][j][k] > .1}, key=IN.index); say(f"  {c}, start {s}: " + (", ".join([f"h{j + 1} {BITS * I[0][j]:.2f}" for j in h] + [f"g{j + 1} {BITS * I[1][j]:.2f}" for j in e]) or "nothing") + "; from " + (", ".join(into) or "nothing"))
+        for s, r in enumerate(chosen[c]): I = r["info"]; h = [j for j in range(len(I[0])) if I[0][j] > .1]; e = [j for j in range(len(I[1])) if I[1][j] > .1]; into = sorted({IN[k] for j in h for k in range(len(IN)) if I[2][j][k] > .1} | {GIN[k] for j in e for k in range(len(GIN)) if I[3][j][k] > .1}, key=IN.index); say(f"  {c}, start {s}: " + (", ".join([f"h{j + 1} {BITS * I[0][j]:.2f}" for j in h] + [f"g{j + 1} {BITS * I[1][j]:.2f}" for j in e]) or "nothing") + "; from " + (", ".join(into) or "nothing"))
 def compare(chosen, scale, test, others, say):
     """test: choice, win, loss of the people who are scored; others: {name: log-probability, people x 99}."""
     ch, win, loss = test; d = pack(ch, win, loss, scale); L = {c: np.mean([(d["target"] * lps(r["p"], d)).sum(-1) for r in chosen[c]], 0)[:, 1:] for c in COPIES}; x = (L[COPIES[1]] - L[COPIES[0]]).sum(1); z = z_of(x); lost = (win - loss)[:, :-1] < 0; stay = ch[:, 1:] == ch[:, :-1]; T = ch.shape[1]

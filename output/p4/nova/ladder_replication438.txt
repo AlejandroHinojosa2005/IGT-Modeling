@@ -1,0 +1,11 @@
+The way from NOVA to the model with the three new parts, replication438 (438 people), held-out choices. 2026-12-27 15:57
+model                              numbers    log-lik    step      z better for  mean chance of the choice made | forward (71-100)    step      z
+nova                                     8   -43535.7                                                    0.3830           -13145.5
+habit                                    9   -43359.6  +176.1   5.70        53%                          0.3847           -13302.9  -157.3  -2.50
+habit+momentum                          11   -42377.8  +981.8   9.40        62%                          0.3923           -12657.5  +645.3   7.21
+habit+momentum+side                     14   -42190.5  +187.3   5.77        56%                          0.3938           -12793.2  -135.6  -5.61
+habit+momentum+side+average             15   -42039.1  +151.5   5.19        55%                          0.3951           -12797.8    -4.6  -0.21
+habit+gearstay                          12   -42441.4  +918.2   8.29        59%                          0.3921           -12973.2  +329.7   4.12
+momentum                                10   -42527.4  +832.2   7.38        57%                          0.3910           -12544.3  +758.6   6.53
+momentum+side+average                   14   -42123.0 +1236.6  11.11        68%                          0.3944           -12640.8  +662.1   5.90
+Steps: each model of the ladder against the one above it; the last three rows against NOVA + habit.

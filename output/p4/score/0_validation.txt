@@ -1,0 +1,39 @@
+Paper 4, VALIDATION people in the place of the test people: a test of the script, not a result, 2026-12-27 20:25
+
+task           people  choices   loss per choice: one network for all, the task's own, standard model, four copies, ceiling
+bahrami           189    27649   0.7036, 0.6678, 0.7613, 0.7713, 0.6877
+restless           48     9600   0.6925, 0.6434, 0.7240, 0.7504, 0.6619
+two-armed          48    14400   0.4732, 0.4420, 0.4615, 0.4968, 0.4441
+horizon            48    13440   0.3002, 0.2916, 0.2961, 0.3198, 0.2899
+fan               197    59100   0.3716, 0.3508, 0.3617, 0.3655, 0.3460
+four-losses        36    12600   1.1674, 1.1357, 1.2287, 1.2121, 1.1643
+
+H1a. One network for all tasks loses less than 0.01 nats per choice against each task's own network
+  bahrami      -0.0358, lower limit -0.0411: no
+  restless     -0.0491, lower limit -0.0583: no
+  two-armed    -0.0313, lower limit -0.0362: no
+  horizon      -0.0086, lower limit -0.0109: no
+  fan          -0.0208, lower limit -0.0240: no
+  four-losses  -0.0317, lower limit -0.0370: no
+  H1a does not hold (it must hold in every task)
+
+H1b. The network of all tasks beats the standard model
+  bahrami      z = 13.23 against Kalman filter +, six kinds: yes
+  restless     z = 3.29 against Kalman filter +, six kinds: yes
+  two-armed    z = -2.43 against Gershman's hybrid, six kinds: no
+  horizon      z = -2.29 against Wilson's model, six kinds: no
+  fan          z = -5.70 against Gershman's hybrid, six kinds: no
+  four-losses  z = 4.53 against wins and losses apart, six kinds: yes
+  H1b holds in 3 of 6 tasks
+
+H2. Told that more choices are left, the network chooses more freely
+  chance of the option with the lower average: 18.9% with 1 choice left, 16.1% with 6; z = -inf: no. The people themselves: 13.1% and 11.2%, z = -1.37
+
+H6. One rule: four copies
+  bahrami      a: keeps 85.6%, lower limit 83.6%: no; b: slowing z 8.2, +1.24% WINS, comparing z 3.7, +0.64% WINS, replaying z 2.5, +0.44% WINS: a rival wins; the smallest rule of the exploration keeps 96.0%
+  restless     a: keeps 85.6%, lower limit 81.9%: no; b: slowing z 2.1, +0.29% WINS, comparing z 4.1, +0.85% WINS, replaying z 3.3, +1.27% WINS: a rival wins; the smallest rule of the exploration keeps 93.4%
+  two-armed    a: keeps 78.2%, lower limit 73.8%: no; b: slowing z 3.2, +1.51% WINS, comparing z 0.9, +0.31%, replaying z 2.7, +1.02% WINS: a rival wins; the smallest rule of the exploration keeps 99.8%
+  horizon      a: keeps 92.6%, lower limit 91.7%: no; b: slowing z 2.1, +0.45% WINS, comparing z 5.3, +1.08% WINS, replaying z 3.5, +0.18%: a rival wins; the smallest rule of the exploration keeps 98.9%
+  fan          a: keeps 94.4%, lower limit 93.2%: no; b: slowing z 1.6, +0.07%, comparing z 1.4, +0.06%, replaying z 3.5, +0.41% WINS: a rival wins; the smallest rule of the exploration keeps 98.8%
+  four-losses  a: keeps 69.5%, lower limit 61.7%: no; b: slowing z 1.4, +1.75%, comparing z 1.2, +0.69%, replaying z 3.2, +1.25% WINS: a rival wins; the smallest rule of the exploration keeps 92.1%
+  H6a holds in 0 of 6 tasks, H6b in 0

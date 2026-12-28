@@ -1,0 +1,47 @@
+Paper 4, exploration: Fan et al., full run, 2026-12-23 17:32. 591 people to learn from, 197 validation people to judge (59100 choices). Test people were not read.
+Best model on the validation people: ceiling 16. Chance is 0.6931 nats per choice.
+
+model                               loss  got right   share of best (90% interval)  z: best beats it   floor, bits (SE)
+win-stay/lose-shift               0.5004     72.5%              55.5% (52.4-58.7)              22.6      0.214 (0.012)
+Gershman's hybrid                 0.4172     81.6%              79.5% (77.8-81.1)              22.2      0.334 (0.012)
+the one rule, 1 copy              0.4086     82.6%              82.0% (80.1-83.7)              17.1      0.347 (0.012)
+the one rule, 2 copies            0.3683     82.7%              93.6% (92.3-94.6)              10.0      0.405 (0.013)
+the one rule, 3 copies            0.3680     82.7%              93.7% (92.4-94.8)               9.5      0.405 (0.013)
+the one rule, 4 copies            0.3655     83.3%              94.4% (93.2-95.4)               8.9      0.409 (0.013)
+our network, price 0.0003         0.3503     83.7%              98.8% (98.2-99.3)               4.1      0.431 (0.012)
+our network, price 0.001          0.3576     83.5%              96.7% (96.0-97.3)               8.6      0.420 (0.012)
+our network, price 0.003          0.3684     82.6%              93.5% (92.4-94.6)              10.7      0.405 (0.013)
+our network, price 0.01           0.3755     82.1%              91.5% (90.3-92.6)              13.5      0.395 (0.013)
+ceiling, 16 units                 0.3460     84.9%           100.0% (100.0-100.0)               0.0      0.437 (0.012)
+ceiling, 64 units                 0.3479     84.9%              99.5% (99.2-99.7)               3.7      0.434 (0.012)
+
+The floor. A player carried at least 0.437 bits about the past to each choice, on average (SE 0.012); for the middle half of the players 0.36 to 0.55. A choice between two options holds at most 1 bit.
+
+Enough: what our network carries. The least memory that predicts as well lies between the two numbers of a row.
+   price  start   floor  enough  share of best   open variables (bits for one option)         updated with
+  0.0003      0   0.427  33.073          98.0%   h1 3.78, h2 1.13, h3 4.48, h4 5.60, g2 3.10  chosen, gain, loss, h1, h3, h4, g2
+  0.0003      1   0.428  35.742          98.2%   h1 2.91, h2 3.67, h3 5.39, h4 1.67, g1 3.92, g2 4.54 chosen, gain, loss, h1, h2, h3, h4, g1, g2
+  0.0003      2   0.427  32.987          97.9%   h1 5.92, h3 3.87, h4 3.08, g1 3.22, g2 4.00  chosen, gain, loss, h1, h3, h4, g1, g2
+   0.001      0   0.410  14.703          94.6%   h1 1.75, h3 0.34, h4 5.26                    chosen, gain, loss, h1
+   0.001      1   0.415  18.912          95.5%   h2 2.06, h3 5.19, g1 2.46, g2 1.96           chosen, gain, loss, h2, g2
+   0.001      2   0.408  13.043          94.3%   h1 5.29, g2 2.46                             chosen, gain, loss, h1
+   0.003      0   0.399   8.561          92.3%   h4 4.28                                      chosen, gain, loss
+   0.003      1   0.398   8.451          92.1%   h3 4.22                                      chosen, gain, loss
+   0.003      2   0.398   8.507          92.2%   h1 4.25                                      chosen, gain, loss
+    0.01      0   0.375   6.324          87.6%   h4 3.16                                      chosen, gain, loss
+    0.01      1   0.375   6.301          87.6%   h2 3.15                                      chosen, gain, loss
+    0.01      2   0.376   6.312          87.7%   h1 3.16                                      chosen, gain, loss
+
+The price that the plan would choose (the largest that keeps 98% of the best network): 0.0003. Shares: 0.0003: 100.0%, 0.001: 97.1%, 0.003: 94.9%, 0.01: 92.7%
+
+The one rule, best fit with each number of copies. Fed: for being chosen, for each unit of gain, for each unit of loss, for won against lost. Speeds: when chosen, when not
+  1: fed +0.22, +1.38, -2.19, +0.56; speeds 0.79, 0.00
+  2: fed -1.74, +1.03, -2.13, +0.63; speeds 0.90, 0.23 | fed +7.58, -0.87, +3.30, -0.65; speeds 0.11, 0.82
+  3: fed +5.63, -1.24, +2.24, +0.13; speeds 0.12, 0.98 | fed -2.09, +0.99, -2.24, +0.85; speeds 0.84, 0.19 | fed +1.53, +0.33, +0.59, -0.79; speeds 0.24, 0.13
+  4: fed +1.41, -0.43, +0.21, -0.70; speeds 0.14, 0.45 | fed -0.80, +1.88, -1.52, +0.48; speeds 0.89, 0.16 | fed -2.08, -1.14, -1.10, +0.16; speeds 0.91, 0.66 | fed +4.43, +0.32, +2.12, +0.07; speeds 0.36, 0.98
+
+The hybrid's weights: side -0.00, value +1.57, uncertainty -0.19, value/total uncertainty +0.11
+
+Share of best by the labels on the screen: fluctuating/steady: 4 copies 96%, network 100%, hybrid 80%; steady/fluctuating: 4 copies 95%, network 98%, hybrid 79%; both fluctuating: 4 copies 93%, network 98%, hybrid 80%; both steady: 4 copies 94%, network 99%, hybrid 79%
+
+7 minutes.

@@ -1,0 +1,168 @@
+Paper 4, the check on simulated players (full run), 2026-12-23 12:16. 576 networks, 3000 steps each (twice that for Together), 0.0 hours.
+The players here and in script 78 differ by at most 3.5e-04 in log-probability. The rules for passing are at the top of scripts/81_p4_simcheck.py.
+
+=== Bahrami
+player                   can be   price   found, %  variables  global  inputs that open
+                      predicted           by start     (rule)
+averager                  0.234   0.003    100 100    1/1 (1)     0/0  chosen, gain | chosen, gain  PASS
+win counter               0.574    0.01    100 100    1/1 (2)     0/0  chosen | chosen  PASS
+NOVA                      0.287    0.01      98 98    1/1 (3)     0/0  chosen | chosen  PASS
+NOVA + habit              0.244   0.003      98 97    2/2 (4)     0/0  chosen | chosen  PASS
+loss reactor              0.221   0.003      97 97    1/1 (4)     0/0  chosen | chosen  PASS
+explorer                  0.413    0.01      99 99    1/1 (2)     0/0  chosen | chosen  PASS
+forgetter                 0.431    0.01      99 99    1/1 (2)     0/0  chosen | chosen  PASS
+reactor                   0.662    0.01    100 100    1/1 (1)     0/0  chosen | chosen  PASS
+scientist                 0.278    0.01      98 98    1/1 (2)     0/0  chosen, gain | chosen, gain  PASS
+rememberer                0.357   0.003      97 97    1/1 (4)     0/0  chosen, gain | chosen, gain  PASS
+extremes                  0.328   0.003      99 98    3/3 (3)     0/0  chosen, gain | chosen, gain  PASS
+no learning               0.031   0.003    100 100    1/1 (1)     0/0  chosen | chosen  PASS
+random                    0.000    0.01          -    0/0 (0)     0/0  none | none  PASS
+averagers who differ      0.524   0.003      94 94    2/2 (4)     0/0  chosen, gain | chosen  described
+Bahrami: 12 of 12 judged players pass; random players open nothing. THE DATA SET PASSES
+
+=== Restless
+player                   can be   price   found, %  variables  global  inputs that open
+                      predicted           by start     (rule)
+averager                  0.209    0.01      99 97    1/1 (1)     0/0  chosen, gain | chosen, gain  PASS
+win counter               0.613    0.01    100 100    1/1 (2)     0/0  chosen | chosen  PASS
+NOVA                      0.279    0.01      98 98    1/1 (3)     0/0  chosen | chosen  PASS
+NOVA + habit              0.304   0.003      98 98    2/2 (4)     0/0  chosen | chosen  PASS
+loss reactor              0.185   0.003      98 98    1/1 (4)     0/0  chosen, gain | chosen, gain  PASS
+explorer                  0.371    0.01      99 99    1/1 (2)     0/0  chosen | chosen  PASS
+forgetter                 0.391    0.01      99 99    1/1 (2)     0/0  chosen | chosen  PASS
+reactor                   0.645    0.01    100 100    1/1 (1)     0/0  chosen | chosen  PASS
+scientist                 0.256    0.01      98 98    1/1 (2)     0/0  chosen, gain | chosen, gain  PASS
+rememberer                0.302   0.001      97 97    3/2 (4)     0/0  chosen, gain | chosen, gain  PASS
+extremes                  0.289   0.001      99 98    2/2 (3)     0/0  chosen, gain | chosen, gain  PASS
+no learning               0.034   0.003    100 100    1/1 (1)     0/0  chosen | chosen  PASS
+random                    0.000    0.01          -    0/0 (0)     0/0  none | none  PASS
+averagers who differ      0.425   0.003      93 91    2/1 (4)     0/0  chosen, gain | chosen, gain  described
+Restless: 12 of 12 judged players pass; random players open nothing. THE DATA SET PASSES
+
+=== Two-armed
+player                   can be   price   found, %  variables  global  inputs that open
+                      predicted           by start     (rule)
+averager                  0.117   0.003      99 99    1/1 (1)     0/0  chosen, gain, loss | chosen, gain, loss  PASS
+win counter               0.350   0.003      98 98    2/1 (2)     0/0  chosen, loss | chosen, loss  PASS
+NOVA                      0.195   0.003      99 98    1/1 (3)     0/0  chosen, gain, loss | chosen, gain, loss  PASS
+NOVA + habit              0.165   0.003      98 98    1/1 (4)     0/0  chosen, gain, loss | chosen, gain, loss  PASS
+loss reactor              0.219   0.003      98 97    1/1 (4)     0/0  chosen, gain, loss | chosen, gain, loss  PASS
+explorer                  0.206   0.003      99 99    1/1 (2)     0/0  chosen, gain, loss | chosen, gain, loss  PASS
+forgetter                 0.198   0.003      99 99    1/1 (2)     0/0  chosen, gain, loss | chosen, gain, loss  PASS
+reactor                   0.134    0.01    100 100    1/2 (1)     0/0  chosen, loss | chosen, loss  FAIL: 2 option variables (rule: 1)
+scientist                 0.267   0.003      98 98    1/1 (2)     0/0  chosen, gain, loss | chosen, gain, loss  PASS
+rememberer                0.380   0.003      99 99    2/2 (4)     0/0  chosen, gain, loss | chosen, gain, loss  PASS
+extremes                  0.189   0.003      98 98    1/1 (3)     0/0  chosen, gain, loss | chosen, gain, loss  PASS
+no learning               0.022   0.003      98 98    1/1 (1)     0/0  chosen | chosen  PASS
+random                   -0.000    0.01          -    0/0 (0)     0/0  none | none  PASS
+loss attender             0.231   0.001    100 100    1/2 (1)     1/1  chosen, gain, loss | chosen, gain, loss  FAIL: 2 option variables (rule: 1)
+averagers who differ      0.126   0.001      66 65    1/1 (4)     1/1  chosen, gain, loss | chosen, gain, loss  described
+Two-armed: 11 of 13 judged players pass; random players open nothing. THE DATA SET PASSES
+
+=== Horizon
+player                   can be   price   found, %  variables  global  inputs that open
+                      predicted           by start     (rule)
+averager                  0.087   0.003      99 99    1/1 (1)     0/0  chosen, gain | chosen, gain  PASS
+win counter               0.388    0.01    100 100    1/1 (2)     0/0  chosen | chosen  PASS
+NOVA                      0.153   0.003      98 98    1/1 (3)     0/0  chosen | chosen  PASS
+NOVA + habit              0.117   0.001      97 99    1/1 (4)     0/0  chosen | chosen, gain  PASS
+loss reactor              0.187    0.01      99 99    1/1 (4)     0/0  chosen | chosen  PASS
+explorer                  0.246    0.01      98 98    1/1 (2)     0/0  chosen | chosen  PASS
+forgetter                 0.237    0.01      99 99    1/1 (2)     0/0  chosen | chosen  PASS
+reactor                   0.201    0.01    100 100    1/1 (1)     0/0  chosen | chosen  PASS
+scientist                 0.117    0.01      98 98    1/1 (2)     0/0  chosen, gain | chosen, gain  PASS
+rememberer                0.182    0.01      98 97    1/1 (4)     0/0  chosen, gain | chosen, gain  PASS
+extremes                  0.086   0.003      97 97    1/1 (3)     0/0  chosen, gain | chosen, gain  PASS
+no learning               0.016   0.001      99 99    1/1 (1)     0/0  chosen | chosen  PASS
+random                    0.000    0.01          -    0/0 (0)     0/0  none | none  PASS
+planner                   0.061   0.001     100 98    2/2 (2)     1/0  chosen, gain, left | chosen, gain, left  PASS
+averagers who differ      0.125   0.003      68 68    1/1 (4)     0/0  chosen, gain | chosen, gain  described
+Horizon: 13 of 13 judged players pass; random players open nothing. THE DATA SET PASSES
+
+=== Together
+player                   can be   price   found, %  variables  global  inputs that open
+                      predicted           by start     (rule)
+averager                  0.162   0.003      99 99    1/2 (1)     0/0  chosen, gain, loss | chosen, gain, loss  FAIL: 2 option variables (rule: 1)
+win counter               0.481   0.003      99 99    1/1 (2)     0/0  chosen, loss, left | chosen, loss, left  FAIL: choices left
+NOVA                      0.228   0.003      98 97    1/1 (3)     0/0  chosen, gain, loss | chosen, gain, loss  PASS
+NOVA + habit              0.208   0.001      99 98    3/3 (4)     0/0  chosen, gain, loss | chosen, gain, loss  PASS
+loss reactor              0.203   0.001      98 98    1/2 (4)     1/0  chosen, gain, loss | chosen, gain, loss  FAIL: 1 global variables (rule: 0)
+explorer                  0.309    0.01      98 98    1/1 (2)     0/0  chosen, gain, loss | chosen, gain, loss  PASS
+forgetter                 0.314    0.01      98 98    1/1 (2)     0/0  chosen, gain, loss | chosen, gain, loss  PASS
+reactor                   0.411   0.003      99 99    2/1 (1)     0/1  chosen, loss | chosen, loss  FAIL: 1 global variables (rule: 0); 2 option variables (rule: 1)
+scientist                 0.230   0.003      98 97    1/2 (2)     0/0  chosen, gain, loss | chosen, gain, loss  PASS
+rememberer                0.305   0.001      98 97    2/3 (4)     0/0  chosen, gain, loss | chosen, gain, loss, left  FAIL: choices left
+extremes                  0.223  0.0003      99 99    3/3 (3)     0/0  chosen, gain, loss | chosen, gain, loss  PASS
+no learning               0.026   0.003    100 100    1/1 (1)     0/0  chosen | chosen  PASS
+random                    0.000    0.01          -    0/0 (0)     0/0  none | none  PASS
+averagers who differ      0.300   0.003      87 87    2/2 (4)     0/0  chosen, gain, loss | chosen, gain, loss  described
+Together: 7 of 12 judged players pass; random players open nothing. THE DATA SET DOES NOT PASS
+
+=== The same players in a task the network never saw (% of what can be predicted; average of the starts at the chosen price)
+player                trained on      Bahrami   Restless  Two-armed    Horizon        IGT
+averager              Bahrami            100*        99         43         98         30 
+win counter           Bahrami            100*       100         38         95         68 
+NOVA                  Bahrami             98*        98         24         90         53 
+NOVA + habit          Bahrami             97*        98         23         85         55 
+loss reactor          Bahrami             97*        96         42         94         59 
+explorer              Bahrami             99*        99         -5         98         33 
+forgetter             Bahrami             99*        98        -19         98         35 
+reactor               Bahrami            100*       100       -243         65         78 
+scientist             Bahrami             98*        97         22         92          4 
+rememberer            Bahrami             97*        89         26         91         -9 
+extremes              Bahrami             99*        99         34         94         36 
+no learning           Bahrami            100*       100        100         98         98 
+averagers who differ  Bahrami             94*        92         -3         57         62 
+averager              Restless            97         98*        53         98         16 
+win counter           Restless           100        100*        36         95         67 
+NOVA                  Restless            98         98*        24         89         54 
+NOVA + habit          Restless            98         98*        22         88         56 
+loss reactor          Restless            97         98*        50         95         66 
+explorer              Restless            99         99*        -2         98         36 
+forgetter             Restless            99         99*       -14         99         38 
+reactor               Restless           100        100*      -242         65         78 
+scientist             Restless            96         98*        32         97        -13 
+rememberer            Restless            97         97*        46         93         -1 
+extremes              Restless            99         99*        52         97         35 
+no learning           Restless           100        100*       100         98         98 
+averagers who differ  Restless            94         92*        19         64         59 
+averager              Two-armed           56         53         99*        86         52 
+win counter           Two-armed           91         92         98*        99         88 
+NOVA                  Two-armed           85         87         98*        97         80 
+NOVA + habit          Two-armed           83         84         98*        98         77 
+loss reactor          Two-armed           59         48         98*        98         78 
+explorer              Two-armed           99         99         99*        99         93 
+forgetter             Two-armed           99         99         99*        99         93 
+reactor               Two-armed           83         84        100*       100         80 
+scientist             Two-armed           57         44         98*        95         61 
+rememberer            Two-armed           68         54         99*        93         10 
+extremes              Two-armed           49         49         98*        90         46 
+no learning           Two-armed           88         86         98*        98         82 
+averagers who differ  Two-armed           69         64         65*        60         62 
+averager              Horizon             54         45         65         99*         7 
+win counter           Horizon             92         93         22        100*        43 
+NOVA                  Horizon             92         92          8         98*        40 
+NOVA + habit          Horizon             85         85         21         98*        53 
+loss reactor          Horizon             85         79         38         99*        46 
+explorer              Horizon             99         98        -12         98*        25 
+forgetter             Horizon             99         99        -16         99*        34 
+reactor               Horizon             83         83        -49        100*        77 
+scientist             Horizon             74         55         52         98*        44 
+rememberer            Horizon             65         50         52         97*        61 
+extremes              Horizon             63         62         53         97*        12 
+no learning           Horizon             98         97         95         99*        94 
+averagers who differ  Horizon             65         50         45         68*        33 
+averager              Together            99*        99*        98*       100*       -34 
+win counter           Together           100*       100*        97*        99*        96 
+NOVA                  Together            98*        98*        95*        98*        91 
+NOVA + habit          Together            98*        99*        97*        99*        84 
+loss reactor          Together            97*        96*        98*       100*        83 
+explorer              Together           100*       100*        90*       100*        88 
+forgetter             Together           100*        99*        90*        99*        95 
+reactor               Together            99*        99*        98*       100*        92 
+scientist             Together            98*        98*        96*        99*      -111 
+rememberer            Together            97*        96*        98*        98*        61 
+extremes              Together           100*       100*        99*       100*        54 
+no learning           Together           100*       100*       100*        98*        98 
+averagers who differ  Together            94*        92*        64*        67*        73 
+* trained on this task. '.': too little to predict (less than 0.01 nats per choice). Below 0: worse than chance.

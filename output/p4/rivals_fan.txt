@@ -1,0 +1,27 @@
+Paper 4, exploration: why does the one rule fall short on Fan's players? 2026-12-27 11:14
+591 people to learn from, 197 validation people to judge. Test people were not read. Settings are chosen on the same validation people, so scores are a little too good.
+
+model                                           loss    share of best (90% interval)  z: best beats it
+ceiling, sees the labels                      0.3469            100.0% (100.0-100.0)               0.0
+ceiling without the labels                    0.3474              99.9% (99.7-100.1)               1.1
+4 copies                                      0.3654               94.7% (93.5-95.7)               8.7
+4 copies, + slowing                           0.3652               94.7% (93.6-95.8)               8.7
+4 copies, + comparing                         0.3652               94.7% (93.6-95.7)               9.0
+4 copies, + replaying                         0.3640               95.1% (94.0-96.0)               8.8
+4 copies, told the labels                     0.3649               94.8% (93.6-95.9)               8.5
+4 copies, told the labels, + slowing          0.3645               94.9% (93.8-95.9)               8.8
+4 copies, told the labels, + comparing        0.3647               94.9% (93.8-95.9)               8.8
+4 copies, told the labels, + replaying        0.3636               95.2% (94.1-96.2)               8.5
+4 copies, told the labels, + all three        0.3624               95.5% (94.6-96.4)               9.0
+
+Rivals against the copies (no labels): slowing z 1.6, +0.07%; comparing z 1.4, +0.06%; replaying z 3.5, +0.41% WINS
+
+Rivals against the copies (everyone told the labels): slowing z 1.8, +0.12%; comparing z 1.4, +0.06%; replaying z 3.3, +0.38% WINS
+
+The parts, fitted (everyone told the labels): slowing: slow [0.58, 0.23, -0.26, -3.5], fade 2.38; comparing: versus [0.6, -0.95, -0.15, -0.12], pace 0.3; replaying: back [[-0.14, -0.02, -0.1, -0.01], [-0.12, 0.03, -0.28, -0.12], [-0.26, -0.12, -0.02, -0.08]]
+The labels, fitted: like 0.12, label_chosen [0.07, -0.04, -0.18, 1.64], label_other [-0.03, -0.21, 5.79, -1.03]
+
+People differ. On the last 15 blocks the copies (told the labels) find 94.7% of what the ceiling finds. When both get an own temperature for each person, set on the first 15 blocks, it is 95.8%. The temperature adds +2.5% to the ceiling and +3.7% to the copies; middle half of the temperatures 0.82 to 1.28.
+The floor with this ceiling: 0.436 bits (SE 0.012)
+
+1 minutes.

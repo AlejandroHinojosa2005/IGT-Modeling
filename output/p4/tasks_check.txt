@@ -1,0 +1,37 @@
+Paper 4, what the loader of the training tasks gives, 2026-12-27 16:08. Counts only.
+bahrami, train: 565 people (13 more left out: fewer than 80% valid choices), 82588 choices to predict, 565 rows of 150, 4 options
+    outcomes: a win in 100%, a loss in 0%; divided by 61.4; largest after that 1.60; cues on the screen: 1; choices left: [0]
+bahrami, validation: 189 people (4 more left out: fewer than 80% valid choices), 27649 choices to predict, 189 rows of 150, 4 options
+    outcomes: a win in 100%, a loss in 0%; divided by 61.4; largest after that 1.60; cues on the screen: 1; choices left: [0]
+    test people of bahrami are refused, as they should be
+restless, train: 141 people (0 more left out: fewer than 80% valid choices), 28200 choices to predict, 141 rows of 200, 4 options
+    outcomes: a win in 100%, a loss in 0%; divided by 60.3; largest after that 1.46; cues on the screen: 1; choices left: [0]
+restless, validation: 48 people (0 more left out: fewer than 80% valid choices), 9600 choices to predict, 48 rows of 200, 4 options
+    outcomes: a win in 100%, a loss in 0%; divided by 60.3; largest after that 1.46; cues on the screen: 1; choices left: [0]
+    test people of witte are refused, as they should be
+two-armed, train: 141 people (0 more left out: fewer than 80% valid choices), 42300 choices to predict, 4230 rows of 10, 2 options
+    outcomes: a win in 100%, a loss in 0%; divided by 53.9; largest after that 1.76; cues on the screen: 4; choices left: [0]
+two-armed, validation: 48 people (0 more left out: fewer than 80% valid choices), 14400 choices to predict, 1440 rows of 10, 2 options
+    outcomes: a win in 100%, a loss in 0%; divided by 53.9; largest after that 1.76; cues on the screen: 4; choices left: [0]
+    test people of witte are refused, as they should be
+horizon, train: 141 people (0 more left out: fewer than 80% valid choices), 39480 choices to predict, 11280 rows of 10, 2 options
+    outcomes: a win in 100%, a loss in 0%; divided by 55.7; largest after that 1.74; cues on the screen: 7; choices left: [0, 1, 2, 3, 4, 5, 6]
+horizon, validation: 48 people (0 more left out: fewer than 80% valid choices), 13440 choices to predict, 3840 rows of 10, 2 options
+    outcomes: a win in 100%, a loss in 0%; divided by 55.7; largest after that 1.74; cues on the screen: 7; choices left: [0, 1, 2, 3, 4, 5, 6]
+    test people of witte are refused, as they should be
+fan, train: 591 people (0 more left out: fewer than 80% valid choices), 177300 choices to predict, 17730 rows of 10, 2 options
+    outcomes: a win in 66%, a loss in 30%; divided by 10.5; largest after that 5.04; cues on the screen: 4; choices left: [0]
+fan, validation: 197 people (0 more left out: fewer than 80% valid choices), 59100 choices to predict, 5910 rows of 10, 2 options
+    outcomes: a win in 66%, a loss in 30%; divided by 10.5; largest after that 4.19; cues on the screen: 4; choices left: [0]
+    test people of fan are refused, as they should be
+four-losses, train: 108 people (0 more left out: fewer than 80% valid choices; 1 left out because the authors excluded them), 37400 choices to predict, 187 rows of 200, 4 options
+    outcomes: a win in 24%, a loss in 29%; divided by 0.725; largest after that 1.38; cues on the screen: 3; choices left: [0]
+four-losses, validation: 36 people (0 more left out: fewer than 80% valid choices; 1 left out because the authors excluded them), 12600 choices to predict, 63 rows of 200, 4 options
+    outcomes: a win in 25%, a loss in 28%; divided by 0.725; largest after that 1.38; cues on the screen: 3; choices left: [0]
+    test people of aylward are refused, as they should be
+    test people of mkrtchian are refused, as they should be
+
+Witte's labels: choice 0 is option 1 in 100.0% of the choices; payoffs change from trial to trial by 3.4 (option 1 called F), 1.1 (called S); 3.2 and 1.3 for option 2 -> PASS
+Horizon: shown option 1 once, twice, three times: [2820, 5640, 2820] games; the file's 'info' there: [[-1.0], [0.0], [1.0]]
+
+ALL CHECKS PASSED

@@ -1,0 +1,12 @@
+Paper 4: the split of fan, locked 2026-12-23 11:17 by scripts/84_p4_split_more.py
+
+fan: 985 people -> train 591, validation 197, test 197
+    exp1_bandit_task_scale.csv: 501 people, 150300 rows
+    exp2_bandit_task_scale.csv: 484 people, 145200 rows
+    numbers in both files: 450; age and gender agree for 4% of them (by chance: 4%) -> different people
+    experiment 1: train 301, validation 100, test 100
+    experiment 2: train 290, validation 97, test 97
+    fewer than 80% of their choices there: 0 people (they keep their group; the exclusion comes later)
+    SHA-256 of the list of test people: c7a65514ae3e248fe80d9919662f4e97f2504fdc59f48aa8db0380193c3d1133
+    SHA-256 of the whole split:          61e6c88c1efcc9c449bf97ef69744645bcfa4af1a2a804d1e6838bebf45fb0cc
+seed 20261222

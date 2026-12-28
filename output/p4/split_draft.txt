@@ -1,0 +1,29 @@
+A look, not locked. 2026-12-22 21:21
+
+bahrami: 965 people -> train 578, validation 193, test 194
+    DataAllSubjectsRewards.csv; payoffs below zero: no
+    schedule 2: train 197, validation 66, test 66
+    schedule 3: train 187, validation 62, test 63
+    schedule 4: train 194, validation 65, test 65
+    fewer than 80% of their choices there: 19 people (they keep their group; the exclusion comes later)
+witte: 357 people -> train 214, validation 72, test 71
+    exclusions1_noPID.csv: 357 people, 357 rows
+    exclusions2_noPID.csv: 357 people, 357 rows
+    final2armedBanditSession1.csv: 236 people, 70800 rows; payoffs below zero: no
+    final2armedBanditSession2.csv: 177 people, 53100 rows; payoffs below zero: yes
+    finalHorizonSession1.csv: 236 people, 188800 rows; payoffs below zero: no
+    finalHorizonSession2.csv: 177 people, 141600 rows; payoffs below zero: no
+    finalQuestionnaireDataSession1.csv: 236 people, 236 rows
+    finalQuestionnaireDataSession2.csv: 177 people, 177 rows
+    finalRestlessSession1.csv: 236 people, 47200 rows; payoffs below zero: no
+    finalRestlessSession2.csv: 177 people, 35400 rows; payoffs below zero: no
+    both sessions: train 105, validation 35, test 35
+    no task data: train 71, validation 24, test 24
+    one session: train 38, validation 13, test 12
+    fewer than 80% of their choices there: 0 people (they keep their group; the exclusion comes later)
+dubois: 658 people -> train 395, validation 132, test 131
+    raw/user_*.mat: 658 files
+
+SHA-256 of the list of test people: 603bad588edfd838c549f83f814ffdb9f9a0eee60a105e1ad4af859667d8dbf8
+SHA-256 of the whole split:          6263219d9d7c6d6ee8e50066cf9d4c2520629bf7f500f0d441876bff7a1a092f
+seed 20261222; shares train 60%, validation 20%, test 20%

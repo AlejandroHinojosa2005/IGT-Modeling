@@ -1,0 +1,41 @@
+Paper 4, a check of the measures on made-up players, 2026-12-23 17:22. No person's data.
+
+The short game: 30 games of 10 choices, two options, half of them drift (as in Fan et al. and in Witte et al.). 150 players to learn from, 50 to choose with, 100 to test on
+              bits per choice                    share of what the player's own rule predicts, and z: does the ceiling (GRU) beat these copies?
+player         truth   floor  by group           1 copy         2 copies         3 copies         4 copies   ceiling   z, own rule against 4
+one copy       0.413   0.412     0.422   100.0%   -4.5     99.9%   -4.0     99.9%   -3.9     99.9%   -4.0      99.5%                     2.1
+three copies   0.333   0.334     0.343    94.9%    7.3     99.7%   -5.4     99.8%   -6.4     99.9%   -7.1      98.3%                     2.2
+slows down     0.381   0.384     0.395    98.8%    3.9     98.9%    3.3     99.0%    3.2     99.0%    3.2      99.7%                     5.8
+compares       0.413   0.421     0.430    98.3%    4.9     98.3%    4.7     99.3%   -1.0     99.2%    0.2      99.2%                     6.5
+no memory      0.000  -0.131     0.174   nothing to find
+
+The long game: one game of 150 choices, four options that all drift (as in Bahrami & Navajas). 300 players to learn from, 100 to choose with, 200 to test on
+              bits per choice                    share of what the player's own rule predicts, and z: does the ceiling (GRU) beat these copies?
+player         truth   floor  by group           1 copy         2 copies         3 copies         4 copies   ceiling   z, own rule against 4
+one copy       0.594   0.578     1.216    99.9%  -12.1     99.9%  -11.9     99.9%  -12.3    100.0%  -12.7      98.3%                     2.0
+three copies   0.491   0.477     0.947    96.4%    1.5     99.2%  -10.4     99.9%  -14.2     99.9%  -14.0      96.8%                     4.8
+slows down     0.409   0.365     1.053    96.7%    2.6     97.1%    0.9     97.3%   -0.5     97.5%   -1.5      97.2%                    17.7
+compares       0.526   0.487     0.960    97.5%   -2.4     97.7%   -3.6     98.1%   -5.9     98.4%   -7.4      97.0%                    12.8
+no memory      0.000  -0.066     0.442   nothing to find
+
+  one copy: a value, speed .5
+  three copies: a value, a win count, and a wish to alternate
+  slows down: a value whose speed is 1/2, 1/3, 1/4 ... with every look at the option (not below .1)
+  compares: a value, and stays or leaves by how the outcome compares with its recent average over all options
+  no memory: each player has favorite places, and nothing is learned
+
+  PASS  the floor is never above the truth: largest excess +0.008 bits
+  PASS  the floor finds most of what is there: smallest share 89%
+  PASS  no memory, no floor: -0.131, -0.066 bits; with the group's shares it would be +0.174, +0.442
+  PASS  the copies find a player who follows the rule: short: one copy 100.0%, three copies 99.8%; long: one copy 99.9%, three copies 99.9%
+  PASS  no false alarm: the ceiling does not beat the right number of copies: short: z -4.5 and -6.4; long: z -12.1 and -14.2
+
+Can the test say no? These two players break the one rule. Up to 4 copies:
+  short slows down  share 99.0%; the ceiling beats them with z = 3.2 -> seen
+  short compares    share 99.3%; the ceiling beats them with z = -1.0 -> MISSED: with this game and this many people, a pass would not show that the rule is right
+  long  slows down  share 97.5%; the ceiling beats them with z = -1.5 -> MISSED: with this game and this many people, a pass would not show that the rule is right
+  long  compares    share 98.4%; the ceiling beats them with z = -7.4 -> MISSED: with this game and this many people, a pass would not show that the rule is right
+
+What paper 5 could detect (80% power, one-sided 5%): 985 people, r = 0.08; 175 people, r = 0.19; 169 people, r = 0.19; 47 people, r = 0.37; 44 against 88 people, d = 0.46
+
+3 minutes. ALL CHECKS PASSED

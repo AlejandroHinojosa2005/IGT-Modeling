@@ -1,0 +1,7 @@
+Paper 4, exploration: one rule for all games, check, 2026-12-28 01:50
+Check on made-up players (no person's data): 400 players to learn from, 150 to judge.
+PASS  two games and routes: needed lapses, route, settling, side; found settling, lapses, side, route; it keeps 99.8%, all parts 99.9%, none 94.9%. Order: replaying, others, bend, momentum, slowing, mood, looks, shape, gears, comparing, start, speeds, lapses, settling, side, route
+PASS  nothing to find: needed no part; found no part; it keeps 100.0%, all parts 99.9%, none 100.0%. Order: others, speeds, gears, comparing, slowing, replaying, side, momentum, shape, bend, lapses, route, start, settling, mood, looks
+PASS: every needed part is kept, and at most one other (speeds may stay: the first game has it, but the bend can take its place).
+
+8 minutes.

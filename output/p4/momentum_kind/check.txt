@@ -1,0 +1,74 @@
+Paper 4, exploration: what kind of thing is momentum? 2026-12-27 18:00
+Check on made-up players (no person's data)
+
+--- players whose momentum is fed by own picks
+
+1  What feeds momentum? Horizon game, 100 people to fit, 50 to judge
+  a  Both options shown twice. Repeats in the computer's four picks, and how often the first own pick stays with the last one shown
+     0 repeats (1 2 1 2):    888 games, stays 52.0%; the last option had paid +0.012 more than the other (should be about 0)
+     1 repeats (1 2 2 1):    876 games, stays 49.0%; the last option had paid -0.037 more than the other (should be about 0)
+     2 repeats (1 1 2 2):    909 games, stays 51.6%; the last option had paid +0.006 more than the other (should be about 0)
+     two repeats against none: +0.6% (SE 2.6%), z 0.2, 149 people
+  b  Models                                                                    gain      z  of what can be predicted
+    momentum fed by own picks, against none                              +148.0    8.8    +3.24%   WINS
+    momentum fed by all picks, against none                               +59.0    7.8    +1.32%   WINS
+    fed by all picks, against own picks only                              -89.0   -6.3    -1.95%
+    the same, first own pick of a game only                               -28.4   -2.7    -5.81%
+    the same, later picks                                                 -60.5   -8.8    -1.48%
+     fed by own picks:   pull +2.09, speed 0.42, count at the start of a game 0.00
+     fed by all picks:   pull +1.16, speed 0.52, count at the start of a game 0.00
+  PASS  all picks win over own picks where all picks feed it, and only there
+
+--- players whose momentum is fed by all picks
+
+1  What feeds momentum? Horizon game, 100 people to fit, 50 to judge
+  a  Both options shown twice. Repeats in the computer's four picks, and how often the first own pick stays with the last one shown
+     0 repeats (1 2 1 2):    888 games, stays 41.1%; the last option had paid +0.012 more than the other (should be about 0)
+     1 repeats (1 2 2 1):    876 games, stays 49.9%; the last option had paid -0.037 more than the other (should be about 0)
+     2 repeats (1 1 2 2):    909 games, stays 65.6%; the last option had paid +0.006 more than the other (should be about 0)
+     two repeats against none: +26.5% (SE 2.6%), z 10.3, 149 people
+  b  Models                                                                    gain      z  of what can be predicted
+    momentum fed by own picks, against none                               +69.3    5.1    +1.48%   WINS
+    momentum fed by all picks, against none                              +105.7   10.2    +2.23%   WINS
+    fed by all picks, against own picks only                              +36.4    2.9    +0.77%   WINS
+    the same, first own pick of a game only                               +30.1    2.8    +5.83%   WINS
+    the same, later picks                                                  +6.4    1.3    +0.15%
+     fed by own picks:   pull +1.79, speed 0.40, count at the start of a game 0.01
+     fed by all picks:   pull +1.84, speed 0.44, count at the start of a game 0.00
+  PASS  all picks win over own picks where all picks feed it, and only there
+
+--- players whose momentum starts anew
+
+2  Does momentum go on into the next game? made-up: 150 people to fit, 70 to judge, 30 games of 10 picks
+  a  Link between staying in the second half of a game and staying at the second pick of a later game, within people
+      1 game  later: -0.009, z -0.7
+      2 games later: +0.010, z 0.7
+      3 games later: -0.018, z -1.3
+      5 games later: -0.017, z -1.2
+     10 games later: -0.005, z -0.3
+     (With the person's own mean taken out, no link at all gives a little below zero)
+  b  Models                                                                    gain      z  of what can be predicted
+    momentum that starts anew in every game, against none                +314.0   12.7    +4.60%   WINS
+    momentum that may go on, against starting anew                         -4.9   -6.7    -0.07%
+     anew: pull +2.18, speed 0.40, start 0.00;   may go on: pull +2.12, speed 0.41, start 0.00, carry 0.01
+  PASS  carrying over wins where it does, and only there
+  PASS  the link with the next game shows it too
+
+--- players whose momentum goes on
+
+2  Does momentum go on into the next game? made-up: 150 people to fit, 70 to judge, 30 games of 10 picks
+  a  Link between staying in the second half of a game and staying at the second pick of a later game, within people
+      1 game  later: +0.148, z 7.5
+      2 games later: +0.013, z 0.8
+      3 games later: +0.010, z 0.7
+      5 games later: -0.029, z -2.2
+     10 games later: -0.025, z -1.6
+     (With the person's own mean taken out, no link at all gives a little below zero)
+  b  Models                                                                    gain      z  of what can be predicted
+    momentum that starts anew in every game, against none                 +38.0    8.2    +0.43%   WINS
+    momentum that may go on, against starting anew                        +80.2   10.4    +0.90%   WINS
+     anew: pull +1.08, speed 0.35, start 0.67;   may go on: pull +1.45, speed 0.30, start 0.01, carry 0.95
+  PASS  carrying over wins where it does, and only there
+  PASS  the link with the next game shows it too
+
+ALL CHECKS PASSED

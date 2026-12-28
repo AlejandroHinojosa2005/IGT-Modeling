@@ -1,0 +1,64 @@
+Paper 4, exploration: do response times show momentum? 2026-12-27 18:00
+Training and validation people; test people were not read. S: the count of recent stays, speed 0.23 from the IGT; nothing is fitted here but the regressions.
+
+bahrami: 716 of 754 people, 103586 choices
+  Middle person's time (the file's units): staying 979 when restless, 970 when sticky; leaving 995 when restless, 1013 when sticky   (S below or above the person's middle)
+  effect on log time                     mean       z  share below 0
+  S, when staying or leaving           +0.010     2.1            50%
+  stays (against leaves)               +0.034     3.7            45%
+  S x stays: THE PREDICTION            +0.000     0.0            48%
+  log run x stays                      -0.008    -2.3            56%
+  last outcome                         +0.045     9.6            32%
+  last outcome was a loss                +nan     nan             0%
+  last outcome x stays                 -0.053    -6.2            60%
+  how close the choice was             +0.022     2.8            43%
+  log place in the game                -0.018   -15.2            75%
+  log place in the session             -0.018   -15.2            75%
+  From S = 0 to S = 1: staying gets +1% slower or faster (z 1.4), leaving +1% (z 1.3). The prediction does not hold (z 0.0)
+
+restless: 184 of 189 people, 36436 choices
+  Middle person's time (the file's units): staying 458 when restless, 381 when sticky; leaving 629 when restless, 584 when sticky   (S below or above the person's middle)
+  effect on log time                     mean       z  share below 0
+  S, when staying or leaving           -0.017    -0.6            52%
+  stays (against leaves)               -0.098    -1.7            55%
+  S x stays: THE PREDICTION            -0.306    -5.3            69%
+  log run x stays                      -0.012    -0.9            46%
+  last outcome                         -0.014    -0.5            48%
+  last outcome was a loss                +nan     nan             0%
+  last outcome x stays                 +0.120     2.5            45%
+  how close the choice was             -0.001    -0.0            50%
+  log place in the game                -0.098   -16.6            91%
+  log place in the session             -0.098   -16.6            91%
+  From S = 0 to S = 1: staying gets -16% slower or faster (z -4.0), leaving +15% (z 3.5). The prediction HOLDS (z -5.3)
+
+two-armed: 189 of 189 people, 50883 choices
+  Middle person's time (the file's units): staying 596 when restless, 493 when sticky; leaving 643 when restless, 620 when sticky   (S below or above the person's middle)
+  effect on log time                     mean       z  share below 0
+  S, when staying or leaving           -0.109    -2.7            59%
+  stays (against leaves)               -0.092    -4.4            56%
+  S x stays: THE PREDICTION            +0.258     3.7            42%
+  log run x stays                      -0.182    -4.5            67%
+  last outcome                         +0.020     2.4            41%
+  last outcome was a loss                +nan     nan             0%
+  last outcome x stays                 +0.019     1.9            49%
+  how close the choice was             +0.219     8.8            22%
+  log place in the game                -0.091    -7.4            76%
+  log place in the session             -0.115   -11.4            85%
+  From S = 0 to S = 1: staying gets +2% slower or faster (z 0.4), leaving -21% (z -4.3). The prediction does not hold (z 3.7)
+
+fan: 788 of 788 people, 212101 choices
+  Middle person's time (the file's units): staying 392 when restless, 392 when sticky; leaving 442 when restless, 490 when sticky   (S below or above the person's middle)
+  effect on log time                     mean       z  share below 0
+  S, when staying or leaving           +0.177    13.2            31%
+  stays (against leaves)               -0.131   -15.6            76%
+  S x stays: THE PREDICTION            +0.331    12.9            29%
+  log run x stays                      -0.177   -15.7            75%
+  last outcome                         +0.022     8.7            36%
+  last outcome was a loss              +0.004     1.1            51%
+  last outcome x stays                 -0.039    -9.2            64%
+  how close the choice was             +0.013     3.5            45%
+  log place in the game                -0.070   -11.2            68%
+  log place in the session             -0.131   -29.5            90%
+  From S = 0 to S = 1: staying gets +41% slower or faster (z 19.7), leaving +1% (z 0.6). The prediction does not hold (z 12.9)
+
+In one place, z of the prediction (it should be below -1.645 in every task): bahrami 0.0, restless -5.3, two-armed 3.7, fan 12.9

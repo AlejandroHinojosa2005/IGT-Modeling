@@ -1,0 +1,46 @@
+A look. 2026-12-23 11:03
+
+fan: 985 people -> train 591, validation 197, test 197
+    exp1_bandit_task_scale.csv: 501 people, 150300 rows
+    exp2_bandit_task_scale.csv: 484 people, 145200 rows
+    people are numbers; in both files: 450 (numbers used twice, not the same people)
+    experiment 1: train 301, validation 100, test 100
+    experiment 2: train 290, validation 97, test 97
+    fewer than 80% of their choices there: 0 people (they keep their group; the exclusion comes later)
+    SHA-256 of the list of test people: c7a65514ae3e248fe80d9919662f4e97f2504fdc59f48aa8db0380193c3d1133
+    SHA-256 of the whole split:          61e6c88c1efcc9c449bf97ef69744645bcfa4af1a2a804d1e6838bebf45fb0cc
+    not locked
+
+aylward: 132 people -> train 79, validation 27, test 26
+    symptoms: 44 people, 17600 rows, safe and threat
+    healthy: 88 people, 35200 rows, safe and threat
+    healthy: train 53, validation 18, test 17
+    symptoms: train 26, validation 9, test 9
+    fewer than 80% of their choices there: 0 people (they keep their group; the exclusion comes later)
+    SHA-256 of the list of test people: 97457e178158837b2f8340f028fe515dea4e8a3264c3f0bbad54be64f15daff6
+    SHA-256 of the whole split:          0202bf49f1ea191fcd2dcb4ea92bea6620679f47d6764f7c2f33dbe69a96513a
+    not locked
+
+mkrtchian: 46 people -> train 28, validation 9, test 9
+    session 1: 46 files
+    session 2: 46 files
+    SHA-256 of the list of test people: afe6e645330157617cd880e2f37939fc256f9e556efabcce50adbb9b16c108a4
+    SHA-256 of the whole split:          8ba61ae02ae47803d87f4ab14204f62425084a1523c4380e997b49796c9f4e53
+    not locked
+
+bavard: 60 people -> train 36, validation 12, test 12
+    Data_expe1.mat: 20 people (named by their place in the file)
+    Data_expe2.mat: 40 people (named by their place in the file)
+    experiment 1: train 12, validation 4, test 4
+    experiment 2: train 24, validation 8, test 8
+    SHA-256 of the list of test people: c7ee6191cee227873b084fa341ffaa665a9292791ee0d7c2c0aa66ad69159433
+    SHA-256 of the whole split:          ac092908b3d116685ab6aabd7b11dbdd9489224b2a164c3b73fae5c1115a702e
+    not locked
+
+vrizzi: 169 people -> train 101, validation 34, test 34
+    df.csv: 169 people, 54080 rows
+    fewer than 80% of their choices there: 0 people (they keep their group; the exclusion comes later)
+    SHA-256 of the list of test people: e7260f3b81429b53bb7feb01fca86e8cd83ac0c4e77f8ab42d56ba860d44d5b7
+    SHA-256 of the whole split:          cd8bd598f752b3a44e38442efce418ddfb64ab9f8540ef749e9ee37c557d6441
+    not locked
+1392 people in all.

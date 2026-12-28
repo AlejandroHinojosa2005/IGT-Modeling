@@ -1,0 +1,12 @@
+Paper 4: does the true number of choices left predict the first free choice better than the wrong one? 2026-12-27 21:23. 48 validation people, session 1; test people were not read.
+80 different games, 80 pairs of a game and its number of choices left: every game always had the same number, so a model could also know the number from the game.
+
+                                                loss, told the truth  gain over the wrong number      z  people up  part of what it predicts  z, 1 left  z, 6 left
+  our network, price 0.0003                                   0.3674                     +0.0105    5.4        83%                     3.23%        4.4        1.7
+  our network, price 0.001                                    0.3758                     +0.0000    0.2        54%                     0.00%        1.7       -2.5
+  one network for all games, price 0.0003                     0.3789                     +0.0049    2.0        62%                     1.55%       -0.7        2.7
+  one network for all games, price 0.001                      0.4074                     -0.0008   -0.7        38%                    -0.29%      -11.0       11.9
+  Wilson's model                                              0.4124                     +0.0023    2.8        65%                     0.81%        2.2       -0.8
+  Wilson's model, six kinds                                   0.3698                     +0.0077    4.4        71%                     2.40%        3.4        1.6
+
+The rule set before the run: H2 STAYS, in the modified form (z 5.4, needed more than 1.645; 3.23% of what the network predicts, needed 0.25%).

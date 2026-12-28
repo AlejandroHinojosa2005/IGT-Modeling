@@ -1,0 +1,15 @@
+Paper 4, H7: new pieces in NOVA, blind IGT data, 2026-12-28 01:33
+Rehearsal of H7: 30 made-up samples of 59 people and 200 choices of each kind. The players have the numbers that people of the replication sample had (script 104), and get cards that this sample saw.
+  PASS  NOVA: the player and the fitted model give the same chances (difference 3e-15)
+  PASS  NOVA + momentum: the player and the fitted model give the same chances (difference 4e-15)
+  PASS  route: the player and the fitted model give the same chances (difference 3e-15)
+  PASS  two-step route: the player and the fitted model give the same chances (difference 3e-15)
+
+  the players have                           NOVA + momentum holds                       route holds              two-step route holds      middle gain of each step
+  NOVA                                                          0%                                0%                                0%      -14, +1, +0
+  NOVA + momentum                                             100%                                0%                                0%      +326, -5, -0
+  route                                                       100%                              100%                                0%      +315, +249, -5
+  two-step route                                              100%                              100%                               67%      +354, +256, +22
+  Judged: no more than 10% false alarms for the first piece that the players lack, and at least 80% found for momentum and for routes. The chance to find the two-step route is only reported
+
+THE REHEARSAL PASSED

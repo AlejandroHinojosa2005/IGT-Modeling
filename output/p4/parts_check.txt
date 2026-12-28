@@ -1,0 +1,16 @@
+Paper 4: does taking parts away find the smallest rule? Made-up players of Fan's game, 591 to learn from, 197 to choose with, 197 to test on, 5 repeats, 2026-12-27 16:47. No person's data.
+With the same numbers this model and script 91's give the same predictions: largest difference 5e-07 -> PASS
+
+player                 all parts  smallest   copies  right parts kept  others kept   the smallest rule, each repeat
+one copy                   99.9%    100.0%   100.0%                 -          0.0   PASS: copies alone | copies alone | copies alone | copies alone | copies alone
+three copies               99.9%    100.0%   100.0%                 -          0.0   PASS: copies alone | copies alone | copies alone | copies alone | copies alone
+bent outcomes              99.8%     99.8%    95.3%              100%          0.0   PASS: shape | shape | shape | shape | shape
+lapses and a side          99.9%    100.0%    91.9%              100%          0.0   PASS: lapses+side | lapses+side | lapses+side | lapses+side | lapses+side
+two speeds, settles        99.7%     99.8%    97.2%              100%          0.0   PASS: speeds+settling | speeds+settling | speeds+settling | speeds+settling | speeds+settling
+slows down, lapses         99.9%     99.9%    96.5%               80%          0.2   PASS: slowing+lapses | speeds+lapses | slowing+lapses | slowing+lapses | slowing+lapses
+all three                  99.7%     99.8%    92.8%              100%          0.0   PASS: speeds+settling+side | speeds+settling+side | speeds+settling+side | speeds+settling+side | speeds+settling+side
+momentum                   99.9%    100.0%    98.4%              100%          0.0   PASS: momentum | momentum | momentum | momentum | momentum
+two gears                  85.8%     85.9%    85.4%              100%          0.0   PASS: gears | gears | gears | gears | gears
+
+PASS: in at least 80% of the repeats all the right parts are kept (or the copies alone are enough), and at most one other part on average. Momentum and gears count as each other's twin.
+39 minutes. ALL CHECKS PASSED

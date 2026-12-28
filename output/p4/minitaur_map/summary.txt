@@ -1,0 +1,42 @@
+Paper 4, exploration: what NOVA + momentum + routes still misses, with Minitaur as the map, 2026-12-27 18:45
+
+600 players. Log-probability per choice: NOVA + momentum + route -0.9665 (held out), Minitaur -0.9204
+
+Where is Minitaur better? Gain per choice, and the share of its whole gain
+  stays after a gain                   45% of choices   +0.020      19%
+  stays after a loss                    4% of choices   +0.069       6%
+  leaves after a gain                  39% of choices   +0.072      62%
+  leaves after a loss                  12% of choices   +0.050      13%
+  quarter 1 of the session             24% of choices   +0.062      33%
+  quarter 2 of the session             25% of choices   +0.028      15%
+  quarter 3 of the session             25% of choices   +0.038      21%
+  quarter 4 of the session             25% of choices   +0.057      31%
+  after a run of 1 to 1                52% of choices   +0.054      60%
+  after a run of 2 to 3                23% of choices   +0.045      22%
+  after a run of 4 to 9                15% of choices   +0.037      12%
+  after a run of 10 to 99              10% of choices   +0.023       5%
+  Stay or leave? NOVA -0.4883, Minitaur -0.4634 per choice.  Where to, when leaving? NOVA -0.9326, Minitaur -0.8913 per switch
+
+The search: 45 facts, added one at a time, fitted to Minitaur's chances. Closeness to Minitaur: 0% = NOVA (with one weight on its chances), 100% = Minitaur itself
+                             close to Minitaur  predicts people   NOVA -0.9694, Minitaur -0.9204
+  Each fact alone, the best ten: two-step route 9.6%; route after a gain 7.0%; longest match 4.6%; late x count 4.5%; count 4.2%; tired 3.9%; count 10 3.3%; gap 3.0%; win streak 2.8%; late x last deck 2.8%
+  + two-step route                        9.6%             6.7%   weight +0.21 per standard deviation: what followed the last times after these two decks in this order
+  + route after a gain                   12.0%             6.8%   weight +0.13 per standard deviation: the same after a gain
+  + loss share                           13.7%             7.6%   weight -0.09 per standard deviation: share of its cards that were losses
+  + 3 ago                                15.5%            11.8%   weight -0.07 per standard deviation: three choices ago
+  + count                                17.3%            14.1%   weight +0.08 per standard deviation: share of all past choices
+  + opposite step                        19.0%            14.9%   weight -0.07 per standard deviation: back over the step of the last switch
+  + route after a loss                   20.3%            15.0%   weight +0.07 per standard deviation: where the person went the last times from this deck after a loss there (counts only after a loss)
+  + after wins I stay                    21.3%            13.5%   weight +0.08 per standard deviation: the same after gains
+  + gap                                  22.8%            12.4%   weight -0.10 per standard deviation: log of the choices since it was last tried
+  + 2 ago                                24.7%            14.6%   weight -0.10 per standard deviation: the deck chosen two choices ago
+  all facts together                     32.7%            32.3%
+  What no fact reaches stays with Minitaur: either people differ in ways that NOVA's numbers do not hold, or it is something that is not on the list
+
+The test: the best 3 facts as parts of NOVA + momentum + routes, one weight for each person, fitted to people's choices. z must pass 1.645 four times
+                                replication438, held out           forward         horstmann, held out           forward
+  two-step route                           +95.2 (z 2.6)    +119.3 (z 4.6)               +69.0 (z 2.9)     +45.0 (z 3.3)   WINS
+  route after a gain                       -8.6 (z -0.5)      +2.9 (z 0.2)               +15.6 (z 1.1)      +8.0 (z 1.0)   no
+  loss share                               +88.0 (z 4.2)    -15.3 (z -1.1)               +26.7 (z 1.7)      +5.2 (z 0.5)   no
+
+By the rule: two-step route may join H7
