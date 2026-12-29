@@ -1,12 +1,12 @@
-Paper 4, VALIDATION people in the place of the test people: a test of the script, not a result, 2026-12-28 15:24
-Fingerprint of all frozen files: 5f9e6e44e82a501095fe1dae7be71448d6a72e2b24e50d4a1ace4f7e0ff09b06
+Paper 4, VALIDATION people in the place of the test people: a test of the script, not a result, 2026-12-29 14:56
+Fingerprint of all frozen files: caf786a33f1a41150a2cfa33ce7397e8433cfed57d9837c04f9fe4e7c9269a42
 
                                                             bahrami           restless          two-armed            horizon                fan        four-losses
   people                                                        189                 48                 48                 48                197                 36
   choices                                                     27649               9600              14400              13440              59100              12600
 Loss per choice
-  the task's own network                                     0.6558             0.6543             0.4394             0.2902             0.3495             1.1273
-  one network for all tasks                                  0.6647             0.6412             0.4540             0.2924             0.3625             1.1306
+  the task's own network                                     0.6538             0.6543             0.4394             0.2903             0.3495             1.1273
+  one network for all tasks                                  0.6668             0.6438             0.4547             0.2925             0.3618             1.1274
   the rule                                                   0.6969             0.6707             0.4448             0.2953             0.3516             1.1440
   the rule, three kinds of player                            0.6743             0.6467             0.4422             0.2911             0.3478             1.1288
   the rule without momentum                                  0.7056             0.6827             0.4461             0.2959             0.3516             1.1531
@@ -15,21 +15,21 @@ Loss per choice
   standard model, six kinds                                  0.7613             0.7240             0.4615             0.2961             0.3617             1.2287
   unrestricted network (described)                           0.6877             0.6619             0.4441             0.2899             0.3460             1.1643
 Share of what the own network predicts above chance
-  the rule                                                    94.4%              97.7%              97.9%              98.7%              99.4%              93.5%
-  the rule, three kinds of player                             97.5%             101.0%              98.9%              99.8%             100.5%              99.4%
-  4 copies + habits, three kinds (described)                  93.3%              98.9%              92.7%              96.8%              98.9%              96.8%
-  standard model, six kinds                                   85.6%              90.5%              91.3%              98.5%              96.4%              60.8%
+  the rule                                                    94.1%              97.7%              97.9%              98.8%              99.4%              93.5%
+  the rule, three kinds of player                             97.2%             101.0%              98.9%              99.8%             100.5%              99.4%
+  4 copies + habits, three kinds (described)                  93.0%              98.9%              92.7%              96.9%              98.9%              96.8%
+  standard model, six kinds                                   85.3%              90.5%              91.3%              98.6%              96.4%              60.8%
 
 H1a. One network for all tasks keeps at least 90% of what each task's own network predicts above chance: HOLDS
-  keeps                                                       98.8%             101.8%              94.2%              99.4%              96.2%              98.7%
-  lower limit                                             98.4% yes         100.8% yes          93.0% yes          99.2% yes          95.4% yes          97.0% yes
-  nats per choice (described)                               -0.0089            +0.0131            -0.0146            -0.0022            -0.0130            -0.0033
+  keeps                                                       98.2%             101.4%              94.0%              99.5%              96.4%             100.0%
+  lower limit                                             97.9% yes         100.4% yes          92.7% yes          99.2% yes          95.6% yes          98.4% yes
+  nats per choice (described)                               -0.0130            +0.0105            -0.0153            -0.0022            -0.0123            -0.0001
 
 H1b. Each task's own network beats the standard model with six kinds of player: HOLDS
-  z                                                        23.1 yes            6.4 yes            5.6 yes            4.6 yes            9.7 yes            8.0 yes
+  z                                                        23.8 yes            6.4 yes            5.6 yes            4.6 yes            9.7 yes            8.0 yes
 
 H2. Told the true number of choices left, the network predicts the first free Horizon choice better than told the other number: HOLDS
-  gain +0.0090 per choice, z = 4.60; 77% of people; 2.8% of what the network predicts there
+  gain +0.0098 per choice, z = 4.90; 79% of people; 3.0% of what the network predicts there
 
 H6a. The rule beats the standard model with six kinds of player in five tasks: HOLDS
   z                                                        11.1 yes            5.5 yes            4.2 yes    0.5 (described)            8.1 yes            7.3 yes
@@ -40,6 +40,6 @@ H6b. In the three long games the rule needs momentum and routes: HOLDS
 
 H6c. Three kinds of player predict better than one, and close at least a third of the distance to the own network, in every task: HOLDS
   z                                                         8.1 yes            4.8 yes            2.9 yes            3.5 yes            5.7 yes            4.4 yes
-  closed                                                    55% yes           146% yes            48% yes            83% yes           178% yes            91% yes
+  closed                                                    52% yes           146% yes            48% yes            85% yes           178% yes            91% yes
 
 In short: H1a holds, H1b holds, H2 holds, H6a holds, H6b holds, H6c holds

@@ -1,9 +1,11 @@
-Paper 4 network check, 2026-12-23 12:15; jax 0.4.30, macOS-27.2.1-arm64-arm-64bit, 18 cores
+Paper 4 network check, 2026-12-29 13:25; jax 0.4.30, macOS-27.2.1-arm64-arm-64bit, 18 cores
   PASS  other names for the options: largest change 2.4e-07
   PASS  the same weights play 2 and 4 options: shapes (24, 40, 2) and (24, 40, 4)
   PASS  later trials do not change earlier predictions: largest change 0.0e+00
   PASS  a reset forgets everything: largest change 0.0e+00
   PASS  a hidden outcome changes nothing: largest change 0.0e+00
+  PASS  a missed trial changes nothing: largest change 0.0e+00
+  PASS  empty trials at the end have no price: largest change 2.4e-06 nats
   PASS  closed bottlenecks: equal chances, no information: largest information 0.0e+00
 
 A short training on delta-rule players (600 people, 150 trials, 4 options)
@@ -13,6 +15,6 @@ A short training on delta-rule players (600 people, 150 trials, 4 options)
   chance 1.3863, the players' own rule 1.2384: the network has found 89% of what can be predicted
   PASS  it learns: 89% after 600 steps
 
-Timing: 75 milliseconds per training step (64 people x 150 trials) with one job running. 3000 steps: about 4 minutes for one network
+Timing: 76 milliseconds per training step (64 people x 150 trials) with one job running. 3000 steps: about 4 minutes for one network
 
 ALL CHECKS PASSED

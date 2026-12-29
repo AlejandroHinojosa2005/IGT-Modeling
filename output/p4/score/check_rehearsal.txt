@@ -1,10 +1,10 @@
-Paper 4, the check task (Dubois & Hauser, 2022), 2026-12-28 15:25
+Paper 4, the check task (Dubois & Hauser, 2022), 2026-12-29 14:56
 Rehearsal of the check task on made-up people. No person's data.
 
 30 people, 6300 choices, three options
 
   model                                           loss      share of the best (90% interval)   better than chance, z
-  the network of all tasks, nothing fitted here  0.9266                52.9% (47.3% to 58.4%)                    11.9
+  the network of all tasks, nothing fitted here  0.9279                52.5% (46.8% to 58.0%)                    11.7
   four copies, fitted to this game              0.7734             100.0% (100.0% to 100.0%)                    40.1
   the rule of H6, fitted to this game           0.7741               99.8% (99.4% to 100.2%)                    40.8
   the rule of H6, three kinds of player         0.7751                99.5% (99.0% to 99.9%)                    40.0
@@ -13,10 +13,10 @@ Rehearsal of the check task on made-up people. No person's data.
 
 Where it does well or badly: loss per choice, the network and (the ceiling)
   one pick in the game        1.062 (0.868)
-  six picks, the first one    0.995 (0.854)
-  six picks, the later ones   0.886 (0.761)
+  six picks, the first one    0.997 (0.854)
+  six picks, the later ones   0.887 (0.761)
 
   PASS  picks, shown apples and choices left are counted as they should be
-  PASS  a network that saw only other made-up games predicts something here: share 53%
+  PASS  a network that saw only other made-up games predicts something here: share 52%
 
 THE REHEARSAL PASSED
