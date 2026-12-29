@@ -1,0 +1,40 @@
+Paper 4, the data files (scripts/117_p4_data_files.py), 2026-12-28 18:38. Checksums only.
+
+SAME AS THE LOG: Bahrami & Navajas (2020)
+    bahrami_navajas_2020/f3t2a-osfstorage-archive/DataAllSubjectsRewards.csv
+    ad5acb1d3206d5302e2233f9d7aa3cb2eb1d7eb59fdc2c9090710944daec1f0d
+SAME AS THE LOG: Witte et al. (2025), restless bandit, session 1
+    witte_2025/ra7su-osfstorage-archive/data/finalRestlessSession1.csv
+    d38847861e5feaa11c90131a4a25191a7c0aa06701cd0bf6970ad8b7f0d91ec3
+SAME AS THE LOG: Witte et al. (2025), two-armed bandit, session 1
+    witte_2025/ra7su-osfstorage-archive/data/final2armedBanditSession1.csv
+    e4a8b9b83e2d10c0b0732339fd975754348e65e20e49cc276f312dd1afed249f
+SAME AS THE LOG: Witte et al. (2025), Horizon task, session 1
+    witte_2025/ra7su-osfstorage-archive/data/finalHorizonSession1.csv
+    8cf6cac6f95ba4ec4185289ae145227bee20d1175667b61e02eaa6c6981db34b
+SAME AS THE LOG: Fan et al. (2023), the whole OSF project
+    fan_2023/osf_y6urc.zip
+    4594a6b4a8c0036f5cd5f871cf353649edcd9e512cb153fa62be5893103035d2
+SAME AS THE LOG: Aylward et al. (2019), the whole OSF project
+    aylward_2019/osf_ub6j7.zip
+    56600610b2a77a6e9a2aa96e6a18f2413b3f7c2cf71e3c7f74b994ce9a64223c
+SAME AS THE LOG: Mkrtchian et al. (2023), the whole OSF project
+    mkrtchian_2023/osf_n7czx.zip
+    e5fa0d9d11e39999170ebfdc44ee3cd786e0f36191fc565024b83cc293f0e77d
+SAME AS THE PUBLIC REPOSITORY AT COMMIT acd2f5f: Dubois & Hauser (2022), 823 files
+    dubois_hauser_2022/MFweb-data-main
+    2ad8334a91b74e36a475be1e25410b8a441f422f1c48376306a6ae6777218cdf
+SAME AS REGISTRATION H3DSB: Steingroever et al. (2015), the pool
+    IGTdata.rdata
+    aa65bc273175be91d6e8594f678683c33d10dbecf2fd80353ff6c05932798da2
+NOT RECORDED BEFORE: Ahn et al. (2014)
+    ahn2014/IGTdata_healthy_control.txt
+    3eaa857081d9a619c8450e6ae5504477e0c9f801942ab4d14e8005e470b6a391
+NOT RECORDED BEFORE: Ahn et al. (2014)
+    ahn2014/IGTdata_amphetamine.txt
+    6c3befbd507b3fed88a98604e39bebb83395dbfeb31756130df218443b13e633
+NOT RECORDED BEFORE: Ahn et al. (2014)
+    ahn2014/IGTdata_heroin.txt
+    93208b8d7965761dd18fc56934677fb00074751106c37d124c6549d3dfb7998d
+
+ALL FILES ARE THE ONES THAT WERE DOWNLOADED
