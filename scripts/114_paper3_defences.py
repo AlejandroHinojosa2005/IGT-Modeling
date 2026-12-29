@@ -113,14 +113,18 @@ per = R["replication438"]["per"]
 cols = per.dimnames[1]
 stud = np.asarray(per[:, cols.index("students")] - per[:, cols.index("nova_pooled")], float)
 h = gain["replication438"]
-share = []
+share, below = [], []
 for _ in range(BOOT):
     i = rng.integers(0, 438, 438)
     share.append(h[i].sum() / stud[i].sum())
+    below.append(stud[i].sum() <= 0)
 share = np.array(share)
 print("\n2. Habit's gain as a share of the students' gain over NOVA (build sample)")
 print(f"  {h.sum():.1f} / {stud.sum():.1f} = {h.sum() / stud.sum():.2f}; 95% bootstrap interval over people "
       f"{np.percentile(share, 2.5):.2f} to {np.percentile(share, 97.5):.2f}")
+A2 = stud.sum() ** 2 - 1.96 ** 2 * len(stud) * stud.var(ddof=1)
+print(f"  the students' gain is 0 or less in {100 * np.mean(below):.1f}% of the resamples, so the share has no reliable interval; "
+      f"Fieller's 95% interval is {'unbounded' if A2 < 0 else 'bounded'}")
 
 A = rds.read("output/outside/ahn2014_results.rds")
 g = np.array(A["group"])

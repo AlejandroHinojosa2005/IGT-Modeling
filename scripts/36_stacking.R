@@ -177,10 +177,6 @@ round(colMeans(w_person), 3)                                   # average weight 
 table(factor(colnames(w_person)[apply(w_person, 1, which.max)], levels = colnames(lpd)))  # largest weight
 sum(apply(w_person, 1, max) > .5)                              # people with one model above half
 
-saveRDS(list(lpd = lpd, rows = rows, w_group = w_group, w_person = w_person,
-             cv_group = cv_group, cv_person = cv_person),
-        "output/stacking.rds")
-
 # 5. Shrinkage (exploratory): pull each person's mix toward the shared mix
 # mix = lambda * own weights + (1 - lambda) * group weights. lambda = 0 is the shared mix, 1 is the personal mix.
 # As above, all weights are fit without the fold being scored.
@@ -213,3 +209,9 @@ per <- cbind(per, shrink_mix = rowsum(cv_shrink, rows$subj)[, 1])
 round(vs_best("shrink_mix"), 1)                    # vs. ORL + alpha
 d <- per[, "shrink_mix"] - per[, "group_mix"]      # vs. the shared mix
 round(c(diff = sum(d), se = sd(d) * sqrt(n), z = sum(d) / (sd(d) * sqrt(n)), better_for = sum(d > 0)), 1)
+
+# Saved after section 5, so that the shrinkage scores are in the file: script 38 reads cv_shrink. (Until December 29, 2026, this script saved
+# before section 5, and the file in output/ had been saved by hand from the same session. No number changes.)
+saveRDS(list(lpd = lpd, rows = rows, w_group = w_group, w_person = w_person,
+             cv_group = cv_group, cv_person = cv_person, lambdas = lambdas, score = score, cv_shrink = cv_shrink),
+        "output/stacking.rds")

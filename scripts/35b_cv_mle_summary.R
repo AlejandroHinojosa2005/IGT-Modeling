@@ -24,6 +24,9 @@ for (m in models) {
   ll[, m] <- tot
 }
 missing   # should be empty (NULL)
+# A missing fold would add 0 to its model's total, as if every choice in it had been predicted perfectly. All 70 files were there
+# when the paper's numbers were made; since December 29, 2026 the script stops if one is not.
+if (length(missing)) stop(length(missing), " folds are missing; run script 35 for them first")
 
 # WSLS: stay/shift proportions from the training trials, held-out trials scored.
 # Probabilities kept within .01-.99 so one event never seen in training isn't scored as impossible.

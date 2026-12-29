@@ -38,7 +38,7 @@ def kinds(c, w, l, study):
     """Kinds of history for trials 2-100 (people x 99), each known before the choice."""
     n = c.shape[0]
     K = {}
-    prev, loss = c[:, :-1], l[:, :-1] < 0
+    prev, loss = c[:, :-1], (w + l)[:, :-1] < 0          # a net loss, as in the paper (corrected December 29, 2026; before: any card that carried a loss)
     K["deck and outcome on the trial before"] = np.array(
         [["ABCD"[a - 1] + (" loss" if b else " gain") for a, b in zip(pa, la)] for pa, la in zip(prev, loss)])
     t = np.arange(2, 101)[None, :].repeat(n, 0)
@@ -49,7 +49,7 @@ def kinds(c, w, l, study):
     rl = run[:, :-1]
     K["run on the deck before (times in a row)"] = np.where(rl == 1, "1", np.where(rl <= 3, "2-3", np.where(rl <= 7, "4-7", "8+")))
     same2 = np.concatenate([np.zeros((n, 1), bool), c[:, 1:-1] == c[:, :-2]], 1)
-    l2 = np.concatenate([np.zeros((n, 1), bool), l[:, :-2] < 0], 1)
+    l2 = np.concatenate([np.zeros((n, 1), bool), (w + l)[:, :-2] < 0], 1)
     K["last two outcomes, same deck"] = np.where(same2, np.char.add(np.char.add(np.where(l2, "loss", "gain"), " then "),
                                                  np.where(loss, "loss", "gain")), "deck changed")
     cnt = np.cumsum(np.eye(4, dtype=int)[c - 1], 1)          # choices of each deck up to and including trial t

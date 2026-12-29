@@ -65,6 +65,8 @@ for (k in 1:8) {
 # How many estimates sit at a parameter limit? (out of 162)
 # True = real-data VPP fits: recovered = fits to the simulated
 
+lower_vpp <- c(0.01, 0.01, 0.01, 0.01, -5, -5, 0.01, 0.01)   # defined here, before their first use (December 29, 2026)
+upper_vpp <- c(1, 2, 5, 10, 5, 5, 1, 1)
 cat("True values at a limit: \n")
 for (k in 1:8) {
   at_limit <- true_vpp[, k] <= lower_vpp[k] + 0.001 |
@@ -73,8 +75,6 @@ for (k in 1:8) {
 }
 
 cat("Recovered vlaues at a limit: \n")
-lower_vpp <- c(0.01, 0.01, 0.01, 0.01, -5, -5, 0.01, 0.01)
-upper_vpp <- c(1, 2, 5, 10, 5, 5, 1, 1)
 for (k in 1:8) {
   at_limit <- recovered_vpp[, k] <= lower_vpp[k] + 0.001 |
     recovered_vpp[, k] >= upper_vpp[k] - 0.001

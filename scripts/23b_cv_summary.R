@@ -14,7 +14,14 @@ loo_wl <- read_fold("wl", 0)$loo
 loo_orl
 loo_wl
 loo_cmp <- loo::loo_compare(list(orl = loo_orl, wl = loo_wl))
-loo_cmp
+loo_cmp      # its standard error treats the 16,038 choices as independent
+# A person's choices are not independent, so the paper gives the standard error over people, as for folds 1-10 below (added December 29, 2026).
+# The rows of $pointwise are log_lik[person, trial] without trial 1, person running fastest.
+pw <- loo_wl$pointwise[, "elpd_loo"] - loo_orl$pointwise[, "elpd_loo"]
+loo_subj <- rowSums(matrix(pw, ncol = 99))
+loo_diff <- c(elpd_diff = sum(loo_subj), se = sqrt(length(loo_subj)) * sd(loo_subj), se_choices = sqrt(length(pw)) * sd(pw))
+loo_diff
+sum(loo_subj > 0)   # people better predicted by the variant
 
 # 2. Folds 1-10: held-out trials
 test_orl <- do.call(rbind, lapply(folds, function(f) read_fold("orl", f)$test))
@@ -41,7 +48,7 @@ for (r in 1:nrow(runs)) {
 }
 runs
 
-saveRDS(list(loo_cmp = loo_cmp, cv_diff = cv_diff, per_subj = per_subj, runs = runs),
+saveRDS(list(loo_cmp = loo_cmp, loo_diff = loo_diff, loo_subj = loo_subj, cv_diff = cv_diff, per_subj = per_subj, runs = runs),
         sprintf("output/cv_summary%s.rds", tag))
 
 # Variant advantage per fold (compare with ORL's max_rhat in runs)

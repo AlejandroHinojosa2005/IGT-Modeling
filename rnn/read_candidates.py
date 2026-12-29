@@ -12,6 +12,8 @@ Measures, all on the scale of the logit (choice depends only on differences betw
       share of its old standing that one outcome erases (the learning rate seen in the logit).
   F   among the three decks not chosen, how much of their differences one trial erases (forgetting), by the outcome
       on the chosen deck.
+Corrected December 29, 2026 (Alejandro found it): 'after a loss' now means a net outcome (win + loss) below 0, as everywhere else in paper 3. Before, any
+card that carried a loss counted, so deck C's cards that pay 0 or +25 in all were called losses.
 Usage (from the project folder): python3 rnn/read_candidates.py > output/rnn/read/candidates.txt
 """
 import sys
@@ -83,7 +85,7 @@ def trial_table(L, c, w, l):
     dev2 = np.where(oh, np.nan, after - mu2[..., None])
     prior = np.cumsum(np.eye(4)[c - 1], 1) - np.eye(4)[c - 1]
     cnt = np.take_along_axis(prior[:, :99], j[..., None], -1)[..., 0]
-    loss = l[:, :99] < 0
+    loss = (w + l)[:, :99] < 0
     kind = np.array([["ABCD"[a] + (" loss" if b else " gain") for a, b in zip(ja, la)] for ja, la in zip(j, loss)])
     trial = np.broadcast_to(np.arange(1, 100), (n, 99))
     net = (w[:, :99] + l[:, :99])

@@ -5,6 +5,8 @@ number observed is set against the number expected (the sum of predicted probabi
 choices is shown. Part 1: kinds of switch (by study in the replication sample). Part 2: every move from one deck to
 another, by third of the session. Part 3: going back to the deck of two trials before, by the outcomes on both decks.
 Part 4: the share who stayed, observed against predicted, by run length, by deck and outcome, and by third. numpy only.
+Corrected December 29, 2026 (Alejandro found it): 'after a loss' now means a net outcome (win + loss) below 0, as everywhere else in paper 3. Before, any
+card that carried a loss counted, so deck C's cards that pay 0 or +25 in all were called losses.
 Usage (from the project folder): python3 rnn/switch_targets.py > output/rnn/read/switch_targets.txt
 """
 import sys
@@ -120,8 +122,8 @@ def main():
 
         print("\nPart 3. Going back to the deck of two trials before (X, then Y, then X again), by the outcomes on X "
               "and on Y")
-        lossX = np.concatenate([np.zeros((n, 1), bool), l[:, :-2] < 0], 1)
-        lossY = l[:, :-1] < 0
+        lossX = np.concatenate([np.zeros((n, 1), bool), (w + l)[:, :-2] < 0], 1)
+        lossY = (w + l)[:, :-1] < 0
         ok = (lag2 >= 0) & (lag2 != prev)
         pr = np.where(ok, np.take_along_axis(Pn, np.clip(lag2, 0, 3)[..., None], -1)[..., 0], 0)
         for lx in (False, True):
@@ -141,7 +143,7 @@ def main():
         for k in range(1, 100):
             run[:, k] = np.where(c[:, k] == c[:, k - 1], run[:, k - 1] + 1, 1)
         rl = run[:, :-1]
-        loss = l[:, :-1] < 0
+        loss = (w + l)[:, :-1] < 0
 
         def share(lab, m):
             print(f"  {lab:24s} n {m.sum():6d}  observed {stayed[m].mean():.3f}  NOVA + habit {stay_p[m].mean():.3f}  "
