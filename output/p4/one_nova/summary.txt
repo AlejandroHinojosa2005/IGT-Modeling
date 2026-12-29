@@ -1,0 +1,61 @@
+Paper 4: one equation, one set of numbers? 2026-12-28 23:55. Training people to fit, validation people to judge; test people were not read.
+
+Share of what our network predicts above chance (the network has its own numbers in every game)
+                                                             bahrami      restless     two-armed       horizon           fan   four-losses
+  our standard models, own numbers                             85.6%         90.5%         91.3%         98.5%         96.4%         60.8%
+the best written rule of Eckstein et al., six kinds
+  own numbers                                                  83.8%         88.3%         87.1%         96.6%         97.2%         72.8%
+  one set for all games                                        79.9%         82.6%         77.8%         89.7%         90.8%         61.4%
+NOVA, six kinds of player
+  own numbers                                                  94.6%         99.0%         96.5%         98.5%         99.1%         95.0%
+  one set for all games                                        90.6%         93.7%         89.9%         93.1%         93.6%         85.1%
+  one set + clearness                                          90.0%         94.7%         90.4%         94.4%         94.6%         88.9%
+  a game that it has never met                                 86.1%         92.7%         56.6%         89.4%         85.0%         47.5%
+NOVA, one kind: the same 15 numbers for everyone
+  own numbers                                                  84.8%         94.1%         92.4%         93.1%         95.3%         83.7%
+  one set for all games                                        82.9%         86.3%         83.2%         81.2%         87.6%         71.8%
+  a game that it has never met                                 81.9%         85.8%         63.9%         79.9%         76.2%        -30.9%
+our written rule, three kinds
+  own numbers                                                  97.5%        101.0%         98.9%         99.8%        100.5%         99.4%
+  one set for all games                                        93.1%         96.8%         92.6%         96.3%         94.7%         92.3%
+  a game that it has never met                                 86.2%         91.2%         67.4%         93.2%         -5.6%         27.1%
+
+z (above 0: the second one is better)
+                                                             bahrami      restless     two-armed       horizon           fan   four-losses
+  NOVA: one set against own numbers                            +10.9          +9.2          +8.1          +8.0          +8.6          +7.2
+  NOVA: standard model against one set                          +8.4          +2.1          -0.8          -6.4          -4.4          +5.4
+  NOVA: standard model against never met                        +0.8          +1.4         -10.2          -8.9          -9.9          -2.2
+  the written rule: one set against own numbers                +12.0          +6.8          +6.5          +5.0         +10.2          +5.8
+  the written rule: standard model against one set             +10.1          +4.2          +0.8          -3.2          -2.9          +7.0
+  the written rule: standard model against never met            +1.0          +0.4          -8.0          -5.6         -68.6          -6.8
+  one set: rival against NOVA                                  +14.0          +9.1          +6.4          +8.1          +5.6          +8.5
+  never met: NOVA against the rival with own numbers            -3.6          -2.6         +10.3          +7.7          +9.7          +3.8
+
+1 AND 2. THE VERDICTS
+  NOVA, six kinds: one set is enough in 4 of 6 games (bahrami, restless, horizon, fan) -> NOT GENERAL; it travels to 1 of 6 games (restless)
+  NOVA, one kind: one set is enough in 0 of 6 games (none) -> NOT GENERAL; it travels to 0 of 6 games (none)
+  THE WRITTEN RULE: one set is enough in 6 of 6 games (bahrami, restless, two-armed, horizon, fan, four-losses) -> GENERAL; it travels to 2 of 6 games (restless, horizon)
+
+3. IS ADDING ENOUGH? NOVA, six kinds, own numbers, the three long games
+                                                             bahrami      restless     two-armed       horizon           fan   four-losses
+  sum                                                          94.6%         99.1%             -             -             -         95.6%
+  products                                                     95.9%         99.8%             -             -             -         96.1%
+  any mix                                                      97.5%        101.1%             -             -             -         98.5%
+  products against the sum, z                                   +7.4          +3.0             -             -             -          +0.6
+  any mix against the sum, z                                   +12.4          +3.6             -             -             -          +2.0
+  COMBINING MATTERS in bahrami, restless, four-losses
+
+The one set, one kind of player: the 15 numbers of NOVA for all six games
+  learning rate above the reference                   0.11
+  learning rate below the reference                   0.06
+  outcome curvature                                   0.24
+  worth of a usual outcome                            12.16
+  start value of an option                            +2.87
+  share kept of a value not chosen                    0.53
+  weight of the win frequency                         +0.42
+  perseverance: weight, share kept                    -2.73, 0.65
+  reference: start (in usual outcomes), speed         1.51, 1.00
+  momentum: pull, speed                               +4.45, 0.15
+  routes: pull, speed                                 +1.71, 0.19
+
+26 minutes.

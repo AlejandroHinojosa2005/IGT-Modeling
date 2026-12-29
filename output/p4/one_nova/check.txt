@@ -1,0 +1,11 @@
+PASS  NOVA taken apart and added up again is NOVA (difference 2e-15)
+PASS  each of the five parts does something: largest pull 2.2, 0.5, 0.3, 0.9, 1.2
+PASS  players with the same numbers in three games: one set finds drift 100.0%, losses 100.0%, two options 99.9% (at least 97%)
+PASS  and in a game that it has never met: drift 99.9%, losses 99.9%, two options 99.8% (at least 90%)
+PASS  players whose numbers differ between the games: one set is not enough, it finds drift 88.1%, losses 84.7%, two options 60.4%
+PASS  players who multiply two parts: products win (z 8.5), any mix wins (z 6.3); the sum finds 98.0%, products 99.9%
+PASS  players who add: nothing to gain (products z 0.6, any mix z 0.7)
+
+ALL CHECKS PASSED
+
+1 minutes.
