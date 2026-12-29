@@ -1,0 +1,56 @@
+Paper 4, the last round: does learning follow the noise of the game? 2026-12-29 12:36. Training people to fit, validation people to judge; test people were not read.
+
+How noisy is each game? Training people, all repeats: half the squared difference between two outcomes in a row of the same option, as a share of the squared spread; its square root
+                                                       bahrami      restless     two-armed       horizon           fan   four-losses
+  noise share                                             0.09          0.22          0.01          0.08          0.03          0.96
+  its square root                                         0.29          0.47          0.11          0.28          0.16          0.98
+
+Share of what our network predicts above chance (the network has its own numbers in every game)
+                                                       bahrami      restless     two-armed       horizon           fan   four-losses
+  our standard models, own numbers                       85.6%         90.5%         91.3%         98.5%         96.4%         60.8%
+our written rule, three kinds: one set for all six games
+  level and spread                                       94.4%         96.5%         90.4%         96.3%         96.0%         92.9%    mean 94.4%
+  + speed                                                94.5%         96.4%         90.1%         96.3%         96.1%         92.8%    mean 94.4%
+  + speed, clearness                                     94.5%         97.1%         92.0%         96.8%         96.5%         95.4%    mean 95.4%
+our written rule, three kinds: A GAME THAT IT HAS NEVER MET
+  level and spread                                       88.8%         93.2%         74.0%         94.1%         89.2%         62.1%    mean 83.6%
+  + speed                                                90.6%         93.3%         75.2%         94.1%         89.3%         72.4%    mean 85.8%
+  + speed, clearness                                     89.4%         92.8%         73.9%         94.5%         89.2%         73.5%    mean 85.6%
+NOVA, six kinds: one set for all six games
+  level and spread                                       89.9%         94.3%         84.4%         93.1%         93.9%         89.8%    mean 90.9%
+  + speed                                                90.9%         94.0%         85.4%         93.6%         94.5%         89.2%    mean 91.3%
+  + speed, clearness                                     90.9%         94.2%         85.4%         93.6%         95.0%         91.5%    mean 91.8%
+NOVA, six kinds: A GAME THAT IT HAS NEVER MET
+  level and spread                                       87.9%         91.2%         66.9%         91.9%         90.1%         71.7%    mean 83.3%
+  + speed                                                88.3%         91.8%         67.6%         92.4%         90.6%         70.1%    mean 83.5%
+  + speed, clearness                                     88.1%         91.9%         68.6%         92.3%         90.8%         71.4%    mean 83.9%
+
+Never met: z against level and spread (above 0: better)
+                                                       bahrami      restless     two-armed       horizon           fan   four-losses
+  our written rule, three kinds: + speed                  +4.1          +0.2          +2.3          -0.3          +0.4          +3.1
+  our written rule, three kinds: + speed, clearness          +1.4          -0.8          -0.3          +0.6          +0.0          +2.9
+  NOVA, six kinds: + speed                                +0.8          +1.6          +1.2          +1.9          +3.3          -0.3
+  NOVA, six kinds: + speed, clearness                     +0.4          +1.6          +4.3          +0.5          +4.3          -0.1
+Never met, against the standard model that was fitted to that very game: z
+  our written rule, three kinds: level and spread          +3.7          +1.7          -6.2          -4.9          -8.4          +0.2
+  our written rule, three kinds: + speed                  +7.5          +1.7          -6.2          -5.1          -7.7          +3.0
+  our written rule, three kinds: + speed, clearness          +5.4          +1.5          -6.6          -3.5          -7.8          +4.2
+  NOVA, six kinds: level and spread                       +3.6          +0.4          -8.4          -7.2          -7.4          +2.6
+  NOVA, six kinds: + speed                                +3.6          +0.9          -8.5          -6.0          -6.8          +2.1
+  NOVA, six kinds: + speed, clearness                     +3.5          +1.0          -8.0          -4.3          -6.8          +2.8
+
+THE VERDICTS
+  our written rule, three kinds: best mean in never-met games with '+ speed', 85.8% against 83.6%; better in 3 of 6 -> 1 THE NEW PART IS NOT KEPT. Final version: level and spread
+    2 DOES NOT TRAVEL TO ALL: 2 of 6 (restless, horizon); one set for all six games: at least 90% in every game
+  NOVA, six kinds: best mean in never-met games with '+ speed, clearness', 83.9% against 83.3%; better in 2 of 6 -> 1 THE NEW PART IS NOT KEPT. Final version: level and spread
+    2 DOES NOT TRAVEL TO ALL: 3 of 6 (restless, horizon, fan); one set for all six games: below 90% in bahrami, two-armed, four-losses
+
+3 THE LAW: OUR WRITTEN RULE, THREE KINDS, level and spread, 303 numbers. (NOVA: one set at least 90% everywhere: no; at most 2 points behind in never-met games: yes; 87 numbers.) The parts are closed.
+
+What everyone brings along (one set for all games)
+  our written rule, three kinds, + speed: noise at the start 0.55 (square root), counts as 138.1 repeats; speed changes by -0.97 for noise from 0 to 1
+  our written rule, three kinds, + speed, clearness: noise at the start 2.73 (square root), counts as 1.1 repeats; speed changes by -0.07 for noise from 0 to 1, clearness by -0.31
+  NOVA, six kinds, + speed: noise at the start 1.07 (square root), counts as 8.8 repeats; speed changes by -4.30 for noise from 0 to 1
+  NOVA, six kinds, + speed, clearness: noise at the start 2.31 (square root), counts as 1.3 repeats; speed changes by -1.98 for noise from 0 to 1, clearness by -0.33
+
+32 minutes.

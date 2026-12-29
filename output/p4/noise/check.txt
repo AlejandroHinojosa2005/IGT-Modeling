@@ -1,0 +1,9 @@
+PASS  the noise is that of a plain count over all earlier repeats, rounds before included (largest difference 1e-08)
+PASS  with the new part off, the written rule and NOVA are what they were (differences 0e+00, 0e+00, with two options 2e-16)
+PASS  with it on, both change (1.16, 0.75)
+PASS  players whose learning follows the noise, in a game never met: without the part exact 88%, blurred 93%, win or nothing 60%, short 92%; with it exact 100%, blurred 100%, win or nothing 100%, short 98%
+PASS  players whose learning does not: without exact 100%, blurred 100%, win or nothing 100%, short 100%; with it exact 100%, blurred 100%, win or nothing 100%, short 100%: rule 1 would not keep a part that is not there
+
+ALL CHECKS PASSED
+
+3 minutes.

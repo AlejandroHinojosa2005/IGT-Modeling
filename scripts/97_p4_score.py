@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Paper 4: the registered scoring. First written December 27, 2026; rewritten December 28, 2026 for H1a, H1b, H2 and H6 in their new forms. No test person was read before either version.
+Changed December 29, 2026, before the registration: every step that scores first compares all scripts, not only the frozen files, with registered.json (p4_guard); it stops if one of them differs.
 
 The order is fixed, and every step after the registration runs once: its result file is never overwritten.
   before the registration
@@ -39,7 +40,7 @@ os.environ["XLA_FLAGS"] = "--xla_cpu_multi_thread_eigen=false intra_op_paralleli
 for v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "VECLIB_MAXIMUM_THREADS"): os.environ.setdefault(v, "1")
 import csv, hashlib, importlib.util, json, multiprocessing as mp, pickle, re, shutil, time
 import numpy as np
-HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); CORES = int(os.environ.get("P4_CORES", max(2, (os.cpu_count() or 2) - 2)))
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE); import p4_guard as guard; CORES = int(os.environ.get("P4_CORES", max(2, (os.cpu_count() or 2) - 2)))
 def load(name, file): s = importlib.util.spec_from_file_location(name, os.path.join(HERE, file)); m = importlib.util.module_from_spec(s); sys.modules[name] = m; s.loader.exec_module(m); return m
 E = load("p4explore", "95_p4_explore.py"); M, H, N = E.M, E.H, E.N; Z95, PART, THIRD = 1.645, .90, 1 / 3; PRICE, WIDE = 3e-4, dict(D=6, E=3, hidden=16); TASKS, LOSS_TASKS, LONG, FIVE = E.TASKS, ("fan", "four-losses"), ("bahrami", "restless", "four-losses"), tuple(t for t in E.TASKS if t != "horizon")
 COMMON, HABITS = ("replaying", "others", "speeds", "bend", "momentum", "gears", "route"), ("momentum", "route"); weights = lambda out, *a: os.path.join(out, "weights", f"{a[0]}_{a[1]}_{a[2]}_{a[3]}".replace(" ", "-").replace("'", "") + ".pkl"); get = lambda f: pickle.load(open(f, "rb"))
@@ -87,8 +88,7 @@ def prints(out): w = os.path.join(out, "weights"); return {f: hashlib.sha256(ope
 def settings(out):
     P = prints(out); need = [os.path.basename(weights(out, w, "network", PRICE, s)) for w in ("together", "quiet", *TASKS) for s in E.STARTS] + [f"{t}_{k}.pkl" for t in TASKS for k in ("rules", "standard", "ceiling")]; miss = [f for f in need if f not in P]
     if miss: sys.exit(f"Run 'freeze' first. Missing: {', '.join(miss)}")
-    used = ("80_p4_network.py", "86_p4_measures.py", "91_p4_missing.py", "93_p4_tasks.py", "94_p4_models.py", "95_p4_explore.py", "97_p4_score.py", "104_p4_routes.py", "109_p4_one_rule.py", "110_p4_horizon_look.py", "111_p4_told_truth.py", "113_p4_small_rule.py"); sha = lambda f: hashlib.sha256(open(os.path.join(HERE, f), "rb").read()).hexdigest()
-    return {"written": time.strftime("%Y-%m-%d %H:%M"), "networks": dict(price=PRICE, starts=len(E.STARTS), steps_for_each_task=3000, **WIDE), "price of the network of all tasks": PRICE, "standard model": {t: get(os.path.join(out, "weights", f"{t}_standard.pkl"))["name"] for t in TASKS}, "ceiling": {t: get(os.path.join(out, "weights", f"{t}_ceiling.pkl"))["name"] for t in TASKS}, "the rule": "4 copies + " + ", ".join(COMMON), "numbers in the rule": {t: get(os.path.join(out, "weights", f"{t}_rules.pkl"))["n"] for t in TASKS}, "scripts": {f: sha(f) for f in used}, "frozen files": {f: P[f] for f in need}, "FINGERPRINT OF ALL FROZEN FILES": hashlib.sha256("".join(P[f] for f in sorted(need)).encode()).hexdigest()}
+    return {"written": time.strftime("%Y-%m-%d %H:%M"), "networks": dict(price=PRICE, starts=len(E.STARTS), steps_for_each_task=3000, **WIDE), "price of the network of all tasks": PRICE, "standard model": {t: get(os.path.join(out, "weights", f"{t}_standard.pkl"))["name"] for t in TASKS}, "ceiling": {t: get(os.path.join(out, "weights", f"{t}_ceiling.pkl"))["name"] for t in TASKS}, "the rule": "4 copies + " + ", ".join(COMMON), "numbers in the rule": {t: get(os.path.join(out, "weights", f"{t}_rules.pkl"))["n"] for t in TASKS}, "scripts": guard.scripts(), "other files": guard.others(), "frozen files": {f: P[f] for f in need}, "FINGERPRINT OF ALL FROZEN FILES": hashlib.sha256("".join(P[f] for f in sorted(need)).encode()).hexdigest()}
 
 # ------------------------------------------------------------------ step 1: people of the training tasks
 def step_people(out, test, say):
@@ -158,8 +158,7 @@ def main():
     T = load("p4tasks", "93_p4_tasks.py")
     if what == "freeze": freeze(out, old, {t: (T.load(t, "train"), T.load(t, "validation")) for t in TASKS}); print("->", os.path.relpath(out, ROOT)); return
     if what == "settings": S = settings(out); json.dump(S, open(setf, "w"), indent=1); print(json.dumps({k: v for k, v in S.items() if k != "frozen files"}, indent=1)); print("->", os.path.relpath(setf, ROOT)); return
-    S = json.load(open(setf)); now = prints(out); bad = [f for f, h in S["frozen files"].items() if now.get(f) != h]
-    if bad: sys.exit(f"These frozen files are not the ones in registered.json: {', '.join(bad)}")
+    S = guard.check(setf)          # every script, every frozen file, or nothing is scored
     say(f"Paper 4, {'the registered scoring, ' + url if what in ('test', 'igt') else 'VALIDATION people in the place of the test people: a test of the script, not a result'}, {time.strftime('%Y-%m-%d %H:%M')}\nFingerprint of all frozen files: {S['FINGERPRINT OF ALL FROZEN FILES']}\n")
     if what == "validation": step_people(out, {t: T.load(t, "validation") for t in TASKS}, say); f = os.path.join(res, "0_validation.txt")
     elif what == "test": step_people(out, {t: T.load(t, "test", allow_test=True) for t in TASKS}, say)

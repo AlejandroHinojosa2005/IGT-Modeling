@@ -76,3 +76,4 @@ for f in AHN:
 say("\n" + ("ALL FILES ARE THE ONES THAT WERE DOWNLOADED" if good else "SOME FILES DIFFER: do not register before this is explained"))
 with open(os.path.join(ROOT, "output", "p4", "data_files.txt"), "w", encoding="utf-8") as f:
     f.write("\n".join(out) + "\n")
+sys.exit(0 if good else 1)  # added December 29, 2026: a job that runs this stops if a file differs

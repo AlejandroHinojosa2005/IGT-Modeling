@@ -20,6 +20,10 @@ reset (1 = new options from this trial on), score (1 = count this choice; 0 for 
 shown and is learned from); n_options; and, if wanted, batch = rows in one training step
 (64 if not given; more where a row is one short game and not a whole person).
 
+Changed December 29, 2026, before the registration (Alejandro found it): a trial on which nothing was seen (a missed choice, an empty trial at the
+end of a short game) now leaves h and g exactly as they were, and has no price. Before, they still went through the bottleneck (times m, plus
+noise in training), and such trials counted in the average price. Games without such trials are not affected.
+
   ~/.venvs/p4/bin/python scripts/80_p4_network.py          # the checks, then a timing test (made-up players only; about 2 minutes)
 Writes output/p4/network_check.txt. Needs jax and numpy.
 """
@@ -50,22 +54,26 @@ def step(p, state, inp, key, noise):
     """One trial for one batch: scores before the choice, then the update. state: h (B x K x D), g (B x E)."""
     h, g = state; ch, gain, loss, left, reset, seen = inp; B, K, D = h.shape; k = jax.random.split(key, 4) if noise else [None] * 4
     h = jnp.where(reset[:, None, None] > 0, p["h0"], h); g = jnp.where(reset[:, None] > 0, p["g0"], g)
-    h, klh = squeeze(p["bh"], h, k[0], noise); g, klg = squeeze(p["bg"], g, k[1], noise)
+    was_h, was_g = h, g; h, klh = squeeze(p["bh"], h, k[0], noise); g, klg = squeeze(p["bg"], g, k[1], noise)
     gk = jnp.broadcast_to(g[:, None], (B, K, g.shape[-1])); scores = mlp(p["S"], jnp.concatenate([h, gk], -1)[..., None, :])[..., 0, 0]
     one = jax.nn.one_hot(ch, K); f = lambda v: jnp.broadcast_to(v[:, None], (B, K))
     x = jnp.concatenate([jnp.stack([one, f(gain), f(loss), f(left)], -1), h, gk], -1); x, klU = squeeze(p["bU"], jnp.broadcast_to(x[..., None, :], x.shape[:-1] + (D, x.shape[-1])), k[2], noise)
     o = mlp(p["U"], x); w = jax.nn.sigmoid(o[..., 1]); hn = (1 - w) * h + w * o[..., 0]
     hc = jnp.einsum("bk,bkd->bd", one, h); y = jnp.concatenate([jnp.stack([gain, loss, left], -1), hc, g], -1); y, klV = squeeze(p["bV"], jnp.broadcast_to(y[:, None], (B, g.shape[-1], y.shape[-1])), k[3], noise)
     o = mlp(p["V"], y); w = jax.nn.sigmoid(o[..., 1]); gn = (1 - w) * g + w * o[..., 0]
-    sn = seen[:, None]; hn = jnp.where(sn[..., None] > 0, hn, h); gn = jnp.where(sn > 0, gn, g)
+    sn = seen[:, None]; hn = jnp.where(sn[..., None] > 0, hn, was_h); gn = jnp.where(sn > 0, gn, was_g)          # nothing seen: nothing changes
     return (hn, gn), (scores, (klh.mean(1), klg, klU.mean(1), klV), (h, g))
+def counts(d):
+    """1 for every trial on which something was seen or is predicted; 0 for missed and empty trials."""
+    return jnp.maximum(d["seen"], d["score"]) if "score" in d else d["seen"]
 @functools.partial(jax.jit, static_argnums=(2, 4))
 def run(p, d, K, key, noise):
-    """All trials. Returns log-probabilities (B x T x K), information per bottleneck (averaged over trials and people), the states."""
+    """All trials. Returns log-probabilities (B x T x K), information per bottleneck (averaged over the trials that count and people), the states."""
     B, T = d["choice"].shape; s0 = (jnp.broadcast_to(p["h0"], (B, K, len(p["h0"]))), jnp.broadcast_to(p["g0"], (B, len(p["g0"])))); keys = jax.random.split(key, T)
     seq = tuple(jnp.moveaxis(d[k], 0, 1) for k in ("choice", "gain", "loss", "left", "reset", "seen"))
     _, (sc, kl, st) = jax.lax.scan(lambda s, a: step(p, s, a[0], a[1], noise), s0, (seq, keys))
-    return jnp.moveaxis(jax.nn.log_softmax(sc), 0, 1), [k.mean((0, 1)) for k in kl], [jnp.moveaxis(s, 0, 1) for s in st]
+    on = jnp.moveaxis(counts(d), 0, 1) > 0; mean = lambda k: jnp.where(on.reshape(on.shape + (1,) * (k.ndim - 2)), k, 0.).sum((0, 1)) / on.sum()
+    return jnp.moveaxis(jax.nn.log_softmax(sc), 0, 1), [mean(k) for k in kl], [jnp.moveaxis(s, 0, 1) for s in st]
 def objective(p, d, K, key, beta):
     lp, kl, _ = run(p, d, K, key, True); ll = jnp.take_along_axis(lp, d["choice"][..., None], -1)[..., 0]
     return -(ll * d["score"]).sum() / d["score"].sum() + beta * sum(k.sum() for k in kl)
@@ -98,7 +106,7 @@ def train(train_sets, valid_sets, beta, seed=0, log=None, every=500, **over):
 def information(p, d, size=256):
     """Information through every bottleneck on data, in nats per trial: h (D), g (E), inputs of the option updates (D x inputs), of the global updates (E x inputs)."""
     out, n = None, 0; size = max(size, 4 * d.get("batch", 1))
-    for a in range(0, len(d["choice"]), size): b = take(d, slice(a, a + size)); _, kl, _ = run(p, b, d["n_options"], jax.random.PRNGKey(0), False); w = len(b["choice"]); out = [np.asarray(k) * w for k in kl] if out is None else [x + np.asarray(k) * w for x, k in zip(out, kl)]; n += w
+    for a in range(0, len(d["choice"]), size): b = take(d, slice(a, a + size)); _, kl, _ = run(p, b, d["n_options"], jax.random.PRNGKey(0), False); w = float((counts(b) > 0).sum()); out = [np.asarray(k) * w for k in kl] if out is None else [x + np.asarray(k) * w for x, k in zip(out, kl)]; n += w
     return [x / n for x in out]
 
 # ------------------------------------------------------------------ checks and timing, on made-up players
@@ -119,6 +127,8 @@ def main():
     cut = {k: (v[:, :25] if k != "n_options" else v) for k, v in d4.items()}; check("later trials do not change earlier predictions", np.abs(f(cut) - a[:, :25]).max() < 1e-5, f"largest change {np.abs(f(cut) - a[:, :25]).max():.1e}")
     r = {k: (np.concatenate([v, v], 1) if k != "n_options" else v) for k, v in d4.items()}; check("a reset forgets everything", np.abs(f(r)[:, 40:] - a).max() < 1e-5, f"largest change {np.abs(f(r)[:, 40:] - a).max():.1e}")
     h = {**d4, "seen": np.where(np.arange(40) == 10, 0, 1)[None].repeat(24, 0).astype(np.float32)}; g_ = {**h, "gain": np.where(np.arange(40) == 10, 9., h["gain"]).astype(np.float32)}; check("a hidden outcome changes nothing", np.abs(f(h) - f(g_)).max() < 1e-6, f"largest change {np.abs(f(h) - f(g_)).max():.1e}")
+    gap = lambda v, x: np.insert(v, [12, 12, 30], x, 1); hole = {k: (gap(v, 0) if k != "n_options" else v) for k, v in d4.items()}; fh = np.delete(f(hole), [12, 13, 32], 1); check("a missed trial changes nothing", np.abs(fh - a).max() < 1e-5, f"largest change {np.abs(fh - a).max():.1e}")
+    pad = {k: (np.concatenate([v, 0 * v], 1) if k != "n_options" else v) for k, v in d4.items()}; dif = max(np.abs(x - y).max() for x, y in zip(information(p, pad), information(p, d4))); check("empty trials at the end have no price", dif < 1e-4, f"largest change {dif:.1e} nats")
     q = {**p, "bh": dict(m=0 * p["bh"]["m"], s=0 * p["bh"]["s"]), "bg": dict(m=0 * p["bg"]["m"], s=0 * p["bg"]["s"])}; u = np.asarray(run(q, take(d4, slice(None)), 4, jax.random.PRNGKey(0), False)[0]); inf = information(q, d4); check("closed bottlenecks: equal chances, no information", np.abs(u + np.log(4)).max() < 1e-5 and abs(inf[0]).max() < 1e-6, f"largest information {abs(inf[0]).max():.1e}")
     say("\nA short training on delta-rule players (600 people, 150 trials, 4 options)"); tr, _ = toy(600, 150, 4, rng); va, truth = toy(200, 150, 4, rng); t0 = time.time(); pp, hist = train([tr], [va], beta=1e-3, steps=600, warmup=100, every=200, log=say); sec = (time.time() - t0) / 600
     share = (np.log(4) - hist[-1][2][0]) / (np.log(4) - truth); say(f"  chance {np.log(4):.4f}, the players' own rule {truth:.4f}: the network has found {100 * share:.0f}% of what can be predicted"); check("it learns", share > .7, f"{100 * share:.0f}% after 600 steps")

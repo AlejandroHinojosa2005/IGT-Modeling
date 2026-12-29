@@ -92,6 +92,9 @@ def main():
     if os.path.exists(os.path.join(RES, "1b_check_task.txt")): sys.exit("output/p4/score/1b_check_task.txt exists. Every step is scored once.")
     if not os.path.exists(os.path.join(RES, "1_test_people.txt")): sys.exit("The test people come first (script 97, step test).")
     if os.path.exists(os.path.join(RES, "2_igt.txt")): say("Note: the IGT was scored before this. The plan has it the other way round.")
-    G = json.load(open(os.path.join(OUT, "registered.json"))); price = G["price of the network of all tasks"]; W = lambda s: os.path.join(OUT, "frozen", "weights", f"together_network_{price}_{s}.pkl"); same = all(hashlib.sha256(open(W(s), "rb").read()).hexdigest() == G["frozen files"][os.path.basename(W(s))] for s in E.STARTS); assert same, "these are not the registered networks"; nets = [E.pickle.load(open(W(s), "rb"))["p"] for s in E.STARTS]
+    import p4_guard; G = p4_guard.check(); price = G["price of the network of all tasks"]; W = lambda s: os.path.join(OUT, "frozen", "weights", f"together_network_{price}_{s}.pkl");
+    for s in E.STARTS:
+        if os.path.basename(W(s)) not in G["frozen files"]: raise RuntimeError(f"{os.path.basename(W(s))} is not a registered network")
+    nets = [E.pickle.load(open(W(s), "rb"))["p"] for s in E.STARTS]
     say(f"Registered: {url}. Described, not tested. Network of all tasks, price {price:g}, {len(nets)} starts.\n"); tr, scale = group("train"); va, te = group("validation", scale)[0], group("test", scale, True)[0]; score(nets, tr, va, te, say); write("1b_check_task.txt")
 if __name__ == "__main__": main()

@@ -21,7 +21,7 @@ import os, sys
 os.environ["XLA_FLAGS"] = "--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1"
 import csv, hashlib, importlib.util, multiprocessing as mp, pickle, re, time
 import numpy as np
-HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); RES = os.path.join(ROOT, "output", "p4", "score")
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE); RES = os.path.join(ROOT, "output", "p4", "score")
 def load(name, file): s = importlib.util.spec_from_file_location(name, os.path.join(HERE, file)); m = importlib.util.module_from_spec(s); sys.modules[name] = m; s.loader.exec_module(m); return m
 N = load("p4soft", "80_p4_network.py"); import jax, jax.numpy as jnp
 PRICES, STARTS, STEPS, KEEP, Z95, BITS = [3e-4, 1e-3, 3e-3, 1e-2], [0, 1, 2], 3000, .98, 1.645, 1 / np.log(2); COPIES = ("from people", "from Minitaur"); D = {}; WIDE = dict(D=6, E=3, hidden=16)
@@ -101,6 +101,7 @@ def main():
     if "--registered" not in sys.argv or not url: sys.exit("No network sees an IGT choice before the registration: add --registered https://osf.io/XXXXX")
     if os.path.exists(os.path.join(RES, "3_h8.txt")): sys.exit("output/p4/score/3_h8.txt exists. Every step is scored once.")
     if not os.path.exists(os.path.join(RES, "2_igt.txt")): sys.exit("H1 to H4 come first (script 97, steps test and igt).")
+    import p4_guard; p4_guard.check()          # the scripts and Minitaur's two files are the registered ones
     A, B = teach_and_test(); X = igt(); assert set(X) == set(A) | set(B), "the people are not the same as in data-raw/p4_igt.csv"
     for Q in (A, B): assert all((Q[k][0] == X[k][0]).all() for k in Q), "Minitaur's file and the IGT file do not hold the same choices"
     say(f"Registered: {url}\n"); a, b = sorted(A), sorted(B); col = lambda ks, i: np.array([X[k][i] for k in ks]); chosen, scale = train((col(a, 0), col(a, 1), col(a, 2)), np.array([A[k][1] for k in a]), os.path.join(RES, "h8"), PRICES, STARTS, STEPS, say)
