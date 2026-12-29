@@ -1,0 +1,19 @@
+PASS  a row counted by hand (AAABACDBBB): runs of 1.67, 2 cycles in 7 places, back after the run of three
+PASS  random choices: runs 1.33 (known: 1.33), cycles 9.30 (known: 9.38), packing 1.00 (known: 1)
+PASS  a player who stays 80% of the time, playing alone, stays 80.0%
+PASS  bahrami, the standard model, six kinds: what comes later does not change its chances (difference 0e+00), and they sum to 1
+PASS  bahrami, our rule: what comes later does not change its chances (difference 0e+00), and they sum to 1
+PASS  bahrami, our rule, three kinds of player: what comes later does not change its chances (difference 0e+00), and they sum to 1
+PASS  bahrami, our rule without momentum: what comes later does not change its chances (difference 0e+00), and they sum to 1
+PASS  bahrami, our rule without routes: what comes later does not change its chances (difference 0e+00), and they sum to 1
+PASS  bahrami, our network: what comes later does not change its chances (difference 0e+00), and they sum to 1
+PASS  restless, the standard model, six kinds: what comes later does not change its chances (difference 0e+00), and they sum to 1
+PASS  restless, our rule: what comes later does not change its chances (difference 0e+00), and they sum to 1
+PASS  restless, our rule, three kinds of player: what comes later does not change its chances (difference 0e+00), and they sum to 1
+PASS  restless, our rule without momentum: what comes later does not change its chances (difference 0e+00), and they sum to 1
+PASS  restless, our rule without routes: what comes later does not change its chances (difference 0e+00), and they sum to 1
+PASS  restless, our network: what comes later does not change its chances (difference 0e+00), and they sum to 1
+
+ALL CHECKS PASSED
+
+0 minutes.
