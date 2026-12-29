@@ -1,0 +1,10 @@
+PASS  level, spread and size are those of a plain count over all earlier outcomes, rounds before included (largest difference 2e-08)
+PASS  an outcome changes what comes after it, and nothing before it
+PASS  once the start has faded, points times 7 plus 3 feel the same as points (difference 1e-04)
+PASS  players who judge by level and spread, in a game never met: the model with both finds high 100%, around zero 100%, short 96% (at least 90%)
+PASS      the model with units finds high 87%, around zero 73%, short 63%: rule 1 would see the difference (at least 5 points)
+PASS  players who take points as they are: units find high 100%, around zero 98%, short 99%, both find high 100%, around zero 97%, short 99%: rule 1 would not see a gain that is not there
+
+ALL CHECKS PASSED
+
+1 minutes.

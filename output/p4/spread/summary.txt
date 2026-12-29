@@ -1,0 +1,59 @@
+Paper 4: does a moving spread let one set of numbers travel? 2026-12-29 10:42. Training people to fit, validation people to judge; test people were not read.
+
+The outcomes of the games, in units of the usual outcome (training people)
+                                                       bahrami      restless     two-armed       horizon           fan   four-losses
+  level (mean)                                           +0.96         +0.98         +0.90         +0.96         +0.40         -0.06
+  spread (standard deviation)                             0.29          0.19          0.43          0.27          0.92          0.86
+
+Share of what our network predicts above chance (the network has its own numbers in every game)
+                                                       bahrami      restless     two-armed       horizon           fan   four-losses
+  our standard models, own numbers                       85.6%         90.5%         91.3%         98.5%         96.4%         60.8%
+our written rule, three kinds: one set for all six games
+  units                                                  93.0%         97.2%         90.8%         96.3%         94.7%         94.0%    mean 94.4%
+  spread                                                 93.4%         97.1%         92.1%         96.5%         95.0%         92.6%    mean 94.5%
+  level                                                  94.2%         97.2%         91.9%         95.0%         94.3%         91.8%    mean 94.1%
+  both                                                   94.4%         96.5%         90.4%         96.3%         96.0%         92.9%    mean 94.4%
+our written rule, three kinds: A GAME THAT IT HAS NEVER MET
+  units                                                  86.1%         91.0%         65.8%         93.2%        -11.0%         29.4%    mean 60.9%
+  spread                                                 87.5%         92.4%         69.8%         94.7%         23.6%         14.4%    mean 63.7%
+  level                                                  90.2%         92.7%         67.6%         91.4%         84.2%         31.7%    mean 76.3%
+  both                                                   88.8%         93.2%         74.0%         94.1%         89.2%         62.1%    mean 83.6%
+NOVA, six kinds: one set for all six games
+  units                                                  90.6%         93.7%         89.9%         93.1%         93.6%         85.1%    mean 91.0%
+  spread                                                 90.9%         94.6%         89.2%         92.2%         93.4%         86.9%    mean 91.2%
+  both                                                   89.9%         94.3%         84.4%         93.1%         93.9%         89.8%    mean 90.9%
+NOVA, six kinds: A GAME THAT IT HAS NEVER MET
+  units                                                  86.1%         92.7%         56.6%         89.4%         85.0%         47.5%    mean 76.2%
+  spread                                                 88.4%         91.7%         57.8%         90.4%         85.2%         56.6%    mean 78.3%
+  both                                                   87.9%         91.2%         66.9%         91.9%         90.1%         71.7%    mean 83.3%
+
+Never met: z against units (above 0: better)
+                                                       bahrami      restless     two-armed       horizon           fan   four-losses
+  our written rule, three kinds: spread                   +4.0          +3.3          +5.7          +5.9         +39.2          -3.1
+  our written rule, three kinds: level                    +9.8          +3.0          +2.2          -3.2         +51.2          +0.5
+  our written rule, three kinds: both                     +5.2          +3.4          +5.9          +1.5         +58.3          +9.6
+  NOVA, six kinds: spread                                 +8.9          -2.2          +2.2          +2.7          +0.8          +1.6
+  NOVA, six kinds: both                                   +3.0          -2.5          +8.8          +2.3         +10.1          +4.9
+Never met, against the standard model that was fitted to that very game: z
+  our written rule, three kinds: units                    +0.8          +0.3          -8.3          -5.7         -70.5          -6.3
+  our written rule, three kinds: spread                   +2.7          +1.3          -7.4          -4.5         -53.8          -5.7
+  our written rule, three kinds: level                    +6.3          +1.3          -7.6          -5.7         -15.1          -5.7
+  our written rule, three kinds: both                     +3.7          +1.7          -6.2          -4.9          -8.4          +0.2
+  NOVA, six kinds: units                                  +0.8          +1.4         -10.2          -8.9          -9.9          -2.2
+  NOVA, six kinds: spread                                 +4.5          +0.7          -9.4          -9.4          -9.7          -1.0
+  NOVA, six kinds: both                                   +3.6          +0.4          -8.4          -7.2          -7.4          +2.6
+
+THE VERDICTS
+  our written rule, three kinds: the version is 'both', mean 83.6% in never-met games, against 60.9% with units; better in 5 of 6
+    1 IT HELPS   2 THE MODEL DOES NOT TRAVEL TO ALL: 2 of 6 (restless, horizon)   3 IT COSTS NOTHING
+  NOVA, six kinds: the version is 'both', mean 83.3% in never-met games, against 76.2% with units; better in 5 of 6
+    1 IT HELPS   2 THE MODEL DOES NOT TRAVEL TO ALL: 3 of 6 (restless, horizon, fan)   3 ONE SET FALLS BELOW 90% IN bahrami, two-armed, four-losses
+
+What everyone brings along (one set for all games): the start counts as so many outcomes; its level and spread in usual outcomes
+  our written rule, three kinds, spread: 71.9 outcomes, level +1.45, spread 1.12
+  our written rule, three kinds, level: 8.8 outcomes, level +0.96, spread 0.54
+  our written rule, three kinds, both: 12.7 outcomes, level +1.13, spread 1.10
+  NOVA, six kinds, spread: 152.5 outcomes, level +1.47, spread 1.21
+  NOVA, six kinds, both: 20.4 outcomes, level +0.95, spread 0.58
+
+55 minutes.
