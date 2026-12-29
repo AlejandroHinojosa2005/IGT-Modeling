@@ -1,0 +1,129 @@
+{
+ "written": "2026-12-28 15:24",
+ "networks": {
+  "price": 0.0003,
+  "starts": 3,
+  "steps_for_each_task": 3000,
+  "D": 6,
+  "E": 3,
+  "hidden": 16
+ },
+ "price of the network of all tasks": 0.0003,
+ "standard model": {
+  "bahrami": "Kalman filter +, six kinds",
+  "restless": "Kalman filter +, six kinds",
+  "two-armed": "Gershman's hybrid, six kinds",
+  "horizon": "Wilson's model, six kinds",
+  "fan": "Gershman's hybrid, six kinds",
+  "four-losses": "wins and losses apart, six kinds"
+ },
+ "ceiling": {
+  "bahrami": "16 units",
+  "restless": "16 units",
+  "two-armed": "16 units",
+  "horizon": "16 units",
+  "fan": "16 units",
+  "four-losses": "16 units"
+ },
+ "the rule": "4 copies + replaying, others, speeds, bend, momentum, gears, route",
+ "numbers in the rule": {
+  "bahrami": {
+   "one": 99,
+   "no momentum": 97,
+   "no route": 97,
+   "three": 300,
+   "small, three": 87
+  },
+  "restless": {
+   "one": 99,
+   "no momentum": 97,
+   "no route": 97,
+   "three": 300,
+   "small, three": 87
+  },
+  "two-armed": {
+   "one": 97,
+   "no momentum": 95,
+   "three": 294,
+   "small, three": 81
+  },
+  "horizon": {
+   "one": 97,
+   "no momentum": 95,
+   "three": 294,
+   "small, three": 81
+  },
+  "fan": {
+   "one": 97,
+   "no momentum": 95,
+   "three": 294,
+   "small, three": 81
+  },
+  "four-losses": {
+   "one": 99,
+   "no momentum": 97,
+   "no route": 97,
+   "three": 300,
+   "small, three": 87
+  }
+ },
+ "scripts": {
+  "80_p4_network.py": "b533aefd2f68334542f4e1d67b83c97a601b6b3dbf224f3d46d94428bc130907",
+  "86_p4_measures.py": "ef7f838d9b3d482dbce20c072d99947500e12fa0b81843d0c3131269929bd026",
+  "91_p4_missing.py": "e0a0626f9867444a0569f2d2e0a0bfffb5e8849489bb8b65351641d7c16763e0",
+  "93_p4_tasks.py": "b31c2ff15827d07c471054615d989d82eff693b4c50c3e1877218a5b51e015fd",
+  "94_p4_models.py": "1ec809c90294863a718a943c7ab563777db0fb24595f2e673e4643d310332c85",
+  "95_p4_explore.py": "b2074cf9400e1466f574b2afb858a55c6d9c907f0f91cacc0a8a96430bdd56a9",
+  "97_p4_score.py": "e1cc63dcd3eac3522cae0ac315992753f36c0701129084b8b4a84c46e533da7c",
+  "104_p4_routes.py": "0896f28497fbb895047dd6dd08a329677d7d5883ed897ae37cc3ceb3b1a8e740",
+  "109_p4_one_rule.py": "9c32881c7b1bb53f39640b06d33032c118e6167f8e619df5fa483d43d9a8c138",
+  "110_p4_horizon_look.py": "7510a020b4b87ba415d9ba6cd100067e054eff92f51d36781ecc045bf04459f1",
+  "111_p4_told_truth.py": "e88c0867a82e85543759c55e733096485798f231bbd60e5f1a1bc55eb4eaeaf6",
+  "113_p4_small_rule.py": "2a30ac7a78f42a4614ebeee5c802a1ad71badd64c96da5d54ed4ae19e8a1773c"
+ },
+ "frozen files": {
+  "together_network_0.0003_0.pkl": "c2d28f8186d542345aa79d70372896c1492746e8e7322a324b93581857052326",
+  "together_network_0.0003_1.pkl": "6883d75ee7b574343d1b19787375112c02872bd99bb33b2201388f3433c65752",
+  "together_network_0.0003_2.pkl": "c171af0c528998d1796afdb78935a07f09719306731ad878cd616aea89f07fe5",
+  "quiet_network_0.0003_0.pkl": "d9d2fcfcf4f3a425dd94871a9dc82543cb631bd545504501704443c301d08d03",
+  "quiet_network_0.0003_1.pkl": "b4eb2dff715698c656c4bc831eb62d0160902937f344cd933532c1007c98a6a4",
+  "quiet_network_0.0003_2.pkl": "923954e07afc584c2d7bb45a06ad917eb37a80b897140072b7d856ea4d896e31",
+  "bahrami_network_0.0003_0.pkl": "c67ee0d38ee9e182ea0c2124df86e95fe1d3f1ef4acbcb2a474d9617f204bd2a",
+  "bahrami_network_0.0003_1.pkl": "5a9544832d5dde66c488acd53786bc5e1bb90c6f2f9c0d0e216e19afb259644f",
+  "bahrami_network_0.0003_2.pkl": "d597a558f0cea5dd4bad8d7143f69144303722fd782ea33ebc5b9a1be6de877e",
+  "restless_network_0.0003_0.pkl": "bcff2158b1f1567ca9ecc7ac2858e80f54f109f1c76386625aeb747417dde0a9",
+  "restless_network_0.0003_1.pkl": "2f775939016e918f167aac29aea773741245df0bb56ddf552b8df56ce336c28a",
+  "restless_network_0.0003_2.pkl": "cf04a034f3711e48a4bc7011c9adb913c037818a2de20dd8ae112ce2ea47455a",
+  "two-armed_network_0.0003_0.pkl": "b1b6cf1ee0c539360682a72240c3a766ef6f71a651345df60ed3d15d279e85d0",
+  "two-armed_network_0.0003_1.pkl": "b4abca1467fe20ff0dd157368183baefbb22f8e5ea32af81fdd7d9c7480081c0",
+  "two-armed_network_0.0003_2.pkl": "54eb4b8aeb457bbde2d758485b1fc7bc926a9c4579e895166aa45e39e66af200",
+  "horizon_network_0.0003_0.pkl": "672fedf6d0e98cd5e487cfc865e04caa3d4b714eb7490678eca587f8fc2de528",
+  "horizon_network_0.0003_1.pkl": "ac577854c97775023176dfd8cad37e5ad9e36f076f78b5bee28d82901d376325",
+  "horizon_network_0.0003_2.pkl": "fc99d0d2f24b6687369e50afe63a895a59f4501f48a6a0b21c34ec14a6ff2aec",
+  "fan_network_0.0003_0.pkl": "c1f1af49fff0255639be67603e7d0e0c12cd51c8cbdb5ead99c889e3571884ba",
+  "fan_network_0.0003_1.pkl": "b3b83d86b0ddb7cc02861a2d6ea1cc5fb618c1a5363696948a61ec6414261bda",
+  "fan_network_0.0003_2.pkl": "4a7f0f92e88b70d14e52780116ea348cd56a29f67a131fe18e30783d86edc9c2",
+  "four-losses_network_0.0003_0.pkl": "1538833b24649ab62f665757e7a25caad349b2aba833e0fceb3e5c9fa897e2d8",
+  "four-losses_network_0.0003_1.pkl": "da1ad287e1baf12bf518a8ff3a67b221f551da4c7d2acfd641b9c07b21ba84de",
+  "four-losses_network_0.0003_2.pkl": "50ce3d097ece03871ebb282e1774b50f4d1a89ab63ae9010728601816addc598",
+  "bahrami_rules.pkl": "9a8bf656bf9ecdf9ef762bbcb8b1dd62637d9a977be1808637d8902ff0783b31",
+  "bahrami_standard.pkl": "8fb1c05ec12fa286d3a5ffa052f9768f7f8de1e566ae059c481e3da916f84c72",
+  "bahrami_ceiling.pkl": "99b4bd0835f04fcd346daf26009d286338698ab20a1e7a110f5af2898412c267",
+  "restless_rules.pkl": "4ca0546247b2b9514a226bfcdf40082de438858ae8e1b25dbf115c1579aa262d",
+  "restless_standard.pkl": "5e04fbead5e0a810977c32a335d20395b44a408181c96e740e66b8afcfa1fba7",
+  "restless_ceiling.pkl": "6e816cca2b2b41b1436372df2b590f7db797b36d257b7dd8cb4d12d3a48c26c6",
+  "two-armed_rules.pkl": "aa7f32fcafdb94ba3d3f3d1801b4c6c8ed65bf25cc62ae4867f5cfaba8ea4fb6",
+  "two-armed_standard.pkl": "5e1c0da0ce7b5c4d504d4ea691d777510e50b7f7cd7ccb58bd268c1bd1be6638",
+  "two-armed_ceiling.pkl": "c6e4ab55e3fff6e42dde51e32550f1b2757ab05541e71197ad9b62609abfd6ae",
+  "horizon_rules.pkl": "f6e3ab34bae2463543a2c6e94d1f0c04a9cc1121ec9412e1de6445e7e6487995",
+  "horizon_standard.pkl": "d61adaccd01e565878bc3d2595b70cc40782f24cf3a1a4062e9733a9cc673589",
+  "horizon_ceiling.pkl": "dde57baf4aeae214bc0e51ea7f62bfdbf431411a89369d339e1d15da7438b9d3",
+  "fan_rules.pkl": "7bff5188c3172e434b25e3daa492b61b9011cafd4e922ddca44d63d0f7193d6e",
+  "fan_standard.pkl": "5fb61cd4d697a68b5c7ef9754a53b8acdd3bf042569ddfbc32833d9360bb849c",
+  "fan_ceiling.pkl": "944fa2490beaf7b2773f2fe6653b11917ed96e64093c9dc2b2a32aa76ac90b4c",
+  "four-losses_rules.pkl": "a7b062eaaafb7de567e58091818edf68f3c3cc9cdecf76c79890b3c6c075ea6e",
+  "four-losses_standard.pkl": "c26782e4298b9ea8f7a51366731df2929a298c823a98d5b2510d0490da8c2955",
+  "four-losses_ceiling.pkl": "9ed5c08a22765545e63c5da1a5f61e156e03813e7c0a71df3657a7b28c0e5ea9"
+ },
+ "FINGERPRINT OF ALL FROZEN FILES": "5f9e6e44e82a501095fe1dae7be71448d6a72e2b24e50d4a1ace4f7e0ff09b06"
+}

@@ -1,77 +1,84 @@
-Paper 4: rehearsal of the registered scoring on made-up people, 2026-12-27 19:51. No person's data.
+Paper 4: rehearsal of the registered scoring on made-up people, 2026-12-28 13:22. No person's data.
 
 The statistics
   PASS  z gives a false alarm about 5% of the time when nothing differs: 5.0% of 2,000
-  PASS  H1a gives a false alarm about 5% of the time when the loss is exactly the margin: 4.7% of 1,000
+  PASS  H1a gives a false alarm about 5% of the time when exactly 90% is kept: 5.9% of 1,000
+  PASS  H1a sees 97%: 97% of 500
   PASS  z sees a real difference: 98% of 500
+  PASS  H6c counts a third of the distance: a quarter: no; a half: yes; the rule is already better than the network: yes
 
-The networks and models, few steps, on made-up people of every task
-  the settings: {"price of each task's own network": 0.001, "price of the network of all tasks": 0.001, "price of the network without the loss tasks": 0.001}
+The networks, the rules and the standard models, few steps, on made-up people of every task
+  PASS  every frozen file has its own fingerprint: 44 files
 
 Step 1, the people of the training tasks
 
-task           people  choices   loss per choice: one network for all, the task's own, standard model, four copies, ceiling
-bahrami            24     3600   0.7268, 0.7416, 0.6814, 0.7155, 0.8399
-restless           24     4800   0.8590, 0.8717, 0.8196, 0.8409, 0.9765
-two-armed          24     7200   0.4255, 0.3932, 0.3623, 0.3938, 0.4060
-horizon            24     6720   0.3984, 0.3841, 0.3703, 0.4102, 0.3979
-fan                24     7200   0.4247, 0.3798, 0.3570, 0.3782, 0.3740
-four-losses        24     4800   1.2468, 1.2164, 1.2024, 1.2138, 1.2458
+                                                            bahrami           restless          two-armed            horizon                fan        four-losses
+  people                                                         24                 24                 24                 24                 24                 24
+  choices                                                      3600               4800               7200               6720               7200               4800
+Loss per choice
+  the task's own network                                     0.7497             0.8930             0.3958             0.3788             0.3785             1.2154
+  one network for all tasks                                  0.7164             0.8496             0.3998             0.3813             0.4188             1.2176
+  the rule                                                   0.6919             0.8253             0.3872             0.3835             0.3749             1.2126
+  the rule, three kinds of player                            0.6865             0.8207             0.3859             0.3822             0.3761             1.2144
+  the rule without momentum                                  0.6956             0.8249             0.3870             0.3831             0.3743             1.2112
+  the rule without routes                                    0.6909             0.8250                  -                  -                  -             1.2118
+  4 copies + habits, three kinds (described)                 0.6854             0.8102             0.3881             0.3961             0.3777             1.2043
+  standard model, six kinds                                  0.6814             0.8196             0.3623             0.3703             0.3570             1.2024
+  unrestricted network (described)                           0.8399             0.9765             0.4060             0.3979             0.3740             1.2458
+Share of what the own network predicts above chance
+  the rule                                                   109.1%             113.7%             102.9%              98.5%             101.1%             101.6%
+  the rule, three kinds of player                            109.9%             114.7%             103.3%              98.9%             100.8%             100.5%
+  4 copies + habits, three kinds (described)                 110.1%             116.8%             102.6%              94.5%             100.3%             106.5%
+  standard model, six kinds                                  110.7%             114.9%             111.2%             102.7%             106.8%             107.6%
 
-H1a. One network for all tasks loses less than 0.01 nats per choice against each task's own network
-  bahrami      +0.0148, lower limit +0.0047: yes
-  restless     +0.0126, lower limit +0.0048: yes
-  two-armed    -0.0323, lower limit -0.0375: no
-  horizon      -0.0143, lower limit -0.0183: no
-  fan          -0.0449, lower limit -0.0513: no
-  four-losses  -0.0304, lower limit -0.0377: no
-  H1a does not hold (it must hold in every task)
+H1a. One network for all tasks keeps at least 90% of what each task's own network predicts above chance: DOES NOT HOLD
+  keeps                                                      105.2%             108.8%              98.6%              99.2%              87.2%              98.7%
+  lower limit                                            102.2% yes         105.1% yes          97.7% yes          98.4% yes           84.8% NO          96.6% yes
+  nats per choice (described)                               +0.0333            +0.0434            -0.0040            -0.0024            -0.0403            -0.0023
 
-H1b. The network of all tasks beats the standard model
-  bahrami      z = -4.85 against Kalman filter +, six kinds: no
-  restless     z = -5.34 against Kalman filter +, six kinds: no
-  two-armed    z = -20.89 against Gershman's hybrid, six kinds: no
-  horizon      z = -4.96 against Wilson's model, six kinds: no
-  fan          z = -19.03 against Gershman's hybrid, six kinds: no
-  four-losses  z = -7.49 against wins and losses apart, six kinds: no
-  H1b holds in 0 of 6 tasks
+H1b. Each task's own network beats the standard model with six kinds of player: DOES NOT HOLD
+  z                                                         -5.6 NO            -7.6 NO           -10.7 NO            -2.8 NO            -7.0 NO            -3.1 NO
 
-H2. Told that more choices are left, the network chooses more freely
-  chance of the option with the lower average: 20.9% with 1 choice left, 22.1% with 6; z = 0.90: no. The people themselves: 13.2% and 17.5%, z = 1.53
+H2. Told the true number of choices left, the network predicts the first free Horizon choice better than told the other number: HOLDS
+  gain +0.0615 per choice, z = 6.91; 96% of people; 20.7% of what the network predicts there
 
-H6. One rule: four copies
-  bahrami      a: keeps 95.2%, lower limit 93.5%: no; b: slowing z 0.0, +0.01%, comparing z -2.0, -0.27%, replaying z 1.6, +0.25%: no rival wins
-  restless     a: keeps 96.2%, lower limit 94.4%: no; b: slowing z 2.2, +0.53% WINS, comparing z 1.3, +0.23%, replaying z -0.0, -0.00%: a rival wins
-  two-armed    a: keeps 90.5%, lower limit 88.9%: no; b: slowing z 1.7, +0.19%, comparing z 0.8, +0.07%, replaying z 1.0, +0.12%: no rival wins
-  horizon      a: keeps 87.6%, lower limit 85.1%: no; b: slowing z 4.9, +4.70% WINS, comparing z 1.9, +0.33% WINS, replaying z 3.9, +1.24% WINS: a rival wins
-  fan          a: keeps 93.7%, lower limit 92.0%: no; b: slowing z 4.2, +0.53% WINS, comparing z 1.9, +0.12%, replaying z 1.1, +0.15%: a rival wins
-  four-losses  a: keeps 93.8%, lower limit 89.9%: no; b: slowing z -0.6, -0.13%, comparing z 1.8, +0.18%, replaying z 0.2, +0.08%: no rival wins
-  H6a holds in 0 of 6 tasks, H6b in 3
+H6a. The rule beats the standard model with six kinds of player in five tasks: DOES NOT HOLD
+  z                                                         -2.0 NO            -1.6 NO            -6.5 NO   -4.6 (described)            -5.6 NO            -3.5 NO
+
+H6b. In the three long games the rule needs momentum and routes: DOES NOT HOLD
+  z, worse without momentum                                  1.3 NO            -0.9 NO   -1.4 (described)   -1.1 (described)   -1.4 (described)            -1.1 NO
+  z, worse without routes                                   -1.2 NO            -0.3 NO                  -                  -                  -            -1.5 NO
+
+H6c. Three kinds of player predict better than one, and close at least a third of the distance to the own network, in every task: DOES NOT HOLD
+  z                                                          1.0 NO             1.6 NO            3.4 yes             1.3 NO            -1.3 NO            -0.9 NO
+  closed                                            no distance yes    no distance yes    no distance yes             28% NO    no distance yes     no distance NO
+
+In short: H1a does not hold, H1b does not hold, H2 holds, H6a does not hold, H6b does not hold, H6c does not hold
 
 Step 2, the IGT
 
-120 people, choices 2 to 100; outcomes divided by 182.4. Log-probability per choice: network of all tasks -1.1964, without the loss tasks -1.4621, NOVA -0.9507, win-stay/lose-shift -1.0811, chance -1.3863
+120 people, choices 2 to 100; outcomes divided by 182.4. Log-probability per choice: network of all tasks -1.2993, without the loss tasks -1.7093, NOVA -0.9507, win-stay/lose-shift -1.0811, chance -1.3863
 
 both samples (120 people)
-  H3a, better than win-stay/lose-shift: z = -24.01
-  H3b, worse than NOVA: z = -41.86
-  H3c, NOVA's lead is larger on staying after a loss: +0.3570 per choice, z = 19.94 (119 people)
-  H4, the loss tasks help after a loss: +0.0835 per choice, z = 5.73
+  H3a, better than win-stay/lose-shift: z = -34.72
+  H3b, worse than NOVA: z = -47.03
+  H3c, NOVA's lead is larger on staying after a loss: +1.0406 per choice, z = 44.84 (119 people)
+  H4, the loss tasks help after a loss: +0.0872 per choice, z = 4.17
 one (60 people), described
-  H3a, better than win-stay/lose-shift: z = -16.47
-  H3b, worse than NOVA: z = -28.88
-  H3c, NOVA's lead is larger on staying after a loss: +0.3259 per choice, z = 11.10 (59 people)
-  H4, the loss tasks help after a loss: +0.0717 per choice, z = 3.18
+  H3a, better than win-stay/lose-shift: z = -22.94
+  H3b, worse than NOVA: z = -31.61
+  H3c, NOVA's lead is larger on staying after a loss: +1.0008 per choice, z = 26.57 (59 people)
+  H4, the loss tasks help after a loss: +0.0814 per choice, z = 2.45
 two (60 people), described
-  H3a, better than win-stay/lose-shift: z = -17.47
-  H3b, worse than NOVA: z = -30.17
-  H3c, NOVA's lead is larger on staying after a loss: +0.3876 per choice, z = 19.24 (60 people)
-  H4, the loss tasks help after a loss: +0.0947 per choice, z = 5.06
+  H3a, better than win-stay/lose-shift: z = -26.34
+  H3b, worse than NOVA: z = -34.91
+  H3c, NOVA's lead is larger on staying after a loss: +1.0797 per choice, z = 40.46 (60 people)
+  H4, the loss tasks help after a loss: +0.0928 per choice, z = 3.56
 
 The registered tests (both samples): H3a does not hold, H3b holds, H3c holds, H4 holds
 
-  PASS  every hypothesis gets an answer: H1a, H1b, H2, H3a, H3b, H3c, H4, H6a, H6b
+  PASS  every hypothesis gets an answer: H1a, H1b, H2, H3a, H3b, H3c, H4, H6a, H6b, H6c
   PASS  the made-up IGT players' own rule beats the network: H3b holds, as it must here
   PASS  H3c sees a lead that is only on staying after a loss: z = 51.4
 
-1 minutes. THE REHEARSAL PASSED. The answers above are about made-up people with badly trained networks; they mean nothing
+1 minutes. THE REHEARSAL PASSED. The answers above are about made-up people with badly trained models; they mean nothing

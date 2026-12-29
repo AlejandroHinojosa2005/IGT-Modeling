@@ -1,37 +1,37 @@
-Paper 4, H8: a copy of Minitaur against a copy of people, 2026-12-28 01:32
+Paper 4, H8: a copy of Minitaur against a copy of people, 2026-12-28 15:26
 Rehearsal of H8 on made-up players. No person's data.
   PASS  with the person's choice as the target, the training is script 80's (difference 0e+00)
 
 a teacher who knows every player's true chances
 48 players to learn from, 12 to choose the price with; outcomes divided by 172.1
-  from people    predicted above chance, by price (nats per choice): 0.001: 0.5099, 0.01: 0.4908 -> price 0.001
-  from Minitaur  predicted above chance, by price (nats per choice): 0.001: 0.5066, 0.01: 0.4877 -> price 0.001
+  from people    predicted above chance, by price (nats per choice): 0.001: 0.5142, 0.01: 0.4875 -> price 0.001
+  from Minitaur  predicted above chance, by price (nats per choice): 0.001: 0.5076, 0.01: 0.4871 -> price 0.001
 
 60 people, choices 2 to 100. Log-probability per choice (chance -1.3863)
                                 all   stays after a loss  leaves after a loss  after a gain
-  copy from people          -0.8955              -1.4246              -0.9593       -0.8776
-  copy from Minitaur        -0.8895              -1.3312              -0.9707       -0.8719
+  copy from people          -0.8885              -1.2606              -0.9943       -0.8701
+  copy from Minitaur        -0.8867              -1.3253              -0.9672       -0.8691
   the true chances          -0.8486              -1.3391              -0.9138       -0.8314
 
-H8. The copy from Minitaur minus the copy from people: +35.6 in all, +0.0060 per choice, better for 57% of the people, z = 1.83: H8 holds
+H8. The copy from Minitaur minus the copy from people: +11.0 in all, +0.0019 per choice, better for 35% of the people, z = 0.66: H8 does not hold
   PASS  the copy of a perfect teacher is the better one
 
 a teacher with a wrong idea of the players
 48 players to learn from, 12 to choose the price with; outcomes divided by 166.5
-  from people    predicted above chance, by price (nats per choice): 0.001: 0.4686, 0.01: 0.4478 -> price 0.001
-  from Minitaur  predicted above chance, by price (nats per choice): 0.001: 0.0167, 0.01: 0.0000 -> price 0.001
+  from people    predicted above chance, by price (nats per choice): 0.001: 0.4600, 0.01: 0.4369 -> price 0.001
+  from Minitaur  predicted above chance, by price (nats per choice): 0.001: 0.0519, 0.01: 0.0001 -> price 0.001
 
 60 people, choices 2 to 100. Log-probability per choice (chance -1.3863)
                                 all   stays after a loss  leaves after a loss  after a gain
-  copy from people          -0.8996              -1.5624              -0.9692       -0.8766
-  copy from Minitaur        -1.5273              -1.3211              -1.5012       -1.5350
+  copy from people          -0.9067              -1.6214              -0.9706       -0.8830
+  copy from Minitaur        -1.5586              -1.1972              -1.5671       -1.5667
   the true chances          -0.8661              -1.3628              -0.9303       -0.8477
 
-H8. The copy from Minitaur minus the copy from people: -3728.6 in all, -0.6277 per choice, better for 0% of the people, z = -15.44: H8 does not hold
+H8. The copy from Minitaur minus the copy from people: -3872.2 in all, -0.6519 per choice, better for 0% of the people, z = -14.94: H8 does not hold
   PASS  H8 does not hold when the teacher is wrong
 
 What each copy carries from trial to trial (exploratory): numbers of an option (h) and of the task (g) above 0.1 nats, in bits, and what they are updated with
-  from people, start 0: h1 2.55, h2 2.73, h3 3.94, h4 6.62, g1 1.36, g2 4.89; from chosen, gain, loss, left, h1, h2, h3, h4, g1, g2
-  from Minitaur, start 0: h1 0.95, h2 4.16, h3 0.71, h4 0.28, g1 0.52, g2 0.21; from chosen, gain, loss, left, h1, h2, h3, h4, g1, g2
+  from people, start 0: h1 4.89, h2 3.06, h3 1.93, h4 6.56, h5 1.81, h6 3.58, g1 5.45, g2 1.94, g3 1.79; from chosen, gain, loss, left, h1, h2, h3, h4, h5, h6, g1, g2, g3
+  from Minitaur, start 0: h1 4.77, h2 0.41, h3 4.61, h4 1.92, h5 1.49, h6 1.45, g1 0.76, g2 0.33, g3 0.43; from chosen, gain, loss, left, h1, h2, h3, h4, h5, h6, g1, g2, g3
 
 THE REHEARSAL PASSED
