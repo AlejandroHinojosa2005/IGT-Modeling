@@ -1,0 +1,18 @@
+PASS  without a reference this is NOVA: it differs from the equations in plain Python by at most 2e-06
+PASS  level: switched off it changes nothing (0e+00); switched on it does (1.57)
+PASS  momentum: switched off it changes nothing (0e+00); switched on it does (0.56)
+PASS  routes: switched off it changes nothing (0e+00); switched on it does (0.62)
+PASS  surprise: switched off it changes nothing (9e-16); switched on it does (2.05)
+PASS  others: switched off it changes nothing (9e-16); switched on it does (0.80)
+PASS  players who follow 'none/': the same model finds 100.0% of what can be predicted (at least 97%)
+PASS  players who follow 'moving/': the same model finds 100.0% of what can be predicted (at least 97%)
+PASS  players who follow 'moving/momentum+routes': the same model finds 100.0% of what can be predicted (at least 97%)
+PASS  players who follow 'rival': the same model finds 100.0% of what can be predicted (at least 97%)
+PASS  players with a moving reference: the model with one beats NOVA as it is, z = 41.6
+PASS  players without one: the reference does not win, z = -15.9
+PASS  players with momentum and routes: the parts win, z = 34.9
+PASS  NOVA and the rival can be told apart: z = 43.7 for players who follow NOVA, 4.9 for players who follow the rival
+
+ALL CHECKS PASSED
+
+0 minutes.

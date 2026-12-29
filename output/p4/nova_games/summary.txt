@@ -1,0 +1,95 @@
+Paper 4: NOVA in games without losses, a rehearsal. 2026-12-28 22:10. Training people to fit, validation people to judge; test people were not read.
+
+Loss per choice (lower is better), and the share of what our network predicts above chance
+                                                                             bahrami            restless         four-losses
+six kinds of player
+  NOVA as it is                                                        0.7365  88.9%       0.7126  92.0%       1.2018  71.2%
+  NOVA, no reference + momentum                                        0.7225  90.9%       0.6904  95.1%       1.1639  85.9%
+  NOVA, no reference + momentum + routes                               0.7115  92.4%       0.6717  97.6%       1.1410  94.7%
+  NOVA, fixed reference                                                0.7361  89.0%       0.7243  90.4%       1.1873  76.9%
+  NOVA, fixed reference + momentum                                     0.7163  91.7%       0.6912  95.0%       1.1618  86.7%
+  NOVA, fixed reference + momentum + routes                            0.7061  93.1%       0.6665  98.3%       1.1388  95.5%
+  NOVA, moving reference                                               0.7459  87.7%       0.7238  90.5%       1.1942  74.2%
+  NOVA, moving reference + momentum                                    0.7074  92.9%       0.6918  94.9%       1.1680  84.3%
+  NOVA, moving reference + momentum + routes                           0.6951  94.6%       0.6612  99.0%       1.1401  95.0%
+  the rival: best rule of Eckstein et al.                              0.7743  83.8%       0.7397  88.3%       1.1978  72.8%
+  NOVA, moving reference + momentum + routes + surprise                0.6944  94.7%       0.6623  98.9%       1.1447  93.3%
+  NOVA, moving reference + momentum + routes + others                  0.6952  94.6%       0.6611  99.1%       1.1399  95.2%
+  NOVA, moving reference + momentum + routes + surprise + others       0.6957  94.5%       0.6669  98.3%       1.1415  94.5%
+one setting for everyone (described)
+  NOVA as it is                                                        0.7812  82.8%       0.7608  85.4%       1.2972  34.4%
+  NOVA, no reference + momentum                                        0.7655  85.0%       0.7242  90.4%       1.1972  73.0%
+  NOVA, no reference + momentum + routes                               0.7438  88.0%       0.6963  94.3%       1.1687  84.0%
+  NOVA, fixed reference                                                0.8522  73.1%       0.7880  81.7%       1.2804  40.9%
+  NOVA, fixed reference + momentum                                     0.7615  85.5%       0.7257  90.2%       1.1916  75.2%
+  NOVA, fixed reference + momentum + routes                            0.7527  86.7%       0.7025  93.4%       1.1648  85.5%
+  NOVA, moving reference                                               0.8697  70.7%       0.7680  84.5%       1.2556  50.4%
+  NOVA, moving reference + momentum                                    0.7652  85.0%       0.7224  90.7%       1.1924  74.9%
+  NOVA, moving reference + momentum + routes                           0.7667  84.8%       0.6975  94.1%       1.1695  83.7%
+  the rival: best rule of Eckstein et al.                              0.8634  71.6%       0.8011  79.9%       1.2863  38.6%
+  NOVA, moving reference + momentum + routes + surprise                0.7608  85.6%       0.6973  94.1%       1.1669  84.7%
+  NOVA, moving reference + momentum + routes + others                  0.7515  86.9%       0.6944  94.5%       1.1663  84.9%
+  NOVA, moving reference + momentum + routes + surprise + others       0.7504  87.0%       0.6943  94.5%       1.1642  85.7%
+from the frozen files
+  our standard model, six kinds                                        0.7613  85.6%       0.7240  90.5%       1.2287  60.8%
+  our written rule, three kinds                                        0.6743  97.5%      0.6467  101.0%       1.1288  99.4%
+  our network                                                         0.6558  100.0%      0.6543  100.0%      1.1273  100.0%
+
+1. THE REFERENCE. z, six kinds (above 0: the change helps)
+                                                                             bahrami            restless         four-losses
+  fixed against none, no parts                                                  +0.2                -2.8                +2.2
+  moving against none, no parts                                                 -2.5                -2.4                +1.3
+  fixed against none, with momentum and routes                                  +3.2                +1.6                +0.6
+  moving against none, with momentum and routes                                 +6.2                +3.3                +0.2
+  lowest loss over the two drifting games: moving. NOVA NEEDS A REFERENCE
+
+2. THE PARTS, on top of that reference. z, six kinds
+                                                                             bahrami            restless         four-losses
+  momentum                                                                      +9.0                +6.0                +3.0
+  routes                                                                        +5.4                +4.5                +5.0
+  surprise                                                                      +0.5                -0.4                -1.5
+  others                                                                        -0.0                +0.1                +0.1
+  KEPT: momentum, routes
+
+3. READY? NOVA, moving reference + momentum + routes, six kinds
+                                                                             bahrami            restless         four-losses
+  against the rival with six kinds, z                                          +18.3                +7.7                +8.9
+  against our standard model, z                                                +15.5                +6.7                +7.5
+  our written rule (three kinds) against it, z                                 +11.8                +4.2                +2.5
+  our written rule (three kinds) against the rival, z                          +20.9                +8.4                +8.9
+  keeps                                                                        94.6%               99.0%               95.0%
+  NOVA IS READY
+
+4. PLAYING ALONE (described; people and the counts as in script 121)
+                                                                     repeats      cycles     packing
+bahrami
+  people                                                                5.37        9.12        1.44
+  NOVA as it is                                                         3.06        6.22        1.32
+  NOVA, moving reference + momentum + routes                            3.45        5.81        1.37
+  the rival: best rule of Eckstein et al.                               3.93        2.97        1.38
+restless
+  people                                                                4.34        5.62        1.44
+  NOVA as it is                                                         3.67        3.41        1.34
+  NOVA, moving reference + momentum + routes                            3.71        4.35        1.38
+  the rival: best rule of Eckstein et al.                               4.12        1.77        1.37
+
+5. WHO GOES ROUND? (described)
+  bahrami: 754 people. Cycles in 100 choices: mean 7.8, median 4.3. The tenth of the people who cycle most make 44% of all cycles; 24% of the people cycle more than random choices would (9.4), 4% more than 30
+    first third of the game 9.7, last third 5.9; 37% of the cycles go round the screen in order, 1 2 3 4 or back (random: 33%)
+  restless: 189 people. Cycles in 100 choices: mean 5.5, median 3.6. The tenth of the people who cycle most make 34% of all cycles; 18% of the people cycle more than random choices would (9.4), 1% more than 30
+    first third of the game 9.0, last third 4.4; 55% of the cycles go round the screen in order, 1 2 3 4 or back (random: 33%)
+
+Numbers of the final NOVA, one setting for everyone
+                                                                             bahrami            restless         four-losses
+  learning rate above the reference                                             0.48                0.62                0.83
+  learning rate below the reference                                             0.01                0.99                0.98
+  outcome curvature                                                             0.11                0.83                1.01
+  weight of the win frequency                                                  +0.70               -0.19               -0.14
+  perseverance                                                                 -2.10               +1.33               -0.51
+  share kept of a value not chosen                                              0.75                0.85                0.72
+  reference at the start, in points                                               77                  77                   1
+  speed of the reference                                                        0.07                0.02                0.00
+  momentum: pull                                                               +3.18               +4.09               +4.90
+  routes: pull                                                                 +2.13               +2.73               +1.94
+
+7 minutes.
