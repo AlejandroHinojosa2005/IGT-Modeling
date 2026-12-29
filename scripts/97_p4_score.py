@@ -23,7 +23,8 @@ What is scored
   H1b            the task's own network beats the standard model, z > 1.645, in every task
   H2             first free choice of a Horizon game: the own network, told the true number of choices left, predicts better than when it is told the other number (script 111), z > 1.645
   H3a, b, c      IGT, choices 2 to 100, each predicted from the earlier ones; both samples together (600 people), each sample described. a: better than win-stay/lose-shift, z > 1.645.
-                 b: worse than NOVA, z < -1.645. c: NOVA's lead per choice is larger when a person stays on a deck after a net loss than on the other choices, z > 1.645
+                 b: worse than NOVA, z < -1.645. c: NOVA's lead per choice is larger after a net loss, whatever the person then chose, than after the
+                 other outcomes, z > 1.645 (changed December 28, before registration: a test of the choices where people stayed would also reward a predictor that only says "stay" more often)
   H4             on the choice after a net loss, the network trained with the loss tasks beats the one trained without them, z > 1.645
   H6a            the rule with one kind of player beats the standard model, z > 1.645, in five tasks; the Horizon task is described
   H6b            in each long game (Bahrami, restless, four-losses) the rule without momentum predicts worse, z > 1.645, and so does the rule without routes
@@ -55,9 +56,9 @@ def keeps(model, best, d): c = per(d["score"], d) * np.log(d["n_options"]); a, b
 def closes(one, three, net, d=None):
     """How much of the distance from the rule to the network do more kinds of player close? Holds from a third on; if the rule is as good as the network already, any gain is enough."""
     a, b = float((one - three).sum()), float((one - net).sum()); return (a / b if b > 0 else np.nan), a >= THIRD * b
-def h3(net, wsls, nova, stay_after_loss):
-    """Log-probabilities, people x 99 choices."""
-    gap = nova - net; w = stay_after_loss; k, m = w.sum(1), (~w).sum(1); has = (k > 0) & (m > 0); c = (gap * w).sum(1)[has] / k[has] - (gap * ~w).sum(1)[has] / m[has]; return z_of((net - wsls).sum(1)), z_of((net - nova).sum(1)), z_of(c), c.mean(), int(has.sum())
+def h3(net, wsls, nova, after_loss):
+    """Log-probabilities, people x 99 choices. H3c sorts the choices only by what was known before them (the last outcome), never by the choice itself."""
+    gap = nova - net; w = after_loss; k, m = w.sum(1), (~w).sum(1); has = (k > 0) & (m > 0); c = (gap * w).sum(1)[has] / k[has] - (gap * ~w).sum(1)[has] / m[has]; return z_of((net - wsls).sum(1)), z_of((net - nova).sum(1)), z_of(c), c.mean(), int(has.sum())
 def h4(with_, without, after_loss): x = ((with_ - without) * after_loss).sum(1)[after_loss.any(1)]; return z_of(x), x.sum() / after_loss.sum()
 
 # ------------------------------------------------------------------ the models that are scored
@@ -117,9 +118,9 @@ def step_igt(out, igt, say):
     net = -net_loss(networks(out, "together"), d)[:, 1:]; quiet = -net_loss(networks(out, "quiet"), d)[:, 1:]; lost = (win - loss)[:, :-1] < 0; stay = ch[:, 1:] == ch[:, :-1]; ok = {}
     say(f"{n} people, choices 2 to {T}; outcomes divided by {s:.1f}. Log-probability per choice: network of all tasks {net.mean():.4f}, without the loss tasks {quiet.mean():.4f}, NOVA {nova.mean():.4f}, win-stay/lose-shift {wsls.mean():.4f}, chance {-np.log(4):.4f}\n")
     for k in ["both samples"] + sorted(set(sample)):
-        w = np.ones(n, bool) if k == "both samples" else sample == k; a, b, c, mc, m = h3(net[w], wsls[w], nova[w], (lost & stay)[w]); z4, g4 = h4(net[w], quiet[w], lost[w])
+        w = np.ones(n, bool) if k == "both samples" else sample == k; a, b, c, mc, m = h3(net[w], wsls[w], nova[w], lost[w]); lead = lambda q: (nova - net)[w][q[w]].mean(); z4, g4 = h4(net[w], quiet[w], lost[w])
         if k == "both samples": ok = {"H3a": a > Z95, "H3b": b < -Z95, "H3c": c > Z95, "H4": z4 > Z95}
-        say(f"{k} ({w.sum()} people){'' if k == 'both samples' else ', described'}\n  H3a, better than win-stay/lose-shift: z = {a:.2f}\n  H3b, worse than NOVA: z = {b:.2f}\n  H3c, NOVA's lead is larger on staying after a loss: {mc:+.4f} per choice, z = {c:.2f} ({m} people)\n  H4, the loss tasks help after a loss: {g4:+.4f} per choice, z = {z4:.2f}")
+        say(f"{k} ({w.sum()} people){'' if k == 'both samples' else ', described'}\n  H3a, better than win-stay/lose-shift: z = {a:.2f}\n  H3b, worse than NOVA: z = {b:.2f}\n  H3c, NOVA's lead is larger after a loss: {mc:+.4f} per choice, z = {c:.2f} ({m} people)\n       described, NOVA's lead per choice: after a loss {lead(lost):+.4f} (stayed {lead(lost & stay):+.4f}, left {lead(lost & ~stay):+.4f}), after the other outcomes {lead(~lost):+.4f}\n  H4, the loss tasks help after a loss: {g4:+.4f} per choice, z = {z4:.2f}")
     say("\nThe registered tests (both samples): " + ", ".join(f"{k} {'holds' if v else 'does not hold'}" for k, v in ok.items())); return ok
 
 # ------------------------------------------------------------------ the rehearsal on made-up people
@@ -139,7 +140,9 @@ def rehearse():
     for t in range(T):          # players with a value and a pull to stay; "NOVA" is their own rule here, win-stay/lose-shift a crude one
         z = 2 * Q + (0 if t == 0 else 1.2 * (np.arange(4) == ch[:, t - 1:t])); p = np.exp(z - z.max(1, keepdims=True)); p /= p.sum(1, keepdims=True); j = np.minimum((p.cumsum(1) > r.random((n, 1))).argmax(1), 3); w = np.where(j < 2, 100., 50.); l = np.where(j == 0, 250. * (r.random(n) < .5), np.where(j == 1, 1250. * (r.random(n) < .1), np.where(j == 2, 50. * (r.random(n) < .5), 250. * (r.random(n) < .1)))); nova[:, t] = np.log(p[a, j]); s_ = np.where(ch[:, t - 1] == j, .6, .4 / 3) if t else np.full(n, .25); wsls[:, t] = np.log(s_); ch[:, t], win[:, t], loss[:, t] = j, w, l; Q[a, j] += .3 * ((w - l) / 200 - Q[a, j])
     ok2 = step_igt(out, (np.array(["one"] * 60 + ["two"] * 60), ch, win, loss, nova[:, 1:], wsls[:, 1:]), say); say(""); want = {"H1a", "H1b", "H2", "H6a", "H6b", "H6c", "H3a", "H3b", "H3c", "H4"}; check("every hypothesis gets an answer", set(ok1) | set(ok2) == want, ", ".join(sorted(set(ok1) | set(ok2)))); check("the made-up IGT players' own rule beats the network", ok2["H3b"], "H3b holds, as it must here")
-    fake = np.random.default_rng(1).normal(size=(200, 99)) * .1; w = np.random.default_rng(2).random((200, 99)) < .15; z = h3(fake - .05 * w + np.random.default_rng(3).normal(0, .05, (200, 99)), fake - 1, fake, w)[2]; check("H3c sees a lead that is only on staying after a loss", z > 5, f"z = {z:.1f}"); say(f"\n{(time.time() - t0) / 60:.0f} minutes. " + ("THE REHEARSAL PASSED. The answers above are about made-up people with badly trained models; they mean nothing" if good else "THE REHEARSAL FAILED")); return S_, good
+    fake = np.random.default_rng(1).normal(size=(200, 99)) * .1; w = np.random.default_rng(2).random((200, 99)) < .15; z = h3(fake - .05 * w + np.random.default_rng(3).normal(0, .05, (200, 99)), fake - 1, fake, w)[2]; check("H3c sees a lead that is only after a loss", z > 5, f"z = {z:.1f}")
+    st = np.random.default_rng(4).random((200, 99)) < .27; more = np.where(st, .27, -.27 ** 2 / .73) * w; z = h3(fake - more, fake - 1, fake, w)[2]; old = h3(fake - more, fake - 1, fake, w & st)[2]; check("H3c is not fooled by a lead that is won on the stays and lost on the leaves", abs(z) < 2.6 and old > 5, f"z = {z:.1f}; a test of the stays alone would say z = {old:.1f}")
+    say(f"\n{(time.time() - t0) / 60:.0f} minutes. " + ("THE REHEARSAL PASSED. The answers above are about made-up people with badly trained models; they mean nothing" if good else "THE REHEARSAL FAILED")); return S_, good
 
 def main():
     what = sys.argv[1] if len(sys.argv) > 1 else ""; base = os.path.join(ROOT, "output", "p4"); old, out, res = os.path.join(base, "explore"), os.path.join(base, "frozen"), os.path.join(base, "score"); os.makedirs(res, exist_ok=True); setf = os.path.join(base, "registered.json"); S_ = []; say = lambda s="": (S_.append(s), print(s, flush=True))
