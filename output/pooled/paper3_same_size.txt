@@ -1,0 +1,50 @@
+Paper 3, exploratory: networks against models that carry as many numbers (scripts/116_paper3_same_size.py)
+Each line: network minus model, summed log-probability of the held-out choices; described, no pass mark
+
+horstmann (162 people), 8 dynamical variables
+  plain, 8 units               - VSE         (group prior      )    +123.0  SE  245.4  z   0.50  better for  76 of 162
+  deck-wise, 2 units per deck  - VSE         (group prior      )    +438.8  SE  235.1  z   1.87  better for  95 of 162
+  plain, 8 units               - EEF         (group prior      )    -148.2  SE  115.8  z  -1.28  better for  71 of 162
+  deck-wise, 2 units per deck  - EEF         (group prior      )    +167.6  SE  101.0  z   1.66  better for  98 of 162
+  plain, 8 units               - VSE         (each person alone)   +6930.8  SE 6047.8  z   1.15  better for  79 of 162
+  deck-wise, 2 units per deck  - VSE         (each person alone)   +7246.7  SE 6043.8  z   1.20  better for  93 of 162
+  plain, 8 units               - EEF         (each person alone)   +3597.3  SE 3575.9  z   1.01  better for  73 of 162
+  deck-wise, 2 units per deck  - EEF         (each person alone)   +3913.2  SE 3572.4  z   1.10  better for  98 of 162
+
+horstmann (162 people), 12 dynamical variables
+  plain, 12 units              - ORL         (group prior      )    -174.6  SE   97.5  z  -1.79  better for  72 of 162
+  deck-wise, 3 units per deck  - ORL         (group prior      )    +181.0  SE   96.4  z   1.88  better for  96 of 162
+  plain, 12 units              - ORL + alpha (group prior      )    -439.3  SE  101.2  z  -4.34  better for  59 of 162
+  deck-wise, 3 units per deck  - ORL + alpha (group prior      )     -83.7  SE   93.5  z  -0.90  better for  81 of 162
+  plain, 12 units              - NOVA        (group prior      )    -668.0  SE  100.9  z  -6.62  better for  47 of 162
+  deck-wise, 3 units per deck  - NOVA        (group prior      )    -312.5  SE   89.3  z  -3.50  better for  62 of 162
+  plain, 12 units              - ORL         (each person alone)     -40.5  SE  111.6  z  -0.36  better for  81 of 162
+  deck-wise, 3 units per deck  - ORL         (each person alone)    +315.0  SE  107.0  z   2.94  better for  96 of 162
+  plain, 12 units              - ORL + alpha (each person alone)    -269.2  SE  128.7  z  -2.09  better for  68 of 162
+  deck-wise, 3 units per deck  - ORL + alpha (each person alone)     +86.4  SE  120.1  z   0.72  better for  79 of 162
+  plain, 12 units              - NOVA        (each person alone)    -213.4  SE  172.0  z  -1.24  better for  59 of 162
+  deck-wise, 3 units per deck  - NOVA        (each person alone)    +142.2  SE  167.5  z   0.85  better for  69 of 162
+
+replication438 (438 people), 8 dynamical variables
+  plain, 8 units               - VSE         (group prior      )    +910.5  SE  575.5  z   1.58  better for 221 of 438
+  deck-wise, 2 units per deck  - VSE         (group prior      )   +1900.1  SE  562.3  z   3.38  better for 280 of 438
+  plain, 8 units               - EEF         (group prior      )    +188.2  SE  175.1  z   1.07  better for 224 of 438
+  deck-wise, 2 units per deck  - EEF         (group prior      )   +1177.8  SE  146.7  z   8.03  better for 290 of 438
+  plain, 8 units               - VSE         (each person alone)   +2014.2  SE  727.6  z   2.77  better for 230 of 438
+  deck-wise, 2 units per deck  - VSE         (each person alone)   +3003.8  SE  717.3  z   4.19  better for 280 of 438
+  plain, 8 units               - EEF         (each person alone)   +6849.9  SE 6450.5  z   1.06  better for 228 of 438
+  deck-wise, 2 units per deck  - EEF         (each person alone)   +7839.5  SE 6448.4  z   1.22  better for 294 of 438
+
+replication438 (438 people), 12 dynamical variables
+  plain, 12 units              - ORL         (group prior      )    +223.4  SE  172.1  z   1.30  better for 220 of 438
+  deck-wise, 3 units per deck  - ORL         (group prior      )   +1451.2  SE  157.6  z   9.21  better for 306 of 438
+  plain, 12 units              - ORL + alpha (group prior      )    -329.5  SE  170.9  z  -1.93  better for 193 of 438
+  deck-wise, 3 units per deck  - ORL + alpha (group prior      )    +898.3  SE  157.7  z   5.70  better for 269 of 438
+  plain, 12 units              - NOVA        (group prior      )    -787.5  SE  158.8  z  -4.96  better for 175 of 438
+  deck-wise, 3 units per deck  - NOVA        (group prior      )    +440.2  SE  147.0  z   3.00  better for 245 of 438
+  plain, 12 units              - ORL         (each person alone)    +567.6  SE  189.3  z   3.00  better for 243 of 438
+  deck-wise, 3 units per deck  - ORL         (each person alone)   +1795.4  SE  178.6  z  10.05  better for 303 of 438
+  plain, 12 units              - ORL + alpha (each person alone)    +112.1  SE  213.3  z   0.53  better for 223 of 438
+  deck-wise, 3 units per deck  - ORL + alpha (each person alone)   +1339.9  SE  207.1  z   6.47  better for 266 of 438
+  plain, 12 units              - NOVA        (each person alone)    +396.6  SE  330.7  z   1.20  better for 211 of 438
+  deck-wise, 3 units per deck  - NOVA        (each person alone)   +1624.4  SE  327.8  z   4.95  better for 258 of 438

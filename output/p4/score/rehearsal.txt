@@ -1,4 +1,4 @@
-Paper 4: rehearsal of the registered scoring on made-up people, 2026-12-28 13:22. No person's data.
+Paper 4: rehearsal of the registered scoring on made-up people, 2026-12-28 18:30. No person's data.
 
 The statistics
   PASS  z gives a false alarm about 5% of the time when nothing differs: 5.0% of 2,000
@@ -62,23 +62,27 @@ Step 2, the IGT
 both samples (120 people)
   H3a, better than win-stay/lose-shift: z = -34.72
   H3b, worse than NOVA: z = -47.03
-  H3c, NOVA's lead is larger on staying after a loss: +1.0406 per choice, z = 44.84 (119 people)
+  H3c, NOVA's lead is larger after a loss: +0.1613 per choice, z = 7.48 (120 people)
+       described, NOVA's lead per choice: after a loss +0.4980 (stayed +1.2997, left -0.0541), after the other outcomes +0.3248
   H4, the loss tasks help after a loss: +0.0872 per choice, z = 4.17
 one (60 people), described
   H3a, better than win-stay/lose-shift: z = -22.94
   H3b, worse than NOVA: z = -31.61
-  H3c, NOVA's lead is larger on staying after a loss: +1.0008 per choice, z = 26.57 (59 people)
+  H3c, NOVA's lead is larger after a loss: +0.1334 per choice, z = 4.04 (60 people)
+       described, NOVA's lead per choice: after a loss +0.4792 (stayed +1.2649, left -0.0507), after the other outcomes +0.3225
   H4, the loss tasks help after a loss: +0.0814 per choice, z = 2.45
 two (60 people), described
   H3a, better than win-stay/lose-shift: z = -26.34
   H3b, worse than NOVA: z = -34.91
-  H3c, NOVA's lead is larger on staying after a loss: +1.0797 per choice, z = 40.46 (60 people)
+  H3c, NOVA's lead is larger after a loss: +0.1892 per choice, z = 6.86 (60 people)
+       described, NOVA's lead per choice: after a loss +0.5160 (stayed +1.3320, left -0.0573), after the other outcomes +0.3270
   H4, the loss tasks help after a loss: +0.0928 per choice, z = 3.56
 
 The registered tests (both samples): H3a does not hold, H3b holds, H3c holds, H4 holds
 
   PASS  every hypothesis gets an answer: H1a, H1b, H2, H3a, H3b, H3c, H4, H6a, H6b, H6c
   PASS  the made-up IGT players' own rule beats the network: H3b holds, as it must here
-  PASS  H3c sees a lead that is only on staying after a loss: z = 51.4
+  PASS  H3c sees a lead that is only after a loss: z = 51.4
+  PASS  H3c is not fooled by a lead that is won on the stays and lost on the leaves: z = -0.9; a test of the stays alone would say z = 1166.0
 
 1 minutes. THE REHEARSAL PASSED. The answers above are about made-up people with badly trained models; they mean nothing
