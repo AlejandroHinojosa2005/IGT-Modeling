@@ -1,0 +1,44 @@
+Paper 4: stay or leave? The model of Zid et al. (2026) in the three long games. 2026-12-28 20:33. Training people to fit, validation people to judge; test people were not read.
+
+1. THE STANDARD MODEL. Loss per choice (lower is better)
+                                                             bahrami            restless         four-losses
+  people                                                         189                  48                  36
+  the present standard model                    Kalman filter +, sixKalman filter +, sixwins and losses apart, six
+    its loss                                                  0.7613              0.7240              1.2287
+  stay or leave, simple                                       0.9611              0.8181              1.3188
+  stay or leave, full                                         0.8502              0.7941              1.2499
+  stay or leave, full+where                                   0.8131              0.7875              1.2382
+  stay or leave, simple, six kinds                            0.8637              0.7803              1.2396
+  stay or leave, full, six kinds                              0.8207              0.7655              1.2153
+  stay or leave, full+where, six kinds                        0.7821              0.7551              1.2015
+  our rule, one kind of player                                0.6969              0.6707              1.1440
+  chance                                                      1.3863              1.3863              1.3863
+  best version with six kinds                             full+where          full+where          full+where
+    against the present standard model, z                       -3.6                -5.0                +2.9
+    our rule against the best version, z                       +20.2                +9.8                +5.3
+  THE MODEL TO BEAT                                   stays as it is      stays as it is       STAY OR LEAVE
+  (z above 0: the first-named model is the worse one in line 'present standard model', and our rule is the better one in line 'our rule')
+
+2. THE MEMORY OF STAYING in our rule. Loss per choice
+                                                             bahrami            restless         four-losses
+  it carries on after a leave (momentum)                      0.6969              0.6707              1.1440
+  it starts again after every leave                           0.7018              0.6826              1.1524
+  no memory of staying                                        0.7056              0.6827              1.1531
+  carries on against starts again, z                            +4.1                +3.7                +3.5
+  starts again against none, z                                  +2.7                +0.3                +0.6
+  VERDICT                                                 CARRIES ON          CARRIES ON          CARRIES ON
+
+What to do, by the rules set before the run
+  H1b and H6a: a new model to beat in four-losses: freeze again before the registration.
+  H6b and H7: they stand.
+
+Numbers of the full version, one kind of player
+                                                             bahrami            restless         four-losses
+  speed, outcome above the value                                0.98                0.72                0.80
+  speed, outcome below the value                                0.99                0.97                0.80
+  threshold after a leave                                       1.28                0.97                1.56
+  threshold after many stays                                    0.40                0.49               -0.84
+  memory of staying: pull                                      +1.85               +1.32               +1.57
+  memory of staying: speed                                      0.86                0.93                0.57
+
+3 minutes.

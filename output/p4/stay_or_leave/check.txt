@@ -1,0 +1,10 @@
+Check on made-up players (no person's data): 300 to learn from, 100 to stop by, 300 to judge; 150 choices, four options
+PASS  the two rules are the same without a pull to stay (difference 0e+00) and differ with one (up to 0.68)
+PASS  players who stay or leave: the full version finds 100.0% of what can be predicted (at least 98%); simple 98.7%, full+where 100.0%, Kalman filter + 97.8%
+PASS  players who compare all values: the Kalman filter + is better than the best version (full+where), z = 21.9, so stay or leave does not win everywhere
+PASS  players whose memory of staying carries on: the rule that carries on is better, z = 7.1; it finds 100.0%, the other 99.8%
+PASS  players whose memory of staying starts again: the rule that starts again is better, z = 3.6; it finds 100.0%, the other 99.9%
+
+ALL CHECKS PASSED
+
+0 minutes.
