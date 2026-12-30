@@ -6,7 +6,9 @@ It renames and copies, and it calculates nothing. It runs only after the small l
   get exam2      Zid et al. (2026), figshare 32193990, version 5: all files
   look exam1     the form of the files: columns, numbers of rows, numbers of different values, smallest and largest value, missing values. No names of people, and nothing about which choice follows what
   look exam2     the same
-  bring exam1    -> data-raw/p4_exam1.csv. Checks first that 862 people and the blocks of the public page are there: 76 people with 3 blocks of 150, 786 with one block of 50 and five of 150
+  look inside    exam 2 comes as Matlab and Python files: the same about what lies inside the files of experiments 1, 3 and 4. Needs Python with scipy, h5py and pandas (~/.venvs/read, an environment of its own)
+  bring exam1    -> data-raw/p4_exam1.csv. Checks first that 862 people and their blocks are there: 76 people with 3 blocks of 150, 786 with five of 150. Then the authors' own exclusion, as the registration says: blocks with more than
+                 15 missed trials of 150 are left out (Eckstein et al., 2026, Methods: 24 blocks). It writes only if 862 people, 4,134 blocks and 617,871 choices are left, the numbers of the paper
   bring exam2    -> data-raw/p4_exam2.csv: experiments 1, 3 and 4. The names of its columns are filled in below after "look exam2", and that change is committed before it runs
   list blind     Test 5 (Chavez-Sanchez et al., 2026, Mendeley Data 2pw2m39yct, version 1): the names and sizes of its files, nothing else. Only after everything else is scored. Its download and its reader are written then, in this script,
                  for the choice files alone; the EEG files stay where they are
@@ -15,6 +17,12 @@ Exam 1: a choice that was not made has no action, or an action outside 0 to 3, a
              a trial without an action from 0 to 3 has points, if one of the four actions never occurs (then the options may be counted from 1), if a trial has an action but 0 points, or if the points are not the ones
              that the file lists for the chosen option, or it lists none (then we decide what it is, write it here and commit it first)
 Exam 2: every trial must have both, a choice that exists and an outcome, or neither. Every option must be chosen by somebody. How a missed trial is written in the file is filled in at EXAM2 ("missed")
+Changed December 30, 2026, after the download, when only the form of the file was known (number of rows, columns, sizes of blocks; output/p4/look_exam1.txt) and before Test 1 was scored:
+  the block of 50   The public page says that 786 people played one block of 50 trials and then five blocks of 150. The block of 50 was the training block (Methods of the paper) and is not in version 2. The registration takes the older
+                    file only if version 2 lacks the 862 people or the columns; it has both, so it is used. This script had stopped there: its check was stricter than the registration
+  24 blocks         The first version of this script did not know the authors' exclusion of blocks, which stands in the Methods. The registration says that published exclusions come first
+  seen too early    Before it stopped, it printed how often each of the four options was chosen in the whole file. Nobody asked for that, and it was seen before Test 1 was scored; the paper says so. It no longer prints it
+                    (outside audit, Gemini)
 Every download is logged with date, size and SHA-256 in data-raw/download_log.txt and in output/p4/exam_data.txt, which is committed.
 
   python3 scripts/133_p4_new_games.py get exam1          # from the project folder. Needs curl. All steps need only Python 3
@@ -93,6 +101,76 @@ def look(what):
         for k in r.fieldnames: d = len(vals[k]); few = sorted(vals[k], key=lambda x: (number(x) is None, number(x) or 0, x))[:14]; say(f"  {str(k)[:34]:34s} {d if d < 20000 else 'very many'} different values" + (f", {low[k]:g} to {high[k]:g}" if k in low and not private(k) else "") + (": " + ", ".join(few) if d <= 14 and not private(k) else "") + (f"; {empty[k]:,} empty" if empty[k] else "") + (f"; {words[k]:,} are words" if words[k] and k in low else ""))
     f = os.path.join(P4, f"look_{what}.txt"); open(f, "w").write("\n".join(out) + "\n"); print("->", os.path.relpath(f, ROOT))
 
+INSIDE = ("all_sub_2ab.pickle", "singleiti_202203011023_lightweight.mat", "Experiment3_data/volatilityLMH_newstates2025.mat", "Experiment4_data/Experiment2/cardBandit2arm.mat", "Experiment4_data/Experiment2/cardBandit3arm.mat", "Experiment4_data/Experiment2/cardBandit4arm.mat")
+def inside():
+    """What lies inside the Matlab and Python files: names of the parts, sizes, number of different values, and the values themselves only where they are at most 14 whole numbers (codes). No ranges, no order, no counts of a
+    value, no names of people: a part may be a result, such as somebody's points, and that must not be seen before the scoring."""
+    import pickle, re
+    import h5py, numpy as np, pandas as pd, scipy.io
+    out = []; say = lambda s="": (out.append(s), print(s)); say(f"Inside the files, exam2, {datetime.datetime.now():%Y-%m-%d %H:%M}. No names of people; nothing about which choice follows what")
+    asked = set(); moved = getattr(__import__("pandas.compat.pickle_compat", fromlist=["x"]), "_class_locations_map", {})          # where older versions of pandas had these parts
+    good = {"numpy": {"ndarray", "dtype", "_reconstruct", "scalar", "_frombuffer"}, "builtins": {"slice", "set", "object", "range", "bytearray"}, "__builtin__": {"slice", "set", "object", "bytearray"}, "collections": {"OrderedDict", "defaultdict"}, "copy_reg": {"_reconstructor"}, "copyreg": {"_reconstructor"},
+            "_codecs": {"encode"}, "datetime": {"datetime", "date", "timedelta"}, "pandas": {"NA", "DataFrame", "Series", "Index", "RangeIndex", "Int64Index", "Float64Index", "MultiIndex", "DatetimeIndex", "BlockManager", "SingleBlockManager", "_unpickle_block", "new_block", "_new_Index", "_new_DatetimeIndex", "_unpickle_timestamp",
+            "__pyx_unpickle_NDArrayBacked", "NumpyExtensionArray", "PandasArray", "StringArray", "StringDtype", "Categorical", "CategoricalDtype", "DatetimeArray", "IntegerArray", "FloatingArray", "BooleanArray", "Int64Dtype", "Float64Dtype", "BooleanDtype"}}
+    class Safe(pickle.Unpickler):          # a Python file can carry commands. Only the building blocks of tables are allowed
+        def find_class(self, module, name):
+            asked.add(f"{module}.{name}"); module, name = moved.get((module, name), (module, name)); top = module.split(".")[0]
+            if name in good.get(top, ()) or module == "numpy.dtypes": return super().find_class(module, name)
+            raise pickle.UnpicklingError(f"{module}.{name} is not allowed")
+    def named(keys):
+        """[(key, what may be shown of it)]. Many names that differ only in their digits stand for people: they are counted together. A name that does not look like a column is not shown."""
+        keys = list(keys); stem = lambda q: re.sub(r"\d+", "", str(q)); same = collections.Counter(map(stem, keys)); fine = lambda q: re.fullmatch(r"[A-Za-z_][A-Za-z0-9_]{0,39}", str(q)) and sum(c.isdigit() for c in str(q)) <= 3
+        return [(q, "*" if same[stem(q)] > 5 else str(q) if fine(q) else "(a name that is not shown)") for q in keys]
+    def part(R, k): return R.setdefault(k, dict(n=0, sizes=collections.Counter(), kinds=set(), vals=set(), empty=0, words=0))
+    def walk(R, k, x, file=None, deep=0):
+        """x: anything that a file can hold. R collects what is said about each part; the parts of people in a row are counted together."""
+        if deep > 12: part(R, k)["kinds"].add("too deep"); return
+        if isinstance(x, h5py.Group): [walk(R, f"{k}.{q_}" if k else q_, x[q], file, deep + 1) for q, q_ in named(q for q in x if q != "#refs#")]; return
+        if isinstance(x, h5py.Dataset):
+            text = x.attrs.get("MATLAB_class", b"") == b"char"
+            if x.dtype == h5py.ref_dtype: p = part(R, k); p["n"] += 1; p["sizes"][x.shape] += 1; p["kinds"].add("cells"); [walk(R, k + "{}", file[r], file, deep + 1) for r in x[()].ravel() if r]; return
+            x = "text" if text else np.asarray(x[()])
+        if isinstance(x, pd.DataFrame): p = part(R, k); p["n"] += 1; p["sizes"][x.shape] += 1; p["kinds"].add("table"); [walk(R, f"{k}.{c_}", x[c].to_numpy(), file, deep + 1) for c, c_ in named(x)]; return
+        if isinstance(x, pd.Series): walk(R, k, x.to_numpy(), file, deep + 1); return
+        if isinstance(x, dict): p = part(R, k); p["n"] += 1; p["sizes"][(len(x),)] += 1; p["kinds"].add("named parts"); [walk(R, f"{k}.{'*' if len(x) > 40 else q_}", x[q], file, deep + 1) for q, q_ in named(x)]; return
+        if isinstance(x, (list, tuple)) and any(isinstance(v, (list, tuple, dict, np.ndarray, pd.DataFrame, pd.Series)) for v in x): p = part(R, k); p["n"] += 1; p["sizes"][(len(x),)] += 1; p["kinds"].add("list"); [walk(R, k + "{}", v, file, deep + 1) for v in x]; return
+        if isinstance(x, np.void) and x.dtype.names: [walk(R, f"{k}.{q_}", x[q], file, deep + 1) for q, q_ in named(x.dtype.names)]; return
+        a = np.asarray(x); p = part(R, k); p["n"] += 1; p["sizes"][a.shape] += 1
+        if a.dtype.names: p["kinds"].add("structure"); [walk(R, f"{k}.{q_}", v[q], file, deep + 1) for q, q_ in named(a.dtype.names) for v in a.ravel()]; return
+        if a.dtype == object:
+            p["kinds"].add("cells"); rest = []
+            for v in a.ravel(): walk(R, k + "{}", v, file, deep + 1) if isinstance(v, (np.ndarray, np.void, list, tuple, dict, pd.DataFrame, pd.Series)) else rest.append(v)
+            for v in rest:
+                if v is None or pd.isna(v) is True: p["empty"] += 1
+                elif not isinstance(v, (int, float, bool, np.number, np.bool_)): p["words"] += 1
+            values(p, np.array([v for v in rest if isinstance(v, (int, float, bool, np.number, np.bool_)) and v == v], float)); return
+        p["kinds"].add(str(a.dtype) if a.dtype.kind in "biufc" else "text")
+        if a.dtype.kind in "biuf": values(p, a.astype(float).ravel())
+        else: p["words"] += a.size
+    def values(p, v):
+        p["empty"] += int(np.isnan(v).sum()); v = v[~np.isnan(v)]
+        if len(p["vals"]) < 20000: p["vals"].update(np.unique(v).tolist())
+    private = lambda k: any(w in k.lower() for w in ("id", "subj", "partic", "worker", "prolific", "name", "ip", "mturk", "sona", "email", "user", "anon"))
+    for f in INSIDE:
+        g = os.path.join(FOLDER["exam2"], f); asked.clear(); say(f"\n{f}  ({os.path.getsize(g):,} bytes)"); R = {}
+        try:
+            if f.endswith(".pickle"):
+                try:
+                    with open(g, "rb") as h: x = Safe(h, encoding="latin1").load()
+                finally: say("  built from: " + ", ".join(sorted(asked)[:14]))
+                walk(R, "all", x)
+            elif open(g, "rb").read(10) == b"MATLAB 7.3" or h5py.is_hdf5(g):
+                with h5py.File(g, "r") as h: walk(R, "", h, h)
+            else: x = {k: v for k, v in scipy.io.loadmat(g, squeeze_me=True).items() if not k.startswith("__")}; [walk(R, k_, x[k]) for k, k_ in named(x)]
+        except Exception as e: say(f"  could not be read to the end: {type(e).__name__}: {str(e)[:300]}")
+        for k, p in list(R.items())[:400]:
+            d = len(p["vals"]); whole = all(v == int(v) for v in p["vals"] if abs(v) != float("inf")); sizes = ", ".join(" x ".join(map(str, s)) or "one value" for s, _ in p["sizes"].most_common(4)) + (f" and {len(p['sizes']) - 4} other sizes" if len(p["sizes"]) > 4 else "")
+            say(f"  {k[:60]:60s} {p['n']:>6,} times; {sizes}; {'/'.join(sorted(p['kinds']))}" + (f"; {d if d < 20000 else 'very many'} different {'whole numbers' if whole else 'numbers, not all whole'}" if d else "") + (": " + ", ".join(f"{v:g}" for v in sorted(p["vals"])) if 0 < d <= 14 and whole and not private(k) else "") + (f"; {p['empty']:,} empty" if p["empty"] else "") + (f"; {p['words']:,} are words" if p["words"] else ""))
+        if len(R) > 400: say(f"  and {len(R) - 400} more parts")
+    f = os.path.join(P4, "look_exam2_inside.txt"); 
+    with open(f + ".part", "w") as h: h.write("\n".join(out) + "\n")
+    os.replace(f + ".part", f); print("->", os.path.relpath(f, ROOT))
+
 def write(rows, what, lines):
     f = os.path.join(RAW, f"p4_{what}.csv")
     if os.path.exists(f): sys.exit(f"{os.path.relpath(f, ROOT)} is there already.")
@@ -102,21 +180,27 @@ def in_order(P):
     """{person: {round: [(trial, choice, outcome)]}} -> rows, rounds and trials counted from 1 in the order of their numbers."""
     for i, w in enumerate(sorted(P), 1):
         for r, b in enumerate(sorted(P[w]), 1):
-            t = sorted(P[w][b]); assert len({x[0] for x in t}) == len(t), "a trial is there twice"
+            t = sorted(P[w][b], key=lambda x: x[0]); len({x[0] for x in t}) == len(t) or sys.exit("A trial is there twice. Nothing was written. Show this to Claude.")
             for j, (_, K, c, y) in enumerate(t, 1): yield [f"p{i:04d}", K, r, j, c, y, 1, ""]
 def bring1():
-    f = [x for x in (os.path.join(FOLDER["exam1"], n) for n in (OLD, NEW)) if os.path.exists(x)]; f = f[0] if f else sys.exit("Get the file first: get exam1"); P = {}; made = none = zero = other = odd = listed = bare = 0; seen = collections.Counter()
+    f = [x for x in (os.path.join(FOLDER["exam1"], n) for n in (NEW, OLD)) if os.path.exists(x)]; f = f[0] if f else sys.exit("Get the file first: get exam1"); P = {}; made = none = zero = other = odd = listed = bare = far = 0; seen = collections.Counter()
     with open(f, newline="", encoding="utf-8-sig") as h:
         r = csv.DictReader(h); need = ("s_id", "block", "trial_id", "action", "reward", "payout_0", "payout_1", "payout_2", "payout_3"); miss = [c for c in need if c not in (r.fieldnames or [])]
         if miss: sys.exit(f"{os.path.basename(f)} has no column {', '.join(miss)}. Its columns: {', '.join(r.fieldnames or [])}")
         for x in r:
             a, y = number(x["action"] or ""), number(x["reward"] or ""); ok = a in (0, 1, 2, 3); seen[x["action"]] += 1; odd += not ok and bool(y); lost = ok and not y; zero += lost; listed += bool(lost and number(x[f"payout_{int(a)}"] or "")); ok = ok and not lost; made += ok; none += not ok
-            pay = number(x[f"payout_{int(a)}"] or "") if ok else None; bare += ok and pay is None; other += pay is not None and abs(pay - y) > .5
+            pay = number(x[f"payout_{int(a)}"] or "") if ok else None; bare += ok and pay is None; other += pay is not None and abs(pay - y) > .5; far += ok and not 1 <= y <= 100
             P.setdefault(x["s_id"], {}).setdefault(place(x, "block"), []).append((place(x, "trial_id"), 4, int(a) + 1 if ok else "", f"{y:g}" if ok else ""))
-    kinds = collections.Counter(tuple(len(b[k]) for k in sorted(b)) for b in P.values()); lines = [f"exam 1 from {os.path.basename(f)}: {len(P)} people; {made:,} choices, {none:,} trials without one ({zero:,} of them have an action but no points, and {listed:,} of these list more than 0 points for that option); {other:,} choices whose points are not the ones listed for that option, {bare:,} choices for which none are listed", "actions in the file: " + ", ".join(f"{k!r} {v:,}" for k, v in sorted(seen.items())[:12]), "blocks of trials for one person: " + "; ".join(f"{n} people {' + '.join(map(str, k))}" for k, n in kinds.most_common(8))]
-    if len(P) != 862 or kinds.get((150,) * 3) != 76 or kinds.get((50,) + (150,) * 5) != 786: print("\n".join(lines)); sys.exit("This is not what the public page describes (862 people: 76 with 3 x 150, 786 with 50 + 5 x 150). Nothing was written. If this is version 2, the registration says: take the older file (get exam1 old), and say so.")
-    why = [t for t, bad in ((f"{odd:,} trials have points but no action from 0 to 3", odd), ("not every action from 0 to 3 occurs: are the options counted from 1?", not {0, 1, 2, 3} <= {number(k or "") for k in seen}), (f"{zero:,} trials have an action but no points", zero), (f"{other:,} choices have other points than the ones listed for that option", other), (f"{bare:,} choices have no points listed for that option", bare)) if bad]
+    kinds = collections.Counter(tuple(len(b[k]) for k in sorted(b)) for b in P.values()); lines = [f"exam 1 from {os.path.basename(f)}: {len(P)} people; {made:,} choices, {none:,} trials without one ({zero:,} of them have an action but no points, and {listed:,} of these list more than 0 points for that option); {other:,} choices whose points are not the ones listed for that option, {bare:,} choices for which none are listed", "actions that occur in the file: " + ", ".join(repr(k) for k in sorted(seen)[:12]), "blocks of trials for one person: " + "; ".join(f"{n} people {' + '.join(map(str, k))}" for k, n in kinds.most_common(8))]
+    if len(P) != 862 or kinds.get((150,) * 3) != 76 or kinds.get((150,) * 5) != 786 or any(sorted(b) != list(range(1, len(b) + 1)) for b in P.values()): print("\n".join(lines)); sys.exit("This is not the form that was seen on December 30, 2026 (862 people: 76 with blocks 1 to 3, 786 with blocks 1 to 5, 150 trials in each). Nothing was written. Show this to Claude.")
+    lines.append("the block of 50 trials that the public page names for 786 people was a training block (Methods of the paper) and is not in this file")
+    why = [t for t, bad in ((f"{odd:,} trials have points but no action from 0 to 3", odd), ("not every action from 0 to 3 occurs: are the options counted from 1?", not {0, 1, 2, 3} <= {number(k or "") for k in seen}), (f"{zero:,} trials have an action but no points", zero), (f"{other:,} choices have other points than the ones listed for that option", other), (f"{bare:,} choices have no points listed for that option", bare), (f"{far:,} choices have points outside 1 to 100", far)) if bad]
     if why: print("\n".join(lines)); sys.exit("Nothing was written: " + "; ".join(why) + ". Show this to Claude. The decision goes into this script and is committed before the step runs again.")
+    left_out = 0          # the authors' own exclusion
+    for w in P:
+        for b in [b for b, t in P[w].items() if sum(x[2] == "" for x in t) > 15]: del P[w][b]; left_out += 1
+    P = {w: b for w, b in P.items() if b}; blocks = sum(map(len, P.values())); kept = sum(x[2] != "" for b in P.values() for t in b.values() for x in t); lines.append(f"left out by the authors' rule: {left_out} blocks with more than 15 missed trials of 150; {len(P)} people, {blocks:,} blocks and {kept:,} choices are left (the paper: 862, 4,134 and 617,871)")
+    if (len(P), blocks, kept) != (862, 4134, 617871): print("\n".join(lines)); sys.exit("These are not the numbers of the paper. Nothing was written. Show this to Claude.")
     write(list(in_order(P)), "exam1", lines)
 def bring2():
     if EXAM2 is None: sys.exit('Run "look exam2" first. Then the names of its columns are filled in at EXAM2, and that is committed before this step.')
@@ -133,6 +217,7 @@ def bring2():
 def main():
     a = sys.argv[1:]
     if a == ["list", "blind"]: list_blind(); return
+    if a == ["look", "inside"]: inside(); return
     if len(a) < 2 or a[0] not in ("get", "look", "bring") or a[1] not in FOLDER: sys.exit("Say get, look or bring, and then exam1 or exam2.")
     if a[0] == "get": get(a[1], "old" in a[2:])
     elif a[0] == "look": look(a[1])
