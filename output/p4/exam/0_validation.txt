@@ -1,0 +1,22 @@
+Paper 4, VALIDATION people in the place of the test people: a test of the script, not a result, validation, 2026-12-29 18:52
+Fingerprint of the exam: dfed90c596aaa9c566fdc9fbb529e0e7489a8eef7f99afd533c35fc43338fdfb
+
+The law: our written rule, three kinds, as before, 303 numbers, the same in every game. Beside it: NOVA made small, as before, 77 numbers
+                                                             bahrami      restless     two-armed       horizon           fan   four-losses
+  people                                                         189            48            48            48           197            36
+Nats per choice
+  the game's own network                                      0.6538        0.6543        0.4394        0.2903        0.3495        1.1273
+  the standard model, its own numbers in every game           0.7508        0.7178        0.4554        0.2951        0.3585        1.1980
+  THE LAW, one set of numbers                                 0.6988        0.6773        0.4645        0.3048        0.3629        1.1441
+  the model beside it, one set of numbers                     0.7297        0.7025        0.4785        0.3168        0.3699        1.1520
+Share of what the game's own network predicts above chance
+  the standard model                                           86.8%         91.3%         93.7%         98.8%         97.4%         72.7%
+  THE LAW                                                      93.9%         96.9%         90.1%         96.4%         96.1%         93.5%
+  the model beside it                                          89.6%         93.4%         84.6%         93.4%         94.1%         90.5%
+  the law against the standard model: z                        +11.6          +3.7          -2.5          -3.3          -2.7          +5.1
+      lead in nats per choice                                +0.0520       +0.0405       -0.0091       -0.0098       -0.0045       +0.0539
+      better for                                                 83%           65%           25%           25%           50%           86%
+
+TEST 2 HOLDS: the law is better in bahrami, restless, four-losses of the three long games (z > 1.645 needed in each)
+
+0 minutes.

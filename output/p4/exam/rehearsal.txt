@@ -1,0 +1,91 @@
+Rehearsal of the exam on made-up people. No person's data.
+
+  PASS  what a person carries from round to round is what script 124 carries
+  PASS  the file is read as it was written; the person with half of the choices missing is left out
+  PASS  every person is judged once, by models of other people
+  PASS  a missed choice teaches the law nothing and is not judged
+  PASS  the written rule plays the exam too
+
+4 options; 149 people judged, 8735 choices; 1 left out (fewer than 80% valid choices)
+The law: the made-up law, 14 numbers. Beside it: a made-up NOVA, 87 numbers
+
+                                                       nats per choice        share of the network  against the best rival: z
+  guessing                                                      1.3863         0.0% (0.0% to 0.0%)
+  network, trained there                                        0.7702   100.0% (100.0% to 100.0%)                        2.7
+  THE BEST HAND-BUILT MODEL, fitted there                       0.7837      97.8% (96.5% to 99.1%)
+      Eckstein et al.'s rule                                    0.7870      97.3% (96.0% to 98.6%)                       -1.1
+      Kalman filter +                                           0.7837      97.8% (96.5% to 99.1%)                        0.0
+      stay or leave, full+where                                 0.7837      97.8% (96.5% to 99.1%)                        0.0
+  THE LAW, NOTHING FITTED                                       0.7227   107.7% (106.3% to 109.3%)                       11.5
+  the law, its numbers fitted there                             0.7233   107.6% (106.3% to 109.0%)                       11.4
+  the model beside it, nothing fitted                           0.8918      80.3% (75.3% to 84.9%)                       -5.4
+  the model beside it, fitted there                             0.7345   105.8% (104.6% to 107.1%)                       10.2
+  the best rival, group by group: 4 options 1: Kalman filter + x6, 4 options 2: Kalman filter + x6, 4 options 3: Kalman filter + x6, 4 options 4: Kalman filter + x6, 4 options 5: Kalman filter + x6
+
+TEST 1, THE MAIN TEST HOLDS: the law, with nothing fitted, leads by +0.0610 nats per choice (lower limit +0.0523, needed more than 0.005); it is better for 85% of the people (z = 8.4)
+  PASS  people who follow the law: test 1 holds
+  PASS  and the law keeps more than 90% with nothing fitted
+
+4 options; 149 people judged, 8776 choices; 1 left out (fewer than 80% valid choices)
+The law: the made-up law, 14 numbers. Beside it: a made-up NOVA, 87 numbers
+
+                                                       nats per choice        share of the network  against the best rival: z
+  guessing                                                      1.3863         0.0% (0.0% to 0.0%)
+  network, trained there                                        1.0062   100.0% (100.0% to 100.0%)                       -5.6
+  THE BEST HAND-BUILT MODEL, fitted there                       0.9951   102.9% (102.0% to 103.8%)
+      Eckstein et al.'s rule                                    0.9956   102.8% (101.9% to 103.7%)                       -0.6
+      Kalman filter +                                           0.9948   103.0% (102.1% to 103.9%)                        0.7
+      stay or leave, full+where                                 0.9951   102.9% (102.0% to 103.8%)                        0.0
+  THE LAW, NOTHING FITTED                                       1.1184      70.5% (67.4% to 73.5%)                      -24.4
+  the law, its numbers fitted there                             0.9974   102.3% (101.4% to 103.3%)                       -2.0
+  the model beside it, nothing fitted                           1.0871      78.7% (76.1% to 81.1%)                      -21.7
+  the model beside it, fitted there                             1.0000   101.6% (100.7% to 102.6%)                       -3.7
+  the best rival, group by group: 4 options 1: Kalman filter + x6, 4 options 2: Kalman filter + x6, 4 options 3: Eckstein et al.'s rule x6, 4 options 4: Kalman filter + x6, 4 options 5: Kalman filter + x6
+
+TEST 1, THE MAIN TEST DOES NOT HOLD: the law, with nothing fitted, leads by -0.1232 nats per choice (lower limit -0.1315, needed more than 0.005); it is better for 2% of the people (z = -11.7)
+  PASS  people who follow a rival: test 1 does not hold
+
+2 options, 3 options; 158 people judged, 12376 choices; 2 left out (fewer than 80% valid choices)
+The law: the made-up law, 14 numbers. Beside it: a made-up NOVA, 87 numbers
+
+                                                       nats per choice        share of the network  against the best rival: z
+  guessing                                                      0.8955         0.0% (0.0% to 0.0%)
+  network, trained there                                        0.7444   100.0% (100.0% to 100.0%)                      -11.1
+  THE BEST HAND-BUILT MODEL, fitted there                       0.6718   148.0% (137.4% to 161.7%)
+      stay or leave, full+where                                 0.7244   113.2% (104.9% to 123.6%)                      -16.9
+      Eckstein et al.'s rule                                    0.6718   148.0% (137.4% to 161.7%)                        0.0
+      Kalman filter +                                           0.6718   148.0% (137.4% to 161.7%)                        0.0
+      wins and losses apart                                     0.6718   148.0% (137.4% to 161.7%)                        0.0
+  THE LAW, NOTHING FITTED                                       0.9611   -43.4% (-58.3% to -30.7%)                      -40.8
+  the law, its numbers fitted there                             0.6672   151.1% (140.4% to 164.8%)                        3.1
+  the model beside it, nothing fitted                           0.8412      35.9% (29.7% to 42.0%)                      -32.2
+  the model beside it, fitted there                             0.6463   164.9% (153.5% to 179.6%)                       12.3
+  the best rival, group by group: 2 options 1: Eckstein et al.'s rule x6, 2 options 2: Eckstein et al.'s rule x6, 2 options 3: Eckstein et al.'s rule x6, 2 options 4: Eckstein et al.'s rule x6, 2 options 5: Eckstein et al.'s rule x6, 3 options 1: Eckstein et al.'s rule x6, 3 options 2: Eckstein et al.'s rule x6, 3 options 3: Eckstein et al.'s rule x6, 3 options 4: Eckstein et al.'s rule x6, 3 options 5: Eckstein et al.'s rule x6
+
+TEST 3 HOLDS: with nothing fitted the law keeps -43.4% (upper limit -30.7%, predicted: below 80%); fitted, 151.1% (lower limit 140.4%, predicted: above 90%)
+  PASS  people of the same equation with other numbers, win or nothing, two and three options: fitting helps the law, as it must
+
+3 options; 20 people judged, 4200 choices; 0 left out (fewer than 80% valid choices)
+The law: the made-up law, 14 numbers. Beside it: a made-up NOVA, 87 numbers
+
+                                                       nats per choice        share of the network  against the best rival: z
+  guessing                                                      1.0986         0.0% (0.0% to 0.0%)
+  network, trained there                                        0.7777   100.0% (100.0% to 100.0%)                        1.3
+  THE BEST HAND-BUILT MODEL, fitted there                       0.7818     98.7% (97.3% to 100.3%)
+      Dubois et al.'s model                                     0.7818     98.7% (97.3% to 100.3%)                        0.0
+      Wilson's model, any number of options                     0.8631      73.4% (70.0% to 76.6%)                      -12.6
+      Kalman filter +                                           0.7818     98.7% (97.3% to 100.3%)                        0.0
+      Eckstein et al.'s rule                                    0.7818     98.7% (97.3% to 100.3%)                        0.0
+  THE LAW, NOTHING FITTED                                       0.8383      81.1% (77.5% to 84.4%)                       -8.6
+  the law, its numbers fitted there                             0.7707   102.2% (101.3% to 103.2%)                        3.5
+  the model beside it, nothing fitted                           0.8325      82.9% (79.8% to 85.7%)                       -9.2
+  the model beside it, fitted there                             0.7724   101.6% (100.8% to 102.6%)                        3.0
+  the best rival, group by group: 3 options 1: Dubois et al.'s model x6
+
+TEST 4 DOES NOT HOLD: with nothing fitted the law keeps 81.1% (lower limit 77.5%, predicted: above 80%), and against the best hand-built model z = -8.6 (predicted: below -1.645)
+  PASS  the game with a told number of choices runs through
+  PASS  test 1 with 862 people who differ as in Bahrami: a true lead of exactly 0.005 passes in 5% of the studies, .013 (as in our games) in 89%, .02 in 100%
+
+THE REHEARSAL PASSED. The tables above are about made-up people and mean nothing
+
+4 minutes.
