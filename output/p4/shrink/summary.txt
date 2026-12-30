@@ -1,0 +1,69 @@
+Paper 4: how small can the law get? 2026-12-29 18:37. Training people to fit, validation people to judge; test people were not read.
+The start: NOVA as script 129 left it (as before), 87 numbers. 496 smaller forms were tried.
+
+One set of numbers for all six games: share of what our network predicts above chance
+  numbers  step                                                             bahrami     restless    two-armed      horizon          fan  four-losses     mean
+       87  the full version                                                   89.6%        93.5%        84.7%        93.4%        94.0%        90.6%    91.0%
+  WAY 1, KINDS
+       87  the full version, in other coordinates                             89.5%        93.5%        84.7%        93.2%        94.1%        90.6%    90.9%
+       82  win frequency for one kind only                                    89.6%        93.4%        84.5%        93.5%        93.9%        90.7%    90.9%
+       77  share the pull of routes                                           89.6%        93.4%        84.6%        93.4%        94.1%        90.5%    90.9%   <- THE SMALL LAW
+       72  share gap between learning after a loss and after a win            90.0%        93.7%        84.5%        93.7%        94.0%        89.5%    90.9%
+       67  share the curve of value                                           89.9%        93.5%        83.9%        93.6%        94.1%        89.8%    90.8%
+       66  no win frequency                                                   90.0%        93.6%        84.0%        93.5%        94.0%        89.7%    90.8%
+       61  share shift of the routes' clock                                   90.1%        93.7%        84.1%        93.3%        93.9%        89.6%    90.8%
+       56  share shift of momentum's clock                                    90.0%        94.0%        83.7%        93.3%        94.0%        89.5%    90.8%
+       55  a straight line of value                                           90.0%        94.0%        83.9%        93.4%        93.9%        89.3%    90.7%
+       54  one learning speed after wins and losses                           90.0%        94.3%        83.6%        93.2%        94.0%        89.1%    90.7%
+       46  one kind less (20% of the players)                                 89.1%        93.3%        83.2%        93.1%        93.7%        88.5%    90.2%
+       38  one kind less (12% of the players)                                 88.5%        93.3%        83.1%        92.9%        93.6%        86.4%    89.6%
+       35  share the pull of momentum                                         87.6%        93.6%        82.1%        92.9%        93.0%        86.1%    89.2%
+       32  share the weight of perseverance                                   87.5%        93.3%        81.2%        93.1%        93.2%        85.0%    88.9%
+       29  share the clock                                                    87.4%        93.4%        80.9%        92.8%        92.8%        84.8%    88.7%
+       24  one kind less (11% of the players)                                 86.8%        93.3%        80.0%        92.5%        92.9%        81.0%    87.7%
+       22  share learning speed                                               87.2%        92.7%        79.8%        92.0%        92.7%        80.8%    87.5%
+       21  routes on exactly the same clock                                   86.9%        92.9%        79.5%        91.6%        92.4%        80.2%    87.2%
+       19  share how slowly options not chosen fade                           87.5%        92.3%        77.6%        91.1%        92.1%        78.2%    86.5%
+       18  momentum on exactly the same clock                                 86.9%        92.4%        77.3%        90.8%        92.1%        77.9%    86.2%
+       15  one kind less (36% of the players)                                 86.2%        92.6%        72.8%        89.4%        91.0%        75.6%    84.6%
+  WAY 2, A LINE
+       28  the kinds on one line, one kind apart                              90.1%        93.5%        82.3%        93.0%        93.6%        87.6%    90.0%
+       26  share the pull of momentum                                         89.4%        93.9%        82.6%        93.0%        93.6%        86.9%    89.9%
+       24  share the weight of perseverance                                   89.2%        93.8%        82.6%        93.1%        93.4%        86.6%    89.8%
+       22  share the clock                                                    89.7%        93.4%        81.6%        93.0%        93.3%        86.7%    89.6%
+       17  the kind apart goes                                                88.3%        92.9%        80.3%        92.4%        93.2%        86.2%    88.9%
+       16  share learning speed                                               88.5%        92.6%        80.3%        91.9%        93.2%        85.4%    88.6%
+       15  routes on exactly the same clock                                   88.3%        92.8%        80.0%        91.6%        93.0%        84.4%    88.4%
+       14  momentum on exactly the same clock                                 87.7%        92.7%        78.9%        90.7%        92.9%        84.9%    88.0%
+       13  share how slowly options not chosen fade                           88.2%        92.5%        78.0%        90.4%        92.3%        82.0%    87.2%
+       12  no fading                                                          87.9%        90.0%        77.6%        90.0%        92.5%        79.8%    86.3%
+       10  start value 0                                                      88.1%        90.8%        67.6%        90.7%        88.7%        81.2%    84.5%
+
+A GAME THAT IT HAS NEVER MET (fitted to the other five)
+                                                                            bahrami     restless    two-armed      horizon          fan  four-losses
+  87 numbers, kinds (the full version)                                        87.6%        90.2%        66.7%        92.5%        90.0%        69.9%
+  77 numbers, kinds (THE SMALL LAW)                                           87.5%        91.2%        67.5%        92.4%        89.9%        67.0%
+  38 numbers, kinds                                                           87.2%        91.0%        63.9%        92.2%        89.6%        71.0%
+  26 numbers, line                                                            88.6%        92.8%        65.1%        92.4%        89.9%        64.7%
+  17 numbers, line                                                            86.7%        92.1%        62.6%        91.7%        88.7%        79.4%
+  means: 87 numbers, kinds (the full version) 82.8%, 77 numbers, kinds (THE SMALL LAW) 82.6%, 38 numbers, kinds 82.5%, 26 numbers, line 82.2%, 17 numbers, line 83.5%
+  loss in nats per choice: 87 numbers, kinds (the full version)              0.7449       0.7261       0.5239       0.3204       0.3839       1.2053
+  loss in nats per choice: 77 numbers, kinds (THE SMALL LAW)                 0.7456       0.7188       0.5218       0.3211       0.3840       1.2128
+  the small law against the full version, never met: z (above 0: better)         -0.5         +4.3         +3.7         -1.6         -0.5         -1.9
+  the same, one set for all six games: z                                       +0.1         -0.9         -0.4         +0.1         +1.0         -0.7
+
+THE VERDICTS
+  1 THE SMALL LAW HAS 77 NUMBERS (kinds), from 87: mean 90.9% against 91.0%, largest loss in a game 0.2 points; below 90% in bahrami, two-armed
+  2 IT TRAVELS AS WELL: never met 82.6% against 82.8%
+  3 THE SMALL LAW TAKES THE PLACE OF NOVA
+
+The small law
+  kinds of player: 41%, 20%, 16%, 10%, 8%, 6%
+  own numbers of each kind: learning speed (+2.89, +1.32, +0.71, +0.75, +0.40, -2.22); gap between learning after a loss and after a win (+0.61, +1.70, +0.14, +0.81, +0.36, -11.10); the clock (+1.15, +1.31, -0.92, -1.02, -0.64, -1.19); shift of momentum's clock (-1.17, -3.93, -0.84, -1.31, -0.56, -1.00); shift of the routes' clock (-4.42, -2.95, -0.54, -0.66, -0.55, -1.01); how slowly options not chosen fade (+5.10, +2.41, +2.41, +1.57, +1.61, +1.24); the curve of value (-0.14, +0.04, -0.07, -0.28, -0.35, +0.18); the start value (+1.66, +1.16, +0.10, -1.48, -2.16, +3.70); the weight of perseverance (-4.04, -2.44, +1.22, -1.22, -1.42, -3.15); the worth of a point (+2.09, +1.09, +0.65, +0.52, +0.05, +0.34); the pull of momentum (+2.52, +3.91, +2.86, +4.35, +4.75, +5.65)
+  only one kind: the weight of win frequency +3.31
+  the same for everybody: the pull of routes (+1.84)
+  fixed or out: no first looks
+  the yardstick at the start: 16.7 outcomes, level +0.97, spread 0.57
+  (speeds and gaps are logits, the worth of a point is a logarithm)
+
+92 minutes.

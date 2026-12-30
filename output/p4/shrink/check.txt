@@ -1,0 +1,24 @@
+PASS  in the other coordinates it is still script 129's NOVA: 87 numbers, largest difference 1e-06
+PASS  in the other coordinates it is still script 129's NOVA with first looks: 93 numbers, largest difference 1e-06
+PASS  numbers that are shared, fixed or out are really not used, and tidying up the clocks changes no player: 67 forms, largest difference 1e-06
+PASS  the made-up law has 14 numbers; 11 points for z are as good as 41 (difference 2e-04 nats per choice)
+  the full version 59 (102.2%)
+  way 1, kinds: 59 (102.4%), 45 (102.1%), 43 (102.2%), 41 (102.2%), 35 (102.2%), 33 (102.2%), 30 (102.2%), 28 (102.2%), 27 (102.2%), 25 (102.1%), 23 (102.1%), 22 (102.1%), 20 (101.9%), 19 (101.9%), 17 (101.8%), 16 (101.7%), 13 (100.8%), 12 (100.4%), 8 (92.7%)
+  way 2, a line: 17 (102.3%), 13 (102.3%), 11 (102.1%), 10 (101.5%), 9 (98.2%)
+PASS  the small law has 10 numbers (the players' law 14, the start 59) and keeps 101.5% of what the players' own law predicts
+PASS  it is not much larger than the players' law
+PASS  win frequency and routes, which the players do not use, are out
+PASS  the pull of momentum, which differs most between the players, is still there and still differs
+
+The law that was found
+  every person has one hidden number z (mean 0, spread 1)
+  on the line, a + b z: the worth of a point +0.55 +0.81 z; the pull of momentum +2.25 -1.51 z
+  only the kind apart: nothing
+  the same for everybody: learning speed (+1.86); the clock (-1.31); how slowly options not chosen fade (+2.41)
+  fixed or out: one learning speed after wins and losses, momentum on exactly the same clock, routes on exactly the same clock, a straight line of value, start value 0, no win frequency, no perseverance, no routes, no first looks
+  the yardstick at the start: 35.0 outcomes, level +1.06, spread 0.44
+  (speeds and gaps are logits, the worth of a point is a logarithm)
+
+ALL CHECKS PASSED
+
+9 minutes.
