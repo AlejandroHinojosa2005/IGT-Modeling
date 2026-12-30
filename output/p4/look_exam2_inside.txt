@@ -1,0 +1,437 @@
+Inside the files, exam2, 2026-12-30 12:05. No names of people; nothing about which choice follows what
+
+all_sub_2ab.pickle  (1,568,395 bytes)
+  built from: builtins.slice, numpy.core.multiarray._reconstruct, numpy.core.numeric._frombuffer, numpy.dtype, numpy.ndarray, pandas._libs.internals._unpickle_block, pandas.core.frame.DataFrame, pandas.core.indexes.base.Index, pandas.core.indexes.base._new_Index, pandas.core.indexes.range.RangeIndex, pandas.core.internals.managers.BlockManager
+  all                                                               1 times; 258; named parts
+  all.*                                                           258 times; 325 x 4; table
+  all.*.choice                                                    258 times; 325; uint8; 2 different whole numbers: 0, 1
+  all.*.reward                                                    258 times; 325; uint8; 2 different whole numbers: 0, 1
+  all.*.arm1                                                      258 times; 325; float64; 9 different numbers, not all whole
+  all.*.arm2                                                      258 times; 325; float64; 9 different numbers, not all whole
+
+singleiti_202203011023_lightweight.mat  (5,102,245 bytes)
+  trials                                                            1 times; 258; structure
+  trials.header                                                   258 times; one value; structure
+  trials.header.uniqueid                                          258 times; one value; text; 258 are words
+  trials.header.assignmentid                                      258 times; one value; text; 258 are words
+  trials.header.workerid                                          258 times; one value; text; 258 are words
+  trials.header.hitid                                             258 times; one value; text; 258 are words
+  trials.header.ipaddress                                         258 times; one value; text; 258 are words
+  trials.header.browser                                           258 times; one value; text; 258 are words
+  trials.header.platform                                          258 times; one value; text; 258 are words
+  trials.header.language                                          258 times; one value; text; 258 are words
+  trials.header.cond                                              258 times; one value; int64; 1 different whole numbers: 0
+  trials.header.counterbalance                                    258 times; one value; int64; 1 different whole numbers: 0
+  trials.header.codeversion                                       258 times; one value; text; 258 are words
+  trials.header.beginhit                                          258 times; 2, one value, 3, 5 and 11 other sizes; int64/uint16; 51 different whole numbers
+  trials.header.beginexp                                          258 times; 0; text
+  trials.header.endhit                                            258 times; 2, one value, 3, 4 and 11 other sizes; int64/uint16; 56 different whole numbers
+  trials.header.bonus                                             258 times; one value; float64; 138 different numbers, not all whole
+  trials.header.status                                            258 times; one value; int64; 3 different whole numbers: 3, 4, 5
+  trials.header.mode                                              258 times; one value; text; 258 are words
+  trials.header.probability_of_step                               258 times; one value; float64; 1 different numbers, not all whole
+  trials.header.n_trials                                          258 times; one value; int64; 1 different whole numbers: 300
+  trials.header.step_size                                         258 times; one value; float64; 1 different numbers, not all whole
+  trials.header.iti_time                                          258 times; one value; int64; 1 different whole numbers: 1000
+  trials.header.p_reward_bounds                                   258 times; 2; float64; 2 different numbers, not all whole
+  trials.header.age                                               258 times; one value; text; 258 are words
+  trials.header.gender                                            258 times; one value; text; 258 are words
+  trials.header.p_switch                                          258 times; one value; float64; 127 different numbers, not all whole
+  trials.header.cumulative_rewards                                258 times; one value; int64; 138 different whole numbers
+  trials.header.p_r_chance                                        258 times; one value; float64; 256 different numbers, not all whole
+  trials.header.reward_structure                                  258 times; 2 x 325; float64; 9 different numbers, not all whole
+  trials.header.p_explore                                         258 times; one value; float64; 150 different numbers, not all whole
+  trials.header.p_reward                                          258 times; one value; float64; 256 different numbers, not all whole
+  trials.header.female                                            258 times; one value; int64; 2 different whole numbers: 0, 1
+  trials.header.p_best                                            258 times; one value; float64; 115 different numbers, not all whole
+  trials.header.complexity                                        258 times; one value; float64/int64; 257 different numbers, not all whole
+  trials.trials                                                   258 times; 325; structure
+  trials.trials.practice                                       83,850 times; one value; int64; 2 different whole numbers: 0, 1
+  trials.trials.choice                                         83,850 times; one value; int64; 2 different whole numbers: 0, 1
+  trials.trials.array_on_t                                     83,850 times; one value; float64; very many different whole numbers
+  trials.trials.correct                                        83,850 times; one value; int64; 1 different whole numbers: 1
+  trials.trials.reward                                         83,850 times; one value; int64; 2 different whole numbers: 0, 1
+  trials.trials.trial_index                                    83,850 times; one value; int64; 325 different whole numbers
+  trials.trials.set_size                                       83,850 times; one value; int64; 1 different whole numbers: 2
+  trials.trials.p_reward                                       83,850 times; one value; float64; 9 different numbers, not all whole
+  trials.trials.time_elapsed                                   83,850 times; one value; int64; very many different whole numbers
+  trials.trials.choice_t                                       83,850 times; one value; float64; very many different whole numbers
+  trials.trials.cumulative_rewards                             83,850 times; one value; int64; 265 different whole numbers
+  trials.trials.rt                                             83,850 times; one value; int64; 1867 different whole numbers
+  trials.trials.reward_seed                                    83,850 times; 2; float64; 9 different numbers, not all whole
+  trials.trials.states                                         83,850 times; one value; int64; 3 different whole numbers: 1, 2, 3
+  trials.trials.stateProbs                                     83,850 times; one value; float64/int64; very many different numbers, not all whole
+  trials.practice                                                 258 times; 25; structure
+  trials.practice.practice                                      6,450 times; one value; int64; 1 different whole numbers: 1
+  trials.practice.choice                                        6,450 times; one value; int64; 2 different whole numbers: 0, 1
+  trials.practice.array_on_t                                    6,450 times; one value; float64; 6424 different whole numbers
+  trials.practice.correct                                       6,450 times; one value; int64; 1 different whole numbers: 1
+  trials.practice.reward                                        6,450 times; one value; int64; 2 different whole numbers: 0, 1
+  trials.practice.trial_index                                   6,450 times; one value; int64; 25 different whole numbers
+  trials.practice.set_size                                      6,450 times; one value; int64; 1 different whole numbers: 2
+  trials.practice.p_reward                                      6,450 times; one value; float64; 2 different numbers, not all whole
+  trials.practice.time_elapsed                                  6,450 times; one value; int64; 6307 different whole numbers
+  trials.practice.choice_t                                      6,450 times; one value; float64; 6425 different whole numbers
+  trials.practice.cumulative_rewards                            6,450 times; one value; int64; 24 different whole numbers
+  trials.practice.rt                                            6,450 times; one value; int64; 1194 different whole numbers
+  trials.practice.reward_seed                                   6,450 times; 2; float64; 2 different numbers, not all whole
+
+Experiment3_data/volatilityLMH_newstates2025.mat  (6,611,659 bytes)
+  trials                                                            1 times; 270; structure
+  trials.header                                                   270 times; one value; structure
+  trials.header.uniqueid                                          270 times; one value; text; 270 are words
+  trials.header.assignmentid                                      270 times; one value; text; 270 are words
+  trials.header.workerid                                          270 times; one value; text; 270 are words
+  trials.header.hitid                                             270 times; one value; text; 270 are words
+  trials.header.ipaddress                                         270 times; one value; text; 270 are words
+  trials.header.browser                                           270 times; one value; text; 270 are words
+  trials.header.platform                                          270 times; one value; text; 270 are words
+  trials.header.language                                          270 times; one value; text; 270 are words
+  trials.header.cond                                              270 times; one value; int64; 4 different whole numbers: 0, 1, 2, 3
+  trials.header.counterbalance                                    270 times; one value; int64; 1 different whole numbers: 0
+  trials.header.codeversion                                       270 times; one value; float64/int64; 2 different numbers, not all whole
+  trials.header.beginhit                                          270 times; 2, one value, 3, 4 and 11 other sizes; int64/uint16; 82 different whole numbers
+  trials.header.beginexp                                          270 times; 0; text
+  trials.header.endhit                                            270 times; 2, one value, 3, 4 and 7 other sizes; int64/uint16; 81 different whole numbers
+  trials.header.bonus                                             270 times; one value; float64/int64; 106 different numbers, not all whole
+  trials.header.status                                            270 times; one value; int64; 3 different whole numbers: 3, 4, 7
+  trials.header.mode                                              270 times; one value; text; 270 are words
+  trials.header.probability_of_step                               270 times; one value; float64/int64; 4 different numbers, not all whole
+  trials.header.n_trials                                          270 times; one value; int64; 1 different whole numbers: 300
+  trials.header.min_probability_step                              270 times; one value; float64; 1 different numbers, not all whole; 220 empty
+  trials.header.p_reward_bounds                                   270 times; 2; float64; 2 different numbers, not all whole
+  trials.header.age                                               270 times; one value; text; 270 are words
+  trials.header.gender                                            270 times; one value; text; 270 are words
+  trials.header.country                                           270 times; one value; text; 270 are words
+  trials.header.survey_passcode                                   270 times; one value; text; 270 are words
+  trials.header.offTaskEvents                                     270 times; 55, 37, 91, 73 and 67 other sizes; cells; 33,750 are words
+  trials.header.reward_structure                                  270 times; 3 x 325, 3 x 320; float64; 17 different numbers, not all whole; 150 empty
+  trials.header.p_explore                                         270 times; one value; float64; 154 different numbers, not all whole; 36 empty
+  trials.header.p_reward                                          270 times; one value; float64; 266 different numbers, not all whole
+  trials.header.female                                            270 times; one value; int64; 2 different whole numbers: 0, 1
+  trials.header.p_best                                            270 times; one value; float64; 139 different numbers, not all whole
+  trials.header.complexity                                        270 times; one value; float64; 268 different numbers, not all whole
+  trials.header.halfLifeThreshold                                 270 times; one value; float64; 1 different numbers, not all whole
+  trials.header.step_size                                         220 times; one value; float64; 4 different numbers, not all whole
+  trials.trials                                                   270 times; 300, 299, 297, 291 and 3 other sizes; structure
+  trials.trials.practice                                       80,939 times; one value; int64; 1 different whole numbers: 0
+  trials.trials.choice                                         80,939 times; one value; int64; 3 different whole numbers: 0, 1, 2
+  trials.trials.array_on_t                                     80,939 times; one value; float64; very many different whole numbers
+  trials.trials.correct                                        80,939 times; one value; int64; 1 different whole numbers: 1
+  trials.trials.reward                                         80,939 times; one value; int64; 2 different whole numbers: 0, 1
+  trials.trials.trial_index                                    80,939 times; one value; int64; 305 different whole numbers
+  trials.trials.set_size                                       80,939 times; one value; int64; 1 different whole numbers: 3
+  trials.trials.p_reward                                       80,939 times; one value; float64; 17 different numbers, not all whole; 50 empty
+  trials.trials.time_elapsed                                   80,939 times; one value; int64; very many different whole numbers
+  trials.trials.choice_t                                       80,939 times; one value; float64; very many different whole numbers
+  trials.trials.cumulative_rewards                             80,939 times; one value; int64; 256 different whole numbers
+  trials.trials.rt                                             80,939 times; one value; int64; 2561 different whole numbers
+  trials.trials.reward_seed                                    80,939 times; 3; float64; 17 different numbers, not all whole; 150 empty
+  trials.trials.states                                         80,939 times; one value; float64/int64; 4 different whole numbers: 1, 2, 3, 4; 10,739 empty
+  trials.trials.stateProbs                                     80,939 times; one value; float64/int64; very many different numbers, not all whole; 10,739 empty
+  trials.trials.residuals                                      80,939 times; one value; float64; 80,939 empty
+  trials.trials.peakVelo                                       80,939 times; one value; float64; 80,939 empty
+  trials.trials.timeToFirstMove                                80,939 times; one value; float64; 80,939 empty
+  trials.practice                                                 270 times; 25, 20; structure
+  trials.practice.practice                                      6,500 times; one value; int64; 1 different whole numbers: 1
+  trials.practice.choice                                        6,500 times; one value; int64; 4 different whole numbers: 0, 1, 2, 3
+  trials.practice.array_on_t                                    6,500 times; one value; float64; 6450 different whole numbers
+  trials.practice.correct                                       6,500 times; one value; int64; 1 different whole numbers: 1
+  trials.practice.reward                                        6,500 times; one value; int64; 2 different whole numbers: 0, 1
+  trials.practice.trial_index                                   6,500 times; one value; int64; 25 different whole numbers
+  trials.practice.set_size                                      6,500 times; one value; int64; 1 different whole numbers: 3
+  trials.practice.p_reward                                      6,500 times; one value; float64; 9 different numbers, not all whole; 25 empty
+  trials.practice.time_elapsed                                  6,500 times; one value; int64; 6347 different whole numbers
+  trials.practice.choice_t                                      6,500 times; one value; float64; 6450 different whole numbers
+  trials.practice.cumulative_rewards                            6,500 times; one value; int64; 22 different whole numbers
+  trials.practice.rt                                            6,500 times; one value; int64; 1627 different whole numbers
+  trials.practice.reward_seed                                   6,500 times; 3; float64; 9 different numbers, not all whole
+  trials.survey                                                   270 times; one value; structure
+  trials.survey.ID                                                270 times; one value; float64/text; 29 empty; 241 are words
+  trials.survey.Age                                               270 times; one value; float64/text; 29 empty; 241 are words
+  trials.survey.Gender                                            270 times; one value, 0; float64/text; 29 empty; 237 are words
+  trials.survey.Education                                         270 times; one value; float64/text; 29 empty; 241 are words
+  trials.survey.Income                                            270 times; one value, 0; float64/text; 29 empty; 240 are words
+  trials.survey.ZIP                                               270 times; one value, 0; float64/int64/uint8; 183 different whole numbers; 29 empty
+  trials.survey.Arousal                                           270 times; one value, 0; float64/int64/uint8; 10 different whole numbers: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10; 29 empty
+  trials.survey.Pleasure                                          270 times; one value, 0; float64/int64/uint8; 11 different whole numbers: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10; 29 empty
+  trials.survey.TotalScore                                         50 times; one value; float64/int64; 35 different whole numbers; 7 empty
+  trials.survey.AttentionChecks                                   270 times; one value; float64/int64; 3 different whole numbers: 0, 1, 2; 29 empty
+  trials.survey.Moodsliders                                       270 times; one value; float64/int64; 19 different whole numbers; 29 empty
+  trials.survey.CESD                                               50 times; one value; float64/int64; 27 different whole numbers; 7 empty
+  trials.survey.MASQGeneraldistress                               270 times; one value; float64/int64; 34 different whole numbers; 29 empty
+  trials.survey.MASQAnxiousarousal                                270 times; one value; float64/int64; 37 different whole numbers; 29 empty
+  trials.survey.MASQAnhedonicdepression                           270 times; one value; float64/int64; 30 different whole numbers; 29 empty
+  trials.survey.GAD7                                              270 times; one value; float64/int64; 21 different whole numbers; 29 empty
+  trials.survey.WHOAssisttobacco                                   50 times; one value; float64/int64; 11 different whole numbers: 0, 2, 6, 9, 10, 12, 15, 16, 19, 24, 27; 7 empty
+  trials.survey.WHOAssistalcohol                                   50 times; one value; float64/int64; 12 different whole numbers: 0, 2, 3, 4, 6, 8, 9, 10, 12, 13, 29, 34; 7 empty
+  trials.survey.WHOAssistcannabis                                  50 times; one value; float64/int64; 12 different whole numbers: 0, 2, 3, 4, 6, 9, 10, 12, 14, 15, 28, 31; 7 empty
+  trials.survey.WHOAssistcocaine                                   50 times; one value; float64/int64; 7 different whole numbers: 0, 9, 11, 13, 15, 29, 33; 7 empty
+  trials.survey.WHOAssistamphetamine                               50 times; one value; float64/int64; 7 different whole numbers: 0, 10, 13, 15, 16, 25, 27; 7 empty
+  trials.survey.WHOAssistinhalants                                 50 times; one value; float64/int64; 8 different whole numbers: 0, 2, 6, 8, 11, 12, 31, 33; 7 empty
+  trials.survey.WHOAssistsedatives                                 50 times; one value; float64/int64; 8 different whole numbers: 0, 2, 3, 11, 12, 13, 28, 35; 7 empty
+  trials.survey.WHOAssisthallucinogens                             50 times; one value; float64/int64; 7 different whole numbers: 0, 10, 12, 13, 15, 31, 33; 7 empty
+  trials.survey.WHOAssistopioids                                   50 times; one value; float64/int64; 8 different whole numbers; 7 empty
+  trials.survey.WHOAssistotherdrugs                                50 times; one value; float64/int64; 7 different whole numbers: 0, 4, 11, 13, 21, 27, 38; 7 empty
+  trials.survey.WHOAssistIVdrugs                                   50 times; one value; float64/int64; 4 different whole numbers: 0, 3, 6, 9; 7 empty
+  trials.survey.WHOTotalscore                                      50 times; one value; float64/int64; 23 different whole numbers; 7 empty
+  trials.survey.ageLevel                                          270 times; one value; float64/int64; 6 different whole numbers: 1, 2, 3, 4, 5, 6; 29 empty
+  trials.survey.educationLevel                                    270 times; one value; float64/int64; 7 different whole numbers: 2, 3, 4, 6, 7, 8, 9; 33 empty
+  trials.survey.incomeLevel                                       270 times; one value; float64/int64; 6 different whole numbers: 1, 2, 3, 4, 5, 6; 30 empty
+  trials.survey.NSC6                                              220 times; one value; float64/int64; 24 different whole numbers; 22 empty
+  trials.survey.DAST10                                            220 times; one value; float64/int64; 13 different whole numbers: 0, 6, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19; 22 empty
+  trials.survey.BAPQTotal                                         220 times; one value; float64/int64; 60 different whole numbers; 22 empty
+  trials.survey.BAPQPragmatic                                     220 times; one value; float64/int64; 38 different whole numbers; 22 empty
+  trials.survey.BAPQRigid                                         220 times; one value; float64/int64; 37 different whole numbers; 22 empty
+  trials.halfLife                                                 270 times; one value; int64; 56 different whole numbers
+  trials.state                                                    270 times; 300, 0, 299, 297 and 4 other sizes; uint8; 4 different whole numbers: 1, 2, 3, 4
+  trials.transmat                                                 270 times; 4 x 4, 0; float64/uint8; 969 different numbers, not all whole; 432 empty
+  trials.count                                                    270 times; one value; text; 270 are words
+  trials.color                                                    270 times; one value; int64; 3 different whole numbers: 1, 2, 3
+  trials.(a name that is not shown)                               540 times; 4 x 4, 300, 0, 299 and 6 other sizes; float64/uint8; 921 different numbers, not all whole; 608 empty
+
+Experiment4_data/Experiment2/cardBandit2arm.mat  (3,217,816 bytes)
+  trials                                                            1 times; 50; structure
+  trials.header                                                    50 times; one value; structure
+  trials.header.uniqueid                                           50 times; one value; text; 50 are words
+  trials.header.assignmentid                                       50 times; one value; text; 50 are words
+  trials.header.workerid                                           50 times; one value; text; 50 are words
+  trials.header.hitid                                              50 times; one value; text; 50 are words
+  trials.header.ipaddress                                          50 times; one value; text; 50 are words
+  trials.header.browser                                            50 times; one value; text; 50 are words
+  trials.header.platform                                           50 times; one value; text; 50 are words
+  trials.header.language                                           50 times; one value; text; 50 are words
+  trials.header.cond                                               50 times; one value; int64; 1 different whole numbers: 0
+  trials.header.counterbalance                                     50 times; one value; int64; 1 different whole numbers: 0
+  trials.header.codeversion                                        50 times; one value; int64; 1 different whole numbers: 1
+  trials.header.beginhit                                           50 times; 2, one value, 3, 6 and 5 other sizes; int64/uint16; 59 different whole numbers
+  trials.header.beginexp                                           50 times; 0; text
+  trials.header.endhit                                             50 times; 2, 4, one value, 3 and 4 other sizes; int64/uint16; 51 different whole numbers
+  trials.header.bonus                                              50 times; one value; float64/int64; 40 different numbers, not all whole
+  trials.header.status                                             50 times; one value; int64; 2 different whole numbers: 4, 7
+  trials.header.n_trials                                           50 times; one value; text; 50 are words
+  trials.header.min_probability_step                               50 times; one value; text; 50 are words
+  trials.header.probability_of_step                                50 times; one value; text; 50 are words
+  trials.header.p_reward_bounds                                    50 times; 2; cells; 100 are words
+  trials.header.stimuli                                            50 times; 4; cells; 104 are words
+  trials.header.stimuli{}                                          96 times; 0; text
+  trials.header.reward_structure                                   50 times; 2 x 300; float64; 9 different numbers, not all whole
+  trials.header.choice0                                            50 times; 300; cells; 15,000 are words
+  trials.header.choice1                                            50 times; 300; cells; 15,000 are words
+  trials.header.offTaskEvents                                      50 times; 19, 37, 217, 145 and 23 other sizes; cells; 7,149 are words
+  trials.trials                                                    50 times; 300; structure
+  trials.trials.current_trial                                  15,000 times; one value; int64; 300 different whole numbers
+  trials.trials.dateTime                                       15,000 times; one value; float64; 15000 different whole numbers
+  trials.trials.trial_type                                     15,000 times; one value; text; 15,000 are words
+  trials.trials.trial_index                                    15,000 times; one value; int64; 300 different whole numbers
+  trials.trials.correct                                        15,000 times; one value; int64; 1 different whole numbers: 1
+  trials.trials.rt                                             15,000 times; one value; int64; 998 different whole numbers
+  trials.trials.choice                                         15,000 times; one value; int64; 2 different whole numbers: 0, 1
+  trials.trials.reward_seed                                    15,000 times; 2; float64; 9 different numbers, not all whole
+  trials.trials.p_reward                                       15,000 times; one value; float64; 9 different numbers, not all whole
+  trials.trials.reward                                         15,000 times; one value; int64; 2 different whole numbers: 0, 1
+  trials.trials.choice_t                                       15,000 times; one value; float64; 14997 different whole numbers
+  trials.trials.array_on_t                                     15,000 times; one value; float64; 14999 different whole numbers
+  trials.trials.timing_fixation                                15,000 times; one value; int64; 1 different whole numbers: 200
+  trials.trials.locations                                      15,000 times; 2 x 2; uint16; 4 different whole numbers: 25, 174, 175, 375
+  trials.trials.set_size                                       15,000 times; one value; int64; 1 different whole numbers: 2
+  trials.trials.mouse_position                                 15,000 times; 4 x 11, 4 x 10, 4 x 9, 4 x 12 and 71 other sizes; float64/int16/uint16/uint8; 4649 different numbers, not all whole; 9,510 empty
+  trials.trials.cumulative_rewards                             15,000 times; one value; int64; 253 different whole numbers
+  trials.trials.states                                         15,000 times; one value; float64; 15,000 empty
+  trials.trials.stateProbs                                     15,000 times; one value; float64; 15,000 empty
+  trials.trials.residuals                                      15,000 times; one value; float64/int64; 12380 different numbers, not all whole; 812 empty
+  trials.trials.peakVelo                                       15,000 times; one value; float64/int64; 13841 different numbers, not all whole; 1,032 empty
+  trials.trials.timeToFirstMove                                15,000 times; one value; float64/int64; 769 different whole numbers; 1 empty
+  trials.instructions                                              50 times; 20; structure
+  trials.instructions.current_trial                             1,000 times; one value; int64; 20 different whole numbers
+  trials.instructions.dateTime                                  1,000 times; one value; float64; 1000 different whole numbers
+  trials.instructions.trial_type                                1,000 times; one value; text; 1,000 are words
+  trials.instructions.trial_index                               1,000 times; one value; int64; 20 different whole numbers
+  trials.instructions.correct                                   1,000 times; one value; int64; 1 different whole numbers: 1
+  trials.instructions.rt                                        1,000 times; one value; int64; 451 different whole numbers
+  trials.instructions.choice                                    1,000 times; one value; int64; 2 different whole numbers: 0, 1
+  trials.instructions.reward_seed                               1,000 times; 2; float64; 9 different numbers, not all whole
+  trials.instructions.p_reward                                  1,000 times; one value; float64; 9 different numbers, not all whole
+  trials.instructions.reward                                    1,000 times; one value; int64; 2 different whole numbers: 0, 1
+  trials.instructions.choice_t                                  1,000 times; one value; float64; 999 different whole numbers
+  trials.instructions.array_on_t                                1,000 times; one value; float64; 1000 different whole numbers
+  trials.instructions.timing_fixation                           1,000 times; one value; int64; 1 different whole numbers: 200
+  trials.instructions.locations                                 1,000 times; 2 x 2; uint16; 4 different whole numbers: 25, 174, 175, 375
+  trials.instructions.set_size                                  1,000 times; one value; int64; 1 different whole numbers: 2
+  trials.instructions.mouse_position                            1,000 times; 4 x 10, 4 x 11, 4 x 12, 4 x 8 and 58 other sizes; float64/uint16/uint8; 3739 different numbers, not all whole; 796 empty
+  trials.instructions.cumulative_rewards                        1,000 times; one value; int64; 20 different whole numbers
+  trials.text                                                      50 times; 15; structure
+  trials.text.current_trial                                       750 times; one value; int64; 15 different whole numbers
+  trials.text.dateTime                                            750 times; one value; float64; 750 different whole numbers
+  trials.text.rt                                                  750 times; one value; int64; 700 different whole numbers
+  trials.text.key_press                                           750 times; one value; int64; 20 different whole numbers
+  trials.text.trial_type                                          750 times; one value; text; 750 are words
+  trials.text.trial_index                                         750 times; one value; int64; 15 different whole numbers
+  trials.count                                                     50 times; one value; text; 50 are words
+  trials.state                                                     50 times; 300, 0; uint8; 3 different whole numbers: 1, 2, 3
+  trials.transmatrix                                               50 times; 3 x 3; float64; 189 different numbers, not all whole; 27 empty
+
+Experiment4_data/Experiment2/cardBandit3arm.mat  (3,438,496 bytes)
+  trials                                                            1 times; 50; structure
+  trials.header                                                    50 times; one value; structure
+  trials.header.uniqueid                                           50 times; one value; text; 50 are words
+  trials.header.assignmentid                                       50 times; one value; text; 50 are words
+  trials.header.workerid                                           50 times; one value; text; 50 are words
+  trials.header.hitid                                              50 times; one value; text; 50 are words
+  trials.header.ipaddress                                          50 times; one value; text; 50 are words
+  trials.header.browser                                            50 times; one value; text; 50 are words
+  trials.header.platform                                           50 times; one value; text; 50 are words
+  trials.header.language                                           50 times; one value; text; 50 are words
+  trials.header.cond                                               50 times; one value; int64; 1 different whole numbers: 0
+  trials.header.counterbalance                                     50 times; one value; int64; 1 different whole numbers: 0
+  trials.header.codeversion                                        50 times; one value; float64/int64; 2 different numbers, not all whole
+  trials.header.beginhit                                           50 times; 2, one value, 3, 6 and 1 other sizes; int64/uint16; 32 different whole numbers
+  trials.header.beginexp                                           50 times; 0; text
+  trials.header.endhit                                             50 times; 2, one value, 3, 4 and 2 other sizes; int64/uint16; 38 different whole numbers
+  trials.header.bonus                                              50 times; one value; float64; 39 different numbers, not all whole
+  trials.header.status                                             50 times; one value; int64; 1 different whole numbers: 7
+  trials.header.n_trials                                           50 times; one value; text; 50 are words
+  trials.header.min_probability_step                               50 times; one value; text; 50 are words
+  trials.header.probability_of_step                                50 times; one value; text; 50 are words
+  trials.header.p_reward_bounds                                    50 times; 2; cells; 100 are words
+  trials.header.stimuli                                            50 times; 5; cells; 152 are words
+  trials.header.stimuli{}                                          98 times; 0; text
+  trials.header.reward_structure                                   50 times; 3 x 300; float64; 9 different numbers, not all whole
+  trials.header.choice0                                            50 times; 300; cells; 15,000 are words
+  trials.header.choice1                                            50 times; 300; cells; 15,000 are words
+  trials.header.choice2                                            50 times; 300; cells; 15,000 are words
+  trials.header.offTaskEvents                                      50 times; 19, 37, 127, 28 and 23 other sizes; cells; 5,059 are words
+  trials.trials                                                    50 times; 300; structure
+  trials.trials.current_trial                                  15,000 times; one value; int64; 300 different whole numbers
+  trials.trials.dateTime                                       15,000 times; one value; float64; 14399 different whole numbers
+  trials.trials.trial_type                                     15,000 times; one value; text; 15,000 are words
+  trials.trials.trial_index                                    15,000 times; one value; int64; 300 different whole numbers
+  trials.trials.correct                                        15,000 times; one value; int64; 1 different whole numbers: 1
+  trials.trials.rt                                             15,000 times; one value; int64; 1168 different whole numbers
+  trials.trials.choice                                         15,000 times; one value; int64; 3 different whole numbers: 0, 1, 2
+  trials.trials.reward_seed                                    15,000 times; 3; float64; 9 different numbers, not all whole
+  trials.trials.p_reward                                       15,000 times; one value; float64; 9 different numbers, not all whole
+  trials.trials.reward                                         15,000 times; one value; int64; 2 different whole numbers: 0, 1
+  trials.trials.choice_t                                       15,000 times; one value; float64; 14400 different whole numbers
+  trials.trials.array_on_t                                     15,000 times; one value; float64; 14401 different whole numbers
+  trials.trials.timing_fixation                                15,000 times; one value; int64; 1 different whole numbers: 200
+  trials.trials.locations                                      15,000 times; 2 x 4; uint16; 8 different whole numbers: 0, 25, 174, 175, 199, 200, 350, 375
+  trials.trials.set_size                                       15,000 times; one value; int64; 1 different whole numbers: 3
+  trials.trials.mouse_position                                 15,000 times; 4 x 12, 4 x 11, 4 x 15, 4 x 9 and 73 other sizes; float64/int16/uint16/uint8; 4296 different numbers, not all whole; 9,909 empty
+  trials.trials.cumulative_rewards                             15,000 times; one value; int64; 249 different whole numbers
+  trials.trials.states                                         15,000 times; one value; float64/int64; 4 different whole numbers: 1, 2, 3, 4; 900 empty
+  trials.trials.stateProbs                                     15,000 times; one value; float64/int64; 11798 different numbers, not all whole; 900 empty
+  trials.trials.residuals                                      15,000 times; one value; float64/int64; 11509 different numbers, not all whole; 626 empty
+  trials.trials.peakVelo                                       15,000 times; one value; float64/int64; 13170 different numbers, not all whole; 1,080 empty
+  trials.trials.timeToFirstMove                                15,000 times; one value; int64; 828 different whole numbers
+  trials.instructions                                              50 times; 20; structure
+  trials.instructions.current_trial                             1,000 times; one value; int64; 20 different whole numbers
+  trials.instructions.dateTime                                  1,000 times; one value; float64; 981 different whole numbers
+  trials.instructions.trial_type                                1,000 times; one value; text; 1,000 are words
+  trials.instructions.trial_index                               1,000 times; one value; int64; 20 different whole numbers
+  trials.instructions.correct                                   1,000 times; one value; int64; 1 different whole numbers: 1
+  trials.instructions.rt                                        1,000 times; one value; int64; 529 different whole numbers
+  trials.instructions.choice                                    1,000 times; one value; int64; 3 different whole numbers: 0, 1, 2
+  trials.instructions.reward_seed                               1,000 times; 3; float64; 9 different numbers, not all whole
+  trials.instructions.p_reward                                  1,000 times; one value; float64; 9 different numbers, not all whole
+  trials.instructions.reward                                    1,000 times; one value; int64; 2 different whole numbers: 0, 1
+  trials.instructions.choice_t                                  1,000 times; one value; float64; 981 different whole numbers
+  trials.instructions.array_on_t                                1,000 times; one value; float64; 981 different whole numbers
+  trials.instructions.timing_fixation                           1,000 times; one value; int64; 1 different whole numbers: 200
+  trials.instructions.locations                                 1,000 times; 2 x 4; uint16; 8 different whole numbers: 0, 25, 174, 175, 199, 200, 350, 375
+  trials.instructions.set_size                                  1,000 times; one value; int64; 1 different whole numbers: 3
+  trials.instructions.mouse_position                            1,000 times; 4 x 13, 4 x 11, 4 x 10, 4 x 12 and 62 other sizes; float64/uint16/uint8; 3681 different numbers, not all whole; 839 empty
+  trials.instructions.cumulative_rewards                        1,000 times; one value; int64; 19 different whole numbers
+  trials.text                                                      50 times; 15; structure
+  trials.text.current_trial                                       750 times; one value; int64; 15 different whole numbers
+  trials.text.dateTime                                            750 times; one value; float64; 749 different whole numbers
+  trials.text.rt                                                  750 times; one value; int64; 704 different whole numbers
+  trials.text.key_press                                           750 times; one value; int64; 28 different whole numbers
+  trials.text.trial_type                                          750 times; one value; text; 750 are words
+  trials.text.trial_index                                         750 times; one value; int64; 15 different whole numbers
+  trials.count                                                     50 times; one value; text; 50 are words
+  trials.state                                                     50 times; 300, 0; uint8; 4 different whole numbers: 1, 2, 3, 4
+  trials.transmatrix                                               50 times; 4 x 4, 0; float64/uint8; 173 different numbers, not all whole; 64 empty
+
+Experiment4_data/Experiment2/cardBandit4arm.mat  (3,579,296 bytes)
+  trials                                                            1 times; 50; structure
+  trials.header                                                    50 times; one value; structure
+  trials.header.uniqueid                                           50 times; one value; text; 50 are words
+  trials.header.assignmentid                                       50 times; one value; text; 50 are words
+  trials.header.workerid                                           50 times; one value; text; 50 are words
+  trials.header.hitid                                              50 times; one value; text; 50 are words
+  trials.header.ipaddress                                          50 times; one value; text; 50 are words
+  trials.header.browser                                            50 times; one value; text; 50 are words
+  trials.header.platform                                           50 times; one value; text; 50 are words
+  trials.header.language                                           50 times; one value; text; 50 are words
+  trials.header.cond                                               50 times; one value; int64; 1 different whole numbers: 0
+  trials.header.counterbalance                                     50 times; one value; int64; 1 different whole numbers: 0
+  trials.header.codeversion                                        50 times; one value; float64; 1 different numbers, not all whole
+  trials.header.beginhit                                           50 times; 2, one value, 4, 3 and 2 other sizes; int64/uint16; 37 different whole numbers
+  trials.header.beginexp                                           50 times; 0; text
+  trials.header.endhit                                             50 times; 2, 3, one value, 4 and 2 other sizes; int64/uint16; 38 different whole numbers
+  trials.header.bonus                                              50 times; one value; float64/int64; 39 different numbers, not all whole
+  trials.header.status                                             50 times; one value; int64; 2 different whole numbers: 4, 7
+  trials.header.n_trials                                           50 times; one value; text; 50 are words
+  trials.header.min_probability_step                               50 times; one value; text; 50 are words
+  trials.header.probability_of_step                                50 times; one value; text; 50 are words
+  trials.header.p_reward_bounds                                    50 times; 2; cells; 100 are words
+  trials.header.stimuli                                            50 times; 6; cells; 201 are words
+  trials.header.stimuli{}                                          99 times; 0; text
+  trials.header.reward_structure                                   50 times; 4 x 300, 3 x 300, 2 x 300; float64; 9 different numbers, not all whole
+  trials.header.choice0                                            50 times; 300; cells; 15,000 are words
+  trials.header.choice1                                            50 times; 300; cells; 15,000 are words
+  trials.header.choice2                                            50 times; 300; cells; 15,000 are words
+  trials.header.choice3                                            50 times; 300; cells; 15,000 are words
+  trials.header.offTaskEvents                                      50 times; 19, 37, 28, 55 and 28 other sizes; cells; 14,024 are words
+  trials.trials                                                    50 times; 300; structure
+  trials.trials.current_trial                                  15,000 times; one value; int64; 300 different whole numbers
+  trials.trials.dateTime                                       15,000 times; one value; float64; 14998 different whole numbers
+  trials.trials.trial_type                                     15,000 times; one value; text; 15,000 are words
+  trials.trials.trial_index                                    15,000 times; one value; int64; 300 different whole numbers
+  trials.trials.correct                                        15,000 times; one value; int64; 1 different whole numbers: 1
+  trials.trials.rt                                             15,000 times; one value; int64; 893 different whole numbers
+  trials.trials.choice                                         15,000 times; one value; int64; 4 different whole numbers: 0, 1, 2, 3
+  trials.trials.reward_seed                                    15,000 times; 4; float64; 9 different numbers, not all whole
+  trials.trials.p_reward                                       15,000 times; one value; float64; 9 different numbers, not all whole
+  trials.trials.reward                                         15,000 times; one value; int64; 2 different whole numbers: 0, 1
+  trials.trials.choice_t                                       15,000 times; one value; float64; 14996 different whole numbers
+  trials.trials.array_on_t                                     15,000 times; one value; float64; 15000 different whole numbers
+  trials.trials.timing_fixation                                15,000 times; one value; int64; 1 different whole numbers: 200
+  trials.trials.locations                                      15,000 times; 2 x 4; uint16; 8 different whole numbers: 0, 25, 174, 175, 199, 200, 350, 375
+  trials.trials.set_size                                       15,000 times; one value; int64; 1 different whole numbers: 4
+  trials.trials.mouse_position                                 15,000 times; 4 x 12, 4 x 11, 4 x 10, 4 x 14 and 78 other sizes; float64/int16/uint16/uint8; 4297 different numbers, not all whole; 8,800 empty
+  trials.trials.cumulative_rewards                             15,000 times; one value; int64; 239 different whole numbers
+  trials.trials.states                                         15,000 times; one value; float64; 15,000 empty
+  trials.trials.stateProbs                                     15,000 times; one value; float64; 15,000 empty
+  trials.trials.residuals                                      15,000 times; one value; float64/int64; 12618 different numbers, not all whole; 704 empty
+  trials.trials.peakVelo                                       15,000 times; one value; float64/int64; 14002 different numbers, not all whole; 822 empty
+  trials.trials.timeToFirstMove                                15,000 times; one value; int64; 599 different whole numbers
+  trials.instructions                                              50 times; 20; structure
+  trials.instructions.current_trial                             1,000 times; one value; int64; 20 different whole numbers
+  trials.instructions.dateTime                                  1,000 times; one value; float64; 1000 different whole numbers
+  trials.instructions.trial_type                                1,000 times; one value; text; 1,000 are words
+  trials.instructions.trial_index                               1,000 times; one value; int64; 20 different whole numbers
+  trials.instructions.correct                                   1,000 times; one value; int64; 1 different whole numbers: 1
+  trials.instructions.rt                                        1,000 times; one value; int64; 427 different whole numbers
+  trials.instructions.choice                                    1,000 times; one value; int64; 4 different whole numbers: 0, 1, 2, 3
+  trials.instructions.reward_seed                               1,000 times; 4; float64; 9 different numbers, not all whole
+  trials.instructions.p_reward                                  1,000 times; one value; float64; 9 different numbers, not all whole
+  trials.instructions.reward                                    1,000 times; one value; int64; 2 different whole numbers: 0, 1
+  trials.instructions.choice_t                                  1,000 times; one value; float64; 1000 different whole numbers
+  trials.instructions.array_on_t                                1,000 times; one value; float64; 1000 different whole numbers
+  trials.instructions.timing_fixation                           1,000 times; one value; int64; 1 different whole numbers: 200
+  trials.instructions.locations                                 1,000 times; 2 x 4; uint16; 8 different whole numbers: 0, 25, 174, 175, 199, 200, 350, 375
+  trials.instructions.set_size                                  1,000 times; one value; int64; 1 different whole numbers: 4
+  trials.instructions.mouse_position                            1,000 times; 4 x 12, 4 x 11, 4 x 15, 4 x 10 and 53 other sizes; float64/int16/uint16/uint8; 3116 different numbers, not all whole; 818 empty
+  trials.instructions.cumulative_rewards                        1,000 times; one value; int64; 20 different whole numbers
+  trials.text                                                      50 times; 15; structure
+  trials.text.current_trial                                       750 times; one value; int64; 15 different whole numbers
+  trials.text.dateTime                                            750 times; one value; float64; 749 different whole numbers
+  trials.text.rt                                                  750 times; one value; int64; 689 different whole numbers
+  trials.text.key_press                                           750 times; one value; int64; 23 different whole numbers
+  trials.text.trial_type                                          750 times; one value; text; 750 are words
+  trials.text.trial_index                                         750 times; one value; int64; 15 different whole numbers
+  trials.count                                                     50 times; one value; text; 50 are words
+  trials.state                                                     50 times; 300, 0; uint8; 5 different whole numbers: 1, 2, 3, 4, 5
+  trials.transmatrix                                               50 times; 5 x 5, 0; float64/uint8; 181 different numbers, not all whole; 50 empty
