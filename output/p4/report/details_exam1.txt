@@ -1,0 +1,13 @@
+Paper 4, beside the registered result 1_exam1.txt, 2026-12-30 13:36
+exam1: 862 people, 617871 choices. The parts of the test
+  the lead is more than the margin               p =  < .0001  yes
+  better for more than half of the people        p =  < .0001  yes
+The law, nothing fitted, against each hand-built model that was fitted there
+  Eckstein et al.'s rule                        +0.0261 nats per choice (lower limit +0.0239), z = 18.9, better for 78% of the people
+  Kalman filter +                               +0.0185 nats per choice (lower limit +0.0163), z = 13.9, better for 69% of the people
+  stay or leave, full+where                     +0.0484 nats per choice (lower limit +0.0459), z = 32.2, better for 87% of the people
+  the best one, group by group                  +0.0185 nats per choice (lower limit +0.0163), z = 13.9, better for 69% of the people
+The model beside it (small NOVA), nothing fitted
+  against the best hand-built model             -0.0064 nats per choice (lower limit -0.0084), z = -5.1, better for 39% of the people
+  against the law                               -0.0249 nats per choice (lower limit -0.0262), z = -30.3, better for 14% of the people
+The law's lead per choice, over people: 5% -0.040, 25% -0.005, 50% +0.016, 75% +0.043, 95% +0.086

@@ -1,0 +1,22 @@
+Paper 4, the registered scoring, https://osf.io/nxe5z, exam1, 2026-12-30 12:05
+Fingerprint of the exam: dfed90c596aaa9c566fdc9fbb529e0e7489a8eef7f99afd533c35fc43338fdfb
+
+4 options; 862 people judged, 617871 choices; 0 left out (fewer than 80% valid choices)
+The law: our written rule, three kinds, as before, 303 numbers. Beside it: NOVA made small, as before, 77 numbers
+
+                                                       nats per choice        share of the network  against the best rival: z
+  guessing                                                      1.3863         0.0% (0.0% to 0.0%)
+  network, trained there                                        0.4787   100.0% (100.0% to 100.0%)                       50.7
+  THE BEST HAND-BUILT MODEL, fitted there                       0.5426      93.0% (92.7% to 93.2%)
+      Eckstein et al.'s rule                                    0.5502      92.1% (91.8% to 92.4%)                      -13.7
+      Kalman filter +                                           0.5426      93.0% (92.7% to 93.2%)                        0.0
+      stay or leave, full+where                                 0.5725      89.7% (89.3% to 90.0%)                      -23.5
+  THE LAW, NOTHING FITTED                                       0.5241      95.0% (94.8% to 95.2%)                       13.9
+  the law, its numbers fitted there                             0.4843      99.4% (99.3% to 99.5%)                       47.8
+  the model beside it, nothing fitted                           0.5490      92.3% (92.0% to 92.5%)                       -5.1
+  the model beside it, fitted there                             0.5137      96.1% (96.0% to 96.3%)                       28.1
+  the best rival, group by group: 4 options 1: Kalman filter + x10, 4 options 2: Kalman filter + x10, 4 options 3: Kalman filter + x10, 4 options 4: Kalman filter + x10, 4 options 5: Kalman filter + x10
+
+TEST 1, THE MAIN TEST HOLDS: the law, with nothing fitted, leads by +0.0185 nats per choice (lower limit +0.0163, needed more than 0.005); it is better for 69% of the people (z = 11.4)
+
+91 minutes.
