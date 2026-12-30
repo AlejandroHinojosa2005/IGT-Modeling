@@ -18,3 +18,10 @@
 2026-12-30 11:38  zid_2026/Experiment5_data.zip  86,321 bytes  SHA-256 92d1124d8acf79a30a1980a36e34bad5889df14e3607999146666bf9dc1e7df6  https://doi.org/10.6084/m9.figshare.32193990.v5  none given, version 5
 2026-12-30 11:38  zid_2026/Experiment5_Fits.zip  8,038 bytes  SHA-256 2daf2172f9522e0d22c81b389e0d4c0f9202e79eb0cedd6d90ae3a3a1eda6033  https://doi.org/10.6084/m9.figshare.32193990.v5  none given, version 5
 2026-12-30 11:38  zid_2026/simulationsOutput_Experiment5.zip  16,494,524 bytes  SHA-256 d269daf458e802e324701333ff5492b26339f4ffcd507b8d0f0ee2a070e2bc5c  https://doi.org/10.6084/m9.figshare.32193990.v5  none given, version 5
+2026-12-30 12:05  data-raw/p4_exam1.csv written
+    exam 1 from openSourceRawDataset_v2.csv: 862 people; 620,579 choices, 3,121 trials without one (0 of them have an action but no points, and 0 of these list more than 0 points for that option); 0 choices whose points are not the ones listed for that option, 0 choices for which none are listed
+    actions that occur in the file: '', '0.0', '1.0', '2.0', '3.0'
+    blocks of trials for one person: 786 people 150 + 150 + 150 + 150 + 150; 76 people 150 + 150 + 150
+    the block of 50 trials that the public page names for 786 people was a training block (Methods of the paper) and is not in this file
+    left out by the authors' rule: 24 blocks with more than 15 missed trials of 150; 862 people, 4,134 blocks and 617,871 choices are left (the paper: 862, 4,134 and 617,871)
+    620,100 rows, SHA-256 cc92f1767bbaec10231de891b7d25ec54bcfaffb53d140d55b5b3312a8873388
