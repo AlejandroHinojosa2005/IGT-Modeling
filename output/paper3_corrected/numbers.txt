@@ -1,0 +1,16 @@
+Paper 3, numbers of the text that stand in no other file (scripts/143_paper3_corrected_figures.py)
+
+as registered
+  gain per person (SE): replication 0.29 (0.09), Horstmann 0.26 (0.15), Ahn et al. 0.31 (0.16)
+  one effect in the three samples? weighted mean 0.29 (SE 0.07); Q 0.06 on 2 df, p 0.97
+  Horstmann and Ahn et al. together: +79.9, SE 32.0, z 2.50, one-sided p 0.00630; better for 150 of 287; mean per person 0.28
+settled, whole start
+  gain per person (SE): replication 0.38 (0.07), Horstmann 0.28 (0.12), Ahn et al. 0.41 (0.15)
+  one effect in the three samples? weighted mean 0.36 (SE 0.06); Q 0.60 on 2 df, p 0.74
+  Horstmann and Ahn et al. together: +96.5, SE 26.9, z 3.59, one-sided p 0.00017; better for 152 of 287; mean per person 0.34
+settled, narrow start
+  gain per person (SE): replication 0.34 (0.07), Horstmann 0.18 (0.13), Ahn et al. 0.54 (0.16)
+  one effect in the three samples? weighted mean 0.33 (SE 0.06); Q 3.10 on 2 df, p 0.21
+  Horstmann and Ahn et al. together: +96.5, SE 29.3, z 3.29, one-sided p 0.00050; better for 154 of 287; mean per person 0.34
+the 17 from the Horstmann sample: NOVA's gap to Centaur 240.6; habit closed 15.0 of it, 6%
+the 87 from the replication sample: NOVA's gap to Centaur 963.6; habit closed 35.0 of it, 4%
