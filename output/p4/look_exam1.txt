@@ -1,0 +1,20 @@
+The form of the files, exam1, 2026-12-30 11:38. No names of people; nothing about which choice follows what
+1 files
+
+openSourceRawDataset_v2.csv  (45,895,584 bytes)
+  623,700 rows
+  Age                                61 different values, 18 to 88; 750 empty; 2,250 are words
+  Sex                                3 different values: Female, Male, Prefer not to say; 750 empty
+  Ethnicity simplified               6 different values: Asian, Black, DATA_EXPIRED, Mixed, Other, White; 750 empty
+  Time taken                         643 different values, 16 to 5860; 750 empty
+  block                              5 different values, 1 to 5: 1.0, 2.0, 3.0, 4.0, 5.0
+  trial_id                           150 different values
+  action                             4 different values, 0 to 3: 0.0, 1.0, 2.0, 3.0; 3,121 empty
+  reward                             101 different values, 0 to 100
+  rt                                 3844 different values, 1 to 4059; 25,341 empty
+  missed                             2 different values: False, True
+  payout_0                           100 different values, 1 to 100
+  payout_1                           100 different values, 1 to 100
+  payout_2                           100 different values, 1 to 100
+  payout_3                           100 different values, 1 to 100
+  s_id                               862 different values

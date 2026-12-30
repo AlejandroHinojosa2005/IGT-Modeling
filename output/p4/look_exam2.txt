@@ -1,0 +1,2981 @@
+The form of the files, exam2, 2026-12-30 11:38. No names of people; nothing about which choice follows what
+1444 files
+
+Experiment1_fits.zip  (153,106 bytes)
+
+Experiment1_fits/Experiment1_fits.mat  (152,508 bytes)
+
+Experiment1_fits_supplementary.zip  (111,986 bytes)
+
+Experiment1_fits_supplementary/DBMParamsPriorFit.csv  (35,769 bytes)
+  254 rows
+                                     1 different values, 0 to 0: 0
+  alpha                              233 different values, 0.001 to 0.999
+  beta                               250 different values, 0.001 to 99.99
+  kappa                              143 different values, 2 to 9.999
+  p0                                 254 different values, 0.10001 to 0.89999
+  sub                                254 different values, 0 to 257
+  likelihood                         254 different values, 0.706653 to 207.944
+  succ                               1 different values: True
+  msg                                1 different values: Optimization terminated successfully.
+
+Experiment1_fits_supplementary/DBMp0fixedkappaParams.csv  (30,720 bytes)
+  254 rows
+                                     1 different values, 0 to 0: 0
+  alpha                              235 different values, 0.001 to 0.999
+  beta                               193 different values, 0.001 to 99.99
+  p0                                 254 different values, 0.05 to 0.95
+  sub                                254 different values, 0 to 257
+  likelihood                         254 different values, 2.16117 to 207.944
+  succ                               1 different values: True
+  msg                                1 different values: Optimization terminated successfully.
+
+Experiment1_fits_supplementary/EXP_DBMp0fixedkappaParams.csv  (27,406 bytes)
+  254 rows
+                                     1 different values, 0 to 0: 0
+  alpha                              234 different values, 0.001 to 0.999
+  beta                               177 different values, 0.001 to 99.99
+  p0                                 37 different values, 0.001 to 0.999
+  sub                                254 different values, 0 to 257
+  likelihood                         254 different values, 2.88526 to 207.944
+  succ                               1 different values: True
+  msg                                1 different values: Optimization terminated successfully.
+
+Experiment1_fits_supplementary/FORParams.csv  (29,849 bytes)
+  254 rows
+                                     1 different values, 0 to 0: 0
+  alpha                              234 different values, 0.00566474 to 0.999
+  beta                               241 different values, 0.001 to 99.99
+  rho_0                              164 different values, 0.001 to 1.999
+  sub                                254 different values, 0 to 257
+  likelihood                         254 different values, 1.09174 to 207.942
+  succ                               1 different values: True
+  msg                                1 different values: Optimization terminated successfully.
+
+Experiment1_fits_supplementary/FORabParams.csv  (38,808 bytes)
+  254 rows
+                                     1 different values, 0 to 0: 0
+  alpha                              244 different values, 0.001 to 0.999
+  beta                               203 different values, 0.001 to 99.99
+  alpha_rho                          211 different values, 0.001 to 0.999
+  beta1                              220 different values, 0.001 to 99.99
+  rho_0                              165 different values, 0.001 to 1.999
+  sub                                254 different values, 0 to 257
+  likelihood                         254 different values, 0.875311 to 207.485
+  succ                               1 different values: True
+  msg                                1 different values: Optimization terminated successfully.
+
+Experiment1_fits_supplementary/FORabckParams.csv  (48,541 bytes)
+  254 rows
+                                     1 different values, 0 to 0: 0
+  alpha                              249 different values, 0.001 to 0.999
+  beta                               212 different values, 0.001 to 99.99
+  alpha_rho                          236 different values, 0.001 to 0.999
+  beta1                              221 different values, 0.001 to 99.99
+  rho_0                              225 different values, 0.001 to 1.999
+  alpha_ck                           201 different values, 0.001 to 0.999
+  beta_ck                            221 different values, 0.001 to 99.99
+  sub                                254 different values, 0 to 257
+  likelihood                         254 different values, 0.693526 to 205.063
+  succ                               1 different values: True
+  msg                                1 different values: Optimization terminated successfully.
+
+Experiment1_fits_supplementary/RLParams.csv  (30,022 bytes)
+  254 rows
+                                     1 different values, 0 to 0: 0
+  alpha                              238 different values, 0.001 to 0.999
+  beta                               249 different values, 0.001 to 99.99
+  sub                                254 different values, 0 to 257
+  likelihood                         254 different values, 2.52099 to 207.944
+  succ                               1 different values: True
+  msg                                2 different values: CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL, CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+
+Experiment1_fits_supplementary/RLabParams.csv  (34,403 bytes)
+  254 rows
+                                     1 different values, 0 to 0: 0
+  alpha                              237 different values, 0.001 to 0.999
+  beta                               167 different values, 0.001 to 99.99
+  alpha_rho                          195 different values, 0.001 to 0.999
+  beta1                              204 different values, 0.001 to 99.99
+  sub                                254 different values, 0 to 257
+  likelihood                         254 different values, 2.45912 to 207.365
+  succ                               1 different values: True
+  msg                                1 different values: Optimization terminated successfully.
+
+Experiment1_fits_supplementary/RLabckParams.csv  (41,338 bytes)
+  254 rows
+                                     1 different values, 0 to 0: 0
+  alpha                              244 different values, 0.001 to 0.999
+  beta                               174 different values, 0.001 to 99.99
+  alpha_rho                          221 different values, 0.001 to 0.999
+  beta1                              203 different values, 0.001 to 99.99
+  alpha_ck                           155 different values, 0.001 to 0.999
+  beta_ck                            134 different values, 0.001 to 99.99
+  sub                                254 different values, 0 to 257
+  likelihood                         254 different values, 2.45913 to 203.106
+  succ                               1 different values: True
+  msg                                1 different values: Optimization terminated successfully.
+
+Experiment2_data.zip  (19,572,939 bytes)
+
+Experiment2_data/machingLawData_202205051012.mat  (20,681,827 bytes)
+
+Experiment2_fits.zip  (9,763 bytes)
+
+Experiment2_fits/fitRLto_machingLawData_202205051012_20rounds_251111.mat  (9,102 bytes)
+
+Experiment3_data.zip  (5,017,806 bytes)
+
+Experiment3_data/volatilityLMH_newstates2025.mat  (6,611,659 bytes)
+
+Experiment3_fits.zip  (24,095 bytes)
+
+Experiment3_fits/fitRLtoVolatilityMTurk_20rounds_251106.mat  (23,482 bytes)
+
+Experiment4_data.zip  (10,110,081 bytes)
+
+Experiment4_data/Experiment2/cardBandit2arm.mat  (3,217,816 bytes)
+
+Experiment4_data/Experiment2/cardBandit3arm.mat  (3,438,496 bytes)
+
+Experiment4_data/Experiment2/cardBandit4arm.mat  (3,579,296 bytes)
+
+Experiment4_fits.zip  (15,153 bytes)
+
+Experiment4_fits/fitRLto_cardBandit2arm.mat_20rounds_251112.mat  (4,481 bytes)
+
+Experiment4_fits/fitRLto_cardBandit3arm.mat_20rounds_251112.mat  (4,349 bytes)
+
+Experiment4_fits/fitRLto_cardBandit4arm.mat_20rounds_251112.mat  (4,474 bytes)
+
+Experiment5_Fits.zip  (8,038 bytes)
+
+Experiment5_Fits/fitRLtoModality2AB_20rounds_eye251111.mat  (3,441 bytes)
+
+Experiment5_Fits/fitRLtoModality2AB_20rounds_touchscreen251111.mat  (3,365 bytes)
+
+Experiment5_data.zip  (86,321 bytes)
+
+Experiment5_data/eyetrials.mat  (46,607 bytes)
+
+Experiment5_data/touchtrials.mat  (46,759 bytes)
+
+HMMdynamics_compareTimes.zip  (35,720,782 bytes)
+
+HMMdynamics_compareTimes/HMMdynamics_compareTimes.mat  (37,441,570 bytes)
+
+all_sub_2ab.pickle  (1,568,395 bytes)
+
+simulationOutputs_Experiment1_1.zip  (15,309,268 bytes)
+
+simulationOutputs_Experiment1_1/simResults001.mat  (313,164 bytes)
+
+simulationOutputs_Experiment1_1/simResults002.mat  (313,060 bytes)
+
+simulationOutputs_Experiment1_1/simResults003.mat  (312,757 bytes)
+
+simulationOutputs_Experiment1_1/simResults004.mat  (313,757 bytes)
+
+simulationOutputs_Experiment1_1/simResults005.mat  (312,674 bytes)
+
+simulationOutputs_Experiment1_1/simResults006.mat  (312,748 bytes)
+
+simulationOutputs_Experiment1_1/simResults007.mat  (313,027 bytes)
+
+simulationOutputs_Experiment1_1/simResults008.mat  (313,224 bytes)
+
+simulationOutputs_Experiment1_1/simResults009.mat  (312,819 bytes)
+
+simulationOutputs_Experiment1_1/simResults010.mat  (312,905 bytes)
+
+simulationOutputs_Experiment1_1/simResults011.mat  (313,680 bytes)
+
+simulationOutputs_Experiment1_1/simResults012.mat  (312,754 bytes)
+
+simulationOutputs_Experiment1_1/simResults013.mat  (313,786 bytes)
+
+simulationOutputs_Experiment1_1/simResults014.mat  (312,730 bytes)
+
+simulationOutputs_Experiment1_1/simResults015.mat  (312,907 bytes)
+
+simulationOutputs_Experiment1_1/simResults016.mat  (312,986 bytes)
+
+simulationOutputs_Experiment1_1/simResults017.mat  (312,814 bytes)
+
+simulationOutputs_Experiment1_1/simResults018.mat  (313,315 bytes)
+
+simulationOutputs_Experiment1_1/simResults019.mat  (312,857 bytes)
+
+simulationOutputs_Experiment1_1/simResults020.mat  (312,755 bytes)
+
+simulationOutputs_Experiment1_1/simResults021.mat  (313,180 bytes)
+
+simulationOutputs_Experiment1_1/simResults022.mat  (313,568 bytes)
+
+simulationOutputs_Experiment1_1/simResults023.mat  (312,813 bytes)
+
+simulationOutputs_Experiment1_1/simResults024.mat  (313,111 bytes)
+
+simulationOutputs_Experiment1_1/simResults025.mat  (313,669 bytes)
+
+simulationOutputs_Experiment1_1/simResults026.mat  (313,512 bytes)
+
+simulationOutputs_Experiment1_1/simResults027.mat  (313,484 bytes)
+
+simulationOutputs_Experiment1_1/simResults028.mat  (313,208 bytes)
+
+simulationOutputs_Experiment1_1/simResults029.mat  (313,129 bytes)
+
+simulationOutputs_Experiment1_1/simResults030.mat  (313,929 bytes)
+
+simulationOutputs_Experiment1_1/simResults031.mat  (312,853 bytes)
+
+simulationOutputs_Experiment1_1/simResults032.mat  (313,057 bytes)
+
+simulationOutputs_Experiment1_1/simResults033.mat  (313,410 bytes)
+
+simulationOutputs_Experiment1_1/simResults034.mat  (312,809 bytes)
+
+simulationOutputs_Experiment1_1/simResults035.mat  (312,507 bytes)
+
+simulationOutputs_Experiment1_1/simResults036.mat  (313,274 bytes)
+
+simulationOutputs_Experiment1_1/simResults037.mat  (313,078 bytes)
+
+simulationOutputs_Experiment1_1/simResults038.mat  (313,117 bytes)
+
+simulationOutputs_Experiment1_1/simResults039.mat  (312,805 bytes)
+
+simulationOutputs_Experiment1_1/simResults040.mat  (312,255 bytes)
+
+simulationOutputs_Experiment1_1/simResults041.mat  (313,149 bytes)
+
+simulationOutputs_Experiment1_1/simResults042.mat  (313,282 bytes)
+
+simulationOutputs_Experiment1_1/simResults043.mat  (313,191 bytes)
+
+simulationOutputs_Experiment1_1/simResults044.mat  (313,199 bytes)
+
+simulationOutputs_Experiment1_1/simResults045.mat  (313,399 bytes)
+
+simulationOutputs_Experiment1_1/simResults046.mat  (313,341 bytes)
+
+simulationOutputs_Experiment1_1/simResults047.mat  (312,982 bytes)
+
+simulationOutputs_Experiment1_1/simResults048.mat  (313,453 bytes)
+
+simulationOutputs_Experiment1_1/simResults049.mat  (313,212 bytes)
+
+simulationOutputs_Experiment1_1/simResults050.mat  (313,010 bytes)
+
+simulationOutputs_Experiment1_2.zip  (15,306,582 bytes)
+
+simulationOutputs_Experiment1_2/simResults051.mat  (313,040 bytes)
+
+simulationOutputs_Experiment1_2/simResults052.mat  (313,748 bytes)
+
+simulationOutputs_Experiment1_2/simResults053.mat  (313,149 bytes)
+
+simulationOutputs_Experiment1_2/simResults054.mat  (312,948 bytes)
+
+simulationOutputs_Experiment1_2/simResults055.mat  (313,551 bytes)
+
+simulationOutputs_Experiment1_2/simResults056.mat  (313,400 bytes)
+
+simulationOutputs_Experiment1_2/simResults057.mat  (312,723 bytes)
+
+simulationOutputs_Experiment1_2/simResults058.mat  (313,377 bytes)
+
+simulationOutputs_Experiment1_2/simResults059.mat  (313,260 bytes)
+
+simulationOutputs_Experiment1_2/simResults060.mat  (313,144 bytes)
+
+simulationOutputs_Experiment1_2/simResults061.mat  (313,050 bytes)
+
+simulationOutputs_Experiment1_2/simResults062.mat  (313,722 bytes)
+
+simulationOutputs_Experiment1_2/simResults063.mat  (313,130 bytes)
+
+simulationOutputs_Experiment1_2/simResults064.mat  (313,480 bytes)
+
+simulationOutputs_Experiment1_2/simResults065.mat  (313,250 bytes)
+
+simulationOutputs_Experiment1_2/simResults066.mat  (312,998 bytes)
+
+simulationOutputs_Experiment1_2/simResults067.mat  (312,731 bytes)
+
+simulationOutputs_Experiment1_2/simResults068.mat  (312,558 bytes)
+
+simulationOutputs_Experiment1_2/simResults069.mat  (313,524 bytes)
+
+simulationOutputs_Experiment1_2/simResults070.mat  (313,736 bytes)
+
+simulationOutputs_Experiment1_2/simResults071.mat  (313,388 bytes)
+
+simulationOutputs_Experiment1_2/simResults072.mat  (311,938 bytes)
+
+simulationOutputs_Experiment1_2/simResults073.mat  (313,174 bytes)
+
+simulationOutputs_Experiment1_2/simResults074.mat  (313,099 bytes)
+
+simulationOutputs_Experiment1_2/simResults075.mat  (313,224 bytes)
+
+simulationOutputs_Experiment1_2/simResults076.mat  (313,079 bytes)
+
+simulationOutputs_Experiment1_2/simResults077.mat  (313,382 bytes)
+
+simulationOutputs_Experiment1_2/simResults078.mat  (313,206 bytes)
+
+simulationOutputs_Experiment1_2/simResults079.mat  (313,593 bytes)
+
+simulationOutputs_Experiment1_2/simResults080.mat  (312,819 bytes)
+
+simulationOutputs_Experiment1_2/simResults081.mat  (313,077 bytes)
+
+simulationOutputs_Experiment1_2/simResults082.mat  (313,228 bytes)
+
+simulationOutputs_Experiment1_2/simResults083.mat  (313,015 bytes)
+
+simulationOutputs_Experiment1_2/simResults084.mat  (313,701 bytes)
+
+simulationOutputs_Experiment1_2/simResults085.mat  (313,293 bytes)
+
+simulationOutputs_Experiment1_2/simResults086.mat  (312,882 bytes)
+
+simulationOutputs_Experiment1_2/simResults087.mat  (312,915 bytes)
+
+simulationOutputs_Experiment1_2/simResults088.mat  (313,033 bytes)
+
+simulationOutputs_Experiment1_2/simResults089.mat  (313,360 bytes)
+
+simulationOutputs_Experiment1_2/simResults090.mat  (313,793 bytes)
+
+simulationOutputs_Experiment1_2/simResults091.mat  (313,711 bytes)
+
+simulationOutputs_Experiment1_2/simResults092.mat  (312,568 bytes)
+
+simulationOutputs_Experiment1_2/simResults093.mat  (312,919 bytes)
+
+simulationOutputs_Experiment1_2/simResults094.mat  (313,282 bytes)
+
+simulationOutputs_Experiment1_2/simResults095.mat  (312,754 bytes)
+
+simulationOutputs_Experiment1_2/simResults096.mat  (312,805 bytes)
+
+simulationOutputs_Experiment1_2/simResults097.mat  (313,448 bytes)
+
+simulationOutputs_Experiment1_2/simResults098.mat  (312,562 bytes)
+
+simulationOutputs_Experiment1_2/simResults099.mat  (313,086 bytes)
+
+simulationOutputs_Experiment1_2/simResults100.mat  (313,220 bytes)
+
+simulationsOutput_Experiment2.zip  (14,424,870 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults001.mat  (157,800 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults002.mat  (157,427 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults003.mat  (157,584 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults004.mat  (157,254 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults005.mat  (157,057 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults006.mat  (157,649 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults007.mat  (157,413 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults008.mat  (157,708 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults009.mat  (157,544 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults010.mat  (157,364 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults011.mat  (157,100 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults012.mat  (157,396 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults013.mat  (157,592 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults014.mat  (157,877 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults015.mat  (157,501 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults016.mat  (157,822 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults017.mat  (157,631 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults018.mat  (157,596 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults019.mat  (157,373 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults020.mat  (157,103 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults021.mat  (157,727 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults022.mat  (157,644 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults023.mat  (157,270 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults024.mat  (157,564 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults025.mat  (157,451 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults026.mat  (157,426 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults027.mat  (157,065 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults028.mat  (157,570 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults029.mat  (157,255 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults030.mat  (157,861 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults031.mat  (157,454 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults032.mat  (157,345 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults033.mat  (157,859 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults034.mat  (157,237 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults035.mat  (157,781 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults036.mat  (157,420 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults037.mat  (157,870 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults038.mat  (157,660 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults039.mat  (157,303 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults040.mat  (157,714 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults041.mat  (157,353 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults042.mat  (157,957 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults043.mat  (157,946 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults044.mat  (157,697 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults045.mat  (157,516 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults046.mat  (157,150 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults047.mat  (157,438 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults048.mat  (157,965 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults049.mat  (157,443 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults050.mat  (157,152 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults051.mat  (157,801 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults052.mat  (157,236 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults053.mat  (157,218 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults054.mat  (156,942 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults055.mat  (157,859 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults056.mat  (157,216 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults057.mat  (157,928 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults058.mat  (157,624 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults059.mat  (157,499 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults060.mat  (157,227 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults061.mat  (157,457 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults062.mat  (157,056 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults063.mat  (157,773 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults064.mat  (157,370 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults065.mat  (157,425 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults066.mat  (157,295 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults067.mat  (157,617 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults068.mat  (157,315 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults069.mat  (157,663 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults070.mat  (157,485 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults071.mat  (157,765 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults072.mat  (157,682 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults073.mat  (157,601 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults074.mat  (157,944 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults075.mat  (157,509 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults076.mat  (157,490 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults077.mat  (157,961 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults078.mat  (157,261 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults079.mat  (157,744 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults080.mat  (157,451 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults081.mat  (157,583 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults082.mat  (157,625 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults083.mat  (157,574 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults084.mat  (157,799 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults085.mat  (157,713 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults086.mat  (157,886 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults087.mat  (157,947 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults088.mat  (157,721 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults089.mat  (157,699 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults090.mat  (157,815 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults091.mat  (157,930 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults092.mat  (157,450 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults093.mat  (157,294 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults094.mat  (157,345 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults095.mat  (157,538 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults096.mat  (157,347 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults097.mat  (158,317 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults098.mat  (157,852 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults099.mat  (158,017 bytes)
+
+simulationsOutput_Experiment2/simulationsOutput_Experiment2/simResults100.mat  (157,638 bytes)
+
+simulationsOutput_Experiment3.zip  (48,205,404 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults001.mat  (24,423 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults002.mat  (24,447 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults003.mat  (24,234 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults004.mat  (24,334 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults005.mat  (24,400 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults006.mat  (24,558 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults007.mat  (24,469 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults008.mat  (24,313 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults009.mat  (24,278 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults010.mat  (24,411 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults011.mat  (24,381 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults012.mat  (24,357 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults013.mat  (24,336 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults014.mat  (24,397 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults015.mat  (24,331 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults016.mat  (24,534 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults017.mat  (24,429 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults018.mat  (24,305 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults019.mat  (24,480 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults020.mat  (24,463 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults021.mat  (24,463 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults022.mat  (24,510 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults023.mat  (24,366 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults024.mat  (24,335 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults025.mat  (24,429 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults026.mat  (24,343 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults027.mat  (24,492 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults028.mat  (24,445 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults029.mat  (24,305 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults030.mat  (24,411 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults031.mat  (24,368 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults032.mat  (24,403 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults033.mat  (24,513 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults034.mat  (24,401 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults035.mat  (24,366 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults036.mat  (24,324 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults037.mat  (24,373 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults038.mat  (24,453 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults039.mat  (24,479 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults040.mat  (24,445 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults041.mat  (24,350 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults042.mat  (24,279 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults043.mat  (24,451 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults044.mat  (24,522 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults045.mat  (24,455 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults046.mat  (24,460 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults047.mat  (24,455 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults048.mat  (24,363 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults049.mat  (24,343 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults050.mat  (24,299 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults051.mat  (24,459 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults052.mat  (24,459 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults053.mat  (24,501 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults054.mat  (24,463 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults055.mat  (24,406 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults056.mat  (24,345 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults057.mat  (24,482 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults058.mat  (24,245 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults059.mat  (24,367 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults060.mat  (24,443 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults061.mat  (24,499 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults062.mat  (24,593 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults063.mat  (24,534 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults064.mat  (24,481 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults065.mat  (24,417 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults066.mat  (24,469 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults067.mat  (24,388 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults068.mat  (24,291 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults069.mat  (24,382 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults070.mat  (24,460 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults071.mat  (24,387 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults072.mat  (24,447 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults073.mat  (24,361 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults074.mat  (24,220 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults075.mat  (24,315 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults076.mat  (24,384 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults077.mat  (24,453 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults078.mat  (24,400 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults079.mat  (24,547 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults080.mat  (24,432 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults081.mat  (24,433 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults082.mat  (24,395 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults083.mat  (24,449 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults084.mat  (24,415 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults085.mat  (24,383 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults086.mat  (24,508 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults087.mat  (24,388 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults088.mat  (24,487 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults089.mat  (24,610 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults090.mat  (24,325 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults091.mat  (24,389 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults092.mat  (24,351 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults093.mat  (24,546 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults094.mat  (24,481 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults095.mat  (24,481 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults096.mat  (24,421 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults097.mat  (24,508 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults098.mat  (24,354 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults099.mat  (24,467 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup1/simResults100.mat  (24,549 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults001.mat  (17,434 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults002.mat  (17,476 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults003.mat  (17,390 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults004.mat  (17,441 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults005.mat  (17,440 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults006.mat  (17,420 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults007.mat  (17,434 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults008.mat  (17,475 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults009.mat  (17,459 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults010.mat  (17,531 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults011.mat  (17,324 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults012.mat  (17,425 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults013.mat  (17,395 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults014.mat  (17,361 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults015.mat  (17,508 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults016.mat  (17,323 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults017.mat  (17,394 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults018.mat  (17,407 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults019.mat  (17,454 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults020.mat  (17,462 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults021.mat  (17,430 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults022.mat  (17,441 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults023.mat  (17,426 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults024.mat  (17,455 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults025.mat  (17,457 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults026.mat  (17,466 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults027.mat  (17,402 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults028.mat  (17,505 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults029.mat  (17,429 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults030.mat  (17,415 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults031.mat  (17,330 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults032.mat  (17,472 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults033.mat  (17,454 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults034.mat  (17,368 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults035.mat  (17,455 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults036.mat  (17,396 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults037.mat  (17,428 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults038.mat  (17,426 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults039.mat  (17,495 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults040.mat  (17,440 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults041.mat  (17,539 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults042.mat  (17,455 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults043.mat  (17,366 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults044.mat  (17,384 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults045.mat  (17,381 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults046.mat  (17,408 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults047.mat  (17,423 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults048.mat  (17,411 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults049.mat  (17,476 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults050.mat  (17,443 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults051.mat  (17,389 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults052.mat  (17,431 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults053.mat  (17,440 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults054.mat  (17,415 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults055.mat  (17,424 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults056.mat  (17,401 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults057.mat  (17,442 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults058.mat  (17,402 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults059.mat  (17,474 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults060.mat  (17,436 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults061.mat  (17,386 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults062.mat  (17,399 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults063.mat  (17,402 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults064.mat  (17,400 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults065.mat  (17,390 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults066.mat  (17,447 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults067.mat  (17,434 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults068.mat  (17,427 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults069.mat  (17,388 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults070.mat  (17,474 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults071.mat  (17,377 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults072.mat  (17,382 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults073.mat  (17,535 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults074.mat  (17,456 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults075.mat  (17,480 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults076.mat  (17,387 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults077.mat  (17,455 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults078.mat  (17,439 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults079.mat  (17,452 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults080.mat  (17,458 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults081.mat  (17,413 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults082.mat  (17,386 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults083.mat  (17,461 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults084.mat  (17,407 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults085.mat  (17,397 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults086.mat  (17,474 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults087.mat  (17,398 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults088.mat  (17,405 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults089.mat  (17,413 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults090.mat  (17,461 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults091.mat  (17,448 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults092.mat  (17,436 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults093.mat  (17,421 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults094.mat  (17,433 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults095.mat  (17,462 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults096.mat  (17,417 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults097.mat  (17,394 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults098.mat  (17,346 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults099.mat  (17,412 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup2/simResults100.mat  (17,370 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults001.mat  (22,397 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults002.mat  (22,538 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults003.mat  (22,573 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults004.mat  (22,437 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults005.mat  (22,588 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults006.mat  (22,516 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults007.mat  (22,476 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults008.mat  (22,626 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults009.mat  (22,467 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults010.mat  (22,547 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults011.mat  (22,656 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults012.mat  (22,564 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults013.mat  (22,522 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults014.mat  (22,535 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults015.mat  (22,551 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults016.mat  (22,539 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults017.mat  (22,559 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults018.mat  (22,472 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults019.mat  (22,497 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults020.mat  (22,538 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults021.mat  (22,477 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults022.mat  (22,407 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults023.mat  (22,523 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults024.mat  (22,552 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults025.mat  (22,571 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults026.mat  (22,550 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults027.mat  (22,559 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults028.mat  (22,629 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults029.mat  (22,602 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults030.mat  (22,566 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults031.mat  (22,450 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults032.mat  (22,670 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults033.mat  (22,464 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults034.mat  (22,606 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults035.mat  (22,494 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults036.mat  (22,620 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults037.mat  (22,403 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults038.mat  (22,392 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults039.mat  (22,545 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults040.mat  (22,510 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults041.mat  (22,617 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults042.mat  (22,488 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults043.mat  (22,525 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults044.mat  (22,450 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults045.mat  (22,574 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults046.mat  (22,518 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults047.mat  (22,558 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults048.mat  (22,543 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults049.mat  (22,555 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults050.mat  (22,499 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults051.mat  (22,501 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults052.mat  (22,564 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults053.mat  (22,662 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults054.mat  (22,583 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults055.mat  (22,460 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults056.mat  (22,506 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults057.mat  (22,485 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults058.mat  (22,542 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults059.mat  (22,483 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults060.mat  (22,519 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults061.mat  (22,490 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults062.mat  (22,561 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults063.mat  (22,537 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults064.mat  (22,548 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults065.mat  (22,511 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults066.mat  (22,446 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults067.mat  (22,309 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults068.mat  (22,628 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults069.mat  (22,540 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults070.mat  (22,550 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults071.mat  (22,533 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults072.mat  (22,584 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults073.mat  (22,579 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults074.mat  (22,461 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults075.mat  (22,537 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults076.mat  (22,436 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults077.mat  (22,462 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults078.mat  (22,582 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults079.mat  (22,589 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults080.mat  (22,541 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults081.mat  (22,566 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults082.mat  (22,597 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults083.mat  (22,616 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults084.mat  (22,570 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults085.mat  (22,590 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults086.mat  (22,630 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults087.mat  (22,482 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults088.mat  (22,549 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults089.mat  (22,633 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults090.mat  (22,498 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults091.mat  (22,625 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults092.mat  (22,556 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults093.mat  (22,644 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults094.mat  (22,486 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults095.mat  (22,443 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults096.mat  (22,584 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults097.mat  (22,528 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults098.mat  (22,589 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults099.mat  (22,584 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup3/simResults100.mat  (22,443 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults001.mat  (109,671 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults002.mat  (109,723 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults003.mat  (109,597 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults004.mat  (109,707 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults005.mat  (109,620 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults006.mat  (109,632 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults007.mat  (109,622 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults008.mat  (109,579 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults009.mat  (109,571 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults010.mat  (109,841 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults011.mat  (109,638 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults012.mat  (109,704 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults013.mat  (109,506 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults014.mat  (109,471 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults015.mat  (109,695 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults016.mat  (109,711 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults017.mat  (109,855 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults018.mat  (109,771 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults019.mat  (109,493 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults020.mat  (109,809 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults021.mat  (109,569 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults022.mat  (109,722 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults023.mat  (109,644 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults024.mat  (109,495 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults025.mat  (109,349 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults026.mat  (109,677 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults027.mat  (109,524 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults028.mat  (109,497 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults029.mat  (109,525 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults030.mat  (109,615 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults031.mat  (109,660 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults032.mat  (109,682 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults033.mat  (109,420 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults034.mat  (109,485 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults035.mat  (109,580 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults036.mat  (109,510 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults037.mat  (109,627 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults038.mat  (109,736 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults039.mat  (109,730 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults040.mat  (109,468 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults041.mat  (109,735 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults042.mat  (109,687 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults043.mat  (109,558 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults044.mat  (109,763 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults045.mat  (109,329 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults046.mat  (109,775 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults047.mat  (109,668 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults048.mat  (109,787 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults049.mat  (109,718 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults050.mat  (109,469 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults051.mat  (109,679 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults052.mat  (109,645 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults053.mat  (109,569 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults054.mat  (109,748 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults055.mat  (109,559 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults056.mat  (109,725 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults057.mat  (109,675 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults058.mat  (109,416 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults059.mat  (109,775 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults060.mat  (109,533 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults061.mat  (109,808 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults062.mat  (109,700 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults063.mat  (109,653 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults064.mat  (109,767 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults065.mat  (109,459 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults066.mat  (109,745 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults067.mat  (109,612 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults068.mat  (109,614 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults069.mat  (109,563 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults070.mat  (109,555 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults071.mat  (109,658 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults072.mat  (109,544 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults073.mat  (109,543 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults074.mat  (109,516 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults075.mat  (109,560 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults076.mat  (109,469 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults077.mat  (109,483 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults078.mat  (109,709 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults079.mat  (109,789 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults080.mat  (109,660 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults081.mat  (109,408 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults082.mat  (109,580 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults083.mat  (109,596 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults084.mat  (109,667 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults085.mat  (109,421 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults086.mat  (109,730 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults087.mat  (109,477 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults088.mat  (109,385 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults089.mat  (109,400 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults090.mat  (109,841 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults091.mat  (109,566 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults092.mat  (109,565 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults093.mat  (109,475 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults094.mat  (109,573 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults095.mat  (109,635 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults096.mat  (109,759 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults097.mat  (109,722 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults098.mat  (109,533 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults099.mat  (109,899 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup4/simResults100.mat  (109,843 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults001.mat  (97,229 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults002.mat  (97,583 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults003.mat  (97,289 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults004.mat  (97,466 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults005.mat  (97,206 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults006.mat  (97,294 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults007.mat  (97,263 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults008.mat  (97,180 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults009.mat  (97,165 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults010.mat  (97,274 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults011.mat  (97,363 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults012.mat  (97,355 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults013.mat  (97,395 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults014.mat  (97,243 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults015.mat  (97,558 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults016.mat  (97,352 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults017.mat  (97,491 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults018.mat  (97,228 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults019.mat  (97,231 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults020.mat  (97,443 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults021.mat  (97,260 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults022.mat  (97,342 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults023.mat  (97,417 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults024.mat  (97,310 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults025.mat  (97,219 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults026.mat  (97,289 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults027.mat  (97,325 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults028.mat  (97,087 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults029.mat  (97,399 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults030.mat  (97,469 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults031.mat  (97,241 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults032.mat  (97,546 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults033.mat  (97,402 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults034.mat  (97,437 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults035.mat  (97,178 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults036.mat  (97,399 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults037.mat  (97,147 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults038.mat  (97,365 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults039.mat  (97,376 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults040.mat  (97,373 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults041.mat  (97,453 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults042.mat  (97,304 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults043.mat  (97,343 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults044.mat  (97,218 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults045.mat  (97,279 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults046.mat  (97,143 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults047.mat  (97,399 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults048.mat  (97,285 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults049.mat  (97,178 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults050.mat  (97,425 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults051.mat  (97,183 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults052.mat  (97,390 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults053.mat  (97,366 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults054.mat  (97,251 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults055.mat  (97,330 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults056.mat  (97,405 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults057.mat  (97,567 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults058.mat  (97,234 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults059.mat  (97,251 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults060.mat  (97,432 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults061.mat  (97,579 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults062.mat  (97,342 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults063.mat  (97,337 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults064.mat  (97,229 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults065.mat  (97,311 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults066.mat  (97,111 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults067.mat  (97,392 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults068.mat  (97,355 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults069.mat  (97,288 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults070.mat  (97,402 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults071.mat  (97,492 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults072.mat  (97,254 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults073.mat  (97,372 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults074.mat  (97,245 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults075.mat  (97,359 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults076.mat  (97,294 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults077.mat  (97,232 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults078.mat  (97,411 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults079.mat  (97,268 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults080.mat  (97,308 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults081.mat  (97,250 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults082.mat  (97,557 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults083.mat  (97,315 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults084.mat  (97,443 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults085.mat  (97,228 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults086.mat  (97,299 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults087.mat  (97,387 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults088.mat  (97,531 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults089.mat  (97,244 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults090.mat  (97,136 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults091.mat  (97,302 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults092.mat  (97,203 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults093.mat  (97,030 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults094.mat  (97,344 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults095.mat  (97,529 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults096.mat  (97,334 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults097.mat  (97,371 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults098.mat  (97,521 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults099.mat  (97,333 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup5/simResults100.mat  (97,343 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults001.mat  (92,228 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults002.mat  (92,121 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults003.mat  (92,055 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults004.mat  (92,146 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults005.mat  (92,133 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults006.mat  (92,215 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults007.mat  (91,873 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults008.mat  (91,982 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults009.mat  (92,001 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults010.mat  (92,144 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults011.mat  (92,187 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults012.mat  (91,970 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults013.mat  (92,141 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults014.mat  (92,225 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults015.mat  (92,168 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults016.mat  (92,011 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults017.mat  (92,134 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults018.mat  (92,127 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults019.mat  (92,274 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults020.mat  (92,095 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults021.mat  (92,192 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults022.mat  (92,128 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults023.mat  (92,000 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults024.mat  (92,181 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults025.mat  (91,982 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults026.mat  (91,915 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults027.mat  (92,040 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults028.mat  (92,007 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults029.mat  (92,161 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults030.mat  (92,093 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults031.mat  (92,229 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults032.mat  (92,111 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults033.mat  (92,126 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults034.mat  (92,180 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults035.mat  (92,233 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults036.mat  (92,145 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults037.mat  (91,936 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults038.mat  (92,232 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults039.mat  (92,196 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults040.mat  (92,232 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults041.mat  (91,979 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults042.mat  (92,085 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults043.mat  (92,204 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults044.mat  (92,054 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults045.mat  (92,070 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults046.mat  (92,143 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults047.mat  (91,953 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults048.mat  (92,167 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults049.mat  (92,108 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults050.mat  (91,949 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults051.mat  (92,077 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults052.mat  (92,058 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults053.mat  (92,008 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults054.mat  (92,031 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults055.mat  (92,129 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults056.mat  (92,096 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults057.mat  (92,156 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults058.mat  (92,020 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults059.mat  (92,115 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults060.mat  (92,086 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults061.mat  (92,234 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults062.mat  (91,985 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults063.mat  (91,975 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults064.mat  (92,194 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults065.mat  (92,112 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults066.mat  (92,184 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults067.mat  (92,072 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults068.mat  (92,174 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults069.mat  (92,113 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults070.mat  (92,046 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults071.mat  (92,351 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults072.mat  (92,228 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults073.mat  (92,071 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults074.mat  (92,031 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults075.mat  (92,179 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults076.mat  (92,251 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults077.mat  (92,093 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults078.mat  (91,979 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults079.mat  (92,095 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults080.mat  (91,985 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults081.mat  (92,146 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults082.mat  (92,021 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults083.mat  (92,171 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults084.mat  (92,149 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults085.mat  (92,044 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults086.mat  (92,190 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults087.mat  (92,124 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults088.mat  (92,153 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults089.mat  (92,055 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults090.mat  (92,094 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults091.mat  (92,191 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults092.mat  (92,063 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults093.mat  (92,080 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults094.mat  (92,164 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults095.mat  (92,103 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults096.mat  (92,020 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults097.mat  (92,135 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults098.mat  (91,972 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults099.mat  (92,154 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup6/simResults100.mat  (91,821 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults001.mat  (119,569 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults002.mat  (119,423 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults003.mat  (119,358 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults004.mat  (119,754 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults005.mat  (119,316 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults006.mat  (119,360 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults007.mat  (119,640 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults008.mat  (119,637 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults009.mat  (119,740 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults010.mat  (119,703 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults011.mat  (119,351 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults012.mat  (119,548 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults013.mat  (119,541 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults014.mat  (119,623 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults015.mat  (119,508 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults016.mat  (119,745 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults017.mat  (119,608 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults018.mat  (119,603 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults019.mat  (119,468 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults020.mat  (119,488 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults021.mat  (119,508 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults022.mat  (119,578 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults023.mat  (119,759 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults024.mat  (119,697 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults025.mat  (119,599 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults026.mat  (119,836 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults027.mat  (119,513 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults028.mat  (119,669 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults029.mat  (119,381 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults030.mat  (119,472 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults031.mat  (119,537 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults032.mat  (119,552 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults033.mat  (119,364 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults034.mat  (119,484 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults035.mat  (119,481 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults036.mat  (119,463 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults037.mat  (119,763 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults038.mat  (119,650 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults039.mat  (119,504 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults040.mat  (119,609 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults041.mat  (119,621 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults042.mat  (119,316 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults043.mat  (119,721 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults044.mat  (119,311 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults045.mat  (119,489 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults046.mat  (119,458 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults047.mat  (119,520 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults048.mat  (119,650 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults049.mat  (119,436 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults050.mat  (119,496 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults051.mat  (119,457 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults052.mat  (119,665 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults053.mat  (119,579 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults054.mat  (119,554 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults055.mat  (119,681 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults056.mat  (119,438 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults057.mat  (119,555 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults058.mat  (119,503 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults059.mat  (119,346 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults060.mat  (119,686 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults061.mat  (119,606 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults062.mat  (119,563 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults063.mat  (119,572 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults064.mat  (119,305 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults065.mat  (119,565 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults066.mat  (119,713 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults067.mat  (119,713 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults068.mat  (119,492 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults069.mat  (119,602 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults070.mat  (119,467 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults071.mat  (119,635 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults072.mat  (119,638 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults073.mat  (119,506 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults074.mat  (119,504 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults075.mat  (119,798 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults076.mat  (119,755 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults077.mat  (119,501 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults078.mat  (119,600 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults079.mat  (119,470 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults080.mat  (119,437 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults081.mat  (119,622 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults082.mat  (119,693 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults083.mat  (119,734 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults084.mat  (119,537 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults085.mat  (119,455 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults086.mat  (119,412 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults087.mat  (119,334 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults088.mat  (119,597 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults089.mat  (119,662 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults090.mat  (119,416 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults091.mat  (119,428 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults092.mat  (119,363 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults093.mat  (119,729 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults094.mat  (119,578 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults095.mat  (119,742 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults096.mat  (119,290 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults097.mat  (119,663 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults098.mat  (119,441 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults099.mat  (119,673 bytes)
+
+simulationsOutput_Experiment3/simulationsOutput_Experiment3/vGroup7/simResults100.mat  (119,502 bytes)
+
+simulationsOutput_Experiment4.zip  (23,666,835 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults001.mat  (58,431 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults002.mat  (58,497 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults003.mat  (58,463 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults004.mat  (58,574 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults005.mat  (58,210 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults006.mat  (58,379 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults007.mat  (58,366 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults008.mat  (58,440 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults009.mat  (58,257 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults010.mat  (58,399 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults011.mat  (58,566 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults012.mat  (58,170 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults013.mat  (58,379 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults014.mat  (58,004 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults015.mat  (58,480 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults016.mat  (58,341 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults017.mat  (58,389 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults018.mat  (58,348 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults019.mat  (58,329 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults020.mat  (58,204 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults021.mat  (58,277 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults022.mat  (58,463 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults023.mat  (58,350 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults024.mat  (58,279 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults025.mat  (58,365 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults026.mat  (58,242 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults027.mat  (58,319 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults028.mat  (58,348 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults029.mat  (58,345 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults030.mat  (58,369 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults031.mat  (58,234 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults032.mat  (58,288 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults033.mat  (58,197 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults034.mat  (58,301 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults035.mat  (58,257 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults036.mat  (58,318 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults037.mat  (58,331 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults038.mat  (58,097 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults039.mat  (58,272 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults040.mat  (58,307 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults041.mat  (58,470 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults042.mat  (58,309 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults043.mat  (58,173 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults044.mat  (58,142 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults045.mat  (58,413 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults046.mat  (58,156 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults047.mat  (58,282 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults048.mat  (58,203 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults049.mat  (58,321 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults050.mat  (58,058 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults051.mat  (58,235 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults052.mat  (58,161 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults053.mat  (58,383 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults054.mat  (58,215 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults055.mat  (58,129 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults056.mat  (58,243 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults057.mat  (58,343 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults058.mat  (58,394 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults059.mat  (58,413 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults060.mat  (58,213 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults061.mat  (58,361 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults062.mat  (58,223 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults063.mat  (58,339 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults064.mat  (58,337 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults065.mat  (58,380 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults066.mat  (58,399 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults067.mat  (58,122 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults068.mat  (58,398 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults069.mat  (58,529 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults070.mat  (58,375 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults071.mat  (58,505 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults072.mat  (58,174 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults073.mat  (58,391 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults074.mat  (58,349 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults075.mat  (58,500 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults076.mat  (58,384 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults077.mat  (58,357 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults078.mat  (58,206 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults079.mat  (58,353 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults080.mat  (58,423 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults081.mat  (58,431 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults082.mat  (58,126 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults083.mat  (58,585 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults084.mat  (58,473 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults085.mat  (58,307 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults086.mat  (58,590 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults087.mat  (58,418 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults088.mat  (58,267 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults089.mat  (58,297 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults090.mat  (58,472 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults091.mat  (58,475 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults092.mat  (58,473 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults093.mat  (58,341 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults094.mat  (58,087 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults095.mat  (58,362 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults096.mat  (58,293 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults097.mat  (58,175 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults098.mat  (58,389 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults099.mat  (58,433 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/2arm/simResults100.mat  (58,422 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults001.mat  (77,935 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults002.mat  (78,233 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults003.mat  (78,141 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults004.mat  (78,246 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults005.mat  (78,137 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults006.mat  (78,386 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults007.mat  (78,174 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults008.mat  (78,331 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults009.mat  (78,454 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults010.mat  (78,115 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults011.mat  (78,327 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults012.mat  (78,231 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults013.mat  (78,308 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults014.mat  (78,440 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults015.mat  (78,261 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults016.mat  (78,262 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults017.mat  (78,606 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults018.mat  (78,435 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults019.mat  (78,167 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults020.mat  (78,162 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults021.mat  (77,944 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults022.mat  (78,336 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults023.mat  (78,144 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults024.mat  (78,247 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults025.mat  (78,091 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults026.mat  (78,220 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults027.mat  (78,322 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults028.mat  (78,341 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults029.mat  (78,430 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults030.mat  (78,155 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults031.mat  (77,886 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults032.mat  (78,169 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults033.mat  (78,368 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults034.mat  (78,243 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults035.mat  (78,105 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults036.mat  (78,291 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults037.mat  (78,371 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults038.mat  (78,349 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults039.mat  (78,365 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults040.mat  (78,144 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults041.mat  (78,071 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults042.mat  (78,102 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults043.mat  (78,233 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults044.mat  (78,266 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults045.mat  (78,473 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults046.mat  (78,346 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults047.mat  (78,086 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults048.mat  (78,245 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults049.mat  (78,250 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults050.mat  (78,435 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults051.mat  (78,408 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults052.mat  (78,090 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults053.mat  (78,347 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults054.mat  (78,295 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults055.mat  (78,207 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults056.mat  (78,316 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults057.mat  (78,271 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults058.mat  (78,240 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults059.mat  (78,249 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults060.mat  (78,320 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults061.mat  (78,031 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults062.mat  (78,262 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults063.mat  (78,257 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults064.mat  (78,517 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults065.mat  (78,269 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults066.mat  (78,230 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults067.mat  (78,228 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults068.mat  (78,443 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults069.mat  (78,054 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults070.mat  (78,373 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults071.mat  (78,131 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults072.mat  (78,215 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults073.mat  (78,243 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults074.mat  (78,078 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults075.mat  (78,239 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults076.mat  (78,424 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults077.mat  (78,273 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults078.mat  (78,213 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults079.mat  (78,128 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults080.mat  (78,282 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults081.mat  (78,657 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults082.mat  (78,172 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults083.mat  (78,265 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults084.mat  (78,281 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults085.mat  (78,151 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults086.mat  (78,191 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults087.mat  (77,962 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults088.mat  (78,270 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults089.mat  (78,289 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults090.mat  (78,270 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults091.mat  (78,376 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults092.mat  (78,218 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults093.mat  (78,292 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults094.mat  (78,262 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults095.mat  (78,216 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults096.mat  (78,298 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults097.mat  (78,418 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults098.mat  (78,285 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults099.mat  (78,368 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/3arm/simResults100.mat  (78,254 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults001.mat  (101,623 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults002.mat  (101,682 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults003.mat  (101,627 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults004.mat  (101,520 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults005.mat  (101,635 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults006.mat  (101,625 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults007.mat  (101,594 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults008.mat  (101,610 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults009.mat  (101,531 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults010.mat  (101,826 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults011.mat  (101,740 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults012.mat  (101,624 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults013.mat  (101,645 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults014.mat  (101,546 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults015.mat  (101,585 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults016.mat  (101,647 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults017.mat  (101,619 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults018.mat  (101,547 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults019.mat  (101,425 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults020.mat  (101,401 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults021.mat  (101,677 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults022.mat  (101,680 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults023.mat  (101,495 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults024.mat  (101,700 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults025.mat  (101,863 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults026.mat  (101,613 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults027.mat  (101,524 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults028.mat  (101,493 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults029.mat  (101,621 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults030.mat  (101,705 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults031.mat  (101,578 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults032.mat  (101,478 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults033.mat  (101,507 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults034.mat  (101,687 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults035.mat  (101,607 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults036.mat  (101,475 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults037.mat  (101,625 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults038.mat  (101,517 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults039.mat  (101,784 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults040.mat  (101,748 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults041.mat  (101,435 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults042.mat  (101,377 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults043.mat  (101,813 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults044.mat  (102,086 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults045.mat  (101,538 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults046.mat  (101,462 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults047.mat  (101,963 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults048.mat  (101,538 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults049.mat  (101,418 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults050.mat  (101,540 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults051.mat  (101,681 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults052.mat  (101,640 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults053.mat  (101,774 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults054.mat  (101,753 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults055.mat  (101,539 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults056.mat  (101,426 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults057.mat  (101,552 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults058.mat  (101,661 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults059.mat  (101,589 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults060.mat  (101,485 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults061.mat  (101,625 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults062.mat  (101,662 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults063.mat  (101,474 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults064.mat  (101,742 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults065.mat  (102,036 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults066.mat  (101,521 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults067.mat  (101,653 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults068.mat  (101,512 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults069.mat  (101,631 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults070.mat  (101,909 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults071.mat  (101,584 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults072.mat  (101,785 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults073.mat  (101,623 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults074.mat  (101,618 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults075.mat  (101,685 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults076.mat  (101,670 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults077.mat  (101,539 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults078.mat  (101,426 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults079.mat  (101,467 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults080.mat  (101,679 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults081.mat  (101,389 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults082.mat  (101,357 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults083.mat  (101,912 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults084.mat  (101,691 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults085.mat  (101,595 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults086.mat  (101,714 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults087.mat  (101,534 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults088.mat  (101,615 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults089.mat  (101,682 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults090.mat  (101,465 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults091.mat  (101,629 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults092.mat  (101,683 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults093.mat  (101,731 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults094.mat  (101,856 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults095.mat  (101,641 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults096.mat  (101,579 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults097.mat  (101,516 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults098.mat  (101,720 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults099.mat  (101,666 bytes)
+
+simulationsOutput_Experiment4/simulationsOutput_Experiment4/4arm/simResults100.mat  (101,609 bytes)
+
+simulationsOutput_Experiment5.zip  (16,494,524 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults001.mat  (82,334 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults002.mat  (82,050 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults003.mat  (82,089 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults004.mat  (81,978 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults005.mat  (81,802 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults006.mat  (81,827 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults007.mat  (82,414 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults008.mat  (82,096 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults009.mat  (81,947 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults010.mat  (82,087 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults011.mat  (81,993 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults012.mat  (81,903 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults013.mat  (81,837 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults014.mat  (81,840 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults015.mat  (81,926 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults016.mat  (82,094 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults017.mat  (81,964 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults018.mat  (82,079 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults019.mat  (82,039 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults020.mat  (82,226 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults021.mat  (82,036 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults022.mat  (81,943 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults023.mat  (81,989 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults024.mat  (82,048 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults025.mat  (81,932 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults026.mat  (82,051 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults027.mat  (82,070 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults028.mat  (81,944 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults029.mat  (81,790 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults030.mat  (82,002 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults031.mat  (81,969 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults032.mat  (81,902 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults033.mat  (82,051 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults034.mat  (81,927 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults035.mat  (81,775 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults036.mat  (82,074 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults037.mat  (81,996 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults038.mat  (82,014 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults039.mat  (81,994 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults040.mat  (81,892 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults041.mat  (82,060 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults042.mat  (82,119 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults043.mat  (82,009 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults044.mat  (82,042 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults045.mat  (81,725 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults046.mat  (81,906 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults047.mat  (82,197 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults048.mat  (82,109 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults049.mat  (82,027 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults050.mat  (82,206 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults051.mat  (81,978 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults052.mat  (82,045 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults053.mat  (82,267 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults054.mat  (82,290 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults055.mat  (81,760 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults056.mat  (81,785 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults057.mat  (82,240 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults058.mat  (82,186 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults059.mat  (81,952 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults060.mat  (82,253 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults061.mat  (82,058 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults062.mat  (82,071 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults063.mat  (82,064 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults064.mat  (81,952 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults065.mat  (81,899 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults066.mat  (82,134 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults067.mat  (82,108 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults068.mat  (82,193 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults069.mat  (81,933 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults070.mat  (81,853 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults071.mat  (81,780 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults072.mat  (82,108 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults073.mat  (82,009 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults074.mat  (82,100 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults075.mat  (81,820 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults076.mat  (82,125 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults077.mat  (82,155 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults078.mat  (82,082 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults079.mat  (82,090 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults080.mat  (82,082 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults081.mat  (82,007 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults082.mat  (81,900 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults083.mat  (82,085 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults084.mat  (82,015 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults085.mat  (81,961 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults086.mat  (81,854 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults087.mat  (82,000 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults088.mat  (81,867 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults089.mat  (81,938 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults090.mat  (82,027 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults091.mat  (81,902 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults092.mat  (82,223 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults093.mat  (81,952 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults094.mat  (82,031 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults095.mat  (82,024 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults096.mat  (81,842 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults097.mat  (82,016 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults098.mat  (82,167 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults099.mat  (82,067 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/eye/simResults100.mat  (81,888 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults001.mat  (82,992 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults002.mat  (83,120 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults003.mat  (83,105 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults004.mat  (82,764 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults005.mat  (83,037 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults006.mat  (83,125 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults007.mat  (82,784 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults008.mat  (82,589 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults009.mat  (82,671 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults010.mat  (82,838 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults011.mat  (82,832 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults012.mat  (82,925 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults013.mat  (82,759 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults014.mat  (82,533 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults015.mat  (83,104 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults016.mat  (83,077 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults017.mat  (82,979 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults018.mat  (83,043 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults019.mat  (82,716 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults020.mat  (82,737 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults021.mat  (82,903 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults022.mat  (82,647 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults023.mat  (82,894 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults024.mat  (82,909 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults025.mat  (82,603 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults026.mat  (82,915 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults027.mat  (83,192 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults028.mat  (82,838 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults029.mat  (82,996 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults030.mat  (82,545 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults031.mat  (83,082 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults032.mat  (83,065 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults033.mat  (82,908 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults034.mat  (83,035 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults035.mat  (82,785 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults036.mat  (82,866 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults037.mat  (82,591 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults038.mat  (82,794 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults039.mat  (82,843 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults040.mat  (82,849 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults041.mat  (82,644 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults042.mat  (82,956 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults043.mat  (82,997 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults044.mat  (82,709 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults045.mat  (83,137 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults046.mat  (82,724 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults047.mat  (82,904 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults048.mat  (82,866 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults049.mat  (82,739 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults050.mat  (82,528 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults051.mat  (82,810 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults052.mat  (82,875 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults053.mat  (82,885 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults054.mat  (82,701 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults055.mat  (82,847 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults056.mat  (82,839 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults057.mat  (82,627 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults058.mat  (83,132 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults059.mat  (82,981 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults060.mat  (83,235 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults061.mat  (83,002 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults062.mat  (82,818 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults063.mat  (82,848 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults064.mat  (82,979 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults065.mat  (82,825 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults066.mat  (83,070 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults067.mat  (82,731 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults068.mat  (82,813 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults069.mat  (82,929 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults070.mat  (82,874 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults071.mat  (82,985 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults072.mat  (82,927 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults073.mat  (82,741 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults074.mat  (82,624 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults075.mat  (82,894 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults076.mat  (82,460 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults077.mat  (82,937 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults078.mat  (83,057 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults079.mat  (83,141 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults080.mat  (82,850 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults081.mat  (83,063 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults082.mat  (83,024 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults083.mat  (83,026 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults084.mat  (82,760 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults085.mat  (82,882 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults086.mat  (82,810 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults087.mat  (82,922 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults088.mat  (82,994 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults089.mat  (82,709 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults090.mat  (82,755 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults091.mat  (82,834 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults092.mat  (82,800 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults093.mat  (82,771 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults094.mat  (82,956 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults095.mat  (83,077 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults096.mat  (83,122 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults097.mat  (82,866 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults098.mat  (82,715 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults099.mat  (82,822 bytes)
+
+simulationsOutput_Experiment5/simulationsOutput_Experiment5/touch/simResults100.mat  (82,799 bytes)
+
+singleiti_202203011023_lightweight.mat  (5,102,245 bytes)
