@@ -4,7 +4,8 @@ The settled fits (script 136) gave two answers for most comparisons, one from ea
   fig_guesses.png      the three ideas: the leading start as a dot with its 95% interval, the other start as a small tick        output/paper3_corrected/settled.txt
   fig_situations.png, fig_size.png, fig_grip.png, fig_misses.png      scripts 70's own functions, on the results from the whole start (output/paper3_corrected)
   numbers.txt          the gain per person, one effect in the three samples or not, both new samples together, for both starts; the share of the gap to Centaur that habit closed
-fig_loop, fig_networks, fig_registered (the tests as registered) and fig_readout do not change. Every number is read from a result file; nothing is typed here
+  fig_loop.png         one line of its table said that habit helped in two new samples; it now says what the settled fits say (found by an outside audit)
+fig_networks, fig_registered (the tests as registered) and fig_readout do not change. Every number is read from a result file; nothing is typed here
 
   python3 scripts/143_paper3_corrected_figures.py [out_dir]      # from the project folder, with any Python that has numpy and matplotlib. Default: paper/figures/paper3
 """
@@ -19,11 +20,14 @@ NEW = "output/paper3_corrected"
 OUT = sys.argv[1] if len(sys.argv) > 1 else "paper/figures/paper3"
 
 
-def functions(file, until):
-    """The functions of an older script, without its last part, which draws everything at once."""
+def functions(file, until, old="", new=""):
+    """The functions of an older script, without its last part, which draws everything at once. old, new: words of a figure that the settled fits have made wrong."""
     with open(os.path.join(HERE, file), encoding="utf-8") as f:
         source = f.read()
     assert source.count(until) == 1, file + " has changed"
+    if old:
+        assert source.count(old) == 1, file + " has changed"
+        source = source.replace(old, new)
     m = types.ModuleType(file)
     m.__file__ = os.path.join(HERE, file)
     exec(compile(source[:source.index(until)], file, "exec"), m.__dict__)
@@ -31,7 +35,8 @@ def functions(file, until):
 
 
 sys.argv = [sys.argv[0], OUT]
-F, S = functions("70_paper3_figures.py", "\nfor f in (fig_networks"), functions("119_paper3_story_figures.py", "\nif __name__ ==")
+F, S = functions("70_paper3_figures.py", "\nfor f in (fig_networks"), functions("119_paper3_story_figures.py", "\nif __name__ ==",
+                                                                                                   '"It helped, and helped again", "in two new samples."', '"It helped, held in one new sample,", "and was uncertain in the other."')
 plt = F.plt
 
 
@@ -126,6 +131,7 @@ def numbers():
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     numbers()
+    S.fig_loop()
     fig_guesses()
     for f in (F.fig_situations, F.fig_size, F.fig_grip, F.fig_misses):
         f()
