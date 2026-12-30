@@ -9,14 +9,23 @@ It renames and copies, and it calculates nothing. It runs only after the small l
   look inside    exam 2 comes as Matlab and Python files: the same about what lies inside the files of experiments 1, 3 and 4. Needs Python with scipy, h5py and pandas (~/.venvs/read, an environment of its own)
   bring exam1    -> data-raw/p4_exam1.csv. Checks first that 862 people and their blocks are there: 76 people with 3 blocks of 150, 786 with five of 150. Then the authors' own exclusion, as the registration says: blocks with more than
                  15 missed trials of 150 are left out (Eckstein et al., 2026, Methods: 24 blocks). It writes only if 862 people, 4,134 blocks and 617,871 choices are left, the numbers of the paper
-  bring exam2    -> data-raw/p4_exam2.csv: experiments 1, 3 and 4. The names of its columns are filled in below after "look exam2", and that change is committed before it runs
+  bring exam2    -> data-raw/p4_exam2.csv: experiments 1, 3 and 4. Needs scipy (~/.venvs/read). Written on December 30, 2026, after "look inside" (output/p4/look_exam2_inside.txt: names of the parts and sizes) and before Test 3 was scored
   list blind     Test 5 (Chavez-Sanchez et al., 2026, Mendeley Data 2pw2m39yct, version 1): the names and sizes of its files, nothing else. Only after everything else is scored. Its download and its reader are written then, in this script,
                  for the choice files alone; the EEG files stay where they are
 The common form: person, options, round, trial, choice (1 to options; empty = missed), outcome (empty = not shown), free (1), left (empty: nobody is told)
 Exam 1: a choice that was not made has no action, or an action outside 0 to 3, and no points. It becomes an empty choice with an empty outcome. Blocks are rounds, in the order of their numbers. The step stops and writes nothing if
              a trial without an action from 0 to 3 has points, if one of the four actions never occurs (then the options may be counted from 1), if a trial has an action but 0 points, or if the points are not the ones
              that the file lists for the chosen option, or it lists none (then we decide what it is, write it here and commit it first)
-Exam 2: every trial must have both, a choice that exists and an outcome, or neither. Every option must be chosen by somebody. How a missed trial is written in the file is filled in at EXAM2 ("missed")
+Exam 2 (Zid et al., 2026, Nature Communications, 10.1038/s41467-026-75773-4): the main trials only; the practice trials are marked in the files or stand apart. The options are counted from 0 in the files. It writes only if every trial
+             has a choice of an option that exists and an outcome of 0 or 1, if the trials stand in the order of their numbers, if the chance of the chosen option is the one that the file lists for that option, and if the people are
+             those of the paper (258, 270 and 50 + 50 + 50)
+             Left out, 1: the authors' own exclusion, as the registration says: people who chose one option in all main trials (Methods: 4, 1 and 3 people, left out of the analyses with models). It writes only if it finds
+             exactly these numbers. So 670 of the 678 people are left
+             Left out, 2: copies. The time stamps of the files repeat in blocks (in the three-option game of experiment 4, 600 of 15,000), so some records stand there twice, perhaps under two names. A record with the same
+             time stamps, or the same choices and outcomes from the first to the last trial, as an earlier one is a copy and is left out: a person must not be judged by a model that was fitted to the same record. It stops if
+             two records share more than 30 time stamps and are no copies
+             Left out, 3: the registration takes first sessions only. If somebody took part twice with the same number of options, the later record is left out. Somebody who took part with different numbers of options is one person
+             in the scoring (script 132 adds up what belongs to one name), so both records get the same name. Names are new numbers; nothing else about a person is read or kept
 Changed December 30, 2026, after the download, when only the form of the file was known (number of rows, columns, sizes of blocks; output/p4/look_exam1.txt) and before Test 1 was scored:
   the block of 50   The public page says that 786 people played one block of 50 trials and then five blocks of 150. The block of 50 was the training block (Methods of the paper) and is not in version 2. The registration takes the older
                     file only if version 2 lacks the 862 people or the columns; it has both, so it is used. This script had stopped there: its check was stricter than the registration
@@ -31,7 +40,7 @@ import collections, csv, datetime, glob, hashlib, importlib.util, os, subprocess
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); RAW = os.path.join(ROOT, "data-raw"); P4 = os.path.join(ROOT, "output", "p4"); LOG = os.path.join(P4, "exam_data.txt")
 s_ = importlib.util.spec_from_file_location("getdata", os.path.join(HERE, "82_get_loss_data.py")); G = importlib.util.module_from_spec(s_); s_.loader.exec_module(G)
 FOLDER = {"exam1": os.path.join(RAW, "eckstein_2026"), "exam2": os.path.join(RAW, "zid_2026")}; COLUMNS = ("person", "options", "round", "trial", "choice", "outcome", "free", "left"); NEW, OLD = "openSourceRawDataset_v2.csv", "openSourceRawDataset.csv"
-EXAM2 = None          # filled in after "look exam2": for each experiment, its file and the names of its columns: {"exp1": dict(file=, person=, trial=, choice=, outcome=, options= a number or a column, first= the code of the first option, people=, and if needed round=, only={column: values}, missed= the values of the choice column that mean "no choice")}
+FOUR = "Experiment4_data/Experiment2/cardBandit{}arm.mat"; EXAM2 = [("experiment 1", "singleiti_202203011023_lightweight.mat", 2, 258), ("experiment 3", "Experiment3_data/volatilityLMH_newstates2025.mat", 3, 270)] + [("experiment 4", FOUR.format(K), K, 50) for K in (2, 3, 4)]; ONE_OPTION = {"experiment 1": 4, "experiment 3": 1, "experiment 4": 3}
 
 def committed(path): f = os.path.relpath(path, ROOT); g = lambda *a: subprocess.run(["git", *a], cwd=ROOT, capture_output=True).returncode == 0; return g("ls-files", "--error-unmatch", f) and g("diff", "--quiet", "HEAD", "--", f)
 def small_law_first():
@@ -203,16 +212,54 @@ def bring1():
     if (len(P), blocks, kept) != (862, 4134, 617871): print("\n".join(lines)); sys.exit("These are not the numbers of the paper. Nothing was written. Show this to Claude.")
     write(list(in_order(P)), "exam1", lines)
 def bring2():
-    if EXAM2 is None: sys.exit('Run "look exam2" first. Then the names of its columns are filled in at EXAM2, and that is committed before this step.')
-    P, lines = {}, []
-    for exp, m in EXAM2.items():
-        n = odd = 0; who, chosen, there = set(), set(), set()
-        with open(os.path.join(FOLDER["exam2"], m["file"]), newline="", encoding="utf-8-sig") as h:
-            for x in csv.DictReader(h):
-                if any(x[k] not in v for k, v in m.get("only", {}).items()): continue
-                K = m["options"] if isinstance(m["options"], int) else int(float(x[m["options"]])); a, y = (None, None) if x[m["choice"]] in m.get("missed", ()) else (number(x[m["choice"]] or ""), number(x[m["outcome"]] or "")); real = a is not None and a - m["first"] in range(K); ok = real and y is not None; w = f"{exp}-{x[m['person']]}"; who.add(w); n += ok; odd += real != (y is not None); there |= {(K, k) for k in range(K)}; ok and chosen.add((K, int(a - m["first"])))
-                P.setdefault(w, {}).setdefault(place(x, m["round"]) if m.get("round") else 1., []).append((place(x, m["trial"]), K, int(a - m["first"]) + 1 if ok else "", f"{y:g}" if ok else ""))
-        lines.append(f"{exp}: {len(who)} people, {n:,} choices; expected {m['people']} people"); len(who) == m["people"] and not odd and chosen == there or sys.exit(lines[-1] + f"; {odd:,} trials have an outcome without a choice that exists, or a choice without an outcome; {len(there - chosen)} options were never chosen by anybody. Nothing was written. Show this to Claude.")
+    import numpy as np, scipy.io
+    def one(v):
+        """The single value in a box of boxes, as scipy gives it."""
+        while isinstance(v, np.ndarray) and v.size == 1: v = v.ravel()[0]
+        return v
+    def real(v): v = one(v); return float(v) if isinstance(v, (int, float, np.number, np.bool_)) and v - v == 0 else None
+    records, lines, bad = [], [], []
+    for exp, file, K, people in EXAM2:
+        T = np.atleast_1d(scipy.io.loadmat(os.path.join(FOLDER["exam2"], file), squeeze_me=True)["trials"]); n = odd = gaps = wrong = unlisted = practice = long_ = short = turned = 0; chosen = set()
+        for x in T:
+            t = np.atleast_1d(one(x["trials"]) if x["trials"].size == 1 else x["trials"])
+            if "practice" in t.dtype.names:
+                kind = [real(v) for v in t["practice"]]; main_ = np.array([k == 0 for k in kind], bool); practice += int((~main_).sum()); t = t[main_]
+                if any(k not in (0, 1) for k in kind): bad.append(f"{exp}, {K} options: a trial is marked neither as practice nor as main")
+            at, c, y = ([real(v) for v in t[k]] for k in ("trial_index", "choice", "reward")); ok = [a is not None and b in range(K) and w in (0, 1) for a, b, w in zip(at, c, y)]; odd += len(ok) - sum(ok); n += len(ok)
+            long_ += len(ok) > 300; short += 300 - len(ok) if len(ok) < 300 else 0
+            if not ok: bad.append(f"{exp}, {K} options: a person without main trials")
+            if not all(ok) or not ok: continue
+            if any(q <= p for p, q in zip(at, at[1:])): bad.append(f"{exp}, {K} options: trials out of order"); continue
+            gaps += int(at[-1] - at[0]) + 1 - len(at); chosen |= set(c)
+            before = None
+            for k, p, v in zip(c, t["p_reward"], t["reward_seed"]): p, v = real(p), [real(q) for q in np.atleast_1d(v)]; turned += None not in v and before is not None and v != before and sorted(v) == sorted(before); before = None if None in v else v; none = p is None or len(v) != K or v[int(k)] is None; unlisted += none; wrong += not none and abs(p - v[int(k)]) > 1e-9
+            records.append(dict(exp=exp, K=K, who=str(one(np.atleast_1d(one(x["header"]) if x["header"].size == 1 else x["header"])["workerid"])).strip(), times=[real(v) for v in t["array_on_t"]], rows=[(a, K, int(k) + 1, f"{v:g}") for a, k, v in zip(at, c, y)]))
+        lines.append(f"{exp}, {K} options: {len(T)} people, {n:,} main trials ({practice:,} practice trials left out); {short:,} trials fewer than 300 for everybody ({gaps:,} of them inside a session: they are not in the file, and no empty trials are put in, because no model learns from a missed trial); for {unlisted:,} trials the file lists no chance of the chosen option; in {turned:,} trials the chances of the options changed places (options that swap places on the screen would do that in half of the trials or more)")
+        for t, stop in ((f"{people} people were expected", len(T) != people), (f"{odd:,} trials without a choice that exists or an outcome of 0 or 1", odd), (f"{wrong:,} trials in which the chance is not the one listed for the chosen option", wrong), (f"for {unlisted:,} of {n:,} trials no chance is listed", unlisted > .01 * n), (f"{long_} people have more than the 300 main trials of the paper", long_), (f"in {turned:,} trials the chances of the options changed places, so the number of an option may be a place on the screen", turned > .2 * n), ("an option was never chosen by anybody", chosen != set(map(float, range(K)))), ("a person has no name", any(r["who"].lower() in ("", "[]", "none", "nan", "na", "null", "anonymous") for r in records if (r["exp"], r["K"]) == (exp, K)))):
+            if stop: bad.append(f"{exp}, {K} options: {t}")
+    alone = lambda r: len({x[2] for x in r["rows"]}) == 1; found = collections.Counter(r["exp"] for r in records if alone(r)); lines.append("chose one option in all main trials, left out as in the paper: " + ", ".join(f"{e} {found[e]} (paper {k})" for e, k in ONE_OPTION.items()))
+    if any(found[e] != k for e, k in ONE_OPTION.items()): bad.append("the numbers of people who chose one option are not those of the paper")
+    keep, copies, by_time = [], collections.Counter(), {}
+    for r in records:          # copies, by content
+        r["rows_"] = (r["K"], tuple(x[2:] for x in r["rows"])); stamps = collections.Counter(by_time[(r["K"], v)] for v in r["times"] if v is not None and (r["K"], v) in by_time); i, shared = stamps.most_common(1)[0] if stamps else (None, 0); same = shared >= .9 * len(r["rows"]) or any(q["rows_"] == r["rows_"] for q in keep if not alone(q))
+        if same: copies[r["exp"], r["K"]] += 1; continue
+        if shared > 30: bad.append(f"{r['exp']}, {r['K']} options: two records share {shared} time stamps and are no copies")
+        for v in r["times"]: by_time.setdefault((r["K"], v), len(keep))
+        keep.append(r)
+    lines.append("copies of a record that stands there already, left out: " + (", ".join(f"{n} in {e} with {K} options" for (e, K), n in copies.items()) or "none")); uses = collections.Counter((r["who"], r["exp"], r["K"]) for r in keep)
+    if max(uses.values(), default=0) > 1: bad.append(f"{sum(n > 1 for n in uses.values())} names stand for several different records of the same experiment and number of options")
+    clock = all(r["times"][0] and r["times"][0] > 1e12 for r in keep); keep = sorted(keep, key=lambda r: r["times"][0]) if clock else keep; P, twice = {}, 0; there = set()
+    for r in keep:
+        again = (r["who"], r["K"]) in there; there.add((r["who"], r["K"])); twice += again
+        if not again and not alone(r): P.setdefault(r["who"], {})[r["K"]] = r["rows"]
+    if twice and not clock: bad.append(f"{twice} people took part before with the same number of options, and the files do not say when")
+    few = [(w, K) for w, b in P.items() for K, t in b.items() if len(t) < 240]
+    for w, K in few: del P[w][K]
+    P = {w: b for w, b in P.items() if b}; lines.append(f"fewer than 80% of the 300 main trials, left out as registered: {len(few)}")
+    if twice > 10: bad.append(f"{twice} people took part before with the same number of options: too many to be true")
+    lines.append(f"{twice} records of people who had taken part before with the same number of options, left out (the order is {'that of the clock' if clock else 'that of the experiments in the paper'}); {sum(len(b) > 1 for b in P.values())} people took part with several numbers of options"); lines.append(f"left: {len(P)} people, " + ", ".join(f"{sum(K in b for b in P.values())} with {K} options" for K in (2, 3, 4)) + f", {sum(len(t) for b in P.values() for t in b.values()):,} choices")
+    if bad: print("\n".join(lines)); sys.exit("Nothing was written: " + "; ".join(dict.fromkeys(bad)) + ". Show this to Claude. The decision goes into this script and is committed before the step runs again.")
     write(list(in_order(P)), "exam2", lines)
 def main():
     a = sys.argv[1:]
