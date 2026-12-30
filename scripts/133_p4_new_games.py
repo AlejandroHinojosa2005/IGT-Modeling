@@ -19,17 +19,21 @@ Exam 1: a choice that was not made has no action, or an action outside 0 to 3, a
 Exam 2 (Zid et al., 2026, Nature Communications, 10.1038/s41467-026-75773-4): the main trials only; the practice trials are marked in the files or stand apart. The options are counted from 0 in the files. It writes only if every trial
              has a choice of an option that exists and an outcome of 0 or 1, if the trials stand in the order of their numbers, if the chance of the chosen option is the one that the file lists for that option, and if the people are
              those of the paper (258, 270 and 50 + 50 + 50)
-             Left out, 1: the authors' own exclusion, as the registration says: people who chose one option in all main trials (Methods: 4, 1 and 3 people, left out of the analyses with models). It writes only if it finds
-             exactly these numbers. So 670 of the 678 people are left
+             Left out, 1: the authors' own exclusion, as the registration says: people who chose one option in all main trials (Methods: 4, 1 and 3 people, left out of the analyses with models). In the files it is 4, 1 and 1
+             (or more, if a record out of order was one of them); the rule is applied as it is written in the paper, and both numbers are printed
              Left out, 2: copies. The time stamps of the files repeat in blocks (in the three-option game of experiment 4, 600 of 15,000), so some records stand there twice, perhaps under two names. A record with the same
              time stamps, or the same choices and outcomes from the first to the last trial, as an earlier one is a copy and is left out: a person must not be judged by a model that was fitted to the same record. It stops if
              two records share more than 30 time stamps and are no copies
-             Left out, 3: the registration takes first sessions only. If somebody took part twice with the same number of options, the later record is left out. Somebody who took part with different numbers of options is one person
+             Out of order: in some records the numbers of the trials do not rise. Then rows that stand twice (same number, same time stamp) are left out, and the clock gives the order. If the numbers still do not rise, the record
+             is no single session and is left out. It stops if there are more than three of those
+             Left out, 3: the registration takes first sessions only. If somebody took part twice with the same number of options, the later record is left out (the clock says which). Somebody who took part with different numbers of options is one person
              in the scoring (script 132 adds up what belongs to one name), so both records get the same name. Names are new numbers; nothing else about a person is read or kept
 Changed December 30, 2026, after the download, when only the form of the file was known (number of rows, columns, sizes of blocks; output/p4/look_exam1.txt) and before Test 1 was scored:
   the block of 50   The public page says that 786 people played one block of 50 trials and then five blocks of 150. The block of 50 was the training block (Methods of the paper) and is not in version 2. The registration takes the older
                     file only if version 2 lacks the 862 people or the columns; it has both, so it is used. This script had stopped there: its check was stricter than the registration
   24 blocks         The first version of this script did not know the authors' exclusion of blocks, which stands in the Methods. The registration says that published exclusions come first
+  exam 2 stopped    The first run of "bring exam2" stopped on December 30, 2026, 14:35 (logs of the queue, away_3): records out of order, 6 people who played the same game twice, and 1 person in experiment 4 who chose one option, where the
+                    paper has 3. The rules for the first two were added after that. Nothing about choices was seen apart from the number of people who chose one option
   seen too early    Before it stopped, it printed how often each of the four options was chosen in the whole file. Nobody asked for that, and it was seen before Test 1 was scored; the paper says so. It no longer prints it
                     (outside audit, Gemini)
 Every download is logged with date, size and SHA-256 in data-raw/download_log.txt and in output/p4/exam_data.txt, which is committed.
@@ -218,7 +222,8 @@ def bring2():
         while isinstance(v, np.ndarray) and v.size == 1: v = v.ravel()[0]
         return v
     def real(v): v = one(v); return float(v) if isinstance(v, (int, float, np.number, np.bool_)) and v - v == 0 else None
-    records, lines, bad = [], [], []
+    rising = lambda a: all(q > p for p, q in zip(a, a[1:])); name_ = lambda x: str(one(np.atleast_1d(one(x["header"]) if x["header"].size == 1 else x["header"])["workerid"])).strip(); back = 0
+    records, lines, bad, order, broken = [], [], [], [], 0
     for exp, file, K, people in EXAM2:
         T = np.atleast_1d(scipy.io.loadmat(os.path.join(FOLDER["exam2"], file), squeeze_me=True)["trials"]); n = odd = gaps = wrong = unlisted = practice = long_ = short = turned = 0; chosen = set()
         for x in T:
@@ -227,32 +232,42 @@ def bring2():
                 kind = [real(v) for v in t["practice"]]; main_ = np.array([k == 0 for k in kind], bool); practice += int((~main_).sum()); t = t[main_]
                 if any(k not in (0, 1) for k in kind): bad.append(f"{exp}, {K} options: a trial is marked neither as practice nor as main")
             at, c, y = ([real(v) for v in t[k]] for k in ("trial_index", "choice", "reward")); ok = [a is not None and b in range(K) and w in (0, 1) for a, b, w in zip(at, c, y)]; odd += len(ok) - sum(ok); n += len(ok)
-            long_ += len(ok) > 300; short += 300 - len(ok) if len(ok) < 300 else 0
             if not ok: bad.append(f"{exp}, {K} options: a person without main trials")
             if not all(ok) or not ok: continue
-            if any(q <= p for p, q in zip(at, at[1:])): bad.append(f"{exp}, {K} options: trials out of order"); continue
-            gaps += int(at[-1] - at[0]) + 1 - len(at); chosen |= set(c)
+            stamp = [real(v) for v in t["array_on_t"]]
+            if not rising(at):          # out of order: the clock decides
+                there_ = set(); way = [i for i, q in enumerate(zip(at, stamp, c, y)) if q[1] is None or q not in there_ and not there_.add(q)]; twice_ = len(at) - len(way); way = way if rising([at[i] for i in way]) else sorted(way, key=lambda i: stamp[i]) if None not in stamp else way; fine = rising([at[i] for i in way])
+                order.append(f"{exp}, {K} options: {len(at)} rows, {len(set(at))} different trial numbers, {len(set(stamp))} different time stamps, {twice_} rows that stand twice: " + ("put in order (rows that stand twice left out, then the clock)" if fine else "no order can be found, left out")); broken += not fine
+                if not fine: records.append(dict(exp=exp, K=K, who=name_(x), times=[min(v for v in stamp if v is not None)] if any(v is not None for v in stamp) else [None], rows=None)); continue
+                t = t[way]; at, c, y = ([real(v) for v in t[k]] for k in ("trial_index", "choice", "reward")); stamp = [real(v) for v in t["array_on_t"]]
+            long_ += len(at) > 300; short += max(300 - len(at), 0); back += any(None in (p, q) or q < p for p, q in zip(stamp, stamp[1:])); gaps += int(at[-1] - at[0]) + 1 - len(at); chosen |= set(c)
             before = None
             for k, p, v in zip(c, t["p_reward"], t["reward_seed"]): p, v = real(p), [real(q) for q in np.atleast_1d(v)]; turned += None not in v and before is not None and v != before and sorted(v) == sorted(before); before = None if None in v else v; none = p is None or len(v) != K or v[int(k)] is None; unlisted += none; wrong += not none and abs(p - v[int(k)]) > 1e-9
-            records.append(dict(exp=exp, K=K, who=str(one(np.atleast_1d(one(x["header"]) if x["header"].size == 1 else x["header"])["workerid"])).strip(), times=[real(v) for v in t["array_on_t"]], rows=[(a, K, int(k) + 1, f"{v:g}") for a, k, v in zip(at, c, y)]))
+            records.append(dict(exp=exp, K=K, who=name_(x), times=stamp, rows=[(a, K, int(k) + 1, f"{v:g}") for a, k, v in zip(at, c, y)]))
         lines.append(f"{exp}, {K} options: {len(T)} people, {n:,} main trials ({practice:,} practice trials left out); {short:,} trials fewer than 300 for everybody ({gaps:,} of them inside a session: they are not in the file, and no empty trials are put in, because no model learns from a missed trial); for {unlisted:,} trials the file lists no chance of the chosen option; in {turned:,} trials the chances of the options changed places (options that swap places on the screen would do that in half of the trials or more)")
         for t, stop in ((f"{people} people were expected", len(T) != people), (f"{odd:,} trials without a choice that exists or an outcome of 0 or 1", odd), (f"{wrong:,} trials in which the chance is not the one listed for the chosen option", wrong), (f"for {unlisted:,} of {n:,} trials no chance is listed", unlisted > .01 * n), (f"{long_} people have more than the 300 main trials of the paper", long_), (f"in {turned:,} trials the chances of the options changed places, so the number of an option may be a place on the screen", turned > .2 * n), ("an option was never chosen by anybody", chosen != set(map(float, range(K)))), ("a person has no name", any(r["who"].lower() in ("", "[]", "none", "nan", "na", "null", "anonymous") for r in records if (r["exp"], r["K"]) == (exp, K)))):
             if stop: bad.append(f"{exp}, {K} options: {t}")
-    alone = lambda r: len({x[2] for x in r["rows"]}) == 1; found = collections.Counter(r["exp"] for r in records if alone(r)); lines.append("chose one option in all main trials, left out as in the paper: " + ", ".join(f"{e} {found[e]} (paper {k})" for e, k in ONE_OPTION.items()))
-    if any(found[e] != k for e, k in ONE_OPTION.items()): bad.append("the numbers of people who chose one option are not those of the paper")
+    alone = lambda r: r["rows"] is not None and len({x[2] for x in r["rows"]}) == 1; found = collections.Counter(r["exp"] for r in records if alone(r)); lines.append("chose one option in all main trials, left out as in the paper: " + ", ".join(f"{e} {found[e]} (paper {k})" for e, k in ONE_OPTION.items()))
+    lines += [f"trials out of order in one record. {q}" for q in order]
+    if broken > 3: bad.append(f"{broken} records in which no order can be found")
     keep, copies, by_time = [], collections.Counter(), {}
     for r in records:          # copies, by content
-        r["rows_"] = (r["K"], tuple(x[2:] for x in r["rows"])); stamps = collections.Counter(by_time[(r["K"], v)] for v in r["times"] if v is not None and (r["K"], v) in by_time); i, shared = stamps.most_common(1)[0] if stamps else (None, 0); same = shared >= .9 * len(r["rows"]) or any(q["rows_"] == r["rows_"] for q in keep if not alone(q))
+        if r["rows"] is None: keep.append({**r, "rows_": None}); continue
+        r["rows_"] = (r["K"], tuple(x[2:] for x in r["rows"])); stamps = collections.Counter(by_time[(r["K"], v)] for v in r["times"] if v is not None and (r["K"], v) in by_time); i, shared = stamps.most_common(1)[0] if stamps else (None, 0); same = shared >= .9 * len(r["rows"]) or any(q["rows_"] == r["rows_"] for q in keep if q["rows"] is not None and not alone(q))
         if same: copies[r["exp"], r["K"]] += 1; continue
         if shared > 30: bad.append(f"{r['exp']}, {r['K']} options: two records share {shared} time stamps and are no copies")
         for v in r["times"]: by_time.setdefault((r["K"], v), len(keep))
         keep.append(r)
     lines.append("copies of a record that stands there already, left out: " + (", ".join(f"{n} in {e} with {K} options" for (e, K), n in copies.items()) or "none")); uses = collections.Counter((r["who"], r["exp"], r["K"]) for r in keep)
-    if max(uses.values(), default=0) > 1: bad.append(f"{sum(n > 1 for n in uses.values())} names stand for several different records of the same experiment and number of options")
+    lines.append(f"{sum(n > 1 for n in uses.values())} people played the same game of one experiment more than once (counted among the records of people who had taken part before)")
+    spans = {}; [spans.setdefault((r["who"], r["K"]), []).append((min(v for v in r["times"] if v is not None), max(v for v in r["times"] if v is not None))) for r in keep if any(v is not None for v in r["times"])]; pairs = [(a, b) for q in map(sorted, spans.values()) for a, b in zip(q, q[1:])]
+    lines.append(f"of the {len(pairs)} pairs of sessions of one person with the same number of options, {sum(b[0] < a[1] for a, b in pairs)} overlap in time; {back} records whose numbers rise have a clock that goes back or is missing")
+    if sum(b[0] < a[1] for a, b in pairs) > 2 or back > 3: bad.append("too many sessions of one name overlap in time, or too many clocks go back")
+    if max(uses.values(), default=0) > 3: bad.append("one name stands for more than three records of the same game: is it a name?")
     clock = all(r["times"][0] and r["times"][0] > 1e12 for r in keep); keep = sorted(keep, key=lambda r: r["times"][0]) if clock else keep; P, twice = {}, 0; there = set()
     for r in keep:
         again = (r["who"], r["K"]) in there; there.add((r["who"], r["K"])); twice += again
-        if not again and not alone(r): P.setdefault(r["who"], {})[r["K"]] = r["rows"]
+        if not again and r["rows"] is not None and not alone(r): P.setdefault(r["who"], {})[r["K"]] = r["rows"]
     if twice and not clock: bad.append(f"{twice} people took part before with the same number of options, and the files do not say when")
     few = [(w, K) for w, b in P.items() for K, t in b.items() if len(t) < 240]
     for w, K in few: del P[w][K]
