@@ -1,0 +1,66 @@
+Paper 4, exploratory: how small can the law get? 2026-12-30 11:28. Training people to fit, validation people to judge; test people were not read, and nothing was scored before.
+1194 smaller forms were tried.
+
+One set of numbers for all six games: share of what our network predicts above chance
+  numbers  step                                                                    bahrami     restless    two-armed      horizon          fan  four-losses     mean
+      303  the law, as it is registered                                              93.9%        96.9%        90.1%        96.4%        96.1%        93.5%    94.5%
+      303  the law, fitted longer                                                    94.0%        96.5%        90.8%        96.5%        96.2%        93.9%    94.7%
+      279  the same for all kinds: the last three outcomes                           94.1%        96.6%        90.9%        96.5%        96.3%        94.0%    94.7%
+      276  the last three outcomes: without "gain"                                   94.2%        96.6%        91.1%        96.6%        96.3%        93.8%    94.8%
+      272  the same for all kinds: how the gears change                              94.4%        96.6%        91.2%        96.5%        96.4%        94.2%    94.9%
+      269  the last three outcomes: without "loss"                                   94.4%        96.6%        91.2%        96.5%        96.5%        94.3%    94.9%
+      267  the same for all kinds: the pace of momentum                              94.3%        96.6%        91.5%        96.7%        96.4%        94.3%    95.0%
+      265  the same for all kinds: the pace of routes                                94.3%        96.6%        91.6%        96.8%        96.4%        94.4%    95.0%
+      253  what an outcome adds: without "won or lost"                               94.1%        96.7%        91.4%        96.4%        96.5%        94.5%    94.9%
+      251  the same for all kinds: the pull of momentum                              93.5%        97.0%        91.5%        96.4%        96.5%        94.9%    95.0%
+      239  what it adds to an option not chosen: without "won or lost"               93.2%        96.8%        91.1%        96.4%        96.5%        95.0%    94.8%
+      236  the last three outcomes: without "won or lost"                            93.2%        96.8%        91.1%        96.5%        96.4%        95.5%    94.9%
+      234  the same for all kinds: the pull of the second gear                       93.2%        96.8%        91.2%        96.6%        96.1%        95.4%    94.9%
+      216  one unit of the bend less (unit 1)                                        93.2%        96.7%        90.7%        96.5%        96.1%        95.6%    94.8%
+      204  how the speed follows the outcome: without "gain"                         93.0%        96.9%        90.3%        96.3%        96.2%        95.4%    94.7%
+      192  how the speed follows the outcome: without "won or lost"                  93.0%        97.1%        90.4%        96.4%        96.3%        94.5%    94.6%
+      176  the same for all kinds: how the speed follows the outcome                 92.9%        97.1%        90.8%        96.4%        96.2%        94.7%    94.7%
+      172  how the speed follows the outcome: without "loss"                         92.8%        96.9%        90.5%        96.5%        96.4%        94.6%    94.6%
+      154  one unit of the bend less (unit 3)                                        92.4%        96.8%        90.6%        96.7%        96.1%        93.1%    94.3%
+      134  the same for all kinds: copy 2                                            92.3%        96.3%        90.5%        96.4%        96.4%        92.9%    94.1%
+      132  the same for all kinds: the pull of routes                                92.1%        96.3%        90.9%        96.4%        96.4%        92.8%    94.2%   <- THE SMALL LAW
+       97  one kind less (44% of the players)                                        92.3%        96.0%        90.5%        96.3%        96.5%        90.6%    93.7%
+       96  replaying one outcome less (only the last 2)                              92.5%        96.1%        90.8%        96.2%        96.1%        91.0%    93.8%
+       86  the same for all kinds: copy 1                                            92.0%        96.0%        91.1%        96.0%        96.3%        90.2%    93.6%
+       85  replaying one outcome less (only the last 1)                              92.0%        95.8%        91.2%        96.2%        96.3%        90.2%    93.6%
+
+A GAME THAT IT HAS NEVER MET (fitted to the other five)
+                                                                            bahrami     restless    two-armed      horizon          fan  four-losses
+  the law, 303 numbers, as script 129 had it (two fits)                       90.9%        92.9%        75.0%        94.6%        89.9%        64.3%
+  the law, 303 numbers, with the same four fits as the small law              89.6%        93.3%        75.0%        94.2%        89.3%        64.7%
+  the small law, 132 numbers                                                  89.8%        93.4%        78.7%        93.8%        90.8%        55.2%
+  means: the law 84.3%, the small law 83.6%
+  the small law against the law, never met: z (above 0: better)                +0.6         +0.3         +5.8         -1.9         +5.4         -3.2
+  the same, one set for all six games, against the registered law: z           -6.3         -2.0         +1.9         +0.1         +2.1         -0.7
+
+THE VERDICTS
+  1 THE SMALL LAW HAS 132 NUMBERS, from 303: mean 94.2%; the full version, fitted longer, 94.7%; the registered law 94.5%. Largest loss in a game 2.0 points
+  2 IT TRAVELS AS WELL: never met 83.6% against 84.3%
+  3 It is frozen and goes along in Tests 1 to 4, described. The law of the registration stays the law
+
+The small law
+  kinds of player: 44%, 44%, 12%; each has 34 numbers of its own; 24 are the same for everybody; 41 of the 99 are gone
+  copies of the memory: 4 of 4; units of the bend: 2 of 4; outcomes replayed: 3 of 3
+  what an outcome adds                          9 own, 3 shared, 4 gone
+  speed of a chosen option                      3 own, 1 shared, 0 gone
+  speed of an option not chosen                 3 own, 1 shared, 0 gone
+  what an outcome adds to options not chosen    9 own, 3 shared, 4 gone
+  how the speed follows the outcome             0 own, 4 shared, 12 gone
+  the bend                                      10 own, 2 shared, 12 gone
+  the last three outcomes                       0 own, 3 shared, 9 gone
+  the pull of momentum                          0 own, 1 shared, 0 gone
+  the pace of momentum                          0 own, 1 shared, 0 gone
+  the pull of the second gear                   0 own, 1 shared, 0 gone
+  how the gears change                          0 own, 2 shared, 0 gone
+  the pull of routes                            0 own, 1 shared, 0 gone
+  the pace of routes                            0 own, 1 shared, 0 gone
+  the yardstick at the start: 27.7 outcomes, level +1.27, spread 0.75
+
+Frozen: output/p4/small_law/small_law.pkl, SHA-256 528fc9805983f92e3d2e95bd888deb6c364d1c6a84b7707541fa698307c01223
+
+151 minutes.

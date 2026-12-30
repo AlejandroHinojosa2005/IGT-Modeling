@@ -1,0 +1,29 @@
+PASS  as a table, with its copies in a new order, it is still the law: 303 numbers, largest difference 0e+00
+PASS  numbers that are shared or gone are really not used, and script 129's code plays the small forms the same (69 first steps; largest difference 0e+00)
+PASS  what is no longer counted did nothing (largest difference 2e-14)
+  the way: 303 (103.0%), 203 (103.4%), 167 (103.5%), 149 (103.8%), 133 (104.0%), 125 (104.1%), 122 (104.3%), 121 (104.3%), 115 (104.3%), 109 (104.5%), 104 (104.6%), 79 (104.7%), 76 (104.7%), 72 (104.7%), 66 (104.8%), 62 (104.8%), 58 (104.7%), 55 (104.8%), 51 (104.8%), 47 (104.8%), 45 (104.8%), 42 (104.8%), 38 (104.8%), 37 (104.8%), 29 (104.4%), 19 (103.7%), 18 (103.7%), 17 (103.7%), 16 (103.6%), 15 (103.6%), 13 (103.0%), 9 (99.3%)
+PASS  the small law has 13 numbers (the players' own rule 14, the start 303) and keeps 102.8% of what that rule predicts, on 200 players who chose nothing here (103.0% on those who chose the steps)
+PASS  most of what the players do not use is gone
+PASS  momentum, which the players use, is still there
+
+The law that was found
+  kinds of player: 63%, 37%; each has 2 numbers of its own; 4 are the same for everybody; 93 of the 99 are gone
+  copies of the memory: 1 of 4; units of the bend: 0 of 4; outcomes replayed: 0 of 3
+  what an outcome adds                          0 own, 2 shared, 14 gone
+  speed of a chosen option                      1 own, 0 shared, 3 gone
+  speed of an option not chosen                 0 own, 1 shared, 3 gone
+  what an outcome adds to options not chosen    gone
+  how the speed follows the outcome             gone
+  the bend                                      gone
+  the last three outcomes                       gone
+  the pull of momentum                          0 own, 1 shared, 0 gone
+  the pace of momentum                          1 own, 0 shared, 0 gone
+  the pull of the second gear                   gone
+  how the gears change                          gone
+  the pull of routes                            gone
+  the pace of routes                            gone
+  the yardstick at the start: 27.2 outcomes, level +0.76, spread 0.65
+
+ALL CHECKS PASSED
+
+23 minutes.
