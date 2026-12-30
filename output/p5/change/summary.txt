@@ -1,0 +1,197 @@
+Paper 5: how much must one person change before a game can see it? 2026-12-30 00:10. Simulated players only
+People for each of five rules: calm 300, main 300, guess .5 200, guess .9 200, true .5 200, true .9 200, mixed 200, practice 200, stranger 100
+Schedules: days x picks before, and as many after. One unit = one standard deviation of the differences between people. Limits come from one half of the people, results from the other half, both ways
+
+1. MAIN WORLD: people wobble (days that are far apart correlate .7), the reader assumes .7
+                            MDC80, middle  settings with   found, setting known (units)
+                          of all settings  MDC80 up to 4    0.5      1    1.5      2      3      4   unchanged  | not known: 1 right one     2 right one  two change one of them
+  IGT, 1 x 200                more than 4            27%     8%    13%    24%    35%    50%    56%        5.5%              8%       43%   18%       73%         10%         63%
+  Soochow, 1 x 200            more than 4            24%     8%    16%    27%    41%    59%    63%        5.5%              9%       49%   22%       76%         12%         65%
+  Drifting bandit, 1 x 200    more than 4             0%     7%    10%    15%    20%    28%    32%        5.5%              7%       33%   12%       52%          8%         51%
+  Tuned Decks, 1 x 200        more than 4            39%     9%    18%    31%    46%    64%    68%        5.7%             10%       51%   27%       81%         15%         74%
+  IGT, 4 x 50                 more than 4            30%     9%    20%    35%    48%    60%    64%        5.5%             13%       56%   33%       84%         19%         76%
+  IGT, 8 x 25                 more than 4            30%    11%    26%    41%    53%    63%    66%        5.5%             18%       62%   42%       83%         26%         76%
+  IGT, 8 x 100                more than 4            45%    14%    34%    54%    67%    74%    76%        5.5%             19%       72%   49%       89%         29%         84%
+  Tuned Decks, 4 x 50         more than 4            36%    10%    25%    43%    56%    69%    72%        5.7%             14%       62%   38%       88%         22%         78%
+  Tuned Decks, 8 x 25         more than 4            45%    13%    30%    48%    62%    71%    74%        5.8%             19%       70%   48%       89%         28%         82%
+  Tuned Decks, 8 x 100                3.0            52%    13%    32%    55%    69%    77%    79%        5.7%             20%       74%   55%       93%         30%         87%
+  a perfect game, 1 day               2.0                   11%    29%    56%    80%    99%   100%        5.0%   (MDC80 2.0 if the days lie so far apart that moods are forgotten)
+  a perfect game, 4 days              1.5                   16%    47%    81%    96%   100%   100%        5.0%   (MDC80 1.1 if the days lie so far apart that moods are forgotten)
+  a perfect game, 8 days              1.2                   22%    66%    95%   100%   100%   100%        5.0%   (MDC80 0.8 if the days lie so far apart that moods are forgotten)
+
+2. CALM: nothing moves but the treated setting
+                            MDC80, middle  settings with   found, setting known (units)
+                          of all settings  MDC80 up to 4    0.5      1    1.5      2      3      4   unchanged  | not known: 1 right one     2 right one  two change one of them
+  IGT, 1 x 200                        3.0            55%    30%    52%    63%    69%    74%    76%        5.6%             44%       77%   63%       86%         63%         82%
+  Soochow, 1 x 200                    1.7            61%    38%    62%    73%    78%    82%    83%        5.6%             55%       83%   74%       91%         72%         85%
+  Drifting bandit, 1 x 200    more than 4            24%    23%    37%    46%    50%    54%    56%        5.4%             33%       58%   45%       70%         49%         65%
+  Tuned Decks, 1 x 200                1.5            67%    39%    66%    76%    81%    84%    85%        5.5%             60%       86%   77%       92%         78%         87%
+  IGT, 4 x 50                         3.1            52%    33%    55%    66%    71%    76%    78%        5.6%             48%       78%   66%       88%         68%         83%
+  IGT, 8 x 25                 more than 4            48%    32%    55%    66%    72%    76%    78%        5.9%             48%       81%   65%       88%         67%         83%
+  IGT, 8 x 100                        1.3            76%    55%    75%    82%    85%    87%    88%        5.6%             66%       90%   79%       95%         84%         91%
+  Tuned Decks, 4 x 50                 1.8            70%    40%    66%    77%    81%    84%    85%        5.5%             58%       86%   76%       93%         76%         88%
+  Tuned Decks, 8 x 25                 1.9            70%    40%    67%    77%    81%    84%    85%        5.6%             58%       86%   76%       93%         76%         87%
+  Tuned Decks, 8 x 100                0.8            88%    67%    84%    88%    90%    91%    92%        5.5%             78%       94%   87%       96%         93%         92%
+
+3. WHAT IF THE READER IS WRONG ABOUT THE WOBBLE, IF PEOPLE DIFFER IN IT, OR IF THEY LEARN THE GAME? (own limits)
+                            MDC80, middle  settings with   found, setting known (units)
+                          of all settings  MDC80 up to 4    0.5      1    1.5      2      3      4   unchanged  | not known: 1 right one     2 right one  two change one of them
+  IGT 1x200, main             more than 4            27%     8%    13%    24%    35%    50%    56%        5.5%              8%       43%   18%       73%         10%         63%
+  IGT 1x200, guess .5         more than 4            24%     8%    15%    24%    34%    51%    58%        6.4%              8%       41%   17%       72%         10%         64%
+  IGT 1x200, guess .9         more than 4             9%     9%    15%    26%    36%    49%    55%        5.9%             10%       48%   21%       73%         13%         66%
+  IGT 1x200, true .5          more than 4            15%     8%    13%    21%    29%    43%    51%        5.8%              8%       41%   16%       63%         11%         62%
+  IGT 1x200, true .9          more than 4            33%     9%    20%    36%    50%    62%    66%        5.9%             11%       45%   29%       79%         14%         67%
+  IGT 1x200, mixed            more than 4            24%     8%    16%    27%    37%    53%    58%        5.9%              9%       42%   22%       75%         13%         63%
+  IGT 1x200, practice         more than 4            18%     8%    13%    22%    32%    47%    54%        5.7%              8%       40%   17%       71%         11%         58%
+  IGT 8x25, main              more than 4            30%    11%    26%    41%    53%    63%    66%        5.5%             18%       62%   42%       83%         26%         76%
+  IGT 8x25, guess .5          more than 4            33%    11%    25%    41%    52%    62%    66%        5.7%             13%       66%   36%       86%         21%         79%
+  IGT 8x25, guess .9          more than 4            33%    12%    26%    41%    52%    62%    66%        5.8%             17%       66%   37%       84%         26%         78%
+  IGT 8x25, true .5           more than 4            27%    10%    21%    35%    47%    59%    64%        5.8%             13%       58%   32%       84%         20%         78%
+  IGT 8x25, true .9           more than 4            39%    16%    37%    53%    61%    68%    70%        6.0%             25%       70%   51%       87%         37%         81%
+  IGT 8x25, mixed             more than 4            33%    12%    26%    43%    53%    63%    66%        5.8%             17%       65%   41%       84%         26%         79%
+  IGT 8x25, practice          more than 4            30%    10%    20%    34%    47%    58%    61%        6.3%             13%       57%   32%       81%         20%         76%
+  Tuned 1x200, main           more than 4            39%     9%    18%    31%    46%    64%    68%        5.7%             10%       51%   27%       81%         15%         74%
+  Tuned 1x200, guess .5       more than 4            36%     9%    17%    30%    44%    63%    69%        6.1%             12%       48%   27%       77%         15%         67%
+  Tuned 1x200, guess .9       more than 4            24%     8%    17%    31%    44%    60%    66%        6.0%             10%       53%   24%       82%         13%         74%
+  Tuned 1x200, true .5        more than 4            24%     8%    15%    23%    36%    55%    62%        5.7%              8%       47%   18%       76%         11%         68%
+  Tuned 1x200, true .9                4.0            52%    11%    25%    46%    62%    74%    76%        5.8%             19%       56%   49%       86%         27%         76%
+  Tuned 1x200, mixed          more than 4            39%     9%    17%    31%    47%    64%    69%        6.0%             11%       47%   28%       81%         15%         67%
+  Tuned 1x200, practice       more than 4            33%     8%    15%    27%    40%    59%    65%        5.5%              9%       48%   22%       79%         12%         68%
+  Tuned 8x25, main            more than 4            45%    13%    30%    48%    62%    71%    74%        5.8%             19%       70%   48%       89%         28%         82%
+  Tuned 8x25, guess .5        more than 4            48%    12%    29%    48%    61%    70%    73%        5.8%             19%       67%   47%       88%         27%         80%
+  Tuned 8x25, guess .9        more than 4            45%    13%    30%    49%    61%    71%    73%        5.6%             20%       71%   49%       88%         32%         80%
+  Tuned 8x25, true .5         more than 4            36%    10%    24%    41%    55%    68%    70%        5.6%             14%       63%   37%       87%         21%         78%
+  Tuned 8x25, true .9                 3.8            52%    16%    41%    59%    69%    74%    77%        6.3%             26%       77%   58%       91%         40%         84%
+  Tuned 8x25, mixed           more than 4            39%    12%    30%    49%    61%    70%    73%        5.7%             17%       70%   44%       88%         26%         82%
+  Tuned 8x25, practice        more than 4            45%    12%    25%    42%    54%    67%    71%        5.8%             16%       62%   40%       87%         25%         80%
+
+4. UNCHANGED PEOPLE CALLED CHANGED (known setting), by where the limit comes from
+                                       own group  borrowed from main  book, 1.96
+  IGT, 1 x 200, main                        5.5%                5.5%        4.6%
+  IGT, 1 x 200, guess .5                    6.4%                   -        3.1%
+  IGT, 1 x 200, guess .9                    5.9%                   -       11.5%
+  IGT, 1 x 200, true .5                     5.8%                7.6%        6.5%
+  IGT, 1 x 200, true .9                     5.9%                2.6%        2.1%
+  IGT, 1 x 200, mixed                       5.9%                4.8%        4.2%
+  IGT, 1 x 200, practice                    5.7%                6.9%        5.7%
+  IGT, 8 x 25, main                         5.5%                5.5%        8.5%
+  IGT, 8 x 25, guess .5                     5.7%                   -        6.0%
+  IGT, 8 x 25, guess .9                     5.8%                   -       15.8%
+  IGT, 8 x 25, true .5                      5.8%                7.9%       10.7%
+  IGT, 8 x 25, true .9                      6.0%                2.6%        4.1%
+  IGT, 8 x 25, mixed                        5.8%                5.2%        7.7%
+  IGT, 8 x 25, practice                     6.3%                8.5%       12.2%
+  Tuned Decks, 1 x 200, main                5.7%                5.7%        4.2%
+  Tuned Decks, 1 x 200, guess .5            6.1%                   -        2.6%
+  Tuned Decks, 1 x 200, guess .9            6.0%                   -       14.1%
+  Tuned Decks, 1 x 200, true .5             5.7%                9.0%        7.1%
+  Tuned Decks, 1 x 200, true .9             5.8%                1.9%        1.0%
+  Tuned Decks, 1 x 200, mixed               6.0%                5.6%        4.1%
+  Tuned Decks, 1 x 200, practice            5.5%                7.0%        5.5%
+  Tuned Decks, 8 x 25, main                 5.8%                5.8%        9.5%
+  Tuned Decks, 8 x 25, guess .5             5.8%                   -        6.4%
+  Tuned Decks, 8 x 25, guess .9             5.6%                   -       18.2%
+  Tuned Decks, 8 x 25, true .5              5.6%                8.5%       13.1%
+  Tuned Decks, 8 x 25, true .9              6.3%                2.7%        4.8%
+  Tuned Decks, 8 x 25, mixed                5.7%                5.5%        8.9%
+  Tuned Decks, 8 x 25, practice             5.8%                8.3%       12.9%
+  mixed people, own limits: called changed, the most wobbly third and the calmest third: IGT, 1 x 200 7.5% and 4.1%; IGT, 8 x 25 6.9% and 4.4%; Tuned Decks, 1 x 200 8.9% and 3.2%; Tuned Decks, 8 x 25 7.6% and 3.9%
+
+5. DECISIONS
+  rule 1, FAIR: YES (own limits: 5.4% to 6.4%; must be 3 to 7%)
+  rule 2, GAME: Tuned Decks, 1 x 200 finds +3.6% more changes of 1 unit than the IGT, z = 5.7, more under 5 of 5 rules -> BETTER THAN THE IGT. (calm, described: +14.3%, z = 17.2)
+  rule 3, DAYS: 8 x 25 against 1 x 200: IGT +12.2% (z = 22.8); Tuned Decks +12.0% (z = 20.1) -> SPREADING THE PICKS HELPS
+  rule 4, GUESS: with own limits a wrong guess finds at worst -2.2% changes of 1 unit (guess .5, IGT, 8 x 25) -> A WRONG GUESS IS HARMLESS
+  borrowed limits: at most 9.0% of unchanged people called changed (true .5, Tuned Decks, 1 x 200) -> LIMITS TRAVEL; the book limit: at most 18.2% (guess .9, Tuned Decks, 8 x 25) -> THE BOOK LIMIT DOES NOT WORK
+  rule 5, STRANGERS: people who follow another rule than the reader thinks
+  IGT, 1 x 200            unchanged, called changed: 7.8% (known setting; worst rule 10.2%), 13.0% (search; worst 19.0%) -> NOT SAFE; a change of 1 unit found by search: 19%
+  Soochow, 1 x 200        unchanged, called changed: 7.8% (known setting; worst rule 10.6%), 13.2% (search; worst 23.0%) -> NOT SAFE; a change of 1 unit found by search: 19%
+  Drifting bandit, 1 x 200unchanged, called changed: 6.7% (known setting; worst rule 8.4%), 6.8% (search; worst 12.0%) -> SAFE; a change of 1 unit found by search: 10%
+  Tuned Decks, 1 x 200    unchanged, called changed: 8.5% (known setting; worst rule 16.1%), 20.0% (search; worst 36.0%) -> NOT SAFE; a change of 1 unit found by search: 23%
+
+6. MDC80 OF EVERY SETTING, in units (main; - means more than 4). Last two columns: how much one unit changes the play (log-chance lost per pick, x 1000) in the IGT and in Tuned Decks
+                                 IGT 1x200   Soochow 1x200  Drifting 1x200     Tuned 1x200        IGT 4x50        IGT 8x25       IGT 8x100      Tuned 4x50      Tuned 8x25     Tuned 8x100      IGT   Tuned
+  NOVA: Arew                             -               -               -               -               -               -               -               -               -               -       32      66
+  NOVA: Apun                             -               -               -             3.7               -               -             2.0             2.9             2.5             1.9       21      82
+  NOVA: Kprime                           -               -               -               -               -               -               -               -               -               -       18      20
+  NOVA: betaF                          3.2             3.0               -             2.8             2.8             2.4             1.6             2.7             2.2             1.9       81      63
+  NOVA: betaP                          3.9               -               -             3.8             2.6             1.7             1.5             2.7             1.9             2.0      170     170
+  NOVA: alpha                            -               -               -               -               -               -               -               -               -               -       12     117
+  NOVA: Q0                               -               -               -               -               -               -               -               -               -               -        7      41
+  NOVA: D                                -               -               -               -               -               -               -               -               -               -       20      42
+  NOVA + habit: Arew                     -               -               -               -               -               -               -               -               -             2.3       20      47
+  NOVA + habit: Apun                     -               -               -             3.5               -               -             2.4             3.0             2.8             1.8       14      44
+  NOVA + habit: Kprime                   -               -               -               -               -               -               -               -               -               -       12      14
+  NOVA + habit: betaF                  3.0             3.5               -             2.8             2.7             2.5             1.5             2.5             2.3             1.4       59      52
+  NOVA + habit: betaP                  3.2             2.9               -             2.7             2.2             1.7             1.4             2.2             1.6             1.4      161     178
+  NOVA + habit: alpha                    -               -               -               -               -               -               -               -               -             2.5        4      39
+  NOVA + habit: Q0                       -               -               -               -               -               -               -               -               -               -        7      43
+  NOVA + habit: D                        -               -               -               -               -               -               -               -               -               -       10      28
+  NOVA + habit: betaH                    -               -               -               -               -               -             2.7               -               -               -       23       1
+  loss reactor: Arew                     -               -               -               -               -               -             2.7               -               -               -       37      94
+  loss reactor: Apun                     -               -               -               -               -               -             2.5               -             2.9             2.9       32     100
+  loss reactor: Kprime                   -               -               -               -               -               -               -               -               -               -       24      25
+  loss reactor: betaF                  3.0             3.0               -             3.0             2.8             2.4             1.6             2.8             2.7             2.1       76      58
+  loss reactor: betaPw                 3.5             3.7               -             3.9             2.7             1.9             1.7             2.8             2.3             3.0      174     136
+  loss reactor: betaPl                 3.8             2.8               -             3.0             2.7             2.3             1.6             2.2             1.9             2.2       56      84
+  loss reactor: alpha                    -               -               -               -               -               -               -               -               -               -       15      97
+  explorer: theta                        -               -               -               -               -               -               -               -               -               -       77     239
+  explorer: Delta                        -               -               -               -               -               -               -               -             3.9             2.7      293     270
+  explorer: aE                           -               -               -               -               -               -               -               -               -               -       81      81
+  explorer: phi                          -               -               -             4.0               -               -               -               -               -               -      299     296
+  explorer: beta                         -               -               -               -               -               -               -               -             2.8               -      210     207
+  forgetter: theta                       -               -               -               -               -               -               -               -               -             2.6       18      62
+  forgetter: lambda                      -               -               -             2.9             3.1             2.6             1.5             1.9             1.9             1.5      132     114
+  forgetter: phi                       3.0             2.7               -             2.3             2.4             1.6             1.4             1.8             1.6             1.3      149     114
+  forgetter: beta                      3.5             3.1               -             2.6             2.3             2.1             1.5             1.9             1.9             1.4       55      55
+
+7. MDC80 OF EVERY SETTING, in units (calm; - means more than 4). Last two columns: how much one unit changes the play (log-chance lost per pick, x 1000) in the IGT and in Tuned Decks
+                                 IGT 1x200   Soochow 1x200  Drifting 1x200     Tuned 1x200        IGT 4x50        IGT 8x25       IGT 8x100      Tuned 4x50      Tuned 8x25     Tuned 8x100      IGT   Tuned
+  NOVA: Arew                             -               -               -               -               -               -             1.5               -               -             1.0       32      66
+  NOVA: Apun                           3.0             1.5               -             1.2             2.7             2.9             0.9             1.4             1.3             0.6       21      82
+  NOVA: Kprime                           -               -               -               -               -               -             1.8               -               -             1.6       18      20
+  NOVA: betaF                          1.2             1.0             1.7             1.2             1.2             1.2             0.7             1.0             1.1             0.7       81      63
+  NOVA: betaP                          0.9             0.9             1.0             0.8             0.8             0.8             0.5             0.8             0.8             0.4      170     170
+  NOVA: alpha                            -               -               -             3.3               -               -             3.0             2.5             1.9             1.0       12     117
+  NOVA: Q0                               -               -               -               -               -               -               -               -               -               -        7      41
+  NOVA: D                                -               -               -               -               -               -               -               -               -               -       20      42
+  NOVA + habit: Arew                     -               -               -               -               -               -             1.4             3.6             3.9             0.9       20      47
+  NOVA + habit: Apun                     -             1.7               -             1.5             3.1             2.6             1.3             1.2             1.4             0.6       14      44
+  NOVA + habit: Kprime                   -               -               -               -               -               -             1.9               -               -             2.1       12      14
+  NOVA + habit: betaF                  1.5             1.2             1.7             1.1             1.1             1.1             0.6             1.1             1.1             0.5       59      52
+  NOVA + habit: betaP                  0.8             0.7             1.1             0.6             0.7             0.8             0.4             0.8             0.7             0.4      161     178
+  NOVA + habit: alpha                    -               -               -             2.9               -               -               -             2.5             4.0             1.0        4      39
+  NOVA + habit: Q0                       -               -               -               -               -               -               -               -               -             1.9        7      43
+  NOVA + habit: D                        -               -               -               -               -               -               -               -               -             4.0       10      28
+  NOVA + habit: betaH                  3.5             2.9               -               -               -               -             1.7               -               -               -       23       1
+  loss reactor: Arew                   2.9             1.7               -             1.3               -               -             1.1             1.4             3.0             0.8       37      94
+  loss reactor: Apun                   1.9             1.4               -             1.5             2.8               -             0.9             1.8             1.4             0.8       32     100
+  loss reactor: Kprime                 3.0             2.9               -             3.1             2.4             2.6             1.2             2.4             3.1             1.3       24      25
+  loss reactor: betaF                  1.0             1.0             1.8             1.3             1.1             1.3             0.6             1.4             1.3             0.7       76      58
+  loss reactor: betaPw                 0.8             0.9             1.0             0.9             0.7             0.7             0.4             0.9             0.9             0.6      174     136
+  loss reactor: betaPl                 1.4             1.0               -             1.0             1.4             1.4             0.7             1.1             1.1             0.6       56      84
+  loss reactor: alpha                    -             2.0               -             2.0               -               -             3.3             1.9             2.2             1.2       15      97
+  explorer: theta                        -               -               -               -               -               -               -               -               -             1.4       77     239
+  explorer: Delta                      2.2             1.5               -             1.4             1.8             3.8             1.3             1.1             1.2             0.7      293     270
+  explorer: aE                           -               -               -               -               -               -               -               -               -               -       81      81
+  explorer: phi                        1.4             1.3               -             0.9             1.0             0.9             0.6             0.8             0.9             0.5      299     296
+  explorer: beta                       1.0             0.8               -             0.8             0.9             0.9             0.6             0.7             0.7             0.4      210     207
+  forgetter: theta                       -               -               -             3.7               -               -               -             2.8             4.0             1.2       18      62
+  forgetter: lambda                    1.3             1.1               -             0.9             1.2             1.2             0.5             0.9             0.9             0.5      132     114
+  forgetter: phi                       0.9             0.9             1.8             0.8             0.8             0.8             0.4             0.9             0.8             0.4      149     114
+  forgetter: beta                      1.7             1.0             2.2             1.0             1.3             1.2             0.6             1.0             0.9             0.5       55      55
+
+8. PATIENTS NEEDED IN EACH GROUP OF A TRIAL to see that a treatment moves a known setting by half a unit in everybody (80% power, one-sided 5%, against an untreated group). Middle over all settings, and the worst quarter
+  IGT, 1 x 200               main     80     148   calm     15      39
+  Soochow, 1 x 200           main     52      90   calm      6      14
+  Drifting bandit, 1 x 200   main    264     545   calm     45     138
+  Tuned Decks, 1 x 200       main     45      68   calm      6      10
+  IGT, 4 x 50                main     50      93   calm     14      24
+  IGT, 8 x 25                main     43      79   calm     15      26
+  IGT, 8 x 100               main     25      44   calm      4       9
+  Tuned Decks, 4 x 50        main     34      61   calm      5      11
+  Tuned Decks, 8 x 25        main     28      61   calm      6      11
+  Tuned Decks, 8 x 100       main     24      31   calm      2       2
+
+Simulated players only. This says what a game could see if people followed these rules, not that treatments change people this much.
+99 minutes.
