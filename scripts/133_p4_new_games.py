@@ -12,7 +12,9 @@ It renames and copies, and it calculates nothing. It runs only after the small l
                  for the choice files alone; the EEG files stay where they are
 The common form: person, options, round, trial, choice (1 to options; empty = missed), outcome (empty = not shown), free (1), left (empty: nobody is told)
 Exam 1: a choice that was not made has no action, or an action outside 0 to 3, and no points. It becomes an empty choice with an empty outcome. Blocks are rounds, in the order of their numbers. The step stops and writes nothing if
-             an action outside 0 to 3 has points, if action 0 never occurs (then the options may be counted from 1), or if a trial has an action but 0 points (then we decide what it is, write it here and commit it first)
+             a trial without an action from 0 to 3 has points, if one of the four actions never occurs (then the options may be counted from 1), if a trial has an action but 0 points, or if the points are not the ones
+             that the file lists for the chosen option, or it lists none (then we decide what it is, write it here and commit it first)
+Exam 2: every trial must have both, a choice that exists and an outcome, or neither. Every option must be chosen by somebody. How a missed trial is written in the file is filled in at EXAM2 ("missed")
 Every download is logged with date, size and SHA-256 in data-raw/download_log.txt and in output/p4/exam_data.txt, which is committed.
 
   python3 scripts/133_p4_new_games.py get exam1          # from the project folder. Needs curl. All steps need only Python 3
@@ -21,7 +23,7 @@ import collections, csv, datetime, glob, hashlib, importlib.util, os, subprocess
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); RAW = os.path.join(ROOT, "data-raw"); P4 = os.path.join(ROOT, "output", "p4"); LOG = os.path.join(P4, "exam_data.txt")
 s_ = importlib.util.spec_from_file_location("getdata", os.path.join(HERE, "82_get_loss_data.py")); G = importlib.util.module_from_spec(s_); s_.loader.exec_module(G)
 FOLDER = {"exam1": os.path.join(RAW, "eckstein_2026"), "exam2": os.path.join(RAW, "zid_2026")}; COLUMNS = ("person", "options", "round", "trial", "choice", "outcome", "free", "left"); NEW, OLD = "openSourceRawDataset_v2.csv", "openSourceRawDataset.csv"
-EXAM2 = None          # filled in after "look exam2": for each experiment, its file and the names of its columns
+EXAM2 = None          # filled in after "look exam2": for each experiment, its file and the names of its columns: {"exp1": dict(file=, person=, trial=, choice=, outcome=, options= a number or a column, first= the code of the first option, people=, and if needed round=, only={column: values}, missed= the values of the choice column that mean "no choice")}
 
 def committed(path): f = os.path.relpath(path, ROOT); g = lambda *a: subprocess.run(["git", *a], cwd=ROOT, capture_output=True).returncode == 0; return g("ls-files", "--error-unmatch", f) and g("diff", "--quiet", "HEAD", "--", f)
 def small_law_first():
@@ -68,6 +70,9 @@ def number(x):
     try: v = float(x)
     except ValueError: return None
     return v if v - v == 0 else None
+def place(x, k):
+    """The number of a round or a trial. Without one the order is unknown."""
+    v = number(x[k] or ""); return v if v is not None else sys.exit(f"{k} is {x[k]!r} in one row, and that is no number. Nothing was written. Show this to Claude.")
 def look(what):
     out = []; say = lambda s: (out.append(s), print(s)); say(f"The form of the files, {what}, {datetime.datetime.now():%Y-%m-%d %H:%M}. No names of people; nothing about which choice follows what"); files = sorted(f for f in glob.glob(os.path.join(FOLDER[what], "**", "*"), recursive=True) if os.path.isfile(f)); say(f"{len(files)} files")
     for f in files:
@@ -100,30 +105,30 @@ def in_order(P):
             t = sorted(P[w][b]); assert len({x[0] for x in t}) == len(t), "a trial is there twice"
             for j, (_, K, c, y) in enumerate(t, 1): yield [f"p{i:04d}", K, r, j, c, y, 1, ""]
 def bring1():
-    f = [x for x in (os.path.join(FOLDER["exam1"], n) for n in (OLD, NEW)) if os.path.exists(x)]; f = f[0] if f else sys.exit("Get the file first: get exam1"); P = {}; made = none = zero = other = odd = listed = 0; seen = collections.Counter()
+    f = [x for x in (os.path.join(FOLDER["exam1"], n) for n in (OLD, NEW)) if os.path.exists(x)]; f = f[0] if f else sys.exit("Get the file first: get exam1"); P = {}; made = none = zero = other = odd = listed = bare = 0; seen = collections.Counter()
     with open(f, newline="", encoding="utf-8-sig") as h:
-        r = csv.DictReader(h); need = ("s_id", "block", "trial_id", "action", "reward"); miss = [c for c in need if c not in (r.fieldnames or [])]
+        r = csv.DictReader(h); need = ("s_id", "block", "trial_id", "action", "reward", "payout_0", "payout_1", "payout_2", "payout_3"); miss = [c for c in need if c not in (r.fieldnames or [])]
         if miss: sys.exit(f"{os.path.basename(f)} has no column {', '.join(miss)}. Its columns: {', '.join(r.fieldnames or [])}")
         for x in r:
-            a, y = number(x["action"] or ""), number(x["reward"] or ""); ok = a in (0, 1, 2, 3); seen[x["action"]] += 1; odd += a is not None and not ok and bool(y); lost = ok and not y; zero += lost; listed += bool(lost and number(x.get(f"payout_{int(a)}") or "")); ok = ok and not lost; made += ok; none += not ok
-            pay = number(x.get(f"payout_{int(a)}") or "") if ok else None; other += pay is not None and abs(pay - y) > .5
-            P.setdefault(x["s_id"], {}).setdefault(float(x["block"]), []).append((float(x["trial_id"]), 4, int(a) + 1 if ok else "", f"{y:g}" if ok else ""))
-    kinds = collections.Counter(tuple(len(b[k]) for k in sorted(b)) for b in P.values()); lines = [f"exam 1 from {os.path.basename(f)}: {len(P)} people; {made:,} choices, {none:,} trials without one ({zero:,} of them have an action but no points, and {listed:,} of these list points for that option); {other:,} choices whose points are not the ones listed for that option", "actions in the file: " + ", ".join(f"{k!r} {v:,}" for k, v in sorted(seen.items())[:12]), "blocks of trials for one person: " + "; ".join(f"{n} people {' + '.join(map(str, k))}" for k, n in kinds.most_common(8))]
+            a, y = number(x["action"] or ""), number(x["reward"] or ""); ok = a in (0, 1, 2, 3); seen[x["action"]] += 1; odd += not ok and bool(y); lost = ok and not y; zero += lost; listed += bool(lost and number(x[f"payout_{int(a)}"] or "")); ok = ok and not lost; made += ok; none += not ok
+            pay = number(x[f"payout_{int(a)}"] or "") if ok else None; bare += ok and pay is None; other += pay is not None and abs(pay - y) > .5
+            P.setdefault(x["s_id"], {}).setdefault(place(x, "block"), []).append((place(x, "trial_id"), 4, int(a) + 1 if ok else "", f"{y:g}" if ok else ""))
+    kinds = collections.Counter(tuple(len(b[k]) for k in sorted(b)) for b in P.values()); lines = [f"exam 1 from {os.path.basename(f)}: {len(P)} people; {made:,} choices, {none:,} trials without one ({zero:,} of them have an action but no points, and {listed:,} of these list more than 0 points for that option); {other:,} choices whose points are not the ones listed for that option, {bare:,} choices for which none are listed", "actions in the file: " + ", ".join(f"{k!r} {v:,}" for k, v in sorted(seen.items())[:12]), "blocks of trials for one person: " + "; ".join(f"{n} people {' + '.join(map(str, k))}" for k, n in kinds.most_common(8))]
     if len(P) != 862 or kinds.get((150,) * 3) != 76 or kinds.get((50,) + (150,) * 5) != 786: print("\n".join(lines)); sys.exit("This is not what the public page describes (862 people: 76 with 3 x 150, 786 with 50 + 5 x 150). Nothing was written. If this is version 2, the registration says: take the older file (get exam1 old), and say so.")
-    why = [t for t, bad in ((f"{odd:,} trials have points but an action outside 0 to 3", odd), ("action 0 never occurs: are the options counted from 1?", not any(number(k or "") == 0 for k in seen)), (f"{zero:,} trials have an action but no points", zero), (f"{other:,} choices have other points than the ones listed for that option", other)) if bad]
+    why = [t for t, bad in ((f"{odd:,} trials have points but no action from 0 to 3", odd), ("not every action from 0 to 3 occurs: are the options counted from 1?", not {0, 1, 2, 3} <= {number(k or "") for k in seen}), (f"{zero:,} trials have an action but no points", zero), (f"{other:,} choices have other points than the ones listed for that option", other), (f"{bare:,} choices have no points listed for that option", bare)) if bad]
     if why: print("\n".join(lines)); sys.exit("Nothing was written: " + "; ".join(why) + ". Show this to Claude. The decision goes into this script and is committed before the step runs again.")
     write(list(in_order(P)), "exam1", lines)
 def bring2():
     if EXAM2 is None: sys.exit('Run "look exam2" first. Then the names of its columns are filled in at EXAM2, and that is committed before this step.')
     P, lines = {}, []
     for exp, m in EXAM2.items():
-        n = odd = 0; who = set()
+        n = odd = 0; who, chosen, there = set(), set(), set()
         with open(os.path.join(FOLDER["exam2"], m["file"]), newline="", encoding="utf-8-sig") as h:
             for x in csv.DictReader(h):
                 if any(x[k] not in v for k, v in m.get("only", {}).items()): continue
-                K = m["options"] if isinstance(m["options"], int) else int(float(x[m["options"]])); a, y = number(x[m["choice"]] or ""), number(x[m["outcome"]] or ""); ok = a is not None and a - m["first"] in range(K) and y is not None; w = f"{exp}-{x[m['person']]}"; who.add(w); n += ok; odd += (a is not None and not ok and bool(y)) or (a is not None and a - m["first"] in range(K) and y is None)
-                P.setdefault(w, {}).setdefault(float(x[m["round"]]) if m.get("round") else 1., []).append((float(x[m["trial"]]), K, int(a - m["first"]) + 1 if ok else "", f"{y:g}" if ok else ""))
-        lines.append(f"{exp}: {len(who)} people, {n:,} choices; expected {m['people']} people"); len(who) == m["people"] and not odd or sys.exit(lines[-1] + f"; {odd:,} trials have an outcome with a choice that does not exist, or a choice without an outcome. Nothing was written. Show this to Claude.")
+                K = m["options"] if isinstance(m["options"], int) else int(float(x[m["options"]])); a, y = (None, None) if x[m["choice"]] in m.get("missed", ()) else (number(x[m["choice"]] or ""), number(x[m["outcome"]] or "")); real = a is not None and a - m["first"] in range(K); ok = real and y is not None; w = f"{exp}-{x[m['person']]}"; who.add(w); n += ok; odd += real != (y is not None); there |= {(K, k) for k in range(K)}; ok and chosen.add((K, int(a - m["first"])))
+                P.setdefault(w, {}).setdefault(place(x, m["round"]) if m.get("round") else 1., []).append((place(x, m["trial"]), K, int(a - m["first"]) + 1 if ok else "", f"{y:g}" if ok else ""))
+        lines.append(f"{exp}: {len(who)} people, {n:,} choices; expected {m['people']} people"); len(who) == m["people"] and not odd and chosen == there or sys.exit(lines[-1] + f"; {odd:,} trials have an outcome without a choice that exists, or a choice without an outcome; {len(there - chosen)} options were never chosen by anybody. Nothing was written. Show this to Claude.")
     write(list(in_order(P)), "exam2", lines)
 def main():
     a = sys.argv[1:]

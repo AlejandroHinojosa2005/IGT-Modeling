@@ -21,7 +21,9 @@ def small_law():
     f = os.path.join(OUT, "small_law.pkl"); r = os.path.relpath(f, ROOT); g = lambda *a: subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True)
     if not os.path.exists(f): sys.exit(f"{r} is missing: script 139 found no small law, or did not run.")
     if g("ls-files", "--error-unmatch", r).returncode or g("diff", "--quiet", "HEAD", "--", r).returncode: sys.exit(f"Commit {r} first.")
-    return get(f), hashlib.sha256(open(f, "rb").read()).hexdigest(), int(g("log", "-1", "--format=%ct", "--", r).stdout or 0)
+    when = g("log", "-1", "--format=%ct", "--", r).stdout.strip()
+    if not when.isdigit(): sys.exit(f"Git does not say when {r} was committed.")
+    return get(f), hashlib.sha256(open(f, "rb").read()).hexdigest(), int(when)
 def beside(name, raw, laws, small, say, how=None, folder=None, rivals=None, out=None):
     """One exam: the registered models from their files, and the small law."""
     how, folder, rivals = how or X.HOW, folder or os.path.join(X.OUT, name), rivals or X.RIVALS[name]; G = [(K, f) for K in raw for f in ([0] if "locked" in raw[K] else range(X.FOLDS))]; file = lambda *a: os.path.join(folder, "models", re.sub(r"[^\w.-]+", "-", "_".join(map(str, a))) + ".pkl")
@@ -43,7 +45,7 @@ def main():
     done, f = os.path.join(X.OUT, RESULT[what]), os.path.join(OUT, f"scores_{what}.txt")
     if not os.path.exists(done): sys.exit(f"The registered step comes first: {os.path.relpath(done, ROOT)} is not there yet.")
     if os.path.exists(f): sys.exit(f"{os.path.relpath(f, ROOT)} exists. Every step runs once.")
-    small, sha, born = small_law(); first = min(os.path.getmtime(os.path.join(X.OUT, r)) for r in RESULT.values() if os.path.exists(os.path.join(X.OUT, r)))
+    small, sha, born = small_law(); score = os.path.join(ROOT, "output", "p4", "score"); first = min(os.path.getmtime(r) for r in [os.path.join(X.OUT, r) for r in RESULT.values()] + [os.path.join(score, r) for r in ("1_test_people.txt", "1b_check_task.txt", "2_igt.txt", "4_h7.txt")] if os.path.exists(r))
     if born > first: sys.exit("The small law was committed, or changed, after the first scoring. That is not what the registration says.")
     X.as_registered(); laws = {k: get(os.path.join(X.FROZEN, f"{k}.pkl")) for k in ("law", "beside")}; S = []; say = lambda s="": (S.append(s), print(s, flush=True)); t0 = time.time(); say(f"Paper 4, exploratory: the small law beside the registered results, {what}, {time.strftime('%Y-%m-%d %H:%M')}\n{small['name']}, committed before the first scoring; SHA-256 {sha}\n")
     if what == "six": T = X.load("p4tasks", "93_p4_tasks.py"); say("Script 132's table once more, with the small law in the place of the law and the law in the place of the model beside it. The registered verdict on Test 2 is the one in 2_six_games.txt\n"); X.six({t: T.load(t, "test", allow_test=True) for t in X.TASKS}, {"law": small, "beside": laws["law"]}, say)
