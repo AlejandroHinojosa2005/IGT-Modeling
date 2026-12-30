@@ -42,10 +42,10 @@ Part 2. Every move from one deck to another: observed, expected, ratio, teacher 
   D -> C     766    703.2  1.09    +32.3   |  1.00 ( 252)   1.07 ( 249)   1.21 ( 265)
 
 Part 3. Going back to the deck of two trials before (X, then Y, then X again), by the outcomes on X and on Y
-  X gain, Y gain: observed  1176, expected   1252.9, ratio  0.94 (of 3964 such trials); teacher   -66.2
-  X gain, Y loss: observed   537, expected    568.5, ratio  0.94 (of 1569 such trials); teacher   -56.2
-  X loss, Y gain: observed   198, expected    264.6, ratio  0.75 (of 2185 such trials); teacher   -33.2
-  X loss, Y loss: observed    73, expected     99.6, ratio  0.73 (of 550 such trials); teacher    -6.1
+  X gain, Y gain: observed  1469, expected   1621.1, ratio  0.91 (of 5454 such trials); teacher  -116.9
+  X gain, Y loss: observed   337, expected    345.0, ratio  0.98 (of 1061 such trials); teacher    -7.9
+  X loss, Y gain: observed   146, expected    183.6, ratio  0.80 (of 1562 such trials); teacher   -39.9
+  X loss, Y loss: observed    32, expected     35.8, ratio  0.89 (of 191 such trials); teacher    +3.1
 
 Part 4. The share who stayed on the deck before: observed, NOVA + habit and NOVA (held out); teacher's edge (all choices)
   run of 1-1               n   8430  observed 0.303  NOVA + habit 0.303  NOVA 0.301   teacher  -175.2
@@ -57,16 +57,16 @@ Part 4. The share who stayed on the deck before: observed, NOVA + habit and NOVA
   A loss                   n   1218  observed 0.209  NOVA + habit 0.178  NOVA 0.182   teacher   -27.1
   B gain                   n   5015  observed 0.577  NOVA + habit 0.573  NOVA 0.569   teacher   +55.8
   B loss                   n    555  observed 0.265  NOVA + habit 0.256  NOVA 0.261   teacher   -55.8
-  C gain                   n   1598  observed 0.528  NOVA + habit 0.499  NOVA 0.501   teacher   -46.9
-  C loss                   n   1627  observed 0.390  NOVA + habit 0.357  NOVA 0.360   teacher   -84.3
+  C gain                   n   3225  observed 0.458  NOVA + habit 0.427  NOVA 0.430   teacher  -131.2
+  C loss                   n      0  observed nan  NOVA + habit nan  NOVA nan   teacher    +0.0
   D gain                   n   4415  observed 0.522  NOVA + habit 0.533  NOVA 0.530   teacher   -86.5
   D loss                   n    490  observed 0.204  NOVA + habit 0.261  NOVA 0.267   teacher   -43.6
-  trials 2-34, gain        n   4015  observed 0.541  NOVA + habit 0.516  NOVA 0.521   teacher   -28.6
-  trials 2-34, loss        n   1331  observed 0.195  NOVA + habit 0.220  NOVA 0.226   teacher   -44.4
-  trials 35-67, gain       n   4073  observed 0.534  NOVA + habit 0.540  NOVA 0.539   teacher   -89.6
-  trials 35-67, loss       n   1273  observed 0.307  NOVA + habit 0.273  NOVA 0.282   teacher   -90.1
-  trials 68-100, gain      n   4060  observed 0.544  NOVA + habit 0.545  NOVA 0.534   teacher   +31.2
-  trials 68-100, loss      n   1286  observed 0.378  NOVA + habit 0.331  NOVA 0.330   teacher   -76.4
+  trials 2-34, gain        n   4485  observed 0.506  NOVA + habit 0.488  NOVA 0.493   teacher   -62.1
+  trials 2-34, loss        n    861  observed 0.189  NOVA + habit 0.204  NOVA 0.211   teacher   -10.9
+  trials 35-67, gain       n   4594  observed 0.521  NOVA + habit 0.520  NOVA 0.520   teacher  -113.7
+  trials 35-67, loss       n    752  observed 0.230  NOVA + habit 0.214  NOVA 0.222   teacher   -65.9
+  trials 68-100, gain      n   4696  observed 0.538  NOVA + habit 0.530  NOVA 0.521   teacher    +4.6
+  trials 68-100, loss      n    650  observed 0.254  NOVA + habit 0.230  NOVA 0.229   teacher   -49.8
 
 ====================================================================================================
 replication438  (check: rebuilt against saved log-probabilities, largest difference 9e-16)
@@ -260,10 +260,10 @@ Part 2. Every move from one deck to another: observed, expected, ratio, teacher 
   D -> C    2195   1991.8  1.10   +201.8   |  1.06 ( 645)   1.11 ( 768)   1.13 ( 782)
 
 Part 3. Going back to the deck of two trials before (X, then Y, then X again), by the outcomes on X and on Y
-  X gain, Y gain: observed  2478, expected   2842.4, ratio  0.87 (of 10114 such trials); teacher  -396.2
-  X gain, Y loss: observed  1259, expected   1427.7, ratio  0.88 (of 4369 such trials); teacher  -165.1
-  X loss, Y gain: observed   589, expected    832.9, ratio  0.71 (of 5906 such trials); teacher  -140.8
-  X loss, Y loss: observed   213, expected    306.3, ratio  0.70 (of 1666 such trials); teacher   -64.6
+  X gain, Y gain: observed  3176, expected   3724.7, ratio  0.85 (of 13615 such trials); teacher  -520.6
+  X gain, Y loss: observed   871, expected   1010.2, ratio  0.86 (of 3204 such trials); teacher   -98.1
+  X loss, Y gain: observed   393, expected    542.2, ratio  0.72 (of 4493 such trials); teacher  -136.0
+  X loss, Y loss: observed    99, expected    132.1, ratio  0.75 (of 743 such trials); teacher   -12.1
 
 Part 4. The share who stayed on the deck before: observed, NOVA + habit and NOVA (held out); teacher's edge (all choices)
   run of 1-1               n  22493  observed 0.286  NOVA + habit 0.293  NOVA 0.291   teacher  +700.4
@@ -275,13 +275,13 @@ Part 4. The share who stayed on the deck before: observed, NOVA + habit and NOVA
   A loss                   n   3528  observed 0.224  NOVA + habit 0.204  NOVA 0.209   teacher  +128.8
   B gain                   n  11723  observed 0.554  NOVA + habit 0.547  NOVA 0.542   teacher  +381.2
   B loss                   n   1406  observed 0.286  NOVA + habit 0.238  NOVA 0.245   teacher    +9.4
-  C gain                   n   5077  observed 0.526  NOVA + habit 0.514  NOVA 0.513   teacher   +49.6
-  C loss                   n   5766  observed 0.467  NOVA + habit 0.459  NOVA 0.459   teacher   +87.0
+  C gain                   n   9750  observed 0.512  NOVA + habit 0.505  NOVA 0.505   teacher  +123.8
+  C loss                   n   1093  observed 0.340  NOVA + habit 0.303  NOVA 0.305   teacher   +12.8
   D gain                   n  11468  observed 0.553  NOVA + habit 0.544  NOVA 0.546   teacher  +172.6
   D loss                   n   1233  observed 0.339  NOVA + habit 0.336  NOVA 0.343   teacher   -38.6
-  trials 2-34, gain        n  11050  observed 0.480  NOVA + habit 0.475  NOVA 0.479   teacher  +330.5
-  trials 2-34, loss        n   3404  observed 0.252  NOVA + habit 0.284  NOVA 0.292   teacher  +104.6
-  trials 35-67, gain       n  10267  observed 0.556  NOVA + habit 0.541  NOVA 0.541   teacher  +120.3
-  trials 35-67, loss       n   4187  observed 0.356  NOVA + habit 0.333  NOVA 0.339   teacher   +20.7
-  trials 68-100, gain      n  10112  observed 0.574  NOVA + habit 0.556  NOVA 0.547   teacher  +284.1
-  trials 68-100, loss      n   4342  observed 0.451  NOVA + habit 0.404  NOVA 0.401   teacher   +61.3
+  trials 2-34, gain        n  12152  observed 0.464  NOVA + habit 0.465  NOVA 0.469   teacher  +354.5
+  trials 2-34, loss        n   2302  observed 0.229  NOVA + habit 0.245  NOVA 0.255   teacher   +80.6
+  trials 35-67, gain       n  11854  observed 0.547  NOVA + habit 0.534  NOVA 0.534   teacher  +125.3
+  trials 35-67, loss       n   2600  observed 0.273  NOVA + habit 0.240  NOVA 0.246   teacher   +15.7
+  trials 68-100, gain      n  12096  observed 0.580  NOVA + habit 0.559  NOVA 0.551   teacher  +329.3
+  trials 68-100, loss      n   2358  observed 0.317  NOVA + habit 0.259  NOVA 0.260   teacher   +16.1

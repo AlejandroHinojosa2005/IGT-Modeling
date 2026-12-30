@@ -1,0 +1,12 @@
+PASS  six kinds of player written as fourteen predict the same (difference 8e-15)
+PASS  as many kinds as our rule has numbers: Kalman filter 13, Kalman filter + 10, Gershman's hybrid 11, Wilson's model 6, wins and losses apart 15, stay or leave, full+where 9
+PASS  four-losses, players who follow the standard model: trained the old way it finds 95.9% of what can be predicted, the fair way 95.9%
+PASS      and our rule, which is wrong for them, does not win: it finds 91.8%, z = -9.0
+PASS  bahrami, players who follow the standard model: trained the old way it finds 96.6% of what can be predicted, the fair way 96.5%
+PASS      and our rule, which is wrong for them, does not win: it finds 95.1%, z = -6.6
+PASS  two-armed, players who follow the standard model: trained the old way it finds 97.0% of what can be predicted, the fair way 97.1%
+PASS      and our rule, which is wrong for them, does not win: it finds 91.1%, z = -10.8
+
+ALL CHECKS PASSED
+
+4 minutes.

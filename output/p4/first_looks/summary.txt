@@ -1,0 +1,76 @@
+Paper 4: first looks, and the same person. 2026-12-29 16:56. Training people to fit, validation people to judge; test people were not read. This round was opened after script 125's result was known.
+
+The games
+                                                                   bahrami      restless     two-armed       horizon           fan   four-losses
+  rounds each person played                                              1             1            30            80            30             1
+  loss of guessing, nats per choice                                  1.386         1.386         0.693         0.693         0.693         1.386
+  loss of our network                                                0.654         0.654         0.439         0.290         0.349         1.127
+  share of the outcomes' spread between rounds (training)                -             -           97%           68%           73%             -
+
+Share of what our network predicts above chance (the network has its own numbers in every game, and meets a stranger in every round)
+                                                                   bahrami      restless     two-armed       horizon           fan   four-losses
+  our standard models, own numbers (frozen)                          85.3%         90.5%         91.3%         98.6%         96.4%         60.8%
+    fitted here, 64-bit, 27,000 steps                                    -             -         92.0%         98.8%         96.6%             -
+    and with memory of the person                                        -             -         96.6%        101.0%         98.1%             -
+our written rule, three kinds: one set for all six games
+  as before                                                          93.9%         96.9%         90.1%         96.4%         96.1%         93.5%    mean 94.5%
+  first looks                                                        94.1%         96.5%         90.3%         96.4%         96.2%         94.2%    mean 94.6%
+  same person                                                        94.2%         96.2%         95.8%        102.1%        101.8%         93.8%    mean 97.3%
+our written rule, three kinds: A GAME THAT IT HAS NEVER MET
+  as before                                                          90.9%         92.9%         75.0%         94.6%         89.9%         64.3%    mean 84.6%
+  first looks                                                        91.0%         93.3%         74.6%         94.3%         90.0%         67.7%    mean 85.1%
+  same person                                                        90.6%         91.7%         81.1%         96.3%         93.6%         51.4%    mean 84.1%
+NOVA, six kinds: one set for all six games
+  as before                                                          89.7%         93.5%         84.5%         93.4%         94.1%         90.6%    mean 91.0%
+  first looks                                                        89.4%         93.9%         85.3%         95.1%         93.9%         91.3%    mean 91.5%
+  same person                                                        90.5%         94.7%         91.7%         98.5%         97.7%         89.4%    mean 93.7%
+NOVA, six kinds: A GAME THAT IT HAS NEVER MET
+  as before                                                          87.7%         91.8%         66.4%         92.1%         90.0%         71.6%    mean 83.3%
+  first looks                                                        87.8%         90.5%         68.5%         94.8%         90.3%         73.7%    mean 84.3%
+  same person                                                        89.8%         91.4%         73.7%         97.5%         92.8%         67.2%    mean 85.4%
+
+Never met: loss in nats per choice (lower is better)
+                                                                   bahrami      restless     two-armed       horizon           fan   four-losses
+  our standard models, fitted there (frozen)                        0.7613        0.7240        0.4615        0.2961        0.3617        1.2287
+  our written rule, three kinds: as before                          0.7205        0.7061        0.5027        0.3122        0.3843        1.2197
+  our written rule, three kinds: first looks                        0.7199        0.7035        0.5038        0.3135        0.3838        1.2108
+  our written rule, three kinds: same person                        0.7224        0.7150        0.4875        0.3053        0.3714        1.2530
+  NOVA, six kinds: as before                                        0.7436        0.7144        0.5248        0.3221        0.3838        1.2009
+  NOVA, six kinds: first looks                                      0.7432        0.7240        0.5192        0.3114        0.3827        1.1953
+  NOVA, six kinds: same person                                      0.7283        0.7176        0.5062        0.3003        0.3742        1.2123
+Never met: z of each step (above 0: better)
+  our written rule, three kinds: first looks against as before          +0.5          +1.7          -0.8          -3.1          +1.2          +3.4
+  our written rule, three kinds: same person against as before          -0.7          -2.8          +6.8          +1.1          +4.8          -5.9
+  NOVA, six kinds: first looks against as before                      +0.2          -2.8          +2.6          +7.9          +2.0          +2.1
+  NOVA, six kinds: same person against as before                      +6.6          -0.9          +8.4          +3.2          +3.3          -1.3
+Never met, against the standard model that was fitted to that very game: z
+  our written rule, three kinds: as before                            +8.0          +1.5          -6.0          -4.5          -7.5          +0.7
+  our written rule, three kinds: first looks                          +8.0          +1.7          -6.1          -4.8          -7.3          +1.5
+  our written rule, three kinds: same person                          +6.9          +0.8          -4.0          -1.5          -3.2          -1.7
+  NOVA, six kinds: as before                                          +3.7          +0.9          -8.7          -6.0          -7.8          +2.4
+  NOVA, six kinds: first looks                                        +4.1          -0.0          -9.6          -3.3          -7.2          +2.8
+  NOVA, six kinds: same person                                        +7.7          +0.6          -5.4          -0.7          -4.0          +1.4
+
+THE VERDICTS
+  our written rule, three kinds:
+    1 FIRST LOOKS is NOT KEPT: better in 0 of the 3 games with rounds (none); worse in horizon
+    2 SAME PERSON is NOT KEPT: better in 2 of the 3 games with rounds (two-armed, fan); worse in restless, four-losses
+    Final version: as before. Mean in never-met games 84.6%, at least 90% in 3 of 6 (bahrami, restless, horizon); one set for all six games: at least 90% in every game
+  NOVA, six kinds:
+    1 FIRST LOOKS is NOT KEPT: better in 3 of the 3 games with rounds (two-armed, horizon, fan); worse in restless
+    2 SAME PERSON is NOT KEPT: better in 3 of the 3 games with rounds (two-armed, horizon, fan); worse in four-losses
+    Final version: as before. Mean in never-met games 83.3%, at least 90% in 3 of 6 (restless, horizon, fan); one set for all six games: below 90% in bahrami, two-armed
+
+3 THE LAW: OUR WRITTEN RULE, THREE KINDS, as before, 303 numbers. (NOVA: one set at least 90% everywhere: no; at most 2 points behind in never-met games: yes; 87 numbers.) The parts are closed.
+
+4 LIKE WITH LIKE: the standard model of the game, fitted there, against our final version, never met (nothing fitted) and one set; z above 0: ours is better
+                                                                   bahrami      restless     two-armed       horizon           fan   four-losses
+  our written rule, three kinds, never met                            +8.0          +1.5          -6.0          -4.5          -7.5          +0.7
+  our written rule, three kinds, one set                             +13.2          +4.0          -0.7          -2.8          -0.7          +7.4
+  NOVA, six kinds, never met                                          +3.7          +0.9          -8.7          -6.0          -7.8          +2.4
+  NOVA, six kinds, one set                                            +7.5          +2.1          -3.6          -6.4          -4.5          +6.5
+  (if the memory of the person is kept, the standard model has it too. If job 33 changes the standard models, these lines are run again with them)
+First looks, our written rule, three kinds, one set: c = 0.01 (69% of the players), 0.00 (17% of the players), 0.01 (14% of the players)
+First looks, NOVA, six kinds, one set: c = 0.16 (7% of the players), 0.97 (16% of the players), 0.10 (19% of the players), 0.51 (7% of the players), 0.96 (45% of the players), 0.95 (7% of the players)
+
+49 minutes.

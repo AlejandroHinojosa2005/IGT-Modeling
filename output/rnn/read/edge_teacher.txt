@@ -13,8 +13,7 @@ deck and outcome on the trial before:
   A loss                   1218    -27.1  -0.0223  -0.96      +27.9 |    -55.0          0.209
   B gain                   5015    +55.8  +0.0111   1.22     +107.9 |    -52.1          0.577
   B loss                    555    -55.8  -0.1006  -2.83      -26.3 |    -29.5          0.265
-  C gain                   1598    -46.9  -0.0294  -1.94      -31.9 |    -15.0          0.528
-  C loss                   1627    -84.3  -0.0518  -2.90      +68.4 |   -152.6          0.390
+  C gain                   3225   -131.2  -0.0407  -3.16      +36.5 |   -167.7          0.458
   D gain                   4415    -86.5  -0.0196  -1.95      -83.3 |     -3.2          0.522
   D loss                    490    -43.6  -0.0891  -2.91      -42.2 |     -1.4          0.204
 
@@ -34,10 +33,10 @@ run on the deck before (times in a row):
 last two outcomes, same deck:
                               n     edge  /choice      z      stays | switches   share stayed
   deck changed             8430   -175.2  -0.0208  -2.14      +71.3 |   -246.5          0.303
-  gain then gain           5161    -40.0  -0.0077  -0.89      -41.0 |     +1.0          0.724
-  gain then loss           1328   -102.8  -0.0774  -3.96      -24.9 |    -77.9          0.413
-  loss then gain            728    +16.6  +0.0228   1.21      +73.0 |    -56.4          0.819
-  loss then loss            391     +3.5  +0.0090   0.30      +28.7 |    -25.2          0.660
+  gain then gain           6241    -82.0  -0.0131  -1.70       +4.8 |    -86.8          0.722
+  gain then loss            872    -64.8  -0.0743  -3.01      -43.8 |    -20.9          0.313
+  loss then gain            386    +26.5  +0.0686   2.38      +68.1 |    -41.6          0.811
+  loss then loss            109     -2.4  -0.0216  -0.30       +6.8 |     -9.2          0.450
 
 decks tried so far:
                               n     edge  /choice      z      stays | switches   share stayed
@@ -67,8 +66,8 @@ deck and outcome on the trial before:
   A loss                   3528   +128.8  +0.0365   2.67      +23.4 |   +105.4          0.224
   B gain                  11723   +381.2  +0.0325   5.43     +233.5 |   +147.8          0.554
   B loss                   1406     +9.4  +0.0067   0.36      +52.2 |    -42.8          0.286
-  C gain                   5077    +49.6  +0.0098   1.19      -35.8 |    +85.4          0.526
-  C loss                   5766    +87.0  +0.0151   1.73      +98.2 |    -11.2          0.467
+  C gain                   9750   +123.8  +0.0127   1.89       -7.0 |   +130.8          0.512
+  C loss                   1093    +12.8  +0.0118   0.62      +69.4 |    -56.5          0.340
   D gain                  11468   +172.6  +0.0150   2.68     +249.8 |    -77.2          0.553
   D loss                   1233    -38.6  -0.0313  -1.72      -28.3 |    -10.3          0.339
 
@@ -88,10 +87,10 @@ run on the deck before (times in a row):
 last two outcomes, same deck:
                               n     edge  /choice      z      stays | switches   share stayed
   deck changed            22493   +700.4  +0.0311   4.82      +13.8 |   +686.5          0.286
-  gain then gain          12373    +79.7  +0.0064   1.39     +327.6 |   -247.8          0.756
-  gain then loss           4266    +23.7  +0.0056   0.55      +72.9 |    -49.2          0.490
-  loss then gain           2649    +64.2  +0.0242   2.38     +250.3 |   -186.2          0.780
-  loss then loss           1581    +53.5  +0.0338   2.30     +122.9 |    -69.4          0.740
+  gain then gain          15938   +106.1  +0.0067   1.63     +432.7 |   -326.5          0.759
+  gain then loss           2974    +29.2  +0.0098   0.78      +80.2 |    -51.0          0.408
+  loss then gain           1646    +74.6  +0.0453   3.34     +234.4 |   -159.9          0.747
+  loss then loss            311    +11.3  +0.0362   0.82      +26.4 |    -15.2          0.453
 
 decks tried so far:
                               n     edge  /choice      z      stays | switches   share stayed

@@ -17,6 +17,7 @@ Paper 3, exploratory: checks a critic would ask for (scripts/114_paper3_defences
 
 2. Habit's gain as a share of the students' gain over NOVA (build sample)
   126.8 / 277.6 = 0.46; 95% bootstrap interval over people -0.96 to 2.79
+  the students' gain is 0 or less in 3.0% of the resamples, so the share has no reliable interval; Fieller's 95% interval is unbounded
 
 3. Habit's gain in Ahn et al.'s sample, users against controls
   the 78 users                                                   +39.6  SE   16.3  z   2.43  better for  47 of  78

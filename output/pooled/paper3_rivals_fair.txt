@@ -1,0 +1,225 @@
+Paper 3, exploratory: habit against four rivals, fits that start from the whole group prior (scripts/128_paper3_rivals_fair.R) 2026-12-29 16:07 
+
+================================================ HELD OUT (ten folds; three samples) 
+
+Each addition to NOVA, alone, against NOVA:
+   habit - NOVA
+    replication438     +174.2  SE   33.2  z   5.26  better for 228 of 438
+    horstmann           +44.5  SE   20.0  z   2.22  better for  82 of 162
+    ahn2014             +46.4  SE   17.7  z   2.62  better for  64 of 125
+    together           +265.1  SE   42.6  z   6.22   
+   like - NOVA
+    replication438     +273.9  SE   48.9  z   5.60  better for 231 of 438
+    horstmann          +200.1  SE   35.3  z   5.67  better for 108 of 162
+    ahn2014            +133.1  SE   25.5  z   5.22  better for  82 of 125
+    together           +607.0  SE   65.5  z   9.27   
+   steady - NOVA
+    replication438      -57.5  SE   61.7  z  -0.93  better for 184 of 438
+    horstmann           -65.5  SE   53.3  z  -1.23  better for  57 of 162
+    ahn2014             -81.2  SE   53.9  z  -1.50  better for  42 of 125
+    together           -204.1  SE   97.7  z  -2.09   
+   record - NOVA
+    replication438     +128.5  SE   29.1  z   4.42  better for 211 of 438
+    horstmann           +27.0  SE   16.3  z   1.66  better for  76 of 162
+    ahn2014             +33.0  SE   15.6  z   2.12  better for  61 of 125
+    together           +188.6  SE   36.8  z   5.13   
+   average - NOVA
+    replication438      +79.3  SE   36.5  z   2.17  better for 193 of 438
+    horstmann           +46.9  SE   26.5  z   1.77  better for  77 of 162
+    ahn2014             -15.1  SE   17.7  z  -0.86  better for  54 of 125
+    together           +111.0  SE   48.4  z   2.29   
+  check: NOVA + habit fit again against script 66b's fits, difference in the total: +47.40, +2.95, +8.03
+
+Rival: like 
+   rule 1, alone against alone: habit - like 
+    replication438      -99.7  SE   40.7  z  -2.45  better for 218 of 438
+    horstmann          -155.6  SE   28.6  z  -5.43  better for  55 of 162
+    ahn2014             -86.7  SE   22.8  z  -3.80  better for  45 of 125
+    together           -341.9  SE   54.8  z  -6.24   
+   rule 2, beside it: like + habit - like 
+    replication438     +137.3  SE   21.0  z   6.53  better for 243 of 438
+    horstmann           +32.6  SE   15.4  z   2.12  better for  75 of 162
+    ahn2014             +16.0  SE   10.0  z   1.60  better for  59 of 125
+    together           +185.9  SE   27.9  z   6.66   
+   what the rival adds to habit: like + habit - habit
+    replication438     +237.0  SE   36.0  z   6.58  better for 262 of 438
+    horstmann          +188.2  SE   27.9  z   6.74  better for 118 of 162
+    ahn2014            +102.7  SE   20.9  z   4.92  better for  84 of 125
+    together           +527.9  SE   50.1  z  10.53   
+
+Rival: steady 
+   rule 1, alone against alone: habit - steady 
+    replication438     +231.7  SE   65.8  z   3.52  better for 274 of 438
+    horstmann          +110.0  SE   56.9  z   1.93  better for 109 of 162
+    ahn2014            +127.6  SE   54.5  z   2.34  better for  84 of 125
+    together           +469.2  SE  102.6  z   4.57   
+   rule 2, beside it: steady + habit - steady 
+    replication438     +159.5  SE   32.2  z   4.95  better for 230 of 438
+    horstmann           +36.0  SE   20.3  z   1.77  better for  70 of 162
+    ahn2014             +35.2  SE   14.2  z   2.47  better for  72 of 125
+    together           +230.7  SE   40.6  z   5.68   
+   what the rival adds to habit: steady + habit - habit
+    replication438      -72.2  SE   57.8  z  -1.25  better for 176 of 438
+    horstmann           -73.9  SE   51.6  z  -1.43  better for  53 of 162
+    ahn2014             -92.3  SE   52.2  z  -1.77  better for  42 of 125
+    together           -238.5  SE   93.5  z  -2.55   
+
+Rival: record 
+   rule 1, alone against alone: habit - record 
+    replication438      +45.7  SE   19.9  z   2.30  better for 218 of 438
+    horstmann           +17.5  SE   12.0  z   1.46  better for  83 of 162
+    ahn2014             +13.4  SE   14.2  z   0.94  better for  64 of 125
+    together            +76.6  SE   27.2  z   2.81   
+   rule 2, beside it: record + habit - record 
+    replication438      +56.8  SE   17.1  z   3.32  better for 207 of 438
+    horstmann           +21.8  SE   12.4  z   1.75  better for  77 of 162
+    ahn2014             +17.7  SE   12.2  z   1.46  better for  66 of 125
+    together            +96.3  SE   24.4  z   3.95   
+   what the rival adds to habit: record + habit - habit
+    replication438      +11.1  SE   11.0  z   1.00  better for 195 of 438
+    horstmann            +4.3  SE    6.5  z   0.66  better for  72 of 162
+    ahn2014              +4.4  SE    6.3  z   0.70  better for  50 of 125
+    together            +19.7  SE   14.3  z   1.38   
+
+Rival: average 
+   rule 1, alone against alone: habit - average 
+    replication438      +95.0  SE   43.4  z   2.19  better for 242 of 438
+    horstmann            -2.4  SE   27.4  z  -0.09  better for  83 of 162
+    ahn2014             +61.5  SE   23.9  z   2.58  better for  72 of 125
+    together           +154.1  SE   56.6  z   2.72   
+   rule 2, beside it: average + habit - average 
+    replication438     +134.7  SE   33.0  z   4.08  better for 217 of 438
+    horstmann           +31.5  SE   17.0  z   1.85  better for  73 of 162
+    ahn2014             +65.8  SE   20.5  z   3.21  better for  70 of 125
+    together           +232.0  SE   42.4  z   5.47   
+   what the rival adds to habit: average + habit - habit
+    replication438      +39.7  SE   31.4  z   1.26  better for 191 of 438
+    horstmann           +33.8  SE   24.3  z   1.39  better for  72 of 162
+    ahn2014              +4.3  SE   17.6  z   0.25  better for  50 of 125
+    together            +77.9  SE   43.5  z   1.79   
+
+================================================ FORWARD (each choice from the earlier ones only; the pool's two samples) 
+
+Rival: like 
+   rule 1, alone against alone: habit - like 
+    replication438      -38.3  SE   33.6  z  -1.14  better for 236 of 438
+    horstmann           -15.4  SE   15.1  z  -1.02  better for  78 of 162
+    together            -53.6  SE   36.9  z  -1.45   
+   rule 2, beside it: like + habit - like 
+    replication438      +96.8  SE   17.4  z   5.55  better for 256 of 438
+    horstmann           +43.8  SE   11.6  z   3.76  better for 100 of 162
+    together           +140.6  SE   21.0  z   6.70   
+   what the rival adds to habit: like + habit - habit
+    replication438     +135.1  SE   31.3  z   4.32  better for 245 of 438
+    horstmann           +59.2  SE   14.5  z   4.08  better for  96 of 162
+    together           +194.2  SE   34.5  z   5.64   
+
+Rival: steady 
+   rule 1, alone against alone: habit - steady 
+    replication438    +1199.9  SE   76.9  z  15.59  better for 361 of 438
+    horstmann          +424.6  SE   37.9  z  11.19  better for 135 of 162
+    together          +1624.5  SE   85.8  z  18.94   
+   rule 2, beside it: steady + habit - steady 
+    replication438     +181.3  SE   23.1  z   7.85  better for 315 of 438
+    horstmann           +53.5  SE   15.6  z   3.44  better for 109 of 162
+    together           +234.8  SE   27.9  z   8.43   
+   what the rival adds to habit: steady + habit - habit
+    replication438    -1018.6  SE   71.3  z -14.29  better for  86 of 438
+    horstmann          -371.1  SE   36.2  z -10.24  better for  27 of 162
+    together          -1389.7  SE   80.0  z -17.37   
+
+Rival: record 
+   rule 1, alone against alone: habit - record 
+    replication438      +67.1  SE   16.7  z   4.02  better for 238 of 438
+    horstmann           +47.5  SE    8.7  z   5.44  better for 106 of 162
+    together           +114.6  SE   18.8  z   6.08   
+   rule 2, beside it: record + habit - record 
+    replication438      +97.1  SE   17.3  z   5.62  better for 249 of 438
+    horstmann           +54.9  SE    9.2  z   5.96  better for 122 of 162
+    together           +152.0  SE   19.6  z   7.76   
+   what the rival adds to habit: record + habit - habit
+    replication438      +30.0  SE    8.1  z   3.72  better for 215 of 438
+    horstmann            +7.4  SE    5.4  z   1.37  better for  84 of 162
+    together            +37.4  SE    9.7  z   3.85   
+
+Rival: average 
+   rule 1, alone against alone: habit - average 
+    replication438     +199.1  SE   39.2  z   5.08  better for 268 of 438
+    horstmann          +105.6  SE   27.0  z   3.92  better for 109 of 162
+    together           +304.7  SE   47.6  z   6.40   
+   rule 2, beside it: average + habit - average 
+    replication438     +220.1  SE   31.0  z   7.10  better for 266 of 438
+    horstmann          +108.3  SE   17.9  z   6.05  better for 117 of 162
+    together           +328.4  SE   35.8  z   9.17   
+   what the rival adds to habit: average + habit - habit
+    replication438      +21.1  SE   25.2  z   0.84  better for 185 of 438
+    horstmann            +2.6  SE   19.6  z   0.13  better for  66 of 162
+    together            +23.7  SE   31.9  z   0.74   
+
+================================================ THE WEIGHTS (group means over the folds)
+  replication438  habit          betaH 1.35 (1.26 to 1.42)
+  replication438  like           likeB 0.09 (0.07 to 0.12), likeC 0.01 (-0.00 to 0.04), likeD -0.04 (-0.06 to -0.02)
+  replication438  steady         grow 0.34 (0.33 to 0.39)
+  replication438  record         betaR 0.98 (0.90 to 1.09)
+  replication438  average        betaM 0.30 (0.27 to 0.33)
+  replication438  like_habit     betaH 0.17 (0.03 to 0.28), likeB 0.12 (0.10 to 0.15), likeC 0.00 (-0.01 to 0.03), likeD -0.03 (-0.05 to -0.01)
+  replication438  steady_habit   betaH 0.25 (0.12 to 0.36), grow 0.32 (0.29 to 0.36)
+  replication438  record_habit   betaH 1.22 (1.06 to 1.41), betaR 0.15 (-0.01 to 0.32)
+  replication438  average_habit  betaH 1.03 (0.96 to 1.13), betaM 0.28 (0.26 to 0.32)
+  horstmann       habit          betaH 1.57 (1.46 to 1.79)
+  horstmann       like           likeB 0.14 (0.11 to 0.16), likeC -0.09 (-0.10 to -0.08), likeD 0.07 (0.03 to 0.09)
+  horstmann       steady         grow 0.38 (0.35 to 0.44)
+  horstmann       record         betaR 1.07 (0.93 to 1.27)
+  horstmann       average        betaM 0.29 (0.26 to 0.31)
+  horstmann       like_habit     betaH 0.33 (0.21 to 0.43), likeB 0.16 (0.13 to 0.19), likeC -0.11 (-0.13 to -0.09), likeD 0.06 (0.01 to 0.09)
+  horstmann       steady_habit   betaH 0.60 (0.47 to 0.80), grow 0.35 (0.33 to 0.40)
+  horstmann       record_habit   betaH 1.86 (1.71 to 2.02), betaR -0.36 (-0.56 to -0.20)
+  horstmann       average_habit  betaH 1.26 (1.14 to 1.44), betaM 0.28 (0.23 to 0.31)
+  ahn2014         habit          betaH 2.52 (2.17 to 2.72)
+  ahn2014         like           likeB -0.01 (-0.07 to 0.02), likeC -0.07 (-0.13 to -0.04), likeD -0.07 (-0.12 to -0.05)
+  ahn2014         steady         grow 0.57 (0.49 to 0.62)
+  ahn2014         record         betaR 1.53 (1.31 to 1.80)
+  ahn2014         average        betaM 0.02 (-0.05 to 0.10)
+  ahn2014         like_habit     betaH 1.05 (0.63 to 1.23), likeB -0.02 (-0.05 to 0.01), likeC -0.05 (-0.09 to -0.02), likeD -0.05 (-0.08 to -0.03)
+  ahn2014         steady_habit   betaH 0.99 (0.56 to 1.48), grow 0.54 (0.50 to 0.59)
+  ahn2014         record_habit   betaH 2.02 (1.74 to 2.19), betaR 0.76 (0.53 to 0.98)
+  ahn2014         average_habit  betaH 2.37 (2.10 to 2.55), betaM 0.18 (0.11 to 0.29)
+
+================================================ MADE-UP PLAYERS (rule 3; held out)
+  players from like (no habit)
+    like + habit - like (must not win)              +13.2  SE    8.1  z   1.62  PASS
+    habit - like (must not win)                    -125.7  SE   24.1  z  -5.21  PASS
+    habit - NOVA (does the rival pass for habit?)     +0.6  SE   13.9  z   0.05  
+    habit's group weight beside like: -0.36
+  players from steady (no habit)
+    steady + habit - steady (must not win)          -41.2  SE   15.4  z  -2.68  PASS
+    habit - steady (must not win)                  -219.4  SE   77.7  z  -2.82  PASS
+    habit - NOVA (does the rival pass for habit?)     +9.1  SE   17.8  z   0.51  
+    habit's group weight beside steady: -1.41
+  players from record (no habit)
+    record + habit - record (must not win)           -1.4  SE    5.0  z  -0.28  PASS
+    habit - record (must not win)                   -29.3  SE   10.5  z  -2.79  PASS
+    habit - NOVA (does the rival pass for habit?)    +26.8  SE   15.0  z   1.79  
+    habit's group weight beside record: -0.09
+  players from average (no habit)
+    average + habit - average (must not win)        -12.0  SE    7.4  z  -1.63  PASS
+    habit - average (must not win)                 -176.6  SE   36.4  z  -4.86  PASS
+    habit - NOVA (does the rival pass for habit?)     -2.7  SE   11.6  z  -0.23  
+    habit's group weight beside average: 0.09
+  players from habit
+    habit - NOVA                                   +110.9  SE   22.2  z   5.00  
+    habit - like (should win)                       +58.4  SE   22.6  z   2.59  PASS
+    habit - steady (should win)                    +273.2  SE   28.3  z   9.67  PASS
+    habit - record (should win)                     +18.5  SE   11.3  z   1.63  FAILS
+    habit - average (should win)                   +169.9  SE   24.2  z   7.01  PASS
+
+================================================ IN SHORT (z over all samples together)
+      way   rival z_alone        alone z_beside habit_weight_above_0 z_rival_adds
+ held out    like   -6.24 rival better     6.66                 TRUE       10.532
+ held out  steady    4.57 habit better     5.68                 TRUE       -2.552
+ held out  record    2.81 habit better     3.95                 TRUE        1.382
+ held out average    2.72 habit better     5.47                 TRUE        1.791
+  forward    like   -1.45  cannot tell     6.70                 TRUE        5.637
+  forward  steady   18.94 habit better     8.43                 TRUE      -17.374
+  forward  record    6.08 habit better     7.76                 TRUE        3.849
+  forward average    6.40 habit better     9.17                 TRUE        0.742

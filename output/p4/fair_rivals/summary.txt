@@ -1,0 +1,48 @@
+Paper 4: did the standard models get a fair chance? 2026-12-29 15:58. Training people to fit, validation people to judge; test people were not read.
+Every model here: 72,000 steps, 64-bit numbers, three orders of people, cold and warm starts.
+
+Loss per choice (lower is better)
+                                                               bahrami        restless       two-armed         horizon             fan     four-losses
+  people                                                           189              48              48              48             197              36
+  the present standard model, six kinds                         0.7613          0.7240          0.4615          0.2961          0.3617          1.2287
+    the same model, trained as our rule was                     0.7599          0.7230          0.4599          0.2951          0.3616          1.2265
+    with as many numbers as our rule                            0.7508          0.7178          0.4554          0.2951          0.3585          1.2120
+      kinds of player, numbers                                 10, 100         10, 100          11, 99          6, 132          11, 99         15, 105
+  stay or leave, six kinds                                      0.7819          0.7544               -               -               -          1.2015
+    with as many numbers as our rule                            0.7720          0.7499               -               -               -          1.1980
+  our rule, one kind                                            0.6969          0.6707          0.4448          0.2953          0.3516          1.1440
+    numbers                                                         99              99              97              97              97              99
+  our rule, three kinds                                         0.6743          0.6467          0.4422          0.2911          0.3478          1.1288
+  the game's own network                                        0.6538          0.6543          0.4394          0.2903          0.3495          1.1273
+  chance                                                        1.3863          1.3863          0.6931          0.6931          0.6931          1.3863
+
+1. THE STANDARD MODEL from now on
+                                                               bahrami        restless       two-armed         horizon             fan     four-losses
+  model x kinds of player                                 Kalman + x10    Kalman + x10    Gershman x11       Wilson x6    Gershman x11   stay/leave x9
+  better than the present one, z                                  +5.6            +2.4            +3.4            +3.8            +6.5            +3.6
+  share of what the network predicts, before                     85.3%           90.5%           91.3%           98.6%           96.4%           60.8%
+    and now                                                      86.8%           91.3%           93.7%           98.8%           97.4%           72.7%
+
+2. THE HYPOTHESES against it
+                                                               bahrami        restless       two-armed         horizon             fan     four-losses
+  H6a, our rule with one kind is better, z                       +10.0            +5.3            +3.4   -0.1 (descr.)            +5.6            +5.2
+    against the present one                                      +11.1            +5.5            +4.2            +0.5            +8.1            +7.3
+  H1b, the game's own network is better, z                       +22.9            +6.1            +5.1            +3.7            +7.4            +6.1
+    against the present one                                      +23.8            +6.4            +5.6            +4.6            +9.7            +8.0
+  our rule with three kinds is better, z (described)             +18.1            +7.2            +4.5            +2.6            +8.6            +6.0
+  H6a STANDS
+  H1b STANDS
+
+3. WAS IT TRAINING? What the present model gains from the fair training alone, per choice
+                                                               bahrami        restless       two-armed         horizon             fan     four-losses
+  gain                                                         +0.0014         +0.0010         +0.0017         +0.0011         +0.0001         +0.0022
+  THE GAP WAS TRAINING in: four-losses
+
+Described: the law in a game that it has never met, nothing fitted there, against the standard model that is fitted to that game
+                                                               bahrami        restless       two-armed         horizon             fan     four-losses
+  z (above 0: the law is better)                                  +2.2            +1.2            -7.5            -5.3            -9.7            -2.5
+    against the present one                                       +3.7            +1.7            -6.2            -4.9            -8.4            +0.2
+
+Which round won: bahrami, Kalman + x10: warm again; bahrami, Kalman + x6: again; bahrami, stay/leave x9: again; bahrami, stay/leave x6: warm again; restless, Kalman + x10: warm; restless, Kalman + x6: again; restless, stay/leave x9: cold; restless, stay/leave x6: warm again; four-losses, win/loss x15: warm again; four-losses, win/loss x6: again; four-losses, stay/leave x9: again; four-losses, stay/leave x6: warm again; fan, Gershman x11: again; fan, Gershman x6: warm again; horizon, Wilson x6: warm again; two-armed, Gershman x11: again; two-armed, Gershman x6: warm again
+
+31 minutes.

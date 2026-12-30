@@ -1,0 +1,13 @@
+PASS  the looks at an option are those of a plain count within the round
+PASS  NOVA with first looks is the equation worked out by hand (difference 9e-16)
+PASS  the written rule with c = 1 and no other learning keeps plain averages (difference 4e-16)
+PASS  the belief about the kind is Bayes' rule over all earlier choices of the person, rounds before included (largest difference 3e-16)
+PASS  with both parts off, and with c = 0, our written rule, three kinds is script 124's (differences 0e+00 and 4e-16)
+PASS  with both parts off, and with c = 0, NOVA, six kinds is script 124's (differences 0e+00 and 0e+00)
+PASS  two kinds of player, 20 short rounds each: as strangers 77.8% of what can be predicted, as the same person 98.7%, z = +84.2
+PASS  players who learn faster at first looks: z = +3.2 as strangers and +4.2 with memory of the person
+PASS  players who do not: z = -0.7 and -0.1, so nothing is found where nothing is
+
+ALL CHECKS PASSED
+
+0 minutes.
