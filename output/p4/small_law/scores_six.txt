@@ -1,0 +1,24 @@
+Paper 4, exploratory: the small law beside the registered results, six, 2026-12-30 11:39
+the small law, 132 numbers, committed before the first scoring; SHA-256 528fc9805983f92e3d2e95bd888deb6c364d1c6a84b7707541fa698307c01223
+
+Script 132's table once more, with the small law in the place of the law and the law in the place of the model beside it. The registered verdict on Test 2 is the one in 2_six_games.txt
+
+The law: the small law, 132 numbers, 132 numbers, the same in every game. Beside it: our written rule, three kinds, as before, 303 numbers
+                                                             bahrami      restless     two-armed       horizon           fan   four-losses
+  people                                                         192            47            47            47           197            35
+Nats per choice
+  the game's own network                                      0.6706        0.6385        0.4350        0.2757        0.3410        1.0493
+  the standard model, its own numbers in every game           0.7756        0.6864        0.4547        0.2844        0.3491        1.1340
+  THE LAW, one set of numbers                                 0.7262        0.6563        0.4539        0.2896        0.3518        1.0867
+  the model beside it, one set of numbers                     0.7112        0.6508        0.4534        0.2896        0.3524        1.0785
+Share of what the game's own network predicts above chance
+  the standard model                                           85.3%         93.6%         92.4%         97.9%         97.7%         74.9%
+  THE LAW                                                      92.2%         97.6%         92.7%         96.7%         96.9%         88.9%
+  the model beside it                                          94.3%         98.4%         92.9%         96.7%         96.8%         91.3%
+  the law against the standard model: z                         +8.5          +4.1          +0.2          -1.6          -1.5          +4.7
+      lead in nats per choice                                +0.0494       +0.0301       +0.0008       -0.0052       -0.0027       +0.0473
+      better for                                                 76%           66%           45%           32%           46%           80%
+
+TEST 2 HOLDS: the law is better in bahrami, restless, four-losses of the three long games (z > 1.645 needed in each)
+
+0 minutes.

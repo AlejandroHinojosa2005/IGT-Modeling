@@ -1,0 +1,45 @@
+Paper 4, the registered scoring, https://osf.io/nxe5z, 2026-12-30 11:38
+Fingerprint of all frozen files: caf786a33f1a41150a2cfa33ce7397e8433cfed57d9837c04f9fe4e7c9269a42
+
+                                                            bahrami           restless          two-armed            horizon                fan        four-losses
+  people                                                        192                 47                 47                 47                197                 35
+  choices                                                     28072               9400              14100              13160              59100              12200
+Loss per choice
+  the task's own network                                     0.6706             0.6385             0.4350             0.2757             0.3410             1.0493
+  one network for all tasks                                  0.6822             0.6232             0.4438             0.2777             0.3516             1.0539
+  the rule                                                   0.7093             0.6459             0.4396             0.2823             0.3440             1.0868
+  the rule, three kinds of player                            0.6925             0.6246             0.4393             0.2779             0.3397             1.0669
+  the rule without momentum                                  0.7150             0.6536             0.4418             0.2818             0.3433             1.0974
+  the rule without routes                                    0.7155             0.6641                  -                  -                  -             1.1052
+  4 copies + habits, three kinds (described)                 0.7251             0.6405             0.4550             0.2877             0.3453             1.0799
+  standard model, six kinds                                  0.7858             0.6917             0.4577             0.2849             0.3527             1.1936
+  unrestricted network (described)                           0.7079             0.6432             0.4452             0.2787             0.3379             1.1104
+Share of what the own network predicts above chance
+  the rule                                                    94.6%              99.0%              98.2%              98.4%              99.2%              88.9%
+  the rule, three kinds of player                             97.0%             101.9%              98.3%              99.5%             100.4%              94.8%
+  4 copies + habits, three kinds (described)                  92.4%              99.7%              92.3%              97.1%              98.8%              90.9%
+  standard model, six kinds                                   83.9%              92.9%              91.2%              97.8%              96.7%              57.2%
+
+H1a. One network for all tasks keeps at least 90% of what each task's own network predicts above chance: HOLDS
+  keeps                                                       98.4%             102.0%              96.6%              99.5%              97.0%              98.7%
+  lower limit                                             98.1% yes         100.8% yes          94.9% yes          99.3% yes          96.2% yes          97.3% yes
+  nats per choice (described)                               -0.0116            +0.0153            -0.0088            -0.0020            -0.0106            -0.0045
+
+H1b. Each task's own network beats the standard model with six kinds of player: HOLDS
+  z                                                        20.0 yes            6.3 yes            5.8 yes            6.1 yes            7.3 yes            8.0 yes
+
+H2. Told the true number of choices left, the network predicts the first free Horizon choice better than told the other number: HOLDS
+  gain +0.0087 per choice, z = 5.46; 83% of people; 2.7% of what the network predicts there
+
+H6a. The rule beats the standard model with six kinds of player in five tasks: HOLDS
+  z                                                        12.7 yes            6.0 yes            4.7 yes    1.5 (described)            5.6 yes            6.0 yes
+
+H6b. In the three long games the rule needs momentum and routes: HOLDS
+  z, worse without momentum                                 3.6 yes            2.4 yes    3.9 (described)   -1.0 (described)   -1.8 (described)            4.5 yes
+  z, worse without routes                                   5.5 yes            3.7 yes                  -                  -                  -            4.4 yes
+
+H6c. Three kinds of player predict better than one, and close at least a third of the distance to the own network, in every task: DOES NOT HOLD
+  z                                                         8.8 yes            6.9 yes             0.2 NO            3.7 yes            7.0 yes            3.9 yes
+  closed                                                    43% yes           288% yes              7% NO            66% yes           145% yes            53% yes
+
+In short: H1a holds, H1b holds, H2 holds, H6a holds, H6b holds, H6c does not hold
