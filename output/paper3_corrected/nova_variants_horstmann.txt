@@ -1,0 +1,26 @@
+Paper 3, the changes to NOVA, horstmann 2026-12-29 20:36 
+models with all ten folds: nova, nova_refit, nova_habit 
+
+Held-out log-likelihood (summed over participants):
+  nova          -16058.4   mean probability of the choice made 0.3823
+  nova_refit    -16042.1   mean probability of the choice made 0.3826
+  nova_habit    -16012.7   mean probability of the choice made 0.3835
+
+Against NOVA (script 54's fits):
+  nova_refit  - nova           +16.3  SE   12.3  z   1.32  better for  88 of 162
+  nova_habit  - nova           +45.7  SE   19.7  z   2.32  better for  84 of 162
+
+Against NOVA refit the same way as the variants (script 66b):
+  nova_habit  - nova_refit     +29.4  SE   18.8  z   1.57  better for  78 of 162
+
+New parameters: group mean in each fold
+  nova_habit  betaH: 1.65 1.46 1.49 1.49 1.65 1.49 1.49 1.63 1.58 1.78
+
+Rounds of each group-prior fit, folds 1-10 (stops when the largest change is below 0.01, or at 30 rounds):
+  nova        9 8 16 9 9 5 9 9 4 8
+  nova_refit  26 30 22 24 20 32 29 30 37 34
+  nova_habit  20 24 29 25 28 26 34 32 23 20
+  (30* = stopped at the limit before settling)
+
+The test (predictions/paper3_habit.md):
+  NOVA + habit beats NOVA (script 54's fits), z > 1.645: MET (z 2.32)

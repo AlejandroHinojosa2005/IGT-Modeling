@@ -1,0 +1,21 @@
+Paper 5, study 1, draft of the tests: H1 and H2, made-up players. 2026-12-29 18:48. No real data were read.
+
+H1: second half of the choices, loss in nats per choice (lower is better); 20 studies each
+                                             group  own settings  + shared fix  + 3 free  gain of the free numbers  claim holds  gain found (z)
+  people differ only in settings             1.000         0.949         0.950     0.950                   -0.0000         100%             10%
+  the same; the rule lacks a shared part     1.113         1.059         0.976     0.977                   -0.0004         100%              0%
+  30% play by another rule                   1.159         1.033         0.949     0.928                    0.0203           0%            100%
+  1 THE TEST WORKS (the claim must hold in at least 80% of the first two worlds and at most 5% of the third)
+
+H2: how often is z > 1.645 with so many people? 6 made-up studies, 400 people each
+  true stability     N = 175   N = 169    N = 50      k   gain (nats)   settings as they are    stability seen in the 13 numbers (middle, range)
+  0.00                    3%        3%        2%   0.02        0.0001                -0.0729                               -0.01 (-0.05 to 0.03)
+  0.15                   28%       26%       15%   0.17        0.0009                -0.0592                                 0.08 (0.03 to 0.13)
+  0.30                   84%       84%       49%   0.27        0.0053                -0.0357                                 0.13 (0.05 to 0.27)
+  0.50                   94%       94%       70%   0.52        0.0119                -0.0088                                 0.28 (0.12 to 0.38)
+  0.70                  100%      100%       96%   0.73        0.0287                 0.0212                                 0.41 (0.22 to 0.61)
+
+How well 200 choices show each number of a person (correlation with the truth)
+  worth 0.77, bf 0.74, level_pace 0.72, stay_pull 0.70, level 0.67, bp 0.63, lose 0.56, rho 0.49, win 0.46, alpha 0.46, stay_pace 0.42, q0 0.22, trace 0.11
+
+9 minutes.

@@ -1,0 +1,66 @@
+check: NOVA's recomputed predictions against script 54b's: largest difference 1.8e-15
+
+horstmann (N = 162): 16038 held-out choices
+stay_obs: share that stayed; stay_nova: NOVA's mean predicted probability of staying (group prior, held-out);
+gain_stay / gain_switch: students minus NOVA, mean log-probability per choice, on choices that stayed / switched;
+gain_total: the summed difference in that situation (the cells add up to N1's total for this sample).
+
+1. By the outcome of the trial before
+               n people stay_obs stay_nova stay_obs_minus_nova gain_stay
+gain       13775    162    0.522     0.511            0.010635   0.01596
+small loss  1708    162    0.207     0.206            0.000934   0.01906
+large loss   555    162    0.265     0.261            0.004154   0.00275
+           gain_switch gain_total
+gain           -0.0501     -215.0
+small loss     -0.0468      -56.6
+large loss     -0.1343      -54.4
+
+2. By the deck and the outcome of the trial before
+                n people stay_obs stay_nova stay_obs_minus_nova gain_stay
+A.gain       1120    145    0.463     0.413             0.04945   0.04010
+B.gain       5015    161    0.577     0.569             0.00731   0.03701
+C.gain       3225    162    0.458     0.430             0.02849   0.01607
+D.gain       4415    161    0.522     0.530            -0.00848  -0.01598
+A.small loss 1218    162    0.209     0.182             0.02650   0.06679
+D.small loss  490    161    0.204     0.267            -0.06262  -0.10216
+B.large loss  555    162    0.265     0.261             0.00415   0.00275
+             gain_switch gain_total
+A.gain           -0.0869      -31.6
+B.gain           -0.0318       39.6
+C.gain           -0.1038     -157.5
+D.gain           -0.0136      -65.6
+A.small loss     -0.0449      -26.3
+D.small loss     -0.0514      -30.3
+B.large loss     -0.1343      -54.4
+
+3. By the outcome of the trial before and the third of the session
+                          n people stay_obs stay_nova stay_obs_minus_nova
+gain.trials 2-34       4485    162    0.506     0.493             0.01294
+small loss.trials 2-34  642    161    0.179     0.200            -0.02081
+large loss.trials 2-34  219    156    0.219     0.243            -0.02424
+gain.35-67             4594    162    0.521     0.520             0.00118
+small loss.35-67        575    154    0.210     0.207             0.00382
+large loss.35-67        177    121    0.294     0.270             0.02340
+gain.68-100            4696    162    0.538     0.521             0.01769
+small loss.68-100       491    146    0.240     0.214             0.02599
+large loss.68-100       159    106    0.296     0.274             0.02184
+                       gain_stay gain_switch gain_total
+gain.trials 2-34          0.0286     -0.0757    -102.78
+small loss.trials 2-34    0.0952     -0.0500     -15.39
+large loss.trials 2-34    0.2672     -0.1272      -8.92
+gain.35-67               -0.0114     -0.0447    -125.83
+small loss.35-67         -0.0598     -0.0257     -18.92
+large loss.35-67         -0.2169     -0.1343     -28.07
+gain.68-100               0.0306     -0.0294      13.58
+small loss.68-100         0.0257     -0.0680     -22.32
+large loss.68-100        -0.0243     -0.1451     -17.40
+
+4. NOVA's stay calibration after a loss, by its size (net outcome of the trial before)
+                  n stay_obs stay_nova gain_stay
+-1000 or worse  555    0.265     0.261   0.00275
+-499 to -250    244    0.217     0.167   0.01227
+-249 to -100   1224    0.198     0.216  -0.04890
+-99 to -1       240    0.246     0.198   0.30391
+
+total students minus NOVA over these choices: -326.0 (N1's total for this sample: -327.8)
+saved: output/rnn/nova_misses_horstmann.csv 

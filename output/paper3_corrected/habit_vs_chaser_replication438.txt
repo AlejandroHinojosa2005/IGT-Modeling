@@ -1,0 +1,106 @@
+Paper 3, exploratory: habit and the loss chaser, replication438 2026-12-29 20:36 
+check, recomputed held-out log-probabilities against the saved ones (largest difference): nova 2e-15, nova_habit 2e-15, nova_chase 1e-15, nova_both 2e-15 
+
+Part 1. Staying: the share that stayed with the deck chosen on the trial before, and each model's mean predicted
+probability of staying (held-out). miss_ = stayed minus predicted (positive = the model under-predicts staying).
+
+1a. By the outcome of the trial before
+               n stayed  NOVA habit chaser  both miss_NOVA miss_habit
+gain       36102  0.530 0.518 0.520  0.515 0.516    0.0122     0.0106
+small loss  5853  0.270 0.255 0.251  0.278 0.279    0.0149     0.0190
+large loss  1407  0.286 0.245 0.237  0.268 0.265    0.0403     0.0490
+           miss_chaser miss_both
+gain           0.01509   0.01368
+small loss    -0.00837  -0.00897
+large loss     0.01757   0.02089
+
+1b. By the deck and the outcome of the trial before
+                 n stayed   NOVA habit chaser  both miss_NOVA miss_habit
+A.gain        3161  0.415 0.3683 0.368 0.3603 0.359   0.04641    0.04665
+B.gain       11723  0.554 0.5422 0.546 0.5411 0.546   0.01202    0.00802
+C.gain        9750  0.512 0.5048 0.506 0.4990 0.498   0.00702    0.00553
+D.gain       11468  0.553 0.5455 0.545 0.5447 0.545   0.00738    0.00768
+A.small loss  3528  0.224 0.2090 0.205 0.2278 0.227   0.01521    0.01950
+C.small loss  1093  0.340 0.3047 0.306 0.3344 0.342   0.03565    0.03438
+D.small loss  1232  0.339 0.3438 0.335 0.3740 0.373  -0.00449    0.00408
+B.large loss  1406  0.286 0.2455 0.237 0.2683 0.265   0.04043    0.04916
+D.large loss     1  0.000 0.0888 0.131 0.0889 0.113  -0.08881   -0.13096
+             miss_chaser miss_both
+A.gain           0.05446   0.05600
+B.gain           0.01309   0.00800
+C.gain           0.01278   0.01348
+D.gain           0.00825   0.00801
+A.small loss    -0.00361  -0.00266
+C.small loss     0.00596  -0.00172
+D.small loss    -0.03473  -0.03346
+B.large loss     0.01765   0.02098
+D.large loss    -0.08893  -0.11253
+
+1c. By the outcome of the trial before and the third of the session
+                           n stayed  NOVA habit chaser  both miss_NOVA
+gain.trials 2-34       12152  0.464 0.469 0.466  0.466 0.463   -0.0053
+small loss.trials 2-34  1804  0.224 0.254 0.249  0.277 0.276   -0.0304
+large loss.trials 2-34   498  0.247 0.257 0.241  0.282 0.272   -0.0104
+gain.35-67             11854  0.547 0.534 0.534  0.531 0.531    0.0130
+small loss.35-67        2062  0.266 0.249 0.244  0.272 0.272    0.0168
+large loss.35-67         538  0.297 0.233 0.223  0.255 0.249    0.0642
+gain.68-100            12096  0.580 0.551 0.559  0.548 0.556    0.0290
+small loss.68-100       1987  0.316 0.262 0.260  0.286 0.289    0.0540
+large loss.68-100        371  0.321 0.247 0.250  0.270 0.278    0.0738
+                       miss_habit miss_chaser miss_both
+gain.trials 2-34         -0.00244    -0.00223   0.00094
+small loss.trials 2-34   -0.02477    -0.05335  -0.05252
+large loss.trials 2-34    0.00564    -0.03461  -0.02480
+gain.35-67                0.01330     0.01578   0.01633
+small loss.35-67          0.02194    -0.00621  -0.00579
+large loss.35-67          0.07430     0.04278   0.04810
+gain.68-100               0.02111     0.03183   0.02390
+small loss.68-100         0.05578     0.03022   0.02727
+large loss.68-100         0.07063     0.05105   0.04276
+
+Part 2. Gain on NOVA, summed log-probability of the choice made (positive = better than NOVA). students: the
+networks of H3DSB (N1); both_minus_habit: what the loss chaser adds on top of habit.
+
+2a. By the outcome of the trial before
+               n students habit chaser both both_minus_habit
+gain       36102    386.9 134.4  -24.6 96.7            -37.7
+small loss  5853    -44.1  21.4   16.5 34.6             13.2
+large loss  1407    -66.8  12.0   18.2 26.8             14.8
+
+2b. By the deck and the outcome of the trial before
+                 n students   habit    chaser    both both_minus_habit
+A.gain        3161    1.722 18.3059 -13.01548 -4.4999         -22.8059
+B.gain       11723  349.425 60.0105   7.23274 62.1014           2.0909
+C.gain        9750  -65.535 32.6667 -14.59066 14.8462         -17.8206
+D.gain       11468  101.256 23.4283  -4.18545 24.2929           0.8647
+A.small loss  3528   -0.632  9.9444   8.20435 12.7576           2.8132
+C.small loss  1093   -1.334  3.4839  11.93216 19.9578          16.4739
+D.small loss  1232  -42.090  7.9511  -3.65059  1.8867          -6.0644
+B.large loss  1406  -65.998 12.0304  18.18102 26.8082          14.7778
+D.large loss     1   -0.758 -0.0329   0.00863 -0.0194           0.0136
+
+2c. By the outcome of the trial before and the third of the session
+                           n students habit  chaser  both both_minus_habit
+gain.trials 2-34       12152   126.18 34.18  10.888 55.80           21.627
+small loss.trials 2-34  1804   -32.13  7.18  -4.145 -5.44          -12.622
+large loss.trials 2-34   498   -47.16  3.79  -0.016  3.07           -0.721
+gain.35-67             11854    -9.70 18.06 -10.479  1.49          -16.568
+small loss.35-67        2062   -22.16  9.08   6.966 20.02           10.939
+large loss.35-67         538   -21.22  1.98  13.293 13.60           11.615
+gain.68-100            12096   270.39 82.18 -24.968 39.45          -42.730
+small loss.68-100       1987    10.24  5.12  13.664 20.03           14.905
+large loss.68-100        371     1.62  6.22   4.912 10.12            3.898
+
+2d. All held-out choices
+        n students habit chaser both both_minus_habit
+all 43362      276   168   10.1  158            -9.66
+
+Part 3. Per participant (described, not tested)
+  habit - NOVA                         +167.8  SE  32.4  z  5.18  better for 225 of 438
+  loss chaser - NOVA                    +10.1  SE  20.4  z  0.50  better for 192 of 438
+  both - habit (chaser on top of habit)     -9.7  SE  24.2  z -0.40  better for 197 of 438
+  both - chaser (habit on top of chaser)   +148.0  SE  34.1  z  4.34  better for 227 of 438
+
+  share of the students' edge over NOVA that habit recovers: 167.8 / 276.1 = 61%
+  across people, students' gain on NOVA vs habit's gain on NOVA: Pearson r 0.17, Spearman 0.16
+  across people, students' gain on NOVA vs the loss chaser's gain on NOVA: Pearson r 0.05, Spearman -0.02

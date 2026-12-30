@@ -1,0 +1,143 @@
+Paper 3, exploratory: the networks by size, and against Centaur (rnn/network_size.py)
+Each line: first minus second, summed log-probability of the choices made; SE, z, people better off.
+
+Part 1. Per-person networks (held out, ten folds) by number of dynamical variables
+
+horstmann (162 people). NOVA + habit total -16012.7; NOVA -16058.4
+  plain1 (1 variables) - NOVA + habit            -1636.3  SE  128.0  z -12.78  better for  29 of 162
+                       - NOVA                    -1590.6  SE  130.0  z -12.24  better for  30 of 162
+  plain2 (2 variables) - NOVA + habit            -1091.0  SE  109.9  z  -9.92  better for  31 of 162
+                       - NOVA                    -1045.3  SE  112.6  z  -9.28  better for  33 of 162
+  plain3 (3 variables) - NOVA + habit             -788.3  SE   99.6  z  -7.91  better for  46 of 162
+                       - NOVA                     -742.6  SE  102.3  z  -7.26  better for  43 of 162
+  deckwise1 (4 variables) - NOVA + habit          -569.9  SE   87.5  z  -6.51  better for  49 of 162
+                          - NOVA                  -524.2  SE   90.6  z  -5.79  better for  54 of 162
+  diagonal4 (4 variables) - NOVA + habit          -817.8  SE   98.1  z  -8.34  better for  45 of 162
+                          - NOVA                  -772.1  SE  100.4  z  -7.69  better for  46 of 162
+  plain4 (4 variables) - NOVA + habit             -749.1  SE  101.7  z  -7.36  better for  47 of 162
+                       - NOVA                     -703.4  SE  104.1  z  -6.75  better for  47 of 162
+  deckwise2 (8 variables) - NOVA + habit          -356.3  SE   85.7  z  -4.16  better for  62 of 162
+                          - NOVA                  -310.6  SE   87.1  z  -3.57  better for  64 of 162
+  plain8 (8 variables) - NOVA + habit             -672.1  SE   99.3  z  -6.77  better for  50 of 162
+                       - NOVA                     -626.4  SE  101.1  z  -6.20  better for  50 of 162
+  deckwise3 (12 variables) - NOVA + habit         -356.4  SE   87.2  z  -4.09  better for  58 of 162
+                           - NOVA                 -310.7  SE   89.3  z  -3.48  better for  62 of 162
+  plain12 (12 variables) - NOVA + habit           -712.0  SE   99.3  z  -7.17  better for  46 of 162
+                         - NOVA                   -666.3  SE  100.8  z  -6.61  better for  47 of 162
+  plain20 (20 variables) - NOVA + habit           -675.7  SE  100.8  z  -6.71  better for  48 of 162
+                         - NOVA                   -630.0  SE  101.9  z  -6.18  better for  44 of 162
+  teacher (50 variables) - NOVA + habit           -300.2  SE  106.4  z  -2.82  better for  64 of 162
+                         - NOVA                   -254.5  SE  107.7  z  -2.36  better for  66 of 162
+  students (the type chosen in each round) - NOVA + habit    -371.7  SE   87.2  z  -4.27  better for  64 of 162
+                                           - NOVA    -326.0  SE   88.9  z  -3.67  better for  67 of 162
+
+replication438 (438 people). NOVA + habit total -43576.1; NOVA -43743.9
+  plain1 (1 variables) - NOVA + habit            -3575.4  SE  213.0  z -16.79  better for  90 of 438
+                       - NOVA                    -3407.7  SE  215.7  z -15.80  better for 107 of 438
+  plain2 (2 variables) - NOVA + habit            -1852.5  SE  166.1  z -11.15  better for 134 of 438
+                       - NOVA                    -1684.7  SE  167.6  z -10.05  better for 147 of 438
+  plain3 (3 variables) - NOVA + habit            -1130.4  SE  151.4  z  -7.46  better for 154 of 438
+                       - NOVA                     -962.6  SE  153.3  z  -6.28  better for 166 of 438
+  deckwise1 (4 variables) - NOVA + habit          -611.7  SE  134.8  z  -4.54  better for 199 of 438
+                          - NOVA                  -443.9  SE  138.0  z  -3.22  better for 210 of 438
+  diagonal4 (4 variables) - NOVA + habit          -865.4  SE  153.6  z  -5.63  better for 178 of 438
+                          - NOVA                  -697.6  SE  156.2  z  -4.47  better for 191 of 438
+  plain4 (4 variables) - NOVA + habit            -1088.7  SE  161.4  z  -6.74  better for 157 of 438
+                       - NOVA                     -920.9  SE  163.6  z  -5.63  better for 173 of 438
+  deckwise2 (8 variables) - NOVA + habit           +85.2  SE  134.4  z   0.63  better for 226 of 438
+                          - NOVA                  +253.0  SE  135.4  z   1.87  better for 242 of 438
+  plain8 (8 variables) - NOVA + habit             -904.3  SE  155.9  z  -5.80  better for 169 of 438
+                       - NOVA                     -736.6  SE  156.9  z  -4.69  better for 177 of 438
+  deckwise3 (12 variables) - NOVA + habit         +271.0  SE  145.3  z   1.87  better for 236 of 438
+                           - NOVA                 +438.7  SE  146.7  z   2.99  better for 242 of 438
+  plain12 (12 variables) - NOVA + habit           -956.8  SE  156.5  z  -6.12  better for 160 of 438
+                         - NOVA                   -789.0  SE  158.4  z  -4.98  better for 173 of 438
+  plain20 (20 variables) - NOVA + habit          -1006.6  SE  161.7  z  -6.22  better for 172 of 438
+                         - NOVA                   -838.8  SE  163.5  z  -5.13  better for 187 of 438
+  teacher (50 variables) - NOVA + habit           +879.0  SE  180.3  z   4.88  better for 253 of 438
+                         - NOVA                  +1046.8  SE  179.5  z   5.83  better for 262 of 438
+  students (the type chosen in each round) - NOVA + habit    +108.3  SE  145.7  z   0.74  better for 221 of 438
+                                           - NOVA    +276.1  SE  147.7  z   1.87  better for 227 of 438
+
+Part 2. Forward networks (one per type, trained on the other sample) against forward NOVA and NOVA + habit
+
+horstmann (162 people), trained on the other sample; chosen type: plain50
+  plain1 (1 variables) - forward nova            -2820.2  SE  191.4  z -14.73  better for  12 of 162
+  plain1 (1 variables) - forward nova_habit      -2934.0  SE  192.3  z -15.26  better for  12 of 162
+  plain2 (2 variables) - forward nova            -2049.1  SE  147.5  z -13.89  better for  19 of 162
+  plain2 (2 variables) - forward nova_habit      -2162.9  SE  148.2  z -14.60  better for  18 of 162
+  plain3 (3 variables) - forward nova            -1131.4  SE  131.4  z  -8.61  better for  39 of 162
+  plain3 (3 variables) - forward nova_habit      -1245.2  SE  131.5  z  -9.47  better for  38 of 162
+  plain4 (4 variables) - forward nova             -763.5  SE  118.2  z  -6.46  better for  45 of 162
+  plain4 (4 variables) - forward nova_habit       -877.3  SE  119.0  z  -7.37  better for  43 of 162
+  plain8 (8 variables) - forward nova             +230.3  SE  121.9  z   1.89  better for  99 of 162
+  plain8 (8 variables) - forward nova_habit       +116.5  SE  123.8  z   0.94  better for  93 of 162
+  plain12 (12 variables) - forward nova           +481.8  SE  122.1  z   3.95  better for 108 of 162
+  plain12 (12 variables) - forward nova_habit     +367.9  SE  123.1  z   2.99  better for 102 of 162
+  plain20 (20 variables) - forward nova           +447.1  SE  109.8  z   4.07  better for 104 of 162
+  plain20 (20 variables) - forward nova_habit     +333.3  SE  111.2  z   3.00  better for 100 of 162
+  diagonal4 (4 variables) - forward nova          -834.6  SE  129.7  z  -6.44  better for  47 of 162
+  diagonal4 (4 variables) - forward nova_habit    -948.5  SE  129.7  z  -7.31  better for  46 of 162
+  deckwise1 (4 variables) - forward nova         -1641.5  SE  144.6  z -11.35  better for  29 of 162
+  deckwise1 (4 variables) - forward nova_habit   -1755.4  SE  145.8  z -12.04  better for  26 of 162
+  deckwise2 (8 variables) - forward nova          -581.0  SE  124.8  z  -4.65  better for  60 of 162
+  deckwise2 (8 variables) - forward nova_habit    -694.9  SE  124.6  z  -5.58  better for  58 of 162
+  deckwise3 (12 variables) - forward nova         +386.7  SE   93.0  z   4.16  better for 103 of 162
+  deckwise3 (12 variables) - forward nova_habit    +272.8  SE   94.5  z   2.89  better for  97 of 162
+  plain50 (50 variables) - forward nova           +478.1  SE  110.8  z   4.31  better for  98 of 162
+  plain50 (50 variables) - forward nova_habit     +364.3  SE  112.3  z   3.24  better for  93 of 162
+
+replication438 (438 people), trained on the other sample; chosen type: deckwise3
+  plain1 (1 variables) - forward nova            -8076.2  SE  330.9  z -24.40  better for  30 of 438
+  plain1 (1 variables) - forward nova_habit      -8294.3  SE  327.6  z -25.32  better for  24 of 438
+  plain2 (2 variables) - forward nova            -6433.0  SE  292.6  z -21.99  better for  49 of 438
+  plain2 (2 variables) - forward nova_habit      -6651.2  SE  290.3  z -22.91  better for  43 of 438
+  plain3 (3 variables) - forward nova            -3800.6  SE  288.0  z -13.20  better for 122 of 438
+  plain3 (3 variables) - forward nova_habit      -4018.8  SE  286.3  z -14.04  better for 110 of 438
+  plain4 (4 variables) - forward nova            -2389.0  SE  259.6  z  -9.20  better for 160 of 438
+  plain4 (4 variables) - forward nova_habit      -2607.1  SE  257.9  z -10.11  better for 146 of 438
+  plain8 (8 variables) - forward nova            -1395.5  SE  241.1  z  -5.79  better for 185 of 438
+  plain8 (8 variables) - forward nova_habit      -1613.7  SE  240.0  z  -6.72  better for 174 of 438
+  plain12 (12 variables) - forward nova          -1786.5  SE  245.4  z  -7.28  better for 175 of 438
+  plain12 (12 variables) - forward nova_habit    -2004.6  SE  242.7  z  -8.26  better for 160 of 438
+  plain20 (20 variables) - forward nova           -888.9  SE  215.5  z  -4.13  better for 213 of 438
+  plain20 (20 variables) - forward nova_habit    -1107.0  SE  212.2  z  -5.22  better for 198 of 438
+  diagonal4 (4 variables) - forward nova         -2705.9  SE  270.4  z -10.01  better for 142 of 438
+  diagonal4 (4 variables) - forward nova_habit   -2924.1  SE  269.8  z -10.84  better for 145 of 438
+  deckwise1 (4 variables) - forward nova         -3170.2  SE  309.5  z -10.24  better for 146 of 438
+  deckwise1 (4 variables) - forward nova_habit   -3388.4  SE  308.4  z -10.99  better for 139 of 438
+  deckwise2 (8 variables) - forward nova         -1649.3  SE  256.3  z  -6.43  better for 188 of 438
+  deckwise2 (8 variables) - forward nova_habit   -1867.5  SE  256.3  z  -7.29  better for 179 of 438
+  deckwise3 (12 variables) - forward nova         +322.5  SE  179.3  z   1.80  better for 245 of 438
+  deckwise3 (12 variables) - forward nova_habit    +104.4  SE  177.5  z   0.59  better for 224 of 438
+  plain50 (50 variables) - forward nova          -1905.3  SE  255.7  z  -7.45  better for 180 of 438
+  plain50 (50 variables) - forward nova_habit    -2123.4  SE  252.0  z  -8.43  better for 164 of 438
+
+Part 3. The 104 participants Centaur never trained on: forward networks, NOVA, NOVA + habit and Centaur
+
+horstmann: 17 people Centaur scored (1683 choices)
+  Centaur total -1386.2
+  forward plain50 - Centaur                       -165.9  SE   28.5  z  -5.82  better for   0 of 17
+  forward plain50 - forward nova                   +74.7  SE   30.4  z   2.45  better for  11 of 17
+  forward plain50 - forward nova_habit             +59.7  SE   29.9  z   2.00  better for  11 of 17
+  forward deckwise3 - Centaur                     -177.4  SE   33.3  z  -5.33  better for   1 of 17
+  forward deckwise3 - forward nova                 +63.2  SE   27.6  z   2.29  better for  12 of 17
+  forward deckwise3 - forward nova_habit           +48.3  SE   30.0  z   1.61  better for  11 of 17
+  forward plain12 - Centaur                       -145.5  SE   25.1  z  -5.79  better for   1 of 17
+  forward plain12 - forward nova                   +95.1  SE   26.3  z   3.62  better for  14 of 17
+  forward plain12 - forward nova_habit             +80.2  SE   28.2  z   2.84  better for  13 of 17
+  forward nova - Centaur                          -240.6  SE   38.6  z  -6.24  better for   0 of 17
+  forward nova_habit - Centaur                    -225.7  SE   40.0  z  -5.64  better for   0 of 17
+  forward NOVA + habit - forward NOVA              +15.0  SE    5.9  z   2.54  better for  12 of 17
+
+replication438: 87 people Centaur scored (8613 choices)
+  Centaur total -7748.9
+  forward deckwise3 - Centaur                     -933.7  SE   89.3  z -10.46  better for   1 of 87
+  forward deckwise3 - forward nova                 +29.9  SE   76.5  z   0.39  better for  47 of 87
+  forward deckwise3 - forward nova_habit            -5.1  SE   73.9  z  -0.07  better for  42 of 87
+  forward plain12 - Centaur                      -1329.8  SE  120.7  z -11.02  better for   2 of 87
+  forward plain12 - forward nova                  -366.3  SE  100.7  z  -3.64  better for  34 of 87
+  forward plain12 - forward nova_habit            -401.2  SE   97.9  z  -4.10  better for  31 of 87
+  forward nova - Centaur                          -963.6  SE   85.4  z -11.28  better for   6 of 87
+  forward nova_habit - Centaur                    -928.6  SE   85.6  z -10.85  better for   5 of 87
+  forward NOVA + habit - forward NOVA              +35.0  SE   12.6  z   2.78  better for  51 of 87

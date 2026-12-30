@@ -1,0 +1,37 @@
+Paper 3, Ping Pong, replication438 2026-12-29 20:38 
+models with all ten folds: nova, nova_habit, nova_kernel, nova_pingpong 
+
+Held-out log-likelihood (summed over participants):
+  nova            -43743.9   mean probability of the choice made 0.3829
+  nova_habit      -43576.1   mean probability of the choice made 0.3844
+  nova_kernel     -43622.4   mean probability of the choice made 0.3844
+  nova_pingpong   -44115.1   mean probability of the choice made 0.3807
+
+Against NOVA + habit (script 66b's fits):
+  nova_kernel   - nova_habit       -46.4  SE   67.3  z  -0.69  better for 252 of 438
+  nova_pingpong - nova_habit      -539.1  SE  138.3  z  -3.90  better for 222 of 438
+
+Against NOVA (script 54's fits):
+  nova_habit    - nova            +167.8  SE   32.4  z   5.18  better for 225 of 438
+  nova_kernel   - nova            +121.4  SE   74.5  z   1.63  better for 267 of 438
+  nova_pingpong - nova            -371.3  SE  140.5  z  -2.64  better for 234 of 438
+
+Ping Pong against the choice kernel:
+  nova_pingpong - nova_kernel     -492.7  SE  104.0  z  -4.74  better for 204 of 438
+
+The trace's parameters: group mean in each fold
+  nova_kernel   rho  : 0.62 0.61 0.61 0.61 0.61 0.62 0.62 0.62 0.62 0.62
+  nova_kernel   betaT: -0.02 0.01 -0.02 -0.04 0.01 -0.05 0.00 0.03 -0.00 -0.03
+  nova_pingpong rho  : 0.61 0.60 0.62 0.60 0.61 0.60 0.60 0.59 0.60 0.61
+  nova_pingpong betaT: 0.87 0.87 0.83 0.86 0.85 0.83 0.88 0.89 0.88 0.85
+
+Rounds of each group-prior fit, folds 1-10 (stops when the largest change is below 0.01, or at 30 rounds):
+  nova          12 15 18 15 11 24 10 9 19 20
+  nova_habit    23 23 33 25 28 22 24 26 29 26
+  nova_kernel   19 24 25 21 20 22 29 21 44 126
+  nova_pingpong 24 24 30 23 25 22 65 24 22 43
+  (30* = stopped at the limit before settling)
+
+The choice rule:
+  choice kernel helps: FALSE (z -0.69); Ping Pong helps: FALSE (z -3.90)
+  CHOSEN: none: NOVA + habit is not changed 

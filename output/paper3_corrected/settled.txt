@@ -1,0 +1,146 @@
+Paper 3, exploratory: fits that have settled (scripts/136_paper3_settled.R) 2026-12-29 20:41 
+Held-out log-probability, summed. Settled: a round moves no group mean or spread by .001. registered: scripts 66b, 66e, 68b. right start: script 127.
+
+1. Did the fits settle, and do the two starts end in the same place?
+  replication438  NOVA      rounds   9 to  32; not settled 0 of 20; totals -43743.9 and -43764.4; largest gap in a mean 0.25, in a spread 0.30
+  replication438  habit     rounds  22 to  38; not settled 0 of 20; totals -43576.1 and -43616.8; largest gap in a mean 0.20, in a spread 0.30
+  replication438  chase     rounds  19 to  45; not settled 0 of 20; totals -43733.7 and -43749.8; largest gap in a mean 0.24, in a spread 0.26
+  replication438  both      rounds  23 to  83; not settled 0 of 20; totals -43585.7 and -43607.9; largest gap in a mean 0.16, in a spread 0.21
+  horstmann       NOVA      rounds   4 to  37; not settled 0 of 20; totals -16058.4 and -16042.1; largest gap in a mean 0.28, in a spread 0.31
+  horstmann       habit     rounds  20 to  43; not settled 0 of 20; totals -16012.7 and -16013.5; largest gap in a mean 0.20, in a spread 0.29
+  ahn2014         NOVA      rounds   3 to 107; not settled 0 of 20; totals -14978.1 and -15004.8; largest gap in a mean 0.60, in a spread 0.46
+  ahn2014         habit     rounds  20 to  97; not settled 0 of 20; totals -14927.3 and -14936.9; largest gap in a mean 0.40, in a spread 0.25
+  sim_habit       NOVA      rounds  24 to  41; not settled 0 of 10
+  sim_habit       habit     rounds  29 to 105; not settled 0 of 10
+  sim_nova        NOVA      rounds  19 to  49; not settled 0 of 10
+  sim_nova        habit     rounds  45 to  65; not settled 0 of 10
+  replication438  kernel    rounds  19 to 126; not settled 0 of 20; totals -43622.4 and -43610.5; largest gap in a mean 0.25, in a spread 0.27
+  replication438  pingpong  rounds  22 to  96; not settled 0 of 20; totals -44115.1 and -44141.0; largest gap in a mean 0.31, in a spread 0.20
+
+2. NOVA + habit against NOVA
+ habit - NOVA, replication438 (where habit was chosen)
+  registered                                       +126.8  SE   39.9  z   3.18  one-sided p 0.0007  better for 223 of 438
+  right start, early stop                          +174.8  SE   33.2  z   5.27  one-sided p 0.0000  better for 229 of 438
+  SETTLED                                          +167.8  SE   32.4  z   5.18  one-sided p 0.0000  better for 225 of 438
+  settled, from the narrow start                   +147.7  SE   30.5  z   4.84  one-sided p 0.0000  better for 218 of 438
+ habit - NOVA, horstmann (T1)
+  registered                                        +41.5  SE   24.6  z   1.69  one-sided p 0.0458  better for  85 of 162
+  right start, early stop                           +44.5  SE   20.0  z   2.22  one-sided p 0.0132  better for  82 of 162
+  SETTLED                                           +45.7  SE   19.7  z   2.32  one-sided p 0.0101  better for  84 of 162
+  settled, from the narrow start                    +28.6  SE   20.9  z   1.37  one-sided p 0.0853  better for  81 of 162
+ habit - NOVA, ahn2014 (T2)
+  registered                                        +38.4  SE   20.5  z   1.87  one-sided p 0.0304  better for  65 of 125
+  right start, early stop                           +46.3  SE   17.7  z   2.61  one-sided p 0.0045  better for  64 of 125
+  SETTLED                                           +50.8  SE   18.3  z   2.78  one-sided p 0.0027  better for  68 of 125
+  settled, from the narrow start                    +67.9  SE   20.6  z   3.30  one-sided p 0.0005  better for  73 of 125
+  the two test samples together, settled: +96.5, SE 26.9, z 3.59, one-sided p 0.00016
+
+3. The choices in the build sample (replication438), by the paper's rules (z > 1.645)
+ loss chaser - NOVA
+  registered                                         -2.3  SE   31.3  z  -0.07  one-sided p 0.5292  better for 209 of 438
+  right start, early stop                           +18.1  SE   23.1  z   0.78  one-sided p 0.2168  better for 187 of 438
+  SETTLED                                           +10.1  SE   20.4  z   0.50  one-sided p 0.3096  better for 192 of 438
+  settled, from the narrow start                    +14.6  SE   24.2  z   0.60  one-sided p 0.2730  better for 183 of 438
+ both - habit
+  registered                                        +20.0  SE   26.7  z   0.75  one-sided p 0.2263  better for 197 of 438
+  right start, early stop                            -4.7  SE   23.1  z  -0.20  one-sided p 0.5801  better for 191 of 438
+  SETTLED                                            -9.7  SE   24.2  z  -0.40  one-sided p 0.6549  better for 197 of 438
+  settled, from the narrow start                     +8.9  SE   27.0  z   0.33  one-sided p 0.3713  better for 197 of 438
+ choice kernel - habit
+  registered                                        -11.8  SE   64.0  z  -0.18  one-sided p 0.5729  better for 244 of 438
+  right start, early stop                           -56.7  SE   67.2  z  -0.84  one-sided p 0.8007  better for 249 of 438
+  SETTLED                                           -46.4  SE   67.3  z  -0.69  one-sided p 0.7547  better for 252 of 438
+  settled, from the narrow start                     +6.2  SE   64.0  z   0.10  one-sided p 0.4611  better for 251 of 438
+ Ping Pong - habit
+  registered                                       -518.5  SE  136.4  z  -3.80  one-sided p 0.9999  better for 225 of 438
+  right start, early stop                          -542.7  SE  138.5  z  -3.92  one-sided p 1.0000  better for 225 of 438
+  SETTLED                                          -539.1  SE  138.3  z  -3.90  one-sided p 1.0000  better for 222 of 438
+  settled, from the narrow start                   -524.2  SE  136.4  z  -3.84  one-sided p 0.9999  better for 223 of 438
+  CHOSEN: NOVA + habit 
+  THE THIRD IDEA: neither the kernel nor Ping Pong improves on habit 
+
+4. R1 to R3: the registered made-up players, by their registered bars
+  R1, with habit: registered                        +19.5  SE   21.2  z   0.92  one-sided p 0.1794  better for 201 of 438
+    right start, early stop                         +41.9  SE   19.4  z   2.16  one-sided p 0.0155  better for 196 of 438
+    SETTLED                                         +48.5  SE   18.7  z   2.59  one-sided p 0.0047  better for 192 of 438
+  R1 PASSES 
+  R2 PASSES: Spearman 0.560 (needs >= .5); group mean 1.073 against 1.379 (needs within 25%: 1.034 to 1.724)
+  R3, without habit: registered                     -20.9  SE    9.5  z  -2.21  one-sided p 0.9863  better for 204 of 438
+    right start, early stop                          -9.5  SE    8.5  z  -1.11  one-sided p 0.8674  better for 186 of 438
+    SETTLED                                          -5.6  SE    4.9  z  -1.14  one-sided p 0.8719  better for 170 of 438
+  R3 PASSES: z -1.14 (needs <= 1.645); group mean 0.046 (needs within 0.25 of 0)
+
+5. Settled NOVA against script 54's NOVA, which the networks' registered comparisons use
+  replication438                                     +1.5  SE    4.0  z   0.37  one-sided p 0.3545  better for 213 of 438
+  horstmann                                          -1.7  SE    0.5  z  -3.20  one-sided p 0.9993  better for  62 of 162
+  ahn2014                                            -3.0  SE    2.9  z  -1.04  one-sided p 0.8515  better for  60 of 125
+
+6. The group: mean, and spread on the unbounded scale (averages over the folds)
+
+  replication438 NOVA, fit again 
+                    Arew Apun Kprime betaF betaP alpha   Q0    D
+mean, registered    0.45 0.25   0.42  1.45 -0.25  0.49 2.33 0.97
+mean, right start   0.43 0.25   0.40  1.50 -0.31  0.49 2.21 0.97
+mean, SETTLED       0.43 0.25   0.40  1.49 -0.30  0.49 2.22 0.97
+spread, registered  1.74 0.94   0.76  0.33  0.75  0.61 1.34 2.07
+spread, right start 1.81 1.02   0.85  0.35  0.76  0.78 1.44 2.29
+spread, SETTLED     1.81 1.02   0.84  0.35  0.76  0.75 1.44 2.29
+
+  replication438 NOVA + habit 
+                    Arew Apun Kprime betaF betaP alpha   Q0    D betaH
+mean, registered    0.51 0.29   0.44  1.14 -0.24  0.47 2.29 0.97  1.35
+mean, right start   0.49 0.30   0.43  1.17 -0.29  0.46 2.25 0.96  1.35
+mean, SETTLED       0.49 0.30   0.43  1.16 -0.27  0.45 2.25 0.96  1.35
+spread, registered  1.78 0.92   0.73  0.29  0.74  0.54 1.24 2.03  0.50
+spread, right start 1.85 0.99   0.79  0.30  0.76  0.68 1.33 2.19  0.49
+spread, SETTLED     1.85 0.99   0.78  0.30  0.76  0.67 1.32 2.19  0.45
+  group mean of habit's weight, settled: 1.35 (1.25 to 1.42 over the folds)
+
+  horstmann NOVA, fit again 
+                    Arew Apun Kprime betaF betaP alpha   Q0    D
+mean, registered    0.58 0.27   0.49  1.50 -0.58  0.37 1.52 0.98
+mean, right start   0.57 0.27   0.48  1.53 -0.59  0.39 1.43 0.97
+mean, SETTLED       0.57 0.27   0.48  1.53 -0.59  0.39 1.43 0.97
+spread, registered  2.03 1.30   0.60  0.28  0.73  0.88 1.24 2.16
+spread, right start 2.09 1.38   0.66  0.29  0.74  1.01 1.29 2.38
+spread, SETTLED     2.09 1.38   0.65  0.29  0.74  1.00 1.29 2.38
+
+  horstmann NOVA + habit 
+                    Arew Apun Kprime betaF betaP alpha   Q0    D betaH
+mean, registered    0.68 0.33   0.49  1.16 -0.57  0.35 1.62 0.97  1.59
+mean, right start   0.66 0.32   0.49  1.20 -0.61  0.37 1.52 0.97  1.57
+mean, SETTLED       0.66 0.32   0.49  1.20 -0.60  0.36 1.52 0.97  1.57
+spread, registered  2.05 1.24   0.59  0.25  0.73  0.77 1.17 2.07  0.42
+spread, right start 2.09 1.30   0.62  0.26  0.74  0.90 1.22 2.22  0.42
+spread, SETTLED     2.09 1.30   0.61  0.26  0.74  0.90 1.22 2.21  0.38
+  group mean of habit's weight, settled: 1.57 (1.46 to 1.78 over the folds)
+
+  ahn2014 NOVA, fit again 
+                    Arew Apun Kprime betaF betaP alpha   Q0    D
+mean, registered    0.35 0.11   0.36  1.25 -1.55  0.64 1.37 0.94
+mean, right start   0.32 0.12   0.34  1.25 -1.55  0.61 0.91 0.94
+mean, SETTLED       0.32 0.12   0.35  1.26 -1.56  0.63 0.97 0.94
+spread, registered  1.41 1.26   0.78  0.37  0.55  0.71 1.19 2.33
+spread, right start 1.56 1.46   0.86  0.40  0.57  0.95 1.35 2.61
+spread, SETTLED     1.52 1.40   0.85  0.39  0.56  0.89 1.34 2.61
+
+  ahn2014 NOVA + habit 
+                    Arew Apun Kprime betaF betaP alpha   Q0    D betaH
+mean, registered    0.44 0.16   0.36  0.80 -1.60  0.53 1.46 0.92  2.46
+mean, right start   0.43 0.17   0.36  0.80 -1.60  0.51 1.30 0.92  2.52
+mean, SETTLED       0.43 0.17   0.36  0.79 -1.60  0.50 1.32 0.92  2.55
+spread, registered  1.50 1.18   0.75  0.32  0.55  0.64 1.00 2.35  0.56
+spread, right start 1.56 1.30   0.78  0.32  0.56  0.79 1.08 2.43  0.54
+spread, SETTLED     1.57 1.30   0.77  0.32  0.56  0.76 1.06 2.40  0.52
+  group mean of habit's weight, settled: 2.55 (2.31 to 2.72 over the folds)
+
+RULES 1 AND 2: DO THE STARTS MEET?
+                                            comparison  whole narrow z_whole z_narrow tenth_of_SE      starts
+ habit - NOVA, replication438 (where habit was chosen)  167.8  147.7    5.18     4.84         3.2 DO NOT MEET
+                          habit - NOVA, horstmann (T1)   45.7   28.6    2.32     1.37         2.0 DO NOT MEET
+                            habit - NOVA, ahn2014 (T2)   50.8   67.9    2.78     3.30         1.8 DO NOT MEET
+                                    loss chaser - NOVA   10.1   14.6    0.50     0.60         2.0 DO NOT MEET
+                                          both - habit   -9.7    8.9   -0.40     0.33         2.4 DO NOT MEET
+                                 choice kernel - habit  -46.4    6.2   -0.69     0.10         6.7 DO NOT MEET
+                                     Ping Pong - habit -539.1 -524.2   -3.90    -3.84        13.8 DO NOT MEET
+Not all meet: for those, the paper gives both and leads with the one that is worse for habit.

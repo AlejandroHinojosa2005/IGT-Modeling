@@ -1,0 +1,35 @@
+Paper 3, habit in the stack, horstmann 2026-12-29 20:36 
+check: NOVA + habit's held-out choices against the fits' own totals: largest difference 8.5e-14
+mixes made (1.9 min)
+check: the mixes of nine and ten against script 64's: largest difference in a participant's total 0, 0
+
+Probability given to the choice made (geometric mean, averaged over participants):
+  mix9 0.3909, mix9_nova 0.3912, mix9_habit 0.3915, mix10 0.3977, mix10_nova 0.3976, mix10_habit 0.3975 
+
+The mix of nine, with NOVA (group prior) or NOVA + habit (group prior) added (shrinkage mixes):
+  nine + habit - nine + NOVA            +10.5  SE    6.4  z   1.64  better for  87 of 162
+T1b  adding NOVA + habit beats adding NOVA, z > 1.645: NOT MET (z 1.64)
+  nine + NOVA - nine                     +6.5  SE    6.5  z   1.00  better for  71 of 162
+[1] 0.9970773
+  nine + habit - nine                   +17.0  SE    8.8  z   1.92  better for  76 of 162
+[1] 1.918526
+
+Described: the mix of ten (the nine and the students), with each added:
+  ten + habit - ten + NOVA               -5.7  SE    4.3  z  -1.30  better for  71 of 162
+[1] -1.304072
+  ten + NOVA - ten                       -5.3  SE    6.3  z  -0.85  better for  76 of 162
+[1] -0.8484014
+  ten + habit - ten                     -11.0  SE    6.6  z  -1.66  better for  74 of 162
+[1] -1.664201
+  the students' shared weight: in the mix of ten 0.306 | with NOVA added 0.285 | with NOVA + habit added 0.291 
+  shared weights, mix10_nova: orl 0.002, variant 0.021, orl_alpha 0.024, variant_alpha 0.144, vse 0.011, vse_split 0.172, eef 0.013, wsls 0.000, nova 0.325, students 0.285, nova_pooled 0.003
+  shared weights, mix10_habit: orl 0.001, variant 0.018, orl_alpha 0.024, variant_alpha 0.126, vse 0.010, vse_split 0.177, eef 0.005, wsls 0.000, nova 0.325, students 0.291, nova_habit 0.024
+
+Described: the shared mixes in place of the shrinkage mixes:
+  nine + habit - nine + NOVA (shared)    +13.1  SE    5.2  z   2.51  better for  88 of 162
+[1] 2.506032
+  ten + habit - ten + NOVA (shared)      -1.6  SE    3.1  z  -0.50  better for  79 of 162
+[1] -0.5015781
+
+lambda chosen per fold: mix9 0.7 0.7 0.7 0.8 0.7 0.7 0.7 0.8 0.7 0.7; mix9_nova 0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8; mix9_habit 0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8; mix10 0.7 0.7 0.7 0.7 0.7 0.6 0.7 0.7 0.7 0.7; mix10_nova 0.7 0.7 0.7 0.7 0.7 0.7 0.7 0.7 0.7 0.7; mix10_habit 0.7 0.7 0.7 0.7 0.7 0.6 0.7 0.7 0.7 0.7 
+person-folds using the shared weights: mix9 0, mix9_nova 0, mix9_habit 0, mix10 0, mix10_nova 0, mix10_habit 0 

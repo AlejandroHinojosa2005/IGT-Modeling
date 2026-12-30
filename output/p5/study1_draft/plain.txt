@@ -1,0 +1,30 @@
+Paper 5, study 1, draft of the tests: H3 and H5, made-up numbers. 2026-12-29 18:39
+
+H3: 985 people, 13 settings beside age and gender; 400 made-up studies each, 200 shuffles
+  true share of the score in the settings     found (p <= .05)    gain seen in people left out
+  0% (r = 0.00), in one setting                          5%                          -1.15%
+  1% (r = 0.10), in one setting                         45%                          -0.14%
+  2% (r = 0.14), in one setting                         80%                           0.82%
+  3% (r = 0.17), in one setting                         97%                           1.91%
+  5% (r = 0.22), in one setting                        100%                           3.72%
+  1% (r = 0.10), spread over all 13                     42%                          -0.20%
+  2% (r = 0.14), spread over all 13                     82%                           0.75%
+  3% (r = 0.17), spread over all 13                     96%                           1.82%
+  5% (r = 0.22), spread over all 13                    100%                           3.77%
+
+H5: 175 people, 400 made-up studies each, 1000 draws of people
+  reliabilities     true correlation   claim: below .5  limit covers truth   claim: r above 0
+  0.6 and 0.6                     0.0               98%                 97%                 6%
+  0.6 and 0.6                     0.2               80%                 94%                43%
+  0.6 and 0.6                     0.3               56%                 94%                74%
+  0.6 and 0.6                     0.5                5%                 95%                99%
+  0.7 and 0.6                     0.0               99%                 94%                 5%
+  0.7 and 0.6                     0.2               83%                 94%                53%
+  0.7 and 0.6                     0.3               60%                 96%                83%
+  0.7 and 0.6                     0.5                7%                 93%                99%
+  0.5 and 0.4                     0.0               90%                 95%                 5%
+  0.5 and 0.4                     0.2               55%                 95%                31%
+  0.5 and 0.4                     0.3               32%                 94%                54%
+  0.5 and 0.4                     0.5                4%                 96%                93%
+
+1 minutes.

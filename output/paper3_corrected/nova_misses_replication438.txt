@@ -1,0 +1,145 @@
+check: NOVA's recomputed predictions against script 54b's: largest difference 1.8e-15
+
+replication438 (N = 438): 43362 held-out choices
+stay_obs: share that stayed; stay_nova: NOVA's mean predicted probability of staying (group prior, held-out);
+gain_stay / gain_switch: students minus NOVA, mean log-probability per choice, on choices that stayed / switched;
+gain_total: the summed difference in that situation (the cells add up to N1's total for this sample).
+
+1. By the outcome of the trial before
+               n people stay_obs stay_nova stay_obs_minus_nova gain_stay
+gain       36102    438    0.530     0.518              0.0122    0.0317
+small loss  5853    436    0.270     0.255              0.0149    0.0617
+large loss  1407    433    0.286     0.245              0.0403    0.2573
+           gain_switch gain_total
+gain           -0.0130      386.9
+small loss     -0.0331      -44.1
+large loss     -0.1693      -66.8
+
+2. By the deck and the outcome of the trial before
+                 n people stay_obs stay_nova stay_obs_minus_nova gain_stay
+A.gain        3161    422    0.415    0.3683             0.04641   0.00858
+B.gain       11723    434    0.554    0.5422             0.01202   0.05311
+C.gain        9750    438    0.512    0.5048             0.00702   0.02030
+D.gain       11468    435    0.553    0.5455             0.00738   0.02358
+A.small loss  3528    434    0.224    0.2090             0.01521   0.00108
+C.small loss  1093    259    0.340    0.3047             0.03565   0.20931
+D.small loss  1232    425    0.339    0.3438            -0.00449   0.04508
+B.large loss  1406    433    0.286    0.2455             0.04043   0.25730
+D.large loss     1      1    0.000    0.0888            -0.08881        NA
+             gain_switch gain_total
+A.gain         -0.005147      1.722
+B.gain          0.000833    349.425
+C.gain         -0.035044    -65.535
+D.gain         -0.009416    101.256
+A.small loss   -0.000543     -0.632
+C.small loss   -0.109842     -1.334
+D.small loss   -0.074859    -42.090
+B.large loss   -0.168757    -65.998
+D.large loss   -0.757938     -0.758
+
+3. By the outcome of the trial before and the third of the session
+                           n people stay_obs stay_nova stay_obs_minus_nova
+gain.trials 2-34       12152    438    0.464     0.469             -0.0053
+small loss.trials 2-34  1804    436    0.224     0.254             -0.0304
+large loss.trials 2-34   498    367    0.247     0.257             -0.0104
+gain.35-67             11854    438    0.547     0.534              0.0130
+small loss.35-67        2062    413    0.266     0.249              0.0168
+large loss.35-67         538    357    0.297     0.233              0.0642
+gain.68-100            12096    438    0.580     0.551              0.0290
+small loss.68-100       1987    411    0.316     0.262              0.0540
+large loss.68-100        371    282    0.321     0.247              0.0738
+                       gain_stay gain_switch gain_total
+gain.trials 2-34         0.00388     0.01601     126.18
+small loss.trials 2-34  -0.06131    -0.00526     -32.13
+large loss.trials 2-34   0.17358    -0.18268     -47.16
+gain.35-67               0.02437    -0.03126      -9.70
+small loss.35-67         0.05649    -0.03514     -22.16
+large loss.35-67         0.28663    -0.17747     -21.22
+gain.68-100              0.06090    -0.03086     270.39
+small loss.68-100        0.14541    -0.05966      10.24
+large loss.68-100        0.30440    -0.13731       1.62
+
+3b. By payoff scheme and the outcome of the trial before
+                        n people stay_obs stay_nova stay_obs_minus_nova
+scheme 1.gain        6213     75    0.528     0.519             0.00898
+scheme 2.gain       14435    168    0.600     0.587             0.01305
+scheme 3.gain       15454    195    0.466     0.453             0.01272
+scheme 1.small loss   983     75    0.339     0.316             0.02281
+scheme 2.small loss  1604    166    0.275     0.279            -0.00394
+scheme 3.small loss  3266    195    0.247     0.225             0.02174
+scheme 1.large loss   229     74    0.301     0.258             0.04307
+scheme 2.large loss   593    166    0.356     0.311             0.04491
+scheme 3.large loss   585    193    0.209     0.174             0.03464
+                    gain_stay gain_switch gain_total
+scheme 1.gain          0.0237    -0.02071      17.03
+scheme 2.gain          0.0254    -0.00242     205.77
+scheme 3.gain          0.0430    -0.01762     164.07
+scheme 1.small loss    0.0452    -0.02655      -2.21
+scheme 2.small loss   -0.0389    -0.00498     -22.94
+scheme 3.small loss    0.1235    -0.04822     -18.91
+scheme 1.large loss    0.1731    -0.08419      -1.53
+scheme 2.large loss    0.0706    -0.15988     -46.18
+scheme 3.large loss    0.6278    -0.20658     -19.05
+
+3c. By payoff scheme, deck and the outcome of the trial before
+                         n people stay_obs stay_nova stay_obs_minus_nova
+scheme 1.A.gain        597     75    0.399    0.3734             0.02526
+scheme 2.A.gain       1091    152    0.474    0.4421             0.03173
+scheme 3.A.gain       1473    195    0.377    0.3116             0.06586
+scheme 1.B.gain       1852     75    0.543    0.5229             0.01972
+scheme 2.B.gain       5181    164    0.649    0.6264             0.02285
+scheme 3.B.gain       4690    195    0.454    0.4567            -0.00298
+scheme 1.C.gain       1820     75    0.544    0.5180             0.02596
+scheme 2.C.gain       4316    168    0.605    0.5833             0.02142
+scheme 3.C.gain       3614    195    0.385    0.4043            -0.01971
+scheme 1.D.gain       1944     75    0.539    0.5607            -0.02214
+scheme 2.D.gain       3847    165    0.565    0.5797            -0.01484
+scheme 3.D.gain       5677    195    0.550    0.5172             0.03255
+scheme 1.A.small loss  608     75    0.227    0.2296            -0.00267
+scheme 2.A.small loss 1161    165    0.258    0.2543             0.00415
+scheme 3.A.small loss 1759    194    0.201    0.1720             0.02869
+scheme 1.C.small loss  186     64    0.618    0.4989             0.11937
+scheme 3.C.small loss  907    195    0.283    0.2649             0.01848
+scheme 1.D.small loss  189     71    0.423    0.4135             0.00974
+scheme 2.D.small loss  443    162    0.318    0.3434            -0.02514
+scheme 3.D.small loss  600    192    0.328    0.3221             0.00627
+scheme 1.B.large loss  229     74    0.301    0.2582             0.04307
+scheme 2.B.large loss  593    166    0.356    0.3109             0.04491
+scheme 3.B.large loss  584    193    0.209    0.1741             0.03485
+scheme 3.D.large loss    1      1    0.000    0.0888            -0.08881
+                      gain_stay gain_switch gain_total
+scheme 1.A.gain        -0.01375    0.035909      9.619
+scheme 2.A.gain         0.00190   -0.026334    -14.135
+scheme 3.A.gain         0.02434   -0.007958      6.238
+scheme 1.B.gain         0.05111   -0.063362     -2.304
+scheme 2.B.gain         0.04122    0.038309    208.266
+scheme 3.B.gain         0.07286   -0.004523    143.463
+scheme 1.C.gain         0.04534   -0.068648    -12.090
+scheme 2.C.gain         0.02672   -0.064062    -39.554
+scheme 3.C.gain        -0.00960   -0.000245    -13.891
+scheme 1.D.gain        -0.01453    0.041274     21.807
+scheme 2.D.gain         0.00477    0.024389     51.188
+scheme 3.D.gain         0.04947   -0.049345     28.261
+scheme 1.A.small loss  -0.02702   -0.021492    -13.831
+scheme 2.A.small loss  -0.08921    0.019473     -9.997
+scheme 3.A.small loss   0.08880   -0.005796     23.196
+scheme 1.C.small loss   0.16181   -0.122290      9.926
+scheme 3.C.small loss   0.23056   -0.108482    -11.260
+scheme 1.D.small loss   0.00213    0.013993      1.696
+scheme 2.D.small loss   0.06819   -0.074692    -12.943
+scheme 3.D.small loss   0.04599   -0.099016    -30.843
+scheme 1.B.large loss   0.17313   -0.084194     -1.525
+scheme 2.B.large loss   0.07058   -0.159876    -46.180
+scheme 3.B.large loss   0.62784   -0.205387    -18.292
+scheme 3.D.large loss        NA   -0.757938     -0.758
+
+4. NOVA's stay calibration after a loss, by its size (net outcome of the trial before)
+                  n stay_obs stay_nova gain_stay
+-1000 or worse 1406    0.286    0.2455    0.2573
+-999 to -500      1    0.000    0.0888       NaN
+-499 to -250    671    0.247    0.2355   -0.0785
+-249 to -100   3323    0.260    0.2503    0.0197
+-99 to -1      1859    0.297    0.2713    0.1696
+
+total students minus NOVA over these choices: 276.1 (N1's total for this sample: 277.6)
+saved: output/rnn/nova_misses_replication438.csv 

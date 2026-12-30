@@ -1,0 +1,83 @@
+Paper 3, exploratory: can habit take the place of perseverance? (scripts/135_paper3_perseverance_fair.R: settled fits) 2026-12-29 20:41 
+none: neither term. pers: perseverance only (NOVA). swap: habit only. both: NOVA + habit.
+
+================================================ HELD OUT (ten folds; three samples) 
+  totals, replication438  none -45921.5, pers -43743.9, swap -45713.2, both -43576.1; probability of the choice made 0.3468, 0.3647, 0.3485, 0.3661
+  totals, horstmann       none -16838.5, pers -16058.4, swap -16651.5, both -16012.7; probability of the choice made 0.3500, 0.3674, 0.3541, 0.3685
+  totals, ahn2014         none -15527.7, pers -14978.1, swap -15379.8, both -14927.3; probability of the choice made 0.2851, 0.2981, 0.2886, 0.2993
+  Rule 1: is perseverance needed beside habit? both - swap
+    replication438    +2137.2  SE  170.1  z  12.56  better for 315 of 438
+    horstmann          +638.9  SE   79.5  z   8.04  better for 106 of 162
+    ahn2014            +452.5  SE   63.8  z   7.09  better for  85 of 125
+    together          +3228.5  SE  198.3  z  16.28
+  Which term does more alone? swap - pers
+    replication438    -1969.4  SE  174.4  z -11.29  better for 130 of 438
+    horstmann          -593.2  SE   84.1  z  -7.05  better for  58 of 162
+    ahn2014            -401.7  SE   67.1  z  -5.99  better for  42 of 125
+    together          -2964.2  SE  204.9  z -14.47
+  What perseverance adds to neither: pers - none
+    replication438    +2177.6  SE  174.6  z  12.48  better for 316 of 438
+    horstmann          +780.1  SE   93.0  z   8.39  better for 110 of 162
+    ahn2014            +549.6  SE   70.9  z   7.75  better for  86 of 125
+    together          +3507.3  SE  210.1  z  16.69
+  What habit adds to neither: swap - none
+    replication438     +208.3  SE   39.4  z   5.28  better for 227 of 438
+    horstmann          +186.9  SE   43.4  z   4.31  better for  91 of 162
+    ahn2014            +147.9  SE   37.8  z   3.91  better for  72 of 125
+    together           +543.1  SE   69.8  z   7.78
+  What habit adds to perseverance: both - pers
+    replication438     +167.8  SE   32.4  z   5.18  better for 225 of 438
+    horstmann           +45.7  SE   19.7  z   2.32  better for  84 of 162
+    ahn2014             +50.8  SE   18.3  z   2.78  better for  68 of 125
+    together           +264.3  SE   42.1  z   6.28
+
+================================================ FORWARD (each choice from the earlier ones only; the pool's two samples) 
+  totals, replication438  none -47058.7, pers -45457.3, swap -46819.2, both -45239.2; probability of the choice made 0.3378, 0.3505, 0.3397, 0.3523
+  totals, horstmann       none -17310.1, pers -16682.8, swap -17111.1, both -16569.0; probability of the choice made 0.3398, 0.3534, 0.3441, 0.3559
+  Rule 1: is perseverance needed beside habit? both - swap
+    replication438    +1580.1  SE  164.0  z   9.64  better for 262 of 438
+    horstmann          +542.1  SE   76.7  z   7.07  better for 104 of 162
+    together          +2122.2  SE  181.0  z  11.72
+  Which term does more alone? swap - pers
+    replication438    -1361.9  SE  169.6  z  -8.03  better for 191 of 438
+    horstmann          -428.3  SE   80.5  z  -5.32  better for  67 of 162
+    together          -1790.2  SE  187.7  z  -9.54
+  What perseverance adds to neither: pers - none
+    replication438    +1601.4  SE  166.4  z   9.63  better for 254 of 438
+    horstmann          +627.3  SE   90.8  z   6.91  better for 106 of 162
+    together          +2228.7  SE  189.5  z  11.76
+  What habit adds to neither: swap - none
+    replication438     +239.5  SE   42.7  z   5.61  better for 243 of 438
+    horstmann          +199.0  SE   32.4  z   6.14  better for 127 of 162
+    together           +438.4  SE   53.6  z   8.18
+  What habit adds to perseverance: both - pers
+    replication438     +218.1  SE   29.0  z   7.52  better for 265 of 438
+    horstmann          +113.8  SE   15.7  z   7.23  better for 117 of 162
+    together           +331.9  SE   33.0  z  10.06
+
+RULE 1, held out, all samples together: z = 16.28: perseverance is needed; habit cannot take its place
+
+================================================ WHY: PERSEVERANCE'S WEIGHT, PERSON BY PERSON
+  replication438  in NOVA + habit: mean -0.20, SD 3.18, median -0.14; negative for 225 of 438 (51%), beyond 1 in size for 79%; same sign in all folds for 85%
+                  in NOVA:         mean -0.23, SD 3.20, median -0.24; negative for 230 of 438 (53%)
+    both - swap, on the folds where the person's weight, fit to the other folds, was
+      above 0    +833.4  SE  103.8  z   8.03  (2113 of 4380 folds)
+      below 0   +1303.8  SE  152.1  z   8.57  (2267 of 4380 folds)
+  horstmann       in NOVA + habit: mean -0.54, SD 3.15, median -0.84; negative for 91 of 162 (56%), beyond 1 in size for 85%; same sign in all folds for 87%
+                  in NOVA:         mean -0.52, SD 3.16, median -0.74; negative for 90 of 162 (56%)
+    both - swap, on the folds where the person's weight, fit to the other folds, was
+      above 0    +249.3  SE   55.5  z   4.49  (702 of 1620 folds)
+      below 0    +389.5  SE   66.5  z   5.85  (918 of 1620 folds)
+  ahn2014         in NOVA + habit: mean -1.51, SD 2.37, median -1.69; negative for 93 of 125 (74%), beyond 1 in size for 75%; same sign in all folds for 84%
+                  in NOVA:         mean -1.47, SD 2.38, median -1.68; negative for 90 of 125 (72%)
+    both - swap, on the folds where the person's weight, fit to the other folds, was
+      above 0     +48.5  SE   23.1  z   2.10  (323 of 1250 folds)
+      below 0    +404.0  SE   62.1  z   6.50  (927 of 1250 folds)
+  habit's group weight without perseverance, replication438  1.39 (1.33 to 1.47)
+  habit's group weight without perseverance, horstmann       2.23 (2.16 to 2.34)
+  habit's group weight without perseverance, ahn2014         2.74 (2.56 to 2.91)
+  the choice kernel's weight (script 68b; habit is in that model too), replication438: mean 0.02, SD 2.33; negative for 184 of 438 (42%)
+
+================================================ MADE-UP PLAYERS (rule 3; held out)
+  players without perseverance: both - swap (must not win)     +10.2  SE   15.4  z   0.67  PASS
+  players with both terms:      both - swap (should win)     +2033.3  SE  147.4  z  13.80  PASS

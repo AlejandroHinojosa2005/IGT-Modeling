@@ -1,0 +1,105 @@
+Paper 3, exploratory: checks a critic would ask for (scripts/114_paper3_defences.py)
+
+1. Habit's gain over NOVA in the three samples (held out)
+  build sample (438)                                            +167.8  SE   32.4  z   5.18  better for 225 of 438
+      per person: mean 0.383 (SE 0.074), median 0.033; one-sided p 0.000; signed-rank z 3.04, p 0.001
+  T1, Horstmann (162)                                            +45.7  SE   19.7  z   2.32  better for  84 of 162
+      per person: mean 0.282 (SE 0.121), median 0.033; one-sided p 0.010; signed-rank z 1.12, p 0.131
+  T2, Ahn et al. (125)                                           +50.8  SE   18.3  z   2.78  better for  68 of 125
+      per person: mean 0.407 (SE 0.146), median 0.202; one-sided p 0.003; signed-rank z 1.91, p 0.028
+  T1 and T2 together (sum of the two totals)                    +96.5  SE   26.9  z   3.59  one-sided p 0.0002; better for 152 of 287
+      median 0.055; signed-rank z 2.19, p 0.014
+      without the 5 people who gained most: +62.1; without the 5 who gained and the 5 who lost most: +77.7
+  the same two, against NOVA refit the same way                +106.9  SE   28.1  z   3.81  one-sided p 0.0001
+  one effect in the three samples? weighted mean per person 0.364 (SE 0.058); heterogeneity Q 0.61 on 2 df, p 0.74
+  if habit gained as much per person in T1, Horstmann (162) as in the build sample, z would be about 3.15, and the test would be met 93% of the time
+  if habit gained as much per person in T2, Ahn et al. (125) as in the build sample, z would be about 2.77, and the test would be met 87% of the time
+
+2. Habit's gain as a share of the students' gain over NOVA (build sample)
+  167.8 / 276.1 = 0.61; 95% bootstrap interval over people -1.54 to 3.77
+  the students' gain is 0 or less in 3.1% of the resamples, so the share has no reliable interval; Fieller's 95% interval is unbounded
+
+3. Habit's gain in Ahn et al.'s sample, users against controls
+  the 78 users                                                   +44.0  SE   15.5  z   2.83  better for  45 of  78
+  the 47 controls                                                 +6.9  SE    9.5  z   0.72  better for  23 of  47
+  mean per person, users 0.563, controls 0.146; difference 0.417 (SE 0.284), z 1.47, two-sided p 0.14
+
+4. N4 without the 104 people Centaur was scored on
+  N4, everyone                                                  +176.4  SE   21.6  z   8.17  better for 281 of 482
+  N4, without the 104                                           +158.0  SE   20.5  z   7.70  better for 227 of 394
+  N4, the 104 only                                               +18.4  SE    6.6  z   2.80  better for  54 of  88
+
+5. Who predicts better in each situation? Total gain, and the gain per choice (total / choices, 95% interval)
+   'after a loss' and 'after a gain' use only what was known before the choice; 'stayed' and 'switched' split by the choice itself
+
+ Horstmann (162): choices after a gain 13775, stayed 7191, switched 6584, after a loss 2263, stayed 501, switched 1762
+  students - NOVA (all choices -326.0)
+    after a gain     -215.0  SE   80.1  z  -2.68  better for  75 of 162   per choice -0.0156 (-0.0270 to -0.0042)
+      stayed         +114.8  SE   62.1  z   1.85  better for  94 of 162   per choice +0.0160 (-0.0010 to +0.0329)
+      switched       -329.8  SE   86.4  z  -3.82  better for  70 of 162   per choice -0.0501 (-0.0758 to -0.0244)
+    after a loss     -111.0  SE   36.8  z  -3.02  better for  62 of 162   per choice -0.0491 (-0.0809 to -0.0172)
+      stayed           +7.2  SE   34.0  z   0.21  better for  71 of 162   per choice +0.0143 (-0.1187 to +0.1472)
+      switched       -118.2  SE   38.8  z  -3.05  better for  62 of 162   per choice -0.0671 (-0.1102 to -0.0239)
+  teacher - NOVA (all choices -254.5)
+    after a gain     -147.2  SE   97.1  z  -1.52  better for  73 of 162   per choice -0.0107 (-0.0245 to +0.0031)
+      stayed         +179.8  SE   70.3  z   2.56  better for  95 of 162   per choice +0.0250 (+0.0058 to +0.0442)
+      switched       -327.0  SE   89.8  z  -3.64  better for  63 of 162   per choice -0.0497 (-0.0764 to -0.0229)
+    after a loss     -107.3  SE   38.1  z  -2.82  better for  66 of 162   per choice -0.0474 (-0.0804 to -0.0145)
+      stayed          -45.8  SE   37.0  z  -1.24  better for  61 of 162   per choice -0.0914 (-0.2362 to +0.0535)
+      switched        -61.6  SE   40.1  z  -1.53  better for  68 of 162   per choice -0.0349 (-0.0796 to +0.0097)
+  mix of ten - mix of nine (all choices +281.4)
+    after a gain     +226.4  SE   24.8  z   9.12  better for 120 of 162   per choice +0.0164 (+0.0129 to +0.0200)
+      stayed          +95.6  SE   22.3  z   4.29  better for  88 of 162   per choice +0.0133 (+0.0072 to +0.0194)
+      switched       +130.7  SE   26.5  z   4.94  better for 104 of 162   per choice +0.0199 (+0.0120 to +0.0277)
+    after a loss      +55.0  SE   12.5  z   4.39  better for  98 of 162   per choice +0.0243 (+0.0135 to +0.0352)
+      stayed          +37.3  SE   11.5  z   3.23  better for  76 of 162   per choice +0.0745 (+0.0293 to +0.1197)
+      switched        +17.7  SE   11.2  z   1.58  better for  80 of 162   per choice +0.0100 (-0.0024 to +0.0225)
+  NOVA + habit - NOVA (all choices +45.7)
+    after a gain      +30.5  SE   19.3  z   1.58  better for  73 of 162   per choice +0.0022 (-0.0005 to +0.0050)
+      stayed          +29.2  SE   11.3  z   2.59  better for  92 of 162   per choice +0.0041 (+0.0010 to +0.0071)
+      switched         +1.3  SE   14.4  z   0.09  better for  72 of 162   per choice +0.0002 (-0.0041 to +0.0045)
+    after a loss      +15.2  SE    6.3  z   2.42  better for  86 of 162   per choice +0.0067 (+0.0013 to +0.0121)
+      stayed           -9.9  SE    4.4  z  -2.25  better for  43 of 162   per choice -0.0198 (-0.0370 to -0.0025)
+      switched        +25.1  SE    5.6  z   4.49  better for  94 of 162   per choice +0.0142 (+0.0080 to +0.0204)
+
+ replication (438): choices after a gain 36102, stayed 19139, switched 16963, after a loss 7260, stayed 1983, switched 5277
+  students - NOVA (all choices +276.1)
+    after a gain     +386.9  SE  125.5  z   3.08  better for 258 of 438   per choice +0.0107 (+0.0039 to +0.0175)
+      stayed         +607.1  SE  101.3  z   6.00  better for 271 of 438   per choice +0.0317 (+0.0214 to +0.0421)
+      switched       -220.3  SE  128.4  z  -1.72  better for 214 of 438   per choice -0.0130 (-0.0278 to +0.0019)
+    after a loss     -110.8  SE   60.6  z  -1.83  better for 205 of 438   per choice -0.0153 (-0.0316 to +0.0011)
+      stayed         +201.0  SE   55.4  z   3.63  better for 227 of 438   per choice +0.1014 (+0.0466 to +0.1561)
+      switched       -311.8  SE   59.0  z  -5.29  better for 172 of 438   per choice -0.0591 (-0.0810 to -0.0372)
+  teacher - NOVA (all choices +1046.8)
+    after a gain     +900.2  SE  148.7  z   6.05  better for 267 of 438   per choice +0.0249 (+0.0169 to +0.0330)
+      stayed         +730.2  SE  102.3  z   7.14  better for 273 of 438   per choice +0.0382 (+0.0277 to +0.0486)
+      switched       +170.0  SE  140.7  z   1.21  better for 246 of 438   per choice +0.0100 (-0.0062 to +0.0263)
+    after a loss     +146.6  SE   69.1  z   2.12  better for 232 of 438   per choice +0.0202 (+0.0015 to +0.0389)
+      stayed          +81.6  SE   56.8  z   1.44  better for 216 of 438   per choice +0.0412 (-0.0149 to +0.0973)
+      switched        +65.0  SE   65.9  z   0.99  better for 239 of 438   per choice +0.0123 (-0.0122 to +0.0368)
+  mix of ten - mix of nine (all choices +1158.5)
+    after a gain     +932.2  SE   55.2  z  16.87  better for 334 of 438   per choice +0.0258 (+0.0228 to +0.0288)
+      stayed         +372.7  SE   43.1  z   8.65  better for 277 of 438   per choice +0.0195 (+0.0151 to +0.0239)
+      switched       +559.4  SE   49.4  z  11.33  better for 289 of 438   per choice +0.0330 (+0.0273 to +0.0387)
+    after a loss     +226.4  SE   24.3  z   9.32  better for 274 of 438   per choice +0.0312 (+0.0246 to +0.0377)
+      stayed         +152.6  SE   22.7  z   6.73  better for 230 of 438   per choice +0.0770 (+0.0545 to +0.0994)
+      switched        +73.7  SE   22.1  z   3.34  better for 225 of 438   per choice +0.0140 (+0.0058 to +0.0222)
+  NOVA + habit - NOVA (all choices +167.8)
+    after a gain     +134.4  SE   27.0  z   4.98  better for 232 of 438   per choice +0.0037 (+0.0023 to +0.0052)
+      stayed          +86.9  SE   16.4  z   5.29  better for 256 of 438   per choice +0.0045 (+0.0029 to +0.0062)
+      switched        +47.5  SE   19.1  z   2.48  better for 212 of 438   per choice +0.0028 (+0.0006 to +0.0050)
+    after a loss      +33.4  SE   11.4  z   2.92  better for 223 of 438   per choice +0.0046 (+0.0015 to +0.0077)
+      stayed          -31.9  SE    7.1  z  -4.52  better for 124 of 438   per choice -0.0161 (-0.0231 to -0.0091)
+      switched        +65.3  SE   10.8  z   6.04  better for 256 of 438   per choice +0.0124 (+0.0084 to +0.0164)
+
+6. The ten registered predictions that were run, corrected for their number (Bonferroni: z > 2.576 instead of 1.645)
+  N1   z -3.68, 1.87    as registered: not met  corrected: not met
+  N2   z -8.08, -5.21   as registered: not met  corrected: not met
+  N3   z 10.09, 18.39   as registered: met      corrected: met
+  N4   z 8.17           as registered: met      corrected: met
+  N5   z 4.33, 1.80     as registered: met      corrected: not met
+  T1   z 1.69           as registered: met      corrected: not met
+  T1b  z 0.16           as registered: not met  corrected: not met
+  T2   z 1.87           as registered: met      corrected: not met
+  S1   z 10.36          as registered: met      corrected: met
+  S2   z 5.57           as registered: met      corrected: met

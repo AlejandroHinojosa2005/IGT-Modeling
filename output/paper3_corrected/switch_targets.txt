@@ -1,0 +1,287 @@
+Paper 3, exploratory: where people go when they switch, against NOVA + habit (rnn/switch_targets.py)
+observed: choices of that kind; expected: NOVA + habit's predicted number (held out); teacher: its edge over NOVA + habit
+on the choices of that kind (log-probability, summed).
+
+====================================================================================================
+horstmann  (check: rebuilt against saved log-probabilities, largest difference 1e-15)
+====================================================================================================
+
+Part 1. Kinds of switch
+
+all (162 people)
+                                               observed  expected   ratio   teacher
+  stayed                                          7692    7549.0    1.02    +114.7
+  switched                                        8346    8489.0    0.98    -414.9
+  switched to a deck 1 away (A B C D order)       4090    4144.4    0.99    -240.3
+  switched to a deck 2 away (A B C D order)       3200    3208.7    1.00     -65.1
+  switched to a deck 3 away (A B C D order)       1056    1135.8    0.93    -109.5
+  switched one step to the right (A to B, B to C, ...)    2028    2079.2    0.98    -136.8
+  switched one step to the left                   2062    2065.2    1.00    -103.5
+  switched back to the deck of two trials before    1984    2186.0    0.91    -165.9
+  switched to a deck never chosen before           486     393.3    1.24     -26.8
+  switched to a deck last chosen 2-2 trials before    1984    2186.0    0.91    -165.9
+  switched to a deck last chosen 3-5 trials before    3378    3409.3    0.99     -93.0
+  switched to a deck last chosen 6-20 trials before    2247    2178.3    1.03    -126.5
+  switched to a deck last chosen 21-99 trials before     251     322.0    0.78      -2.7
+  switched to NOVA + habit's 1st choice among the other three    4409    4508.7    0.98    -735.2
+  switched to NOVA + habit's 2nd choice among the other three    2419    2503.7    0.97     -26.2
+  switched to NOVA + habit's 3rd choice among the other three    1518    1476.5    1.03    +346.5
+
+Part 2. Every move from one deck to another: observed, expected, ratio, teacher | ratio by third (observed)
+  A -> B     686    631.1  1.09    +33.7   |  1.18 ( 269)   1.11 ( 232)   0.95 ( 185)
+  A -> C     341    458.0  0.74   -143.9   |  0.81 ( 153)   0.70 ( 103)   0.70 (  85)
+  A -> D     539    575.9  0.94    -40.0   |  0.97 ( 218)   0.87 ( 164)   0.97 ( 157)
+  B -> A     639    618.9  1.03    -28.4   |  1.09 ( 278)   1.09 ( 210)   0.88 ( 151)
+  B -> C     639    756.1  0.85   -145.9   |  0.73 ( 217)   0.90 ( 221)   0.95 ( 201)
+  B -> D    1253   1176.8  1.06    +90.0   |  0.90 ( 359)   1.12 ( 437)   1.19 ( 457)
+  C -> A     387    411.9  0.94    -41.3   |  1.04 ( 160)   0.92 ( 117)   0.84 ( 110)
+  C -> B     657    739.0  0.89   -100.1   |  1.13 ( 255)   0.80 ( 200)   0.77 ( 202)
+  C -> D     703    692.0  1.02    -24.6   |  0.99 ( 218)   1.08 ( 248)   0.98 ( 237)
+  D -> A     517    559.9  0.92    -69.5   |  0.87 ( 185)   0.93 ( 161)   0.98 ( 171)
+  D -> B    1219   1162.0  1.05    +30.2   |  1.10 ( 350)   1.06 ( 437)   1.00 ( 432)
+  D -> C     766    707.3  1.08    +24.9   |  1.00 ( 252)   1.07 ( 249)   1.20 ( 265)
+
+Part 3. Going back to the deck of two trials before (X, then Y, then X again), by the outcomes on X and on Y
+  X gain, Y gain: observed  1469, expected   1619.6, ratio  0.91 (of 5454 such trials); teacher  -119.9
+  X gain, Y loss: observed   337, expected    345.6, ratio  0.98 (of 1061 such trials); teacher    -8.2
+  X loss, Y gain: observed   146, expected    185.0, ratio  0.79 (of 1562 such trials); teacher   -41.0
+  X loss, Y loss: observed    32, expected     35.8, ratio  0.89 (of 191 such trials); teacher    +3.2
+
+Part 4. The share who stayed on the deck before: observed, NOVA + habit and NOVA (held out); teacher's edge (all choices)
+  run of 1-1               n   8430  observed 0.303  NOVA + habit 0.303  NOVA 0.301   teacher  -185.5
+  run of 2-3               n   3929  observed 0.576  NOVA + habit 0.548  NOVA 0.549   teacher  -133.2
+  run of 4-7               n   2076  observed 0.713  NOVA + habit 0.712  NOVA 0.716   teacher   -15.3
+  run of 8-15              n   1003  observed 0.829  NOVA + habit 0.811  NOVA 0.815   teacher   +28.6
+  run of 16-99             n    600  observed 0.942  NOVA + habit 0.918  NOVA 0.908   teacher    +5.1
+  A gain                   n   1120  observed 0.463  NOVA + habit 0.407  NOVA 0.413   teacher    -7.1
+  A loss                   n   1218  observed 0.209  NOVA + habit 0.178  NOVA 0.182   teacher   -25.1
+  B gain                   n   5015  observed 0.577  NOVA + habit 0.574  NOVA 0.569   teacher   +52.2
+  B loss                   n    555  observed 0.265  NOVA + habit 0.255  NOVA 0.261   teacher   -53.3
+  C gain                   n   3225  observed 0.458  NOVA + habit 0.429  NOVA 0.430   teacher  -131.1
+  C loss                   n      0  observed nan  NOVA + habit nan  NOVA nan   teacher    +0.0
+  D gain                   n   4415  observed 0.522  NOVA + habit 0.532  NOVA 0.530   teacher   -91.7
+  D loss                   n    490  observed 0.204  NOVA + habit 0.259  NOVA 0.267   teacher   -44.1
+  trials 2-34, gain        n   4485  observed 0.506  NOVA + habit 0.489  NOVA 0.493   teacher   -62.8
+  trials 2-34, loss        n    861  observed 0.189  NOVA + habit 0.204  NOVA 0.211   teacher    -9.4
+  trials 35-67, gain       n   4594  observed 0.521  NOVA + habit 0.519  NOVA 0.520   teacher  -118.0
+  trials 35-67, loss       n    752  observed 0.230  NOVA + habit 0.213  NOVA 0.222   teacher   -64.3
+  trials 68-100, gain      n   4696  observed 0.538  NOVA + habit 0.529  NOVA 0.521   teacher    +3.1
+  trials 68-100, loss      n    650  observed 0.254  NOVA + habit 0.230  NOVA 0.229   teacher   -48.8
+
+====================================================================================================
+replication438  (check: rebuilt against saved log-probabilities, largest difference 2e-15)
+====================================================================================================
+
+Part 1. Kinds of switch
+
+all (438 people)
+                                               observed  expected   ratio   teacher
+  stayed                                         21122   20558.3    1.03    +756.9
+  switched                                       22240   22803.7    0.98    +122.1
+  switched to a deck 1 away (A B C D order)      12599   11723.5    1.07   +1366.8
+  switched to a deck 2 away (A B C D order)       6890    7885.1    0.87    -862.8
+  switched to a deck 3 away (A B C D order)       2751    3195.1    0.86    -381.9
+  switched one step to the right (A to B, B to C, ...)    6788    5996.9    1.13   +1128.7
+  switched one step to the left                   5811    5726.6    1.01    +238.1
+  switched back to the deck of two trials before    4539    5390.6    0.84    -761.8
+  switched to a deck never chosen before          1307    1156.4    1.13     +86.5
+  switched to a deck last chosen 2-2 trials before    4539    5390.6    0.84    -761.8
+  switched to a deck last chosen 3-5 trials before    9559    9576.6    1.00    +407.8
+  switched to a deck last chosen 6-20 trials before    6236    6010.9    1.04    +343.0
+  switched to a deck last chosen 21-99 trials before     599     669.2    0.90     +46.6
+  switched to NOVA + habit's 1st choice among the other three   11075   11582.8    0.96   -1608.3
+  switched to NOVA + habit's 2nd choice among the other three    6583    6901.0    0.95    +314.1
+  switched to NOVA + habit's 3rd choice among the other three    4582    4319.9    1.06   +1416.3
+
+Kjome (18 people)
+                                               observed  expected   ratio   teacher
+  stayed                                           660     652.2    1.01     +54.5
+  switched                                        1122    1129.8    0.99     -85.4
+  switched to a deck 1 away (A B C D order)        651     594.0    1.10     +10.8
+  switched to a deck 2 away (A B C D order)        335     378.0    0.89     -63.4
+  switched to a deck 3 away (A B C D order)        136     157.7    0.86     -32.8
+  switched one step to the right (A to B, B to C, ...)     356     302.2    1.18     +31.8
+  switched one step to the left                    295     291.9    1.01     -21.0
+  switched back to the deck of two trials before     318     326.5    0.97     -69.8
+  switched to a deck never chosen before            54      55.5    0.97     +11.3
+  switched to a deck last chosen 2-2 trials before     318     326.5    0.97     -69.8
+  switched to a deck last chosen 3-5 trials before     461     453.1    1.02     -34.9
+  switched to a deck last chosen 6-20 trials before     262     272.3    0.96      +4.3
+  switched to a deck last chosen 21-99 trials before      27      22.4    1.21      +3.7
+  switched to NOVA + habit's 1st choice among the other three     598     581.4    1.03     -98.8
+  switched to NOVA + habit's 2nd choice among the other three     307     337.9    0.91     -25.4
+  switched to NOVA + habit's 3rd choice among the other three     217     210.5    1.03     +38.8
+
+Maia (40 people)
+                                               observed  expected   ratio   teacher
+  stayed                                          2401    2345.0    1.02      -8.6
+  switched                                        1559    1615.0    0.97     +58.4
+  switched to a deck 1 away (A B C D order)        855     850.3    1.01    +167.5
+  switched to a deck 2 away (A B C D order)        489     543.2    0.90     -88.6
+  switched to a deck 3 away (A B C D order)        215     221.6    0.97     -20.5
+  switched one step to the right (A to B, B to C, ...)     455     445.7    1.02     +96.8
+  switched one step to the left                    400     404.6    0.99     +70.7
+  switched back to the deck of two trials before     315     403.7    0.78    -106.4
+  switched to a deck never chosen before           120      95.4    1.26     +13.6
+  switched to a deck last chosen 2-2 trials before     315     403.7    0.78    -106.4
+  switched to a deck last chosen 3-5 trials before     592     574.1    1.03     +48.5
+  switched to a deck last chosen 6-20 trials before     470     449.5    1.05    +103.1
+  switched to a deck last chosen 21-99 trials before      62      92.3    0.67      -0.4
+  switched to NOVA + habit's 1st choice among the other three     706     805.3    0.88    -144.2
+  switched to NOVA + habit's 2nd choice among the other three     461     485.6    0.95     +26.0
+  switched to NOVA + habit's 3rd choice among the other three     392     324.1    1.21    +176.6
+
+Premkumar (25 people)
+                                               observed  expected   ratio   teacher
+  stayed                                          1266    1236.8    1.02      +2.2
+  switched                                        1209    1238.2    0.98     -15.1
+  switched to a deck 1 away (A B C D order)        671     626.6    1.07     +95.3
+  switched to a deck 2 away (A B C D order)        344     409.3    0.84     -77.9
+  switched to a deck 3 away (A B C D order)        194     202.3    0.96     -32.5
+  switched one step to the right (A to B, B to C, ...)     355     311.1    1.14     +56.5
+  switched one step to the left                    316     315.4    1.00     +38.9
+  switched back to the deck of two trials before     278     318.2    0.87     -77.1
+  switched to a deck never chosen before            75      63.9    1.17      +7.5
+  switched to a deck last chosen 2-2 trials before     278     318.2    0.87     -77.1
+  switched to a deck last chosen 3-5 trials before     448     457.4    0.98     +30.3
+  switched to a deck last chosen 6-20 trials before     373     352.7    1.06     +20.3
+  switched to a deck last chosen 21-99 trials before      35      46.0    0.76      +3.9
+  switched to NOVA + habit's 1st choice among the other three     554     620.4    0.89    -101.6
+  switched to NOVA + habit's 2nd choice among the other three     365     372.6    0.98     +14.2
+  switched to NOVA + habit's 3rd choice among the other three     290     245.2    1.18     +72.3
+
+Steingroever2011 (57 people)
+                                               observed  expected   ratio   teacher
+  stayed                                          3375    3294.1    1.02     +83.3
+  switched                                        2268    2348.9    0.97     +78.2
+  switched to a deck 1 away (A B C D order)       1185    1179.9    1.00    +132.9
+  switched to a deck 2 away (A B C D order)        772     848.5    0.91     -38.4
+  switched to a deck 3 away (A B C D order)        311     320.5    0.97     -16.3
+  switched one step to the right (A to B, B to C, ...)     571     609.1    0.94     +85.8
+  switched one step to the left                    614     570.8    1.08     +47.1
+  switched back to the deck of two trials before     487     575.3    0.85     -75.8
+  switched to a deck never chosen before           164     127.6    1.28     +13.9
+  switched to a deck last chosen 2-2 trials before     487     575.3    0.85     -75.8
+  switched to a deck last chosen 3-5 trials before     849     886.5    0.96     +83.2
+  switched to a deck last chosen 6-20 trials before     675     661.5    1.02     +58.5
+  switched to a deck last chosen 21-99 trials before      93      97.9    0.95      -1.5
+  switched to NOVA + habit's 1st choice among the other three    1076    1204.9    0.89    -191.4
+  switched to NOVA + habit's 2nd choice among the other three     704     696.1    1.01     +86.1
+  switched to NOVA + habit's 3rd choice among the other three     488     447.8    1.09    +183.4
+
+SteingroverInPrep (70 people)
+                                               observed  expected   ratio   teacher
+  stayed                                          3974    3906.9    1.02     +47.4
+  switched                                        2956    3023.1    0.98    +132.4
+  switched to a deck 1 away (A B C D order)       1874    1616.3    1.16    +229.0
+  switched to a deck 2 away (A B C D order)        854    1055.0    0.81     -70.1
+  switched to a deck 3 away (A B C D order)        228     351.8    0.65     -26.5
+  switched one step to the right (A to B, B to C, ...)    1058     826.5    1.28    +182.0
+  switched one step to the left                    816     789.9    1.03     +47.0
+  switched back to the deck of two trials before     650     745.8    0.87     -92.3
+  switched to a deck never chosen before           210     161.0    1.30     +48.6
+  switched to a deck last chosen 2-2 trials before     650     745.8    0.87     -92.3
+  switched to a deck last chosen 3-5 trials before    1111    1132.6    0.98     +73.9
+  switched to a deck last chosen 6-20 trials before     865     822.7    1.05     +82.0
+  switched to a deck last chosen 21-99 trials before     120     161.0    0.75     +20.2
+  switched to NOVA + habit's 1st choice among the other three    1563    1631.9    0.96    -216.9
+  switched to NOVA + habit's 2nd choice among the other three     855     873.3    0.98    +118.4
+  switched to NOVA + habit's 3rd choice among the other three     538     517.9    1.04    +230.9
+
+Wetzels (41 people)
+                                               observed  expected   ratio   teacher
+  stayed                                          1967    1920.6    1.02     +67.2
+  switched                                        2092    2138.4    0.98     -32.7
+  switched to a deck 1 away (A B C D order)        985    1036.9    0.95     +55.6
+  switched to a deck 2 away (A B C D order)        834     799.8    1.04     -43.7
+  switched to a deck 3 away (A B C D order)        273     301.6    0.91     -44.6
+  switched one step to the right (A to B, B to C, ...)     516     520.6    0.99     +53.2
+  switched one step to the left                    469     516.3    0.91      +2.3
+  switched back to the deck of two trials before     485     565.3    0.86     -63.5
+  switched to a deck never chosen before           123     111.6    1.10      +1.2
+  switched to a deck last chosen 2-2 trials before     485     565.3    0.86     -63.5
+  switched to a deck last chosen 3-5 trials before     843     817.4    1.03     +61.9
+  switched to a deck last chosen 6-20 trials before     589     582.8    1.01     -31.4
+  switched to a deck last chosen 21-99 trials before      52      61.4    0.85      -0.8
+  switched to NOVA + habit's 1st choice among the other three    1032    1100.3    0.94    -136.4
+  switched to NOVA + habit's 2nd choice among the other three     636     637.3    1.00     -10.8
+  switched to NOVA + habit's 3rd choice among the other three     424     400.8    1.06    +114.5
+
+Wood (152 people)
+                                               observed  expected   ratio   teacher
+  stayed                                          6198    5949.4    1.04    +430.3
+  switched                                        8850    9098.6    0.97    +105.6
+  switched to a deck 1 away (A B C D order)       5279    4697.5    1.12    +648.7
+  switched to a deck 2 away (A B C D order)       2464    3077.0    0.80    -378.2
+  switched to a deck 3 away (A B C D order)       1107    1324.1    0.84    -164.8
+  switched one step to the right (A to B, B to C, ...)    2906    2407.9    1.21    +563.5
+  switched one step to the left                   2373    2289.6    1.04     +85.2
+  switched back to the deck of two trials before    1654    2019.0    0.82    -235.3
+  switched to a deck never chosen before           456     438.4    1.04      -8.5
+  switched to a deck last chosen 2-2 trials before    1654    2019.0    0.82    -235.3
+  switched to a deck last chosen 3-5 trials before    4085    4112.6    0.99    +190.9
+  switched to a deck last chosen 6-20 trials before    2472    2368.4    1.04    +132.3
+  switched to a deck last chosen 21-99 trials before     183     160.2    1.14     +26.3
+  switched to NOVA + habit's 1st choice among the other three    4339    4465.1    0.97    -480.0
+  switched to NOVA + habit's 2nd choice among the other three    2650    2831.6    0.94     +87.9
+  switched to NOVA + habit's 3rd choice among the other three    1861    1801.9    1.03    +497.8
+
+Worthy (35 people)
+                                               observed  expected   ratio   teacher
+  stayed                                          1281    1253.2    1.02     +80.6
+  switched                                        2184    2211.8    0.99    -119.4
+  switched to a deck 1 away (A B C D order)       1099    1122.0    0.98     +27.1
+  switched to a deck 2 away (A B C D order)        798     774.3    1.03    -102.7
+  switched to a deck 3 away (A B C D order)        287     315.5    0.91     -43.7
+  switched one step to the right (A to B, B to C, ...)     571     573.9    0.99     +59.1
+  switched one step to the left                    528     548.1    0.96     -32.1
+  switched back to the deck of two trials before     352     436.9    0.81     -41.5
+  switched to a deck never chosen before           105     103.0    1.02      -1.0
+  switched to a deck last chosen 2-2 trials before     352     436.9    0.81     -41.5
+  switched to a deck last chosen 3-5 trials before    1170    1142.9    1.02     -45.9
+  switched to a deck last chosen 6-20 trials before     530     501.0    1.06     -26.1
+  switched to a deck last chosen 21-99 trials before      27      28.1    0.96      -4.8
+  switched to NOVA + habit's 1st choice among the other three    1207    1173.5    1.03    -239.0
+  switched to NOVA + habit's 2nd choice among the other three     605     666.5    0.91     +17.6
+  switched to NOVA + habit's 3rd choice among the other three     372     371.8    1.00    +102.1
+
+Part 2. Every move from one deck to another: observed, expected, ratio, teacher | ratio by third (observed)
+  A -> B    2146   1723.0  1.25   +592.1   |  1.39 ( 988)   1.21 ( 649)   1.07 ( 509)
+  A -> C    1166   1436.7  0.81   -255.0   |  0.82 ( 485)   0.75 ( 339)   0.87 ( 342)
+  A -> D    1275   1643.5  0.78   -296.7   |  0.68 ( 461)   0.84 ( 445)   0.85 ( 369)
+  B -> A    1799   1721.5  1.05   +182.6   |  1.09 ( 802)   1.02 ( 549)   1.01 ( 448)
+  B -> C    2169   2098.2  1.03   +123.8   |  1.02 ( 830)   1.02 ( 706)   1.07 ( 633)
+  B -> D    2262   2573.3  0.88   -224.6   |  0.80 ( 773)   0.91 ( 772)   0.94 ( 717)
+  C -> A    1191   1395.2  0.85   -201.4   |  0.94 ( 475)   0.86 ( 385)   0.75 ( 331)
+  C -> B    1817   2001.6  0.91   -127.7   |  1.06 ( 688)   0.91 ( 592)   0.77 ( 537)
+  C -> D    2473   2175.7  1.14   +412.9   |  1.21 ( 805)   1.09 ( 804)   1.11 ( 864)
+  D -> A    1476   1551.6  0.95    -85.2   |  1.04 ( 577)   0.91 ( 473)   0.90 ( 426)
+  D -> B    2271   2479.9  0.92   -181.8   |  1.03 ( 761)   0.91 ( 776)   0.82 ( 734)
+  D -> C    2195   2003.5  1.10   +183.3   |  1.06 ( 645)   1.10 ( 768)   1.12 ( 782)
+
+Part 3. Going back to the deck of two trials before (X, then Y, then X again), by the outcomes on X and on Y
+  X gain, Y gain: observed  3176, expected   3710.2, ratio  0.86 (of 13615 such trials); teacher  -514.9
+  X gain, Y loss: observed   871, expected   1007.4, ratio  0.86 (of 3204 such trials); teacher   -96.5
+  X loss, Y gain: observed   393, expected    541.7, ratio  0.73 (of 4493 such trials); teacher  -139.0
+  X loss, Y loss: observed    99, expected    131.2, ratio  0.75 (of 743 such trials); teacher   -11.5
+
+Part 4. The share who stayed on the deck before: observed, NOVA + habit and NOVA (held out); teacher's edge (all choices)
+  run of 1-1               n  22493  observed 0.286  NOVA + habit 0.293  NOVA 0.291   teacher  +676.0
+  run of 2-3               n   9585  observed 0.553  NOVA + habit 0.526  NOVA 0.527   teacher   -19.7
+  run of 4-7               n   5421  observed 0.761  NOVA + habit 0.711  NOVA 0.715   teacher  +128.4
+  run of 8-15              n   3045  observed 0.842  NOVA + habit 0.806  NOVA 0.809   teacher   +53.8
+  run of 16-99             n   2818  observed 0.954  NOVA + habit 0.932  NOVA 0.927   teacher   +40.5
+  A gain                   n   3161  observed 0.415  NOVA + habit 0.368  NOVA 0.368   teacher  +124.7
+  A loss                   n   3528  observed 0.224  NOVA + habit 0.205  NOVA 0.209   teacher  +127.0
+  B gain                   n  11723  observed 0.554  NOVA + habit 0.546  NOVA 0.542   teacher  +361.9
+  B loss                   n   1406  observed 0.286  NOVA + habit 0.237  NOVA 0.245   teacher   +11.9
+  C gain                   n   9750  observed 0.512  NOVA + habit 0.506  NOVA 0.505   teacher  +111.8
+  C loss                   n   1093  observed 0.340  NOVA + habit 0.306  NOVA 0.305   teacher   +15.5
+  D gain                   n  11468  observed 0.553  NOVA + habit 0.545  NOVA 0.546   teacher  +167.4
+  D loss                   n   1233  observed 0.339  NOVA + habit 0.335  NOVA 0.344   teacher   -41.2
+  trials 2-34, gain        n  12152  observed 0.464  NOVA + habit 0.466  NOVA 0.469   teacher  +357.5
+  trials 2-34, loss        n   2302  observed 0.229  NOVA + habit 0.247  NOVA 0.255   teacher   +80.9
+  trials 35-67, gain       n  11854  observed 0.547  NOVA + habit 0.534  NOVA 0.534   teacher  +110.1
+  trials 35-67, loss       n   2600  observed 0.273  NOVA + habit 0.240  NOVA 0.246   teacher   +13.9
+  trials 68-100, gain      n  12096  observed 0.580  NOVA + habit 0.559  NOVA 0.551   teacher  +298.2
+  trials 68-100, loss      n   2358  observed 0.317  NOVA + habit 0.259  NOVA 0.260   teacher   +18.4

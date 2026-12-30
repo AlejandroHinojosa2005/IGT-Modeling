@@ -1,0 +1,50 @@
+Paper 3, data for Figure 3 (scripts/70a_paper3_fig3_data.R) 2026-12-29 20:39 
+Gain per choice on NOVA (log-probability of the choice made), mean over people with a 95% interval
+
+horstmann (162 people)
+check, summed over all held-out choices: students - NOVA -326.0 (N1); NOVA + habit - NOVA +45.7 (T1 / build)
+
+students - NOVA
+                         mean      lo     hi people
+After a gain, stayed   0.1111  0.0657 0.1565    161
+After a gain, switched 0.0444 -0.0119 0.1007    162
+After a loss, stayed   0.5327  0.3235 0.7418    121
+After a loss, switched 0.0036 -0.0602 0.0675    162
+
+NOVA + habit - NOVA
+                          mean      lo      hi people
+After a gain, stayed    0.0040  0.0000  0.0080    161
+After a gain, switched  0.0030 -0.0060  0.0120    162
+After a loss, stayed   -0.0445 -0.0779 -0.0111    121
+After a loss, switched  0.0148  0.0068  0.0228    162
+
+choices in each situation:
+
+  After a gain, stayed After a gain, switched   After a loss, stayed 
+                  7191                   6584                    501 
+After a loss, switched 
+                  1762 
+
+replication438 (438 people)
+check, summed over all held-out choices: students - NOVA +276.1 (N1); NOVA + habit - NOVA +167.8 (T1 / build)
+
+students - NOVA
+                         mean      lo     hi people
+After a gain, stayed   0.1394  0.1094 0.1694    433
+After a gain, switched 0.0915  0.0537 0.1292    436
+After a loss, stayed   0.4502  0.3534 0.5471    363
+After a loss, switched 0.0086 -0.0306 0.0479    436
+
+NOVA + habit - NOVA
+                          mean      lo      hi people
+After a gain, stayed    0.0030  0.0003  0.0057    433
+After a gain, switched  0.0047 -0.0002  0.0095    436
+After a loss, stayed   -0.0335 -0.0481 -0.0190    363
+After a loss, switched  0.0158  0.0094  0.0223    436
+
+choices in each situation:
+
+  After a gain, stayed After a gain, switched   After a loss, stayed 
+                 19139                  16963                   1983 
+After a loss, switched 
+                  5277 
