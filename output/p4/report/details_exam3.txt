@@ -1,0 +1,14 @@
+Paper 4, beside the registered result 4_exam3.txt, 2026-12-30 20:15
+exam3: 131 people, 183400 choices. The parts of the test
+  nothing fitted, above 80%                      p =   0.0530  NO
+  worse than the best hand-built model           p =  < .0001  yes
+The law, nothing fitted, against each hand-built model that was fitted there
+  Dubois et al.'s model                         -0.0958 nats per choice (lower limit -0.1044), z = -18.3, better for 8% of the people
+  Wilson's model, any number of options         -0.0479 nats per choice (lower limit -0.0569), z = -8.8, better for 20% of the people
+  Kalman filter +                               -0.1108 nats per choice (lower limit -0.1197), z = -20.6, better for 6% of the people
+  Eckstein et al.'s rule                        -0.0861 nats per choice (lower limit -0.0933), z = -19.5, better for 5% of the people
+  the best one, group by group                  -0.1108 nats per choice (lower limit -0.1197), z = -20.6, better for 6% of the people
+The model beside it (small NOVA), nothing fitted
+  against the best hand-built model             -0.0922 nats per choice (lower limit -0.1015), z = -16.3, better for 9% of the people
+  against the law                               +0.0186 nats per choice (lower limit +0.0153), z = 9.2, better for 78% of the people
+The law's lead per choice, over people: 5% -0.202, 25% -0.154, 50% -0.117, 75% -0.073, 95% +0.008

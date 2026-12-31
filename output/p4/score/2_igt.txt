@@ -1,0 +1,25 @@
+Paper 4, the registered scoring, https://osf.io/nxe5z, 2026-12-30 20:20
+Fingerprint of all frozen files: caf786a33f1a41150a2cfa33ce7397e8433cfed57d9837c04f9fe4e7c9269a42
+
+600 people, choices 2 to 100; outcomes divided by 274.2. Log-probability per choice: network of all tasks -1.0091, without the loss tasks -1.1976, NOVA -1.0462, win-stay/lose-shift -1.1233, chance -1.3863
+
+both samples (600 people)
+  H3a, better than win-stay/lose-shift: z = 20.78
+  H3b, worse than NOVA: z = 9.95
+  H3c, NOVA's lead is larger after a loss: +0.0030 per choice, z = 0.37 (598 people)
+       described, NOVA's lead per choice: after a loss -0.0396 (stayed -0.0561, left -0.0338), after the other outcomes -0.0366
+  H4, the loss tasks help after a loss: +0.1614 per choice, z = 15.09
+horstmann (162 people), described
+  H3a, better than win-stay/lose-shift: z = 12.59
+  H3b, worse than NOVA: z = 5.22
+  H3c, NOVA's lead is larger after a loss: +0.0292 per choice, z = 2.00 (162 people)
+       described, NOVA's lead per choice: after a loss -0.0215 (stayed +0.0893, left -0.0530), after the other outcomes -0.0396
+  H4, the loss tasks help after a loss: +0.2083 per choice, z = 8.31
+replication (438 people), described
+  H3a, better than win-stay/lose-shift: z = 16.81
+  H3b, worse than NOVA: z = 8.46
+  H3c, NOVA's lead is larger after a loss: -0.0067 per choice, z = -0.69 (436 people)
+       described, NOVA's lead per choice: after a loss -0.0453 (stayed -0.0928, left -0.0274), after the other outcomes -0.0355
+  H4, the loss tasks help after a loss: +0.1468 per choice, z = 12.60
+
+The registered tests (both samples): H3a holds, H3b does not hold, H3c does not hold, H4 holds

@@ -1,0 +1,47 @@
+Paper 4: everything that was registered (https://osf.io/nxe5z), 2026-12-30 20:48. The verdicts come from the files of the registered scripts
+
+THE FIVE TESTS
+                                                                       p             at 5%        under Holm
+  1  a new game with points that drift (main test)               < .0001             holds                 -
+  2  unseen people in the six games                              < .0001             holds                 -
+  3  win or nothing                                               1.0000     DOES NOT HOLD                 -
+  4  the player knows how many choices are left                   0.0530     DOES NOT HOLD                 -
+  5  not yet                                                  
+
+  In the words of the registered files
+    TEST 1, THE MAIN TEST HOLDS: the law, with nothing fitted, leads by +0.0185 nats per choice (lower limit +0.0163, needed more than 0.005); it is better for 69% of the people (z = 11.4)
+    TEST 2 HOLDS: the law is better in bahrami, restless, four-losses of the three long games (z > 1.645 needed in each); z = 11.4, 4.7, 5.6
+    TEST 3 DOES NOT HOLD: with nothing fitted the law keeps 95.1% (upper limit 98.8%, predicted: below 80%); fitted, 110.7% (lower limit 107.4%, predicted: above 90%)
+    TEST 4 DOES NOT HOLD: with nothing fitted the law keeps 80.8% (lower limit 80.0%, predicted: above 80%), and against the best hand-built model z = -20.6 (predicted: below -1.645)
+
+WHAT ELSE WAS PREDICTED (no claim of the paper rests on these)
+                                                                       p             at 5%        under Holm
+  H1a  one network for all six games keeps 90%                   < .0001             holds             holds
+       smallest lower limit 94.9%
+  H1b  each game's network beats the hand-built model            < .0001             holds             holds
+       smallest z = 5.8
+  H2  told the true number of choices left                       < .0001             holds             holds
+       z = 5.46
+  H3a  IGT without IGT training: beats win-stay/lose-shift       < .0001             holds             holds
+       z = 20.78
+  H3b  IGT: worse than NOVA                                       1.0000     DOES NOT HOLD     does not hold
+       z = 9.95
+  H3c  IGT: NOVA's lead is larger after a loss                    0.3557     DOES NOT HOLD     does not hold
+       z = 0.37
+  H4  the loss games help after a loss                           < .0001             holds             holds
+       z = 15.09
+  H6a  the rule beats the hand-built model in five games         < .0001             holds             holds
+       smallest z = 4.7
+  H6b  the long games need momentum and routes                    0.0082             holds             holds
+       smallest z = 2.4
+  H6c  three kinds of player beat one, and close a third          1.0000     DOES NOT HOLD     does not hold
+       smallest z = 0.2; closes a third: NO
+  7 of 10 hold
+
+BESIDE THEM, EXPLORATORY OR DESCRIBED
+  The small law, six: THE LAW  92.2%  97.6%  92.7%  96.7%  96.9%  88.9% | TEST 2 HOLDS: the law is better in bahrami, restless, four-losses of the three long games (z > 1.645 needed in each)
+  The small law, exam1: THE SMALL LAW, nothing fitted (132)  0.5223  95.2% (95.0% to 95.4%)  16.5 | the small law against the law: +0.0018 nats per choice (above 0: the small law is better), z = 3.2; better for 55% of the people
+  The small law, exam2: THE SMALL LAW, nothing fitted (132)  0.5446  90.2% (86.8% to 93.9%)  -14.2 | the small law against the law: -0.0211 nats per choice (above 0: the small law is better), z = -17.2; better for 22% of the people
+  The small law, exam3: THE SMALL LAW, nothing fitted (132)  0.5612  83.5% (82.6% to 84.5%)  -16.7 | the small law against the law: +0.0172 nats per choice (above 0: the small law is better), z = 10.6; better for 86% of the people
+  The second fits of Test 5: not yet
+  The check task (script 101): scored

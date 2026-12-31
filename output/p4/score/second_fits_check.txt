@@ -1,0 +1,11 @@
+Paper 4, beside Test 5: the second fits, check, 2026-12-30 20:21
+Check on made-up players: 6 samples of 59 people and 200 choices for each kind of player. Share of the samples in which each step holds, by the settled fits from each start
+  the players have                NOVA + momentum, settled        NOVA + momentum, far              route, settled                  route, far     two-step route, settled         two-step route, far   the starts meet
+  NOVA                                                  0%                          0%                          0%                          0%                          0%                          0%               33%
+  NOVA + momentum                                     100%                        100%                          0%                          0%                          0%                          0%               44%
+  route                                               100%                        100%                        100%                        100%                          0%                          0%               61%
+  two-step route                                      100%                        100%                        100%                        100%                        100%                        100%               83%
+
+THE CHECK PASSED: momentum and routes are found where they are, from both starts, and the first piece that is not there is not
+
+27 minutes.

@@ -1,0 +1,16 @@
+Paper 4, exploratory: the small law beside the registered results, exam2, 2026-12-30 19:44
+the small law, 132 numbers, committed before the first scoring; SHA-256 528fc9805983f92e3d2e95bd888deb6c364d1c6a84b7707541fa698307c01223
+
+644 people judged, 198239 choices
+
+                                               nats per choice        share of the network  against the best rival: z
+  network, trained there                                0.5022   100.0% (100.0% to 100.0%)                       -1.1
+  the best hand-built model, fitted there               0.4925    102.2% (99.1% to 105.9%)
+  the law, nothing fitted (303 numbers)                 0.5235      95.1% (91.7% to 98.8%)                       -9.9
+  small NOVA, nothing fitted (77)                       0.5616      86.2% (82.8% to 90.0%)                      -17.0
+  THE SMALL LAW, nothing fitted (132)                   0.5446      90.2% (86.8% to 93.9%)                      -14.2
+
+  the small law against the law: -0.0211 nats per choice (above 0: the small law is better), z = -17.2; better for 22% of the people
+  the first half of Test 3 with the small law in the law's place: it keeps 90.2% (upper limit 93.9%; below 80% was predicted)
+
+0 minutes.

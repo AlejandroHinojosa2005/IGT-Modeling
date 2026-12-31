@@ -1,0 +1,18 @@
+Paper 4, beside the registered result 3_exam2.txt, 2026-12-30 19:44
+exam2: 644 people, 198239 choices. The parts of the test
+  nothing fitted, below 80%                      p =   1.0000  NO
+  fitted, above 90%                              p =  < .0001  yes
+The law, nothing fitted, against each hand-built model that was fitted there
+  stay or leave, full+where                     -0.0253 nats per choice (lower limit -0.0304), z = -8.1, better for 34% of the people
+  Eckstein et al.'s rule                        -0.0307 nats per choice (lower limit -0.0360), z = -9.6, better for 33% of the people
+  Kalman filter +                               -0.0289 nats per choice (lower limit -0.0342), z = -9.1, better for 32% of the people
+  wins and losses apart                         -0.0083 nats per choice (lower limit -0.0142), z = -2.3, better for 42% of the people
+  the best one, group by group                  -0.0310 nats per choice (lower limit -0.0362), z = -9.9, better for 32% of the people
+The model beside it (small NOVA), nothing fitted
+  against the best hand-built model             -0.0691 nats per choice (lower limit -0.0758), z = -17.0, better for 21% of the people
+  against the law                               -0.0381 nats per choice (lower limit -0.0411), z = -20.7, better for 17% of the people
+Each number of options apart (described)
+  2 options, 303 people: nothing fitted 76.4% (73.5% to 79.0%); fitted 99.6% (99.1% to 100.1%); lead over the best hand-built model -0.0743, z = -17.7
+  3 options, 308 people: nothing fitted 89.0% (88.0% to 89.9%); fitted 99.0% (98.5% to 99.5%); lead over the best hand-built model +0.0045, z = 1.4
+  4 options, 50 people: nothing fitted 335.4% (210.0% to 920.9%); fitted 350.3% (220.9% to 952.7%); lead over the best hand-built model +0.0129, z = 0.9
+The law's lead per choice, over people: 5% -0.190, 25% -0.066, 50% -0.024, 75% +0.014, 95% +0.080

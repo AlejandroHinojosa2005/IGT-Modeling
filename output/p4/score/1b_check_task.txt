@@ -1,0 +1,17 @@
+Paper 4, the check task (Dubois & Hauser, 2022), 2026-12-30 20:09
+Registered: https://osf.io/nxe5z. Described, not tested. Network of all tasks, price 0.0003, 3 starts.
+
+131 people, 183400 choices, three options
+
+  model                                           loss      share of the best (90% interval)   better than chance, z
+  the network of all tasks, nothing fitted here  0.5644                83.3% (82.6% to 84.0%)                    38.6
+  four copies, fitted to this game              0.5118                91.5% (91.0% to 92.0%)                    33.3
+  the rule of H6, fitted to this game           0.4728                97.6% (97.3% to 97.9%)                    34.6
+  the rule of H6, three kinds of player         0.4618                99.3% (99.0% to 99.5%)                    34.5
+  the ceiling, fitted to this game              0.4571             100.0% (100.0% to 100.0%)                    34.5
+  chance                                        1.0986
+
+Where it does well or badly: loss per choice, the network and (the ceiling)
+  one pick in the game        0.853 (0.722)
+  six picks, the first one    0.828 (0.746)
+  six picks, the later ones   0.454 (0.346)

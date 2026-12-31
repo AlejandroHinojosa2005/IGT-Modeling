@@ -1,0 +1,23 @@
+Paper 4, the registered scoring, https://osf.io/nxe5z, exam2, 2026-12-30 15:19
+Fingerprint of the exam: dfed90c596aaa9c566fdc9fbb529e0e7489a8eef7f99afd533c35fc43338fdfb
+
+2 options, 3 options, 4 options; 644 people judged, 198239 choices; 0 left out (fewer than 80% valid choices)
+The law: our written rule, three kinds, as before, 303 numbers. Beside it: NOVA made small, as before, 77 numbers
+
+                                                       nats per choice        share of the network  against the best rival: z
+  guessing                                                      0.9345         0.0% (0.0% to 0.0%)
+  network, trained there                                        0.5022   100.0% (100.0% to 100.0%)                       -1.1
+  THE BEST HAND-BUILT MODEL, fitted there                       0.4925    102.2% (99.1% to 105.9%)
+      stay or leave, full+where                                 0.4983    100.9% (97.7% to 104.6%)                       -4.4
+      Eckstein et al.'s rule                                    0.4928    102.2% (99.0% to 105.8%)                       -0.4
+      Kalman filter +                                           0.4946    101.7% (98.6% to 105.4%)                       -2.4
+      wins and losses apart                                     0.5153     97.0% (93.8% to 100.6%)                      -12.7
+  THE LAW, NOTHING FITTED                                       0.5235      95.1% (91.7% to 98.8%)                       -9.9
+  the law, its numbers fitted there                             0.4559   110.7% (107.4% to 114.6%)                       18.3
+  the model beside it, nothing fitted                           0.5616      86.2% (82.8% to 90.0%)                      -17.0
+  the model beside it, fitted there                             0.4774   105.7% (102.5% to 109.5%)                        9.2
+  the best rival, group by group: 2 options 1: Eckstein et al.'s rule x15, 2 options 2: Eckstein et al.'s rule x15, 2 options 3: Kalman filter + x10, 2 options 4: Kalman filter + x10, 2 options 5: Eckstein et al.'s rule x15, 3 options 1: Eckstein et al.'s rule x15, 3 options 2: Eckstein et al.'s rule x15, 3 options 3: Eckstein et al.'s rule x15, 3 options 4: stay or leave, full+where x9, 3 options 5: Eckstein et al.'s rule x15, 4 options 1: Eckstein et al.'s rule x15, 4 options 2: Eckstein et al.'s rule x15, 4 options 3: Kalman filter + x10, 4 options 4: stay or leave, full+where x9, 4 options 5: Kalman filter + x10
+
+TEST 3 DOES NOT HOLD: with nothing fitted the law keeps 95.1% (upper limit 98.8%, predicted: below 80%); fitted, 110.7% (lower limit 107.4%, predicted: above 90%)
+
+266 minutes.

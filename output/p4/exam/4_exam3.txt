@@ -1,0 +1,23 @@
+Paper 4, the registered scoring, https://osf.io/nxe5z, exam3, 2026-12-30 19:45
+Fingerprint of the exam: dfed90c596aaa9c566fdc9fbb529e0e7489a8eef7f99afd533c35fc43338fdfb
+
+3 options; 131 people judged, 183400 choices; 0 left out (fewer than 80% valid choices)
+The law: our written rule, three kinds, as before, 303 numbers. Beside it: NOVA made small, as before, 77 numbers
+
+                                                       nats per choice        share of the network  against the best rival: z
+  guessing                                                      1.0986         0.0% (0.0% to 0.0%)
+  network, trained there                                        0.4551   100.0% (100.0% to 100.0%)                        8.9
+  THE BEST HAND-BUILT MODEL, fitted there                       0.4675      98.1% (97.8% to 98.4%)
+      Dubois et al.'s model                                     0.4826      95.7% (95.3% to 96.2%)                       -9.6
+      Wilson's model, any number of options                     0.5304      88.3% (87.6% to 88.9%)                      -25.6
+      Kalman filter +                                           0.4675      98.1% (97.8% to 98.4%)                        0.0
+      Eckstein et al.'s rule                                    0.4923      94.2% (93.8% to 94.7%)                      -13.9
+  THE LAW, NOTHING FITTED                                       0.5784      80.8% (80.0% to 81.7%)                      -20.6
+  the law, its numbers fitted there                             0.4584      99.5% (99.2% to 99.7%)                        7.0
+  the model beside it, nothing fitted                           0.5597      83.7% (82.8% to 84.8%)                      -16.3
+  the model beside it, fitted there                             0.4735      97.1% (96.9% to 97.4%)                       -6.3
+  the best rival, group by group: 3 options 1: Kalman filter + x10
+
+TEST 4 DOES NOT HOLD: with nothing fitted the law keeps 80.8% (lower limit 80.0%, predicted: above 80%), and against the best hand-built model z = -20.6 (predicted: below -1.645)
+
+24 minutes.
