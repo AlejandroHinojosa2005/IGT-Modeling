@@ -1,0 +1,105 @@
+Has Seldon become one model? 2026-12-31 11:32. A record, not a test. The repairs of NOVA were found in these same people, and that helps it here
+600 people (162 horstmann, 438 replication), choices 2 to 100, each predicted from the ones before it; priors and shares from the other sample
+The files hold the same people in the same order (correlation with paper 2's NOVA over people: horstmann: NOVA of script 149 0.999, network 0.946; replication: NOVA of script 149 0.999, network 0.953)
+
+                                                           per choice  geometric mean chance
+  variant                                                     -1.0542                 0.3485
+  the old NOVA                                                -1.0429                 0.3524
+  Seldon, the eight models, one model                         -1.0383                 0.3541
+  Seldon with the old NOVA, one model                         -1.0327                 0.3561
+  Seldon, the eight models, fixed                             -1.0297                 0.3571
+  Seldon with the old NOVA, fixed                             -1.0258                 0.3585
+  Seldon, the eight models, learning                          -1.0197                 0.3607
+  Seldon with the old NOVA, learning                          -1.0171                 0.3616
+  network                                                     -1.0091                 0.3646
+  repaired NOVA                                               -0.9881                 0.3723
+  repaired NOVA, softened, one model                          -0.9872                 0.3726
+  everything                                                  -0.9848                 0.3735
+  repaired NOVA, softened + the eight, one model              -0.9844                 0.3737
+  everything, softened, one model                             -0.9841                 0.3738
+  repaired NOVA, softened, learning                           -0.9837                 0.3739
+  repaired NOVA, softened, fixed                              -0.9832                 0.3741
+  everything, softened + the eight, one model                 -0.9819                 0.3746
+  repaired NOVA, softened + network, one model                -0.9812                 0.3749
+  everything, softened, learning                              -0.9806                 0.3751
+  repaired NOVA, softened + the eight, fixed                  -0.9806                 0.3751
+  everything, softened, fixed                                 -0.9802                 0.3753
+  everything, softened + network, one model                   -0.9790                 0.3757
+  everything, softened + the eight, fixed                     -0.9783                 0.3759
+  everything, softened + network + the eight, one model       -0.9771                 0.3764
+  repaired NOVA, softened + the eight, learning               -0.9750                 0.3772
+  everything, softened + the eight, learning                  -0.9731                 0.3779
+  repaired NOVA, softened + network, fixed                    -0.9722                 0.3783
+  repaired NOVA, softened + network, learning                 -0.9717                 0.3784
+  everything, softened + network, fixed                       -0.9709                 0.3787
+  everything, softened + network, learning                    -0.9705                 0.3789
+  everything, softened + network + the eight, fixed           -0.9702                 0.3790
+  everything, softened + network + the eight, learning        -0.9665                 0.3804
+
+1 SELDON AGAINST ONE MODEL
+  fixed shares
+    before: Seldon with the old NOVA, against the old NOVA: both +0.0171 per choice (95%: +0.0150 to +0.0192; z 16.03; better for 74%); horstmann +0.0154 per choice (95%: +0.0109 to +0.0199; z 6.72; better for 70%); replication +0.0178 per choice (95%: +0.0155 to +0.0201; z 14.89; better for 76%)
+    now: the repaired NOVA, against Seldon, the eight: both +0.0416 per choice (95%: +0.0354 to +0.0478; z 13.08; better for 71%); horstmann +0.0440 per choice (95%: +0.0330 to +0.0550; z 7.85; better for 75%); replication +0.0407 per choice (95%: +0.0332 to +0.0482; z 10.62; better for 69%)
+    now: the repaired NOVA, against Seldon with the old NOVA: both +0.0377 per choice (95%: +0.0316 to +0.0437; z 12.24; better for 68%); horstmann +0.0391 per choice (95%: +0.0284 to +0.0497; z 7.19; better for 73%); replication +0.0371 per choice (95%: +0.0299 to +0.0444; z 10.01; better for 67%)
+  one model shares
+    before: Seldon with the old NOVA, against the old NOVA: both +0.0103 per choice (95%: +0.0084 to +0.0122; z 10.53; better for 52%); horstmann +0.0100 per choice (95%: +0.0064 to +0.0136; z 5.44; better for 53%); replication +0.0104 per choice (95%: +0.0081 to +0.0126; z 9.01; better for 52%)
+    now: the repaired NOVA, against Seldon, the eight: both +0.0502 per choice (95%: +0.0435 to +0.0568; z 14.87; better for 75%); horstmann +0.0511 per choice (95%: +0.0397 to +0.0625; z 8.78; better for 79%); replication +0.0498 per choice (95%: +0.0418 to +0.0578; z 12.17; better for 73%)
+    now: the repaired NOVA, against Seldon with the old NOVA: both +0.0445 per choice (95%: +0.0382 to +0.0508; z 13.82; better for 74%); horstmann +0.0444 per choice (95%: +0.0333 to +0.0555; z 7.84; better for 74%); replication +0.0446 per choice (95%: +0.0369 to +0.0522; z 11.46; better for 74%)
+  learning shares
+    before: Seldon with the old NOVA, against the old NOVA: both +0.0258 per choice (95%: +0.0229 to +0.0286; z 17.73; better for 80%); horstmann +0.0247 per choice (95%: +0.0194 to +0.0300; z 9.06; better for 75%); replication +0.0262 per choice (95%: +0.0228 to +0.0296; z 15.23; better for 82%)
+    now: the repaired NOVA, against Seldon, the eight: both +0.0315 per choice (95%: +0.0256 to +0.0374; z 10.44; better for 66%); horstmann +0.0330 per choice (95%: +0.0225 to +0.0435; z 6.17; better for 70%); replication +0.0310 per choice (95%: +0.0238 to +0.0381; z 8.52; better for 64%)
+    now: the repaired NOVA, against Seldon with the old NOVA: both +0.0290 per choice (95%: +0.0232 to +0.0348; z 9.85; better for 65%); horstmann +0.0298 per choice (95%: +0.0195 to +0.0400; z 5.68; better for 67%); replication +0.0287 per choice (95%: +0.0218 to +0.0357; z 8.11; better for 64%)
+
+2 WHAT DO THE EIGHT STILL ADD? Both sides hold NOVA, its group version and chance
+  to repaired NOVA, fixed: both +0.0027 per choice (95%: +0.0019 to +0.0034; z 6.79; better for 65%); horstmann +0.0013 per choice (95%: -0.0004 to +0.0029; z 1.52; better for 60%); replication +0.0032 per choice (95%: +0.0023 to +0.0040; z 7.28; better for 67%)
+  to repaired NOVA, one model: both +0.0028 per choice (95%: +0.0019 to +0.0038; z 5.77; better for 24%); horstmann +0.0028 per choice (95%: +0.0010 to +0.0046; z 3.00; better for 22%); replication +0.0029 per choice (95%: +0.0017 to +0.0040; z 4.93; better for 25%)
+  to repaired NOVA, learning: both +0.0087 per choice (95%: +0.0074 to +0.0100; z 13.05; better for 67%); horstmann +0.0070 per choice (95%: +0.0048 to +0.0091; z 6.25; better for 63%); replication +0.0094 per choice (95%: +0.0078 to +0.0109; z 11.48; better for 68%)
+  to everything, fixed: both +0.0018 per choice (95%: +0.0012 to +0.0024; z 5.93; better for 64%); horstmann +0.0004 per choice (95%: -0.0010 to +0.0019; z 0.62; better for 56%); replication +0.0023 per choice (95%: +0.0017 to +0.0030; z 7.27; better for 67%)
+  to everything, one model: both +0.0021 per choice (95%: +0.0013 to +0.0029; z 4.97; better for 22%); horstmann +0.0016 per choice (95%: +0.0002 to +0.0031; z 2.26; better for 18%); replication +0.0023 per choice (95%: +0.0013 to +0.0033; z 4.42; better for 23%)
+  to everything, learning: both +0.0075 per choice (95%: +0.0063 to +0.0087; z 12.22; better for 66%); horstmann +0.0056 per choice (95%: +0.0038 to +0.0075; z 5.88; better for 60%); replication +0.0082 per choice (95%: +0.0067 to +0.0096; z 10.77; better for 68%)
+
+3 WHAT DOES THE NETWORK STILL ADD? Both sides hold NOVA, its group version and chance
+  to repaired NOVA, fixed: both +0.0111 per choice (95%: +0.0095 to +0.0126; z 14.41; better for 74%); horstmann +0.0105 per choice (95%: +0.0077 to +0.0132; z 7.47; better for 75%); replication +0.0113 per choice (95%: +0.0095 to +0.0131; z 12.32; better for 73%)
+  to repaired NOVA, one model: both +0.0060 per choice (95%: +0.0045 to +0.0076; z 7.71; better for 35%); horstmann +0.0059 per choice (95%: +0.0028 to +0.0090; z 3.72; better for 33%); replication +0.0061 per choice (95%: +0.0043 to +0.0079; z 6.77; better for 35%)
+  to repaired NOVA, learning: both +0.0120 per choice (95%: +0.0104 to +0.0135; z 15.37; better for 74%); horstmann +0.0116 per choice (95%: +0.0090 to +0.0143; z 8.61; better for 77%); replication +0.0121 per choice (95%: +0.0102 to +0.0139; z 12.82; better for 72%)
+  to everything, fixed: both +0.0093 per choice (95%: +0.0079 to +0.0106; z 13.29; better for 72%); horstmann +0.0085 per choice (95%: +0.0059 to +0.0110; z 6.44; better for 74%); replication +0.0096 per choice (95%: +0.0080 to +0.0112; z 11.62; better for 72%)
+  to everything, one model: both +0.0051 per choice (95%: +0.0037 to +0.0064; z 7.19; better for 33%); horstmann +0.0047 per choice (95%: +0.0018 to +0.0076; z 3.15; better for 29%); replication +0.0052 per choice (95%: +0.0036 to +0.0067; z 6.57; better for 34%)
+  to everything, learning: both +0.0101 per choice (95%: +0.0087 to +0.0115; z 14.33; better for 72%); horstmann +0.0095 per choice (95%: +0.0071 to +0.0119; z 7.74; better for 72%); replication +0.0103 per choice (95%: +0.0086 to +0.0119; z 12.10; better for 72%)
+  the eight on top of everything and the network, fixed: both +0.0006 per choice (95%: +0.0003 to +0.0010; z 3.38; better for 61%); horstmann -0.0001 per choice (95%: -0.0011 to +0.0009; z -0.28; better for 52%); replication +0.0009 per choice (95%: +0.0006 to +0.0013; z 5.21; better for 64%)
+  the eight on top of everything and the network, one model: both +0.0019 per choice (95%: +0.0011 to +0.0027; z 4.87; better for 20%); horstmann +0.0014 per choice (95%: +0.0000 to +0.0028; z 1.98; better for 17%); replication +0.0021 per choice (95%: +0.0012 to +0.0030; z 4.47; better for 21%)
+  the eight on top of everything and the network, learning: both +0.0040 per choice (95%: +0.0031 to +0.0050; z 8.19; better for 60%); horstmann +0.0026 per choice (95%: +0.0011 to +0.0041; z 3.36; better for 59%); replication +0.0046 per choice (95%: +0.0034 to +0.0058; z 7.49; better for 61%)
+
+  Where? The gain that the network adds to everything, fixed shares, by what stood before the choice
+    the card before cost more than it gave      16% of the choices,  20% of the gain, +0.0118 per choice
+    it did not                                  84% of the choices,  80% of the gain, +0.0088 per choice
+    the first choice on this deck in a row      52% of the choices,  64% of the gain, +0.0114 per choice
+    2 or 3 choices in a row there               23% of the choices,  20% of the gain, +0.0082 per choice
+    4 to 9 in a row                             15% of the choices,   8% of the gain, +0.0048 per choice
+    10 or more in a row                         10% of the choices,   8% of the gain, +0.0074 per choice
+    choices 2 to 10                              9% of the choices,  24% of the gain, +0.0242 per choice
+    choices 11 to 33                            23% of the choices,  21% of the gain, +0.0083 per choice
+    choices 34 to 66                            33% of the choices,  23% of the gain, +0.0065 per choice
+    choices 67 to 100                           34% of the choices,  32% of the gain, +0.0087 per choice
+    not every deck tried yet                     9% of the choices,  21% of the gain, +0.0225 per choice
+
+The shares (used for this sample, learned in the other one; those of 1% and more), and h of the learning mix
+  Seldon, the eight models, horstmann: fixed: variant 24%, vse_split 24%, eef 16%, wsls 16%, orl_alpha 15%, orl 5% | learning: variant 22%, orl_alpha 22%, wsls 21%, vse_split 14%, eef 12%, orl 5%, vse 4%; h 0.113
+  Seldon, the eight models, replication: fixed: variant 38%, vse_split 25%, orl_alpha 15%, wsls 14%, eef 4%, vse 3% | learning: variant 30%, orl_alpha 24%, wsls 19%, vse_split 15%, eef 10%; h 0.087
+  Seldon with the old NOVA, horstmann: fixed: the old NOVA 37%, vse_split 20%, variant 14%, wsls 13%, eef 11%, orl 3%, vse 1% | learning: the old NOVA 31%, wsls 19%, variant 16%, vse_split 12%, eef 10%, orl 8%, vse 4%; h 0.111
+  Seldon with the old NOVA, replication: fixed: the old NOVA 42%, variant 23%, vse_split 22%, wsls 12% | learning: the old NOVA 36%, variant 24%, wsls 17%, vse_split 15%, eef 6%, orl 2%; h 0.088
+  repaired NOVA, softened, horstmann: fixed: repaired NOVA 90%, repaired NOVA, group 5%, chance 5% | learning: repaired NOVA 79%, repaired NOVA, group 15%, chance 5%; h 0.175
+  repaired NOVA, softened, replication: fixed: repaired NOVA 88%, repaired NOVA, group 8%, chance 5% | learning: repaired NOVA 88%, repaired NOVA, group 8%, chance 5%; h 0.997
+  everything, softened, horstmann: fixed: everything 92%, chance 5%, everything, group 3% | learning: everything 84%, everything, group 9%, chance 6%; h 0.270
+  everything, softened, replication: fixed: everything 88%, everything, group 8%, chance 4% | learning: everything 88%, everything, group 8%, chance 4%; h 0.995
+  repaired NOVA, softened + the eight, horstmann: fixed: repaired NOVA 70%, vse_split 9%, repaired NOVA, group 8%, variant 8%, eef 2%, wsls 2%, chance 2% | learning: repaired NOVA 49%, repaired NOVA, group 18%, variant 13%, wsls 7%, vse_split 7%, eef 3%, chance 1%; h 0.084
+  repaired NOVA, softened + the eight, replication: fixed: repaired NOVA 76%, variant 9%, repaired NOVA, group 6%, vse_split 4%, wsls 2%, chance 2% | learning: repaired NOVA 58%, repaired NOVA, group 14%, variant 14%, wsls 9%, vse_split 5%; h 0.082
+  everything, softened + the eight, horstmann: fixed: everything 75%, vse_split 9%, variant 5%, everything, group 5%, wsls 3%, chance 2%, eef 2% | learning: everything 53%, everything, group 16%, variant 10%, wsls 8%, vse_split 7%, eef 3%, orl 2%, chance 1%; h 0.089
+  everything, softened + the eight, replication: fixed: everything 79%, everything, group 7%, variant 7%, vse_split 3%, chance 2%, wsls 2% | learning: everything 61%, everything, group 14%, variant 12%, wsls 8%, vse_split 4%; h 0.092
+  repaired NOVA, softened + network, horstmann: fixed: repaired NOVA 63%, network 36%, chance 1% | learning: repaired NOVA 61%, network 36%, chance 2%; h 0.268
+  repaired NOVA, softened + network, replication: fixed: repaired NOVA 63%, network 36%, chance 1% | learning: repaired NOVA 62%, network 37%; h 0.691
+  everything, softened + network, horstmann: fixed: everything 65%, network 33%, chance 1% | learning: everything 63%, network 34%, chance 3%; h 0.260
+  everything, softened + network, replication: fixed: everything 66%, network 32%, chance 2% | learning: everything 65%, network 33%, chance 1%; h 0.736
+  everything, softened + network + the eight, horstmann: fixed: everything 56%, network 31%, vse_split 6%, variant 5%, wsls 2% | learning: everything 43%, network 28%, variant 10%, vse_split 6%, everything, group 6%, wsls 5%; h 0.109
+  everything, softened + network + the eight, replication: fixed: everything 62%, network 31%, variant 4%, vse_split 1% | learning: everything 50%, network 29%, variant 10%, wsls 5%, vse_split 3%, everything, group 3%; h 0.109
+
+2 minutes.

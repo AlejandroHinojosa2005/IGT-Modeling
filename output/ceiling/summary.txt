@@ -1,0 +1,58 @@
+How far is the law from the best network? 2026-12-31 12:42. Exploration after Test 1 was scored
+862 people, 4134 blocks, 617871 choices; nobody is judged by a model that was trained on them
+
+                                                  nats per  over blocks  over people  share of the best
+                                                    choice   (Eckstein)  (Kasenberg)      block network
+  guessing                                          1.3863        25.1%        25.0%               0.0%
+  Eckstein et al.'s rule                            0.5502        59.9%        59.0%              90.6%
+  Kalman filter +                                   0.5426        60.4%        59.4%              91.4%
+  the law, nothing fitted                           0.5241        61.3%        60.4%              93.4%
+  the small law, nothing fitted                     0.5223        61.4%        60.6%              93.6%
+  the law, fitted there                             0.4843        63.7%        62.9%              97.7%
+  our small network                                 0.4787        64.1%        63.3%              98.3%
+  blocks: GRU 16                                    0.5150        62.3%        61.3%              94.4%
+  blocks: GRU 64                                    0.4770        64.3%        63.4%              98.5%
+  blocks: GRU 64, drop                              0.4818        64.0%        63.1%              98.0%
+  blocks: GRU 128, drop                             0.4636        65.1%        64.2%             100.0%
+  blocks: RNN 64                                    0.5033        62.9%        62.0%              95.7%
+  person: GRU 64                                    0.4792        64.2%        63.3%              98.3%
+  person: GRU 64, drop                              0.4780        64.2%        63.3%              98.4%
+  person: GRU 128, drop                             0.4602        65.3%        64.4%             100.3%
+  BEST NETWORK, blocks                              0.4633        65.1%        64.2%             100.0%
+  best network, blocks, three starts together       0.4616        65.2%        64.3%             100.2%
+  BEST NETWORK, person                              0.4600        65.3%        64.4%             100.4%
+  best network, person, three starts together       0.4570        65.4%        64.6%             100.7%
+  Eckstein et al. report, for their 86 test people, over blocks: best hand-written rule 60.6%, best networks 68.3%. In the second column a missed trial counts as fully predicted (the sum is divided by 150 trials, as in their paper), so guessing gives a little more than 25%
+  taken in the five groups, blocks: GRU 128, drop; GRU 128, drop; GRU 128, drop; GRU 128, drop; GRU 128, drop
+  taken in the five groups, person: GRU 128, drop; GRU 128, drop; GRU 128, drop; GRU 128, drop; GRU 128, drop
+
+THE VERDICTS
+  1 OUR NETWORK IS A FAIR YARDSTICK: the best block network beats it with z = 22.3; the law's share is 95.0% against ours and 93.4% against the best one
+  2 THE PERSON MATTERS: carrying something from block to block helps with z = 8.9 (+0.0033 nats per choice)
+  3 The way from DeepMind's best hand-written rule (fitted here with several kinds of player) to the best block network:
+      the law, nothing fitted                 30% (28% to 32%)
+      the small law, nothing fitted           32% (30% to 34%)
+      the law, fitted there                   76% (75% to 77%)
+      our small network                       82% (81% to 84%)
+  4 No verdict, only numbers printed elsewhere (Kasenberg et al., 2026, Table A1; mean over their 431 test people, compare with the third column): GRU 16 62.7%; hand-written rule 56.1% and AI-written programs 59.3% to 62.1%, both with numbers
+    fitted to every person's other blocks. Other people and other rules of play than here
+  5 Where the best block network beats the fitted law
+      kind of choice                                  share of choices  gain per choice   part of the whole gain
+      stays                                                        76%          +0.0095                  +0.0072
+      switches                                                     24%          +0.0483                  +0.0116
+        switches back to the one before (A B A)                     9%          +0.0267                  +0.0025
+        switches on in the same direction (A B C)                   2%          -0.2552                  -0.0063
+        switches to the neighbor key                               10%          -0.0597                  -0.0061
+      after 1 choice of the same option                            24%          +0.0538                  +0.0132
+      after 2 to 3                                                 15%          +0.0140                  +0.0020
+      after 4 to 10                                                23%          +0.0077                  +0.0018
+      after more than 10                                           38%          +0.0048                  +0.0018
+      after low points                                             50%          +0.0300                  +0.0152
+      after high points                                            50%          +0.0074                  +0.0036
+      trials 2 to 15                                                9%          +0.0516                  +0.0048
+      trials 16 to 75                                              40%          +0.0147                  +0.0059
+      trials 76 to 150                                             50%          +0.0160                  +0.0081
+      an option was never tried yet                                10%          +0.0483                  +0.0049
+      all of them together                                        100%          +0.0188                  +0.0188
+
+52 minutes.
