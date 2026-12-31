@@ -1,0 +1,46 @@
+Minitaur paper: how strong is the planned test? 2026-12-31 13:29. Made-up players only
+PASS  a watcher who imagines only this very player gives the true chances (0e+00); a watcher does not see the future (0e+00)
+900 networks on 16 cores
+
+Log chance per choice of new made-up players. Guessing -1.3863; their true chances -1.0524; the teachers themselves: watcher -1.0801, half blind -1.1720, loud -1.1449
+For comparison, the real task (output/centaur/minitaur_memory.txt, 64 people): Minitaur -0.9030, NOVA + habit -1.0107
+
+1  THE PLANNED TEST: against the copy that learned from people's choices
+  learners  copy taught by   gain per choice  middle z  strength   strength in each sample
+       496  watcher                  +0.0088      4.78       99%   100%, 99%, 100%, 100%, 98%
+       496  half blind               -0.0555     -5.44        0%   0%, 0%, 0%, 0%, 0%
+       496  loud                     -0.0576    -12.83        0%   0%, 0%, 0%, 0%, 0%
+       496  itself                   -0.0059     -4.13        0%   0%, 0%, 0%, 0%, 0%
+       160  watcher                  +0.0209      6.83      100%   100%, 100%, 100%, 100%, 100%
+       160  half blind               -0.0423     -4.48        0%   0%, 0%, 0%, 0%, 0%
+       160  loud                     -0.0482     -8.71        0%   0%, 0%, 0%, 0%, 0%
+       160  itself                   -0.0032     -2.81       16%   79%, 1%, 0%, 0%, 0%
+        60  watcher                  +0.0404      8.89      100%   100%, 100%, 100%, 100%, 100%
+        60  half blind               -0.0221     -2.44        0%   0%, 0%, 0%, 0%, 0%
+        60  loud                     -0.0292     -4.29        0%   0%, 0%, 0%, 0%, 0%
+        60  itself                   -0.0055     -6.12        9%   0%, 47%, 0%, 0%, 0%
+
+2  A HARDER TEST: against the copy that was taught by the first copy itself (soft lessons, no new knowledge)
+  learners  copy taught by   gain per choice  middle z  strength   strength in each sample
+       496  watcher                  +0.0147      6.35      100%   100%, 100%, 100%, 100%, 100%
+       496  half blind               -0.0496     -4.91        0%   0%, 0%, 0%, 0%, 0%
+       496  loud                     -0.0516    -10.58        0%   0%, 0%, 0%, 0%, 0%
+       160  watcher                  +0.0240      6.57      100%   100%, 100%, 100%, 100%, 100%
+       160  half blind               -0.0391     -4.16        0%   0%, 0%, 0%, 0%, 0%
+       160  loud                     -0.0451     -7.72        0%   0%, 0%, 0%, 0%, 0%
+        60  watcher                  +0.0459      9.48      100%   100%, 100%, 100%, 100%, 100%
+        60  half blind               -0.0166     -1.76        0%   1%, 0%, 0%, 0%, 0%
+        60  loud                     -0.0237     -3.41        0%   0%, 0%, 0%, 0%, 0%
+
+How good the copies are: log chance per choice, mean of the samples
+  learners        people     watcher  half blind        loud      itself
+       496       -1.1180     -1.1092     -1.1735     -1.1755     -1.1239
+       160       -1.1318     -1.1110     -1.1741     -1.1801     -1.1350
+        60       -1.1568     -1.1164     -1.1789     -1.1860     -1.1623
+
+Prices that script 102's rule picked, in each sample
+       496  people 0.0003, 0.0003, 0.001, 0.001, 0.0003; watcher 0.0003, 0.0003, 0.0003, 0.0003, 0.0003; half blind 0.0003, 0.0003, 0.0003, 0.0003, 0.0003; loud 0.0003, 0.0003, 0.0003, 0.0003, 0.0003; itself 0.001, 0.001, 0.001, 0.001, 0.001
+       160  people 0.001, 0.001, 0.003, 0.001, 0.003; watcher 0.0003, 0.0003, 0.001, 0.0003, 0.0003; half blind 0.0003, 0.0003, 0.0003, 0.0003, 0.0003; loud 0.0003, 0.0003, 0.001, 0.001, 0.0003; itself 0.001, 0.001, 0.003, 0.001, 0.003
+        60  people 0.01, 0.003, 0.01, 0.01, 0.01; watcher 0.001, 0.0003, 0.0003, 0.0003, 0.001; half blind 0.0003, 0.0003, 0.0003, 0.0003, 0.001; loud 0.001, 0.001, 0.0003, 0.001, 0.0003; itself 0.01, 0.003, 0.01, 0.01, 0.01
+
+161 minutes.
