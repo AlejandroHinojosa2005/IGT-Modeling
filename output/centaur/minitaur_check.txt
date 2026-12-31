@@ -1,0 +1,50 @@
+Minitaur against Centaur on people neither was trained on; 2026-12-22 20:24
+  check 1 (mps, sdpa): mean difference per choice 0.4068, largest 3.0084, over 100 choices +27.708: DOES NOT AGREE
+  check 1 (mps, eager): mean difference per choice 0.0065, largest 0.0352, over 100 choices +0.150: agrees
+  decks in Psych-101's transcripts are listed in our order for 64 of 64 people
+  model /Users/alejandrohinojosa/.cache/huggingface/hub/models--marcelbinz--Llama-3.1-Minitaur-8B/snapshots/7e784a8933931f4e8a6954aa0d8dae5f5b0b764d, version 7e784a8933931f4e8a6954aa0d8dae5f5b0b764d; mps, bfloat16; torch 2.8.0, transformers 4.57.3, macOS-27.2.1-arm64-arm-64bit; scored in 5.6 min
+  check 2: Centaur's totals match script 57b's (largest difference 0.0000)
+
+Log-probability of the choices made, trials 2 to 100 (higher is better), and the average chance given to the deck chosen
+  Horstmann, held out: 17 people
+    Centaur          -1386.2   0.439
+    Minitaur         -1392.3   0.437
+    NOVA + habit     -1608.8   0.384
+    NOVA             -1627.4   0.380
+    Minitaur - Centaur            -6.2  SE   10.5  z  -0.59  better for 9 of 17
+    Minitaur - NOVA + habit     +216.5  SE   39.0  z   5.55  better for 17 of 17
+    share of the gap from NOVA + habit to Centaur that Minitaur closes: 97% (95% interval 89% to 107%)
+  Replication, held out: 47 people
+    Centaur          -4266.1   0.400
+    Minitaur         -4311.4   0.396
+    NOVA + habit     -4794.8   0.357
+    NOVA             -4811.8   0.356
+    Minitaur - Centaur           -45.3  SE   21.8  z  -2.08  better for 19 of 47
+    Minitaur - NOVA + habit     +483.4  SE   69.1  z   6.99  better for 43 of 47
+    share of the gap from NOVA + habit to Centaur that Minitaur closes: 91% (95% interval 84% to 99%)
+  Maia & McClelland (not in Psych-101): 40 people
+    Centaur          -3482.8   0.415
+    Minitaur         -3514.7   0.412
+    NOVA + habit     -3862.3   0.377
+    NOVA             -3899.2   0.374
+    Minitaur - Centaur           -31.9  SE   19.4  z  -1.64  better for 15 of 40
+    Minitaur - NOVA + habit     +347.7  SE   48.6  z   7.16  better for 39 of 40
+    share of the gap from NOVA + habit to Centaur that Minitaur closes: 92% (95% interval 81% to 102%)
+  Everyone: 104 people
+    Centaur          -9135.0   0.412
+    Minitaur         -9218.4   0.408
+    NOVA + habit    -10265.9   0.369
+    NOVA            -10338.4   0.366
+    Minitaur - Centaur           -83.4  SE   30.8  z  -2.71  better for 43 of 104
+    Minitaur - NOVA + habit    +1047.5  SE   93.2  z  11.24  better for 99 of 104
+    share of the gap from NOVA + habit to Centaur that Minitaur closes: 93% (95% interval 87% to 98%)
+
+Minitaur minus Centaur per choice, by the trial before (averaged over people; 95% interval). Centaur beat NOVA most after a loss, when people stayed.
+  after a gain, stayed    -0.030 (-0.040 to -0.020), 104 people
+  after a gain, switched  +0.058 (+0.039 to +0.078), 104 people
+  after a loss, stayed    -0.132 (-0.172 to -0.091), 88 people
+  after a loss, switched  +0.041 (+0.014 to +0.068), 104 people
+
+Choice by choice: r = 0.959 between the two log-probabilities; average difference in the chance given 0.053
+
+Rule set before the run (80% or more: Minitaur; 50% to 80%: in between; below 50%: Centaur): 93% -> good enough: use Minitaur as the teacher
