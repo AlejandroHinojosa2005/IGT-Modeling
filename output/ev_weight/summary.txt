@@ -1,0 +1,72 @@
+Does expected value need a weight of its own? 2026-12-30 20:20. The rules are at the top of scripts/146_ev_weight.py
+
+replication438, 438 people. Held-out choices: gain in log-likelihood of the bigger model
+                                                   gain      z  better for   forward      z
+  ORL: + weight                                  +432.6   7.14         58%    +168.4   4.19
+  ORL + alpha: + weight                          +157.1   4.46         50%    -136.1  -3.70
+  NOVA: + weight                                  +19.3   0.32         47%    -541.7  -6.99
+  NOVA + habit: + weight                          -57.8  -0.94         46%    -615.3  -8.15
+  NOVA + habit + momentum: + weight              -136.3  -2.39         44%    -154.7  -3.76
+  ORL: + alpha                                   +524.4  10.24         68%    +127.5   3.62
+  ORL + weight: + alpha                          +261.2   6.68         57%    -229.5  -4.32
+  ORL + weight against ORL + alpha                -91.8  -1.80         43%     +40.9   1.19
+  both, two ways to get there (should be about 0)    +12.3   0.86         49%     -52.4  -4.65
+  people's numbers, orl+w                   w: median 0.27, middle half 0.18 to 0.50
+  people's numbers, orl+alpha               alpha: median 0.57, middle half 0.52 to 0.64
+  people's numbers, orl+alpha+w             w: median 0.85, middle half 0.60 to 1.30; alpha: median 0.51, middle half 0.47 to 0.56; rank correlation of w and alpha +0.13
+  people's numbers, orl+w+alpha             w: median 0.84, middle half 0.58 to 1.33; alpha: median 0.49, middle half 0.45 to 0.56; rank correlation of w and alpha +0.12
+  people's numbers, nova+habit              alpha: median 0.43, middle half 0.38 to 0.50
+  people's numbers, nova+habit+w            w: median 3.64, middle half 3.08 to 4.30; alpha: median 0.28, middle half 0.23 to 0.36; rank correlation of w and alpha +0.20
+  people's numbers, nova+habit+momentum+w   w: median 4.39, middle half 4.11 to 4.67; alpha: median 0.17, middle half 0.13 to 0.21; rank correlation of w and alpha +0.21
+  fits that still moved after the last round: 2 of 121
+
+horstmann, 162 people. Held-out choices: gain in log-likelihood of the bigger model
+                                                   gain      z  better for   forward      z
+  ORL: + weight                                  +181.9   3.90         54%     +61.0   2.38
+  ORL + alpha: + weight                          +128.4   3.99         53%      -4.2  -0.20
+  NOVA: + weight                                  +56.6   1.10         51%    -123.5  -2.90
+  NOVA + habit: + weight                          +26.3   0.53         50%    -204.3  -3.72
+  NOVA + habit + momentum: + weight               -58.8  -1.27         48%    -174.5  -3.41
+  ORL: + alpha                                   +251.3   6.00         65%     +54.8   2.90
+  ORL + weight: + alpha                          +207.7   5.14         59%     -26.0  -0.84
+  ORL + weight against ORL + alpha                -69.4  -1.56         44%      +6.2   0.25
+  both, two ways to get there (should be about 0)     +9.9   1.13         50%     -15.5  -1.79
+  people's numbers, orl+w                   w: median 0.45, middle half 0.25 to 0.81
+  people's numbers, orl+alpha               alpha: median 0.43, middle half 0.37 to 0.51
+  people's numbers, orl+alpha+w             w: median 1.26, middle half 0.85 to 1.94; alpha: median 0.33, middle half 0.27 to 0.42; rank correlation of w and alpha -0.02
+  people's numbers, orl+w+alpha             w: median 1.24, middle half 0.78 to 1.93; alpha: median 0.32, middle half 0.25 to 0.42; rank correlation of w and alpha -0.01
+  people's numbers, nova+habit              alpha: median 0.32, middle half 0.27 to 0.40
+  people's numbers, nova+habit+w            w: median 3.38, middle half 2.82 to 4.01; alpha: median 0.22, middle half 0.17 to 0.27; rank correlation of w and alpha -0.02
+  people's numbers, nova+habit+momentum+w   w: median 4.05, middle half 3.78 to 4.41; alpha: median 0.17, middle half 0.13 to 0.22; rank correlation of w and alpha +0.05
+  fits that still moved after the last round: 1 of 121
+
+Made-up players, one for each person of the main sample, 3 samples
+  alpha, no weight
+    ORL: + alpha                          +378.8 (z 11.78)     +370.8 (z 12.54)     +324.7 (z 11.58)
+    ORL: + weight                         +165.5 (z  5.99)     +140.0 (z  6.40)     +132.2 (z  5.99)
+    ORL + alpha: + weight                  -19.1 (z -2.39)      -18.0 (z -2.80)      -13.5 (z -1.68)
+    ORL + weight: + alpha                 +189.8 (z 10.13)     +204.2 (z 11.21)     +174.5 (z  9.84)
+    numbers of single people found back by orl+alpha+w (rank correlation, mean): alpha 0.39
+  a weight, no alpha
+    ORL: + alpha                          +273.0 (z  8.43)     +283.7 (z  8.89)     +263.8 (z  8.69)
+    ORL: + weight                         +565.9 (z  9.35)     +537.5 (z 10.04)     +524.6 (z  9.73)
+    ORL + alpha: + weight                 +281.2 (z  6.93)     +255.2 (z  7.51)     +249.8 (z  7.00)
+    ORL + weight: + alpha                  -15.8 (z -2.23)       -3.1 (z -0.46)       -9.3 (z -1.20)
+    numbers of single people found back by orl+alpha+w (rank correlation, mean): w 0.57
+  NOVA + habit + momentum, no weight
+    NOVA + habit + momentum: + weight     -120.1 (z -6.13)     -126.4 (z -5.91)     -110.0 (z -6.13)
+    numbers of single people found back by nova+habit+momentum+w (rank correlation, mean): alpha 0.38
+  NOVA + habit + momentum and a weight
+    NOVA + habit + momentum: + weight     +469.0 (z  8.39)     +370.0 (z  7.97)     +474.6 (z  9.11)
+    numbers of single people found back by nova+habit+momentum+w (rank correlation, mean): w 0.76, alpha 0.39
+
+THE VERDICTS
+  1 ORL + alpha: the weight DOES NOT HELP (held out z 4.46 and 3.99; forward -136.1 and -4.2)
+  1 NOVA: the weight DOES NOT HELP (held out z 0.32 and 1.10; forward -541.7 and -123.5)
+  1 NOVA + habit: the weight DOES NOT HELP (held out z -0.94 and 0.53; forward -615.3 and -204.3)
+  1 NOVA + habit + momentum: the weight DOES NOT HELP (held out z -2.39 and -1.27; forward -154.7 and -174.5)
+  2 ALPHA is NOT SHOWN TO BE REAL once EV has a weight (on top of the weight: z 6.68 and 5.14; forward -229.5 and -26.0)
+  2 no sign that a part of alpha was the weight: alpha's median goes from 0.57 to 0.51 and from 0.43 to 0.33 when the weight is added. The weight alone reaches 82% and 72% of alpha's gain; in made-up players with alpha and no weight 44%, 38%, 41%
+  3 SINGLE PEOPLE: the weight is found back well enough (0.76, needed .60); alpha is NOT found back well enough (0.39, needed .60)
+
+5 minutes.
