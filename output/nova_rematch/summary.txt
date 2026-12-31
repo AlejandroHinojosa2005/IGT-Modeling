@@ -1,0 +1,54 @@
+NOVA's rematch in the Iowa Gambling Task, 2026-12-31 09:20. The rules are at the top of scripts/149_nova_rematch.py
+600 people (162 Horstmann, 438 replication), choices 2 to 100, each predicted from the ones before it
+
+IS EVERYTHING AS IT WAS?
+  PASS  the registered result comes back: network -1.0091 (then -1.0091), NOVA of paper 2 -1.0462 (then -1.0462)
+  PASS  the old NOVA, fitted here: -1.0429, +0.0032 from paper 2's (allowed: .01; the prior here is settled, that one stopped earlier)
+  PASS  fits without a lowest point, the worst case: 0.00% choice after choice (real replication, nova+momentum+route+two+habit), 0.00% for a prior (real replication, nova+momentum+route+two+habit); allowed: 1%
+
+                                     per choice  chance of     against the network            against the step before
+                                                the choice        gain      z  better for          gain      z  better for
+  the network of six other games        -1.0091     0.3646
+  NOVA                                  -1.0429     0.3524     -2011.7  -9.16         36%
+  NOVA + habit                          -1.0380     0.3542     -1717.7  -7.75         39%        +293.9   8.45         62%
+  NOVA + momentum                       -1.0195     0.3608      -619.2  -3.97         42%       +1392.5  11.33         62%
+    + route                             -0.9941     0.3701      +890.7   6.63         61%       +1509.9  13.48         72%
+      + two-step route (REPAIRED)       -0.9881     0.3723     +1243.6   8.35         65%        +352.9   8.59         65%
+        + habit (everything)            -0.9848     0.3735     +1440.6   9.75         67%        +197.1   8.25         60%
+  One set of numbers for everybody (the mean of the other sample); no single person is fitted
+  NOVA                                  -1.2002     0.3011    -11351.1 -24.23         10%
+  REPAIRED                              -1.0330     0.3559     -1422.3  -7.88         40%
+  everything                            -1.0301     0.3570     -1250.2  -7.25         41%
+
+THE MATCH, repaired NOVA against the network
+  all            +1243.6, z =   8.35, better for 65%
+  horstmann       +317.1, z =   4.30, better for 68%
+  replication     +926.4, z =   7.15, better for 63%
+  Where, per choice: after a loss +0.0279, after the other outcomes +0.0196, choices 2 to 34 +0.0203, 35 to 67 +0.0205, 68 to 100 +0.0219
+  The even mix of the two: -0.9738 per choice; against the repaired NOVA +853.0, z = 12.23; against the network z = 24.84; against the softened NOVA (-0.9834; 10% group version, 5% chance) +572.6, z = 9.04
+
+HOW FAR TO MINITAUR? 104 people whom it never saw: Minitaur -0.8953 per choice
+  NOVA + habit                        -0.9968   goes    4% of the way from the old NOVA to Minitaur (1% to 7%)
+  NOVA + momentum                     -0.9784   goes   21% of the way from the old NOVA to Minitaur (14% to 28%)
+  + route                             -0.9578   goes   41% of the way from the old NOVA to Minitaur (33% to 48%)
+  + two-step route (REPAIRED)         -0.9547   goes   44% of the way from the old NOVA to Minitaur (36% to 51%)
+  + habit (everything)                -0.9515   goes   47% of the way from the old NOVA to Minitaur (40% to 53%)
+  the network                         -0.9732   goes   26% of the way from the old NOVA to Minitaur (14% to 37%)
+
+MADE-UP PLAYERS of the old NOVA, one for each person, 3 times
+  repaired NOVA against the old one: +3.6, -8.6, -25.2; z = 0.70, -1.81, -2.64 (a win here would be false)
+  the old NOVA against the network: z = 48.24, 47.51, 48.27 (it must win: these are its own players)
+
+What the priors came to (mean of the group, back in the numbers' own units), and how they were found
+  horstmann   Arew 0.85, Apun 0.38, Kprime 0.17, betaF 0.65, betaP -2.23, alpha 0.33, Q0 0.01, D 0.96, bm 3.11, tau 0.15, bT 1.58, tT 0.25, bW 0.36, betaH 1.43
+  replication Arew 0.66, Apun 0.35, Kprime 0.16, betaF 0.62, betaP -2.23, alpha 0.45, Q0 -0.12, D 0.96, bm 3.08, tau 0.18, bT 1.11, tT 0.30, bW 0.42, betaH 1.04
+  horstmann   nova: 20 rounds, -16748.3 / 36 rounds, -16743.6; nova+habit: 28 rounds, -16653.4 / 21 rounds, -16644.7; nova+momentum: 29 rounds, -16448.6 / 27 rounds, -16453.0; nova+momentum+route: 98 rounds, -15921.1 / 49 rounds, -15935.2; nova+momentum+route+two: 64 rounds, -15828.8 / 26 rounds, -15828.7; nova+momentum+route+two+habit: 69 rounds, -15787.2 / 36 rounds, -15787.3
+  replication nova: 26 rounds, -45593.1 / 45 rounds, -45597.5; nova+habit: 27 rounds, -45445.5 / 29 rounds, -45449.4; nova+momentum: 34 rounds, -44423.7 / 26 rounds, -44421.1; nova+momentum+route: 43 rounds, -43479.3 / 44 rounds, -43481.7; nova+momentum+route+two: 94 rounds, -43280.7 / 85 rounds, -43283.6; nova+momentum+route+two+habit: 159 rounds, -43197.3 / 29 rounds, -43202.5
+
+THE VERDICTS (exploration)
+  1 NOVA IS BACK IN FRONT: z = 8.35, +0.0209 per choice; leads by +317.1 (Horstmann) and +926.4 (replication)
+  2 THE NETWORK KNOWS SOMETHING that the repaired NOVA does not (the mix against the softened NOVA: z = 9.04)
+  3 not fooled (z = 0.70, -1.81, -2.64)
+  Momentum and the routes were found in these same people. The clean match needs new ones.
+
+28 minutes.
