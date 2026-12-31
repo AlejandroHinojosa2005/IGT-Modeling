@@ -1,0 +1,69 @@
+Supernova, step 1: a better way to know a person. 2026-12-31 13:26. Exploration; the rules are at the top of scripts/151_supernova_reader.py
+400 open people (108 horstmann, 292 replication), 200 locked away. Choices 2 to 100; the group always from the other people
+
+                                             per choice
+  GUESS                                         -0.9869
+  GUESS, softened                               -0.9821
+  AVERAGE                                       -0.9763
+  TOGETHER                                      -0.9719
+  KINDS                                         -0.9727
+  WIDER                                         -0.9727
+  AVERAGE, softened                             -0.9753
+  DRIFT, all, 10, x1                            -0.9768
+  DRIFT, all, 10, x1.4                          -0.9757
+  DRIFT, all, 20, x1                            -0.9692
+  DRIFT, all, 20, x1.4                          -0.9681
+  DRIFT, all, 40, x1                            -0.9660
+  DRIFT, all, 40, x1.4                          -0.9648
+  DRIFT, all, 80, x1                            -0.9654
+  DRIFT, all, 80, x1.4                          -0.9643
+  DRIFT, all, 160, x1                           -0.9667
+  DRIFT, all, 160, x1.4                         -0.9660
+  DRIFT, pulls, 10, x1                          -0.9672
+  DRIFT, pulls, 10, x1.4                        -0.9659
+  DRIFT, pulls, 20, x1                          -0.9657
+  DRIFT, pulls, 20, x1.4                        -0.9645
+  DRIFT, pulls, 40, x1                          -0.9658
+  DRIFT, pulls, 40, x1.4                        -0.9649
+  DRIFT, pulls, 80, x1                          -0.9673
+  DRIFT, pulls, 80, x1.4                        -0.9667
+  DRIFT, pulls, 160, x1                         -0.9686
+  DRIFT, pulls, 160, x1.4                       -0.9685
+  DRIFT, chosen by the other people             -0.9643   took: DRIFT, all, 80, x1.4
+  chosen inside the four groups: TOGETHER: 1 kind(s), drawn by 10; KINDS: 2 kind(s), drawn by 40; best TOGETHER | TOGETHER: 1 kind(s), drawn by 10; KINDS: 2 kind(s), drawn by 40; best TOGETHER | TOGETHER: 1 kind(s), drawn by 10; KINDS: 3 kind(s), drawn by 40; best TOGETHER | TOGETHER: 1 kind(s), drawn by 10; KINDS: 4 kind(s), drawn by 160; best TOGETHER | TOGETHER: 1 kind(s), drawn by 10; KINDS: 4 kind(s), drawn by 40; best TOGETHER
+  draws of a person that still count under the learned group (middle / fewest, of 1000): AVERAGE 109 / 1; TOGETHER 78 / 1; KINDS 52 / 1
+
+IS THE METHOD EXACT ENOUGH? Two runs with other random numbers, 100 people: largest mean difference 0.00036 (DRIFT, all, 80, x1.4); one person's score wobbles by 0.0020 at most
+  made-up people, numbers fixed: drift against no drift -0.0006 per choice (95%: -0.0010 to -0.0001), z = -2.38, better for 40%; took pulls, 160, x1
+  made-up people, numbers wander, half-life 20: drift against no drift +0.0139 per choice (95%: +0.0113 to +0.0164), z = 10.65, better for 76%; took all, 20, x1
+
+EACH IDEA AGAINST THE ONE BEFORE
+  AVERAGE   HELPS against the softened GUESS: +0.0058 per choice (95%: +0.0045 to +0.0072), z = 8.52, better for 66%
+                  against the plain GUESS: +0.0106 per choice (95%: +0.0092 to +0.0121), z = 14.03, better for 75%
+  TOGETHER  HELPS against AVERAGE: +0.0044 per choice (95%: +0.0035 to +0.0054), z = 9.36, better for 68%
+  KINDS     NO    against the better one of these: -0.0009 per choice (95%: -0.0016 to -0.0002), z = -2.41, better for 47%
+  DRIFT     HELPS against the best of the three, own spread or 1.4: +0.0075 per choice (95%: +0.0060 to +0.0090), z = 9.65, better for 66%
+
+WHAT DOES THE NETWORK STILL ADD? (fixed shares from the other people)
+  the network to GUESS: +0.0087 per choice (95%: +0.0072 to +0.0103), z = 10.96, better for 70%; share 33%
+  the eight older models to GUESS: +0.0019 per choice (95%: +0.0011 to +0.0028), z = 4.28, better for 64%; share 16%
+  the network to AVERAGE: +0.0062 per choice (95%: +0.0049 to +0.0075), z = 9.10, better for 69%; share 28%
+  the eight older models to AVERAGE: +0.0006 per choice (95%: +0.0001 to +0.0011), z = 2.24, better for 55%; share 9%
+  the network to TOGETHER: +0.0053 per choice (95%: +0.0041 to +0.0065), z = 8.73, better for 68%; share 26%
+  the eight older models to TOGETHER: +0.0005 per choice (95%: +0.0001 to +0.0010), z = 2.33, better for 57%; share 8%
+  the network to DRIFT: +0.0028 per choice (95%: +0.0020 to +0.0036), z = 6.82, better for 66%; share 19%
+  the eight older models to DRIFT: +0.0008 per choice (95%: +0.0002 to +0.0013), z = 2.89, better for 58%; share 9%
+
+WHERE DOES DRIFT GAIN over the softened GUESS?
+    choices 2 to 10                           +0.0253 per choice
+    choices 11 to 33                          +0.0085 per choice
+    choices 34 to 66                          +0.0186 per choice
+    choices 67 to 100                         +0.0214 per choice
+    the choice before was a move to another deck+0.0245 per choice
+    the choice before was a stay              +0.0103 per choice
+
+THE VERDICTS
+  method exact enough: yes; enough draws behind the groups (middle 100 or more): NO; not fooled by people with fixed numbers: yes (z -2.38); finds people who wander: yes (z 10.65)
+  THE READER FOR STEP 2: DRIFT. BUT A CHECK FAILED: look at it before step 2
+
+19 minutes.
