@@ -1,0 +1,80 @@
+Supernova, step 2: which new parts does NOVA need? 2026-12-31 16:50. Exploration; the rules are at the top of scripts/152_supernova_parts.py
+400 open people; the 200 others stay locked
+
+NOVA with everything and the DRIFT reader: -0.9648 per choice (script 151 had -0.9643 with two rounds of draws; here 4). Draws that count behind its group: middle person 501, the lowest 5% 168, of 1000
+
+1 UP: every candidate alone on top of what we have
+  on top of NOVA
+    gears       +0.0079 (z   8.98, better for 66%)   draws that count 29 / 1  (few)
+    outcome     +0.0043 (z   7.54, better for 59%)   draws that count 492 / 260
+    settle      +0.0039 (z   6.53, better for 54%)   draws that count 379 / 57
+    neglect     +0.0036 (z   6.43, better for 58%)   draws that count 136 / 11
+    run         +0.0032 (z   7.07, better for 57%)   draws that count 408 / 59
+    weight      +0.0031 (z   6.81, better for 56%)   draws that count 259 / 25
+    two steps   +0.0020 (z   4.15, better for 56%)   draws that count 121 / 5
+    curious     +0.0017 (z   4.68, better for 52%)   draws that count 259 / 32
+    back        +0.0015 (z   4.28, better for 53%)   draws that count 194 / 18
+    time        +0.0011 (z   3.30, better for 55%)   draws that count 103 / 4
+    steps       +0.0006 (z   1.60, better for 46%)   draws that count 435 / 49
+    slips       +0.0006 (z   1.52, better for 48%)   draws that count 157 / 8
+    -> gears joins: -0.9569
+  on top of NOVA + gears
+    weight      +0.0022 (z   3.75, better for 58%)   draws that count 21 / 1  (few)
+    time        +0.0016 (z   2.90, better for 56%)   draws that count 29 / 1  (few)
+    run         +0.0015 (z   2.37, better for 53%)   draws that count 23 / 1  (few)
+    settle      +0.0008 (z   1.53, better for 53%)   draws that count 19 / 1  (few)
+    neglect     +0.0007 (z   1.39, better for 52%)   draws that count 25 / 1  (few)
+    steps       +0.0004 (z   0.80, better for 49%)   draws that count 30 / 1  (few)
+    outcome     +0.0002 (z   0.26, better for 49%)   draws that count 17 / 1  (few)
+    curious     +0.0001 (z   0.23, better for 52%)   draws that count 28 / 1  (few)
+    slips       -0.0000 (z  -0.02, better for 47%)   draws that count 17 / 1  (few)
+    two steps   -0.0001 (z  -0.20, better for 51%)   draws that count 19 / 1  (few)
+    back        -0.0008 (z  -1.90, better for 46%)   draws that count 25 / 1  (few)
+    -> weight joins: -0.9548
+  on top of NOVA + gears + weight
+    run         +0.0011 (z   1.92, better for 50%)   draws that count 19 / 1  (few)
+    outcome     +0.0009 (z   1.48, better for 53%)   draws that count 13 / 1  (few)
+    time        +0.0004 (z   0.81, better for 50%)   draws that count 19 / 1  (few)
+    neglect     +0.0004 (z   0.71, better for 49%)   draws that count 15 / 1  (few)
+    steps       +0.0002 (z   0.43, better for 52%)   draws that count 19 / 1  (few)
+    two steps   +0.0002 (z   0.39, better for 48%)   draws that count 22 / 1  (few)
+    settle      +0.0001 (z   0.14, better for 48%)   draws that count 15 / 1  (few)
+    slips       -0.0001 (z  -0.13, better for 46%)   draws that count 22 / 1  (few)
+    back        -0.0005 (z  -0.94, better for 50%)   draws that count 14 / 1  (few)
+    curious     -0.0008 (z  -1.43, better for 45%)   draws that count 17 / 1  (few)
+    none passes
+
+2 DOWN: every part taken away alone
+  from NOVA + gears + weight: what is lost by then, against NOVA + gears + weight
+    start value             +0.0004 (upper limit +0.0012, z 0.92); draws that count 30
+    two-step route          +0.0010 (upper limit +0.0021, z 1.51); draws that count 85
+    own speed of routes     +0.0013 (upper limit +0.0022, z 2.56); draws that count 36
+    own speed of momentum   +0.0017 (upper limit +0.0027, z 2.99); draws that count 31
+    new: weight             +0.0022 (upper limit +0.0031, z 3.75); draws that count 29
+    win frequency           +0.0027 (upper limit +0.0038, z 4.35); draws that count 39
+    fading                  +0.0027 (upper limit +0.0037, z 4.59); draws that count 28
+    habit                   +0.0038 (upper limit +0.0051, z 5.02); draws that count 28
+    new: gears              +0.0070 (upper limit +0.0084, z 8.63); draws that count 259
+    curve of money          +0.0090 (upper limit +0.0107, z 8.62); draws that count 34
+    recency                 +0.0272 (upper limit +0.0302, z 15.27); draws that count 33
+    none may leave
+
+3 SUPERNOVA: NOVA + gears + weight
+  18 numbers for a person (NOVA with everything has 14), -0.9548 per choice
+  against NOVA with everything, the same reader: +0.0101 (z  11.48, better for 73%) per choice
+  against the softened best guess of script 149: +0.0274 (z  18.41, better for 83%); against the network alone: +0.0566 (z  20.81, better for 88%)
+  is drift needed in NOVA? wandering against fixed numbers +0.0074 (z   9.25, better for 64%)
+  is drift needed in NOVA + gears + weight? wandering against fixed numbers +0.0093 (z   9.59, better for 66%)
+  is drift only a stand-in for the new parts? 200 made-up people of NOVA + gears + weight with fixed numbers, read by NOVA: drift gains -0.0051 (z  -6.00, better for 27%)
+  the network adds to NOVA: +0.0027 (z   6.56, better for 66%), share 19%
+  the network adds to NOVA + gears + weight: +0.0017 (z   5.20, better for 62%), share 14%
+  where it gains over NOVA with the same reader:
+    choices 2 to 10                               +0.0103 per choice
+    choices 11 to 50                              +0.0107 per choice
+    choices 51 to 100                             +0.0095 per choice
+    the choice before was a move to another deck  +0.0125 per choice
+    the choice before was a stay                  +0.0072 per choice
+  its numbers, the middle person (and from 1 spread below to 1 above): Arew 1.00 (0.17 to 1.00); Apun 0.48 (0.21 to 0.78); Kprime 0.20 (0.05 to 0.66); alpha 0.16 (0.06 to 0.39); Q0 1.12 (-1.17 to 3.00); D 0.95 (0.59 to 1.00); tau 0.10 (0.01 to 0.70); tT 0.18 (0.06 to 0.41); betaF 0.65 (-0.42 to 1.70); betaP -3.73 (-5.60 to -1.51); betaH 2.29 (-0.93 to 5.07); bm 1.99 (-1.26 to 4.85); bT 1.72 (1.12 to 2.30); bW 0.55 (-0.22 to 1.31); gear 4.34 (1.88 to 6.29); g_in 0.07 (0.02 to 0.23); g_out 0.15 (0.05 to 0.41); w_ev 0.23 (-0.49 to 0.92)
+
+Frozen: output/supernova/supernova.pkl, SHA-256 ac2142e9e82e5311698c9fe149c471340645720312d892dbc7cae751aecfdd58
+208 minutes.
