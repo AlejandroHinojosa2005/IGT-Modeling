@@ -1,0 +1,31 @@
+Supernova, step 3: one memory in place of habit and the two routes? 2026-12-31 20:18. The rules are at the top of scripts/153_one_memory.py
+400 open people; the others stay locked
+
+SUPERNOVA after step 2: NOVA + gears + weight; 18 numbers for a person, -0.9558 per choice (script 152 wrote -0.9548)
+Of habit, route and two-step route it still has: habit, route, two-step route
+Without any of them: -0.9746; that loses +0.0188 (z   9.16, better for 70%), 14 numbers
+
+ONE MEMORY IN THEIR PLACE                          numbers  per choice   against Supernova: gain (z), better for; upper limit of all that is lost against NOVA + gears + weight
+  memory (all; never)                                   16     -0.9586   -0.0028 (z  -2.65, better for 45%); +0.0045   no  (few draws)
+  memory (all; fades)                                   17     -0.9568   -0.0011 (z  -1.13, better for 46%); +0.0026   no  (few draws)
+  memory (all; fades, not depth 0)                      17     -0.9574   -0.0016 (z  -1.76, better for 47%); +0.0032   no  (few draws)
+  memory (moves; never)                                 16     -0.9585   -0.0027 (z  -2.69, better for 46%); +0.0044   no  (few draws)
+  memory (moves; fades)                                 17     -0.9564   -0.0006 (z  -0.70, better for 48%); +0.0021   no  (few draws)
+  memory (moves; fades, not depth 0)                    17     -0.9570   -0.0012 (z  -1.35, better for 49%); +0.0027   no  (few draws)
+
+NONE MAY: the separate parts stay
+
+Is every depth needed? What memory (moves; fades) loses when it is cut:
+  0 back only       +0.0121 (z   7.39, better for 60%)
+  up to 1 back      +0.0013 (z   2.33, better for 55%)
+
+Where is memory (moves; fades) better or worse than the separate parts?
+  choices 2 to 10                               +0.0014 per choice
+  choices 11 to 50                              +0.0014 per choice
+  choices 51 to 100                             -0.0026 per choice
+  the choice before was a move to another deck  -0.0022 per choice
+  the choice before was a stay                  +0.0012 per choice
+Its numbers, the middle person (and from 1 spread below to 1 above): Arew 0.83 (0.13 to 0.99); Apun 0.28 (0.10 to 0.61); Kprime 0.28 (0.16 to 0.48); alpha 0.29 (0.12 to 0.62); Q0 1.89 (-0.18 to 3.41); D 0.93 (0.42 to 1.00); tau 0.02 (0.00 to 0.24); betaF 1.25 (-0.33 to 2.77); betaP -3.35 (-5.37 to -0.98); bm 3.69 (-0.52 to 6.79); gear 3.93 (2.85 to 4.91); g_in 0.13 (0.03 to 0.42); g_out 0.09 (0.02 to 0.28); w_ev 0.45 (-0.20 to 1.05); b_mem 4.34 (2.38 to 5.96); k 20.66 (8.03 to 34.78); fade 0.93 (0.56 to 0.99)
+
+Frozen: output/supernova/supernova_one.pkl, SHA-256 b5e33777431b0439239d253b510a2a1a27a865fed54b7601bf5cee2138d2c798
+115 minutes.
