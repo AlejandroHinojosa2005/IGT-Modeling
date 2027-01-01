@@ -1,0 +1,19 @@
+THE LOCKED PEOPLE, opened once. 2027-01-01 08:01. 200 people, choices 2 to 100; groups and shares from the 400 open people
+
+  NOVA + gears that only pull + weight (SUPERNOVA)          -0.9465
+  NOVA + gears + weight                                     -0.9467
+  NOVA with everything, DRIFT reader                        -0.9562
+  NOVA with everything, best guess, softened                -0.9749
+  NOVA with everything, best guess (script 149's way)       -0.9794
+  the network of six other games                            -1.0045
+
+(a) THE BETTER WAY TO KNOW A PERSON HELPS: DRIFT reader against the softened best guess: +0.0187 (z  12.34, better for 80%)
+(b) THE NEW PARTS HELP: NOVA + gears + weight against NOVA, the same reader: +0.0095 (z   7.27, better for 70%)
+Described: what all simpler forms since the end of the way up cost: -0.0002 (upper limit +0.0003)
+Described: Supernova against NOVA, the same reader +0.0097 (z   7.06, better for 68%)
+
+Described: Supernova against the softened best guess +0.0284 (z  13.42, better for 83%); against the network alone +0.0580 (z  12.10, better for 89%)
+the network adds to Supernova: +0.0016 (z   2.94, better for 61%), share 14%
+
+(c) THE FINAL SUPERNOVA BEATS NOVA, the same reader: 18 numbers, -0.9465, against 14 numbers, -0.9562; +0.0097 (z   7.06, better for 68%)
+(d) IT IS NOT WORSE than the mark: NOVA + gears + weight, -0.9467 with 18 numbers; gain +0.0002 (z   0.66, better for 47%), upper limit of the loss +0.0003
