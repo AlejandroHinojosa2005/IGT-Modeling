@@ -10,8 +10,17 @@ It renames and copies, and it calculates nothing. It runs only after the small l
   bring exam1    -> data-raw/p4_exam1.csv. Checks first that 862 people and their blocks are there: 76 people with 3 blocks of 150, 786 with five of 150. Then the authors' own exclusion, as the registration says: blocks with more than
                  15 missed trials of 150 are left out (Eckstein et al., 2026, Methods: 24 blocks). It writes only if 862 people, 4,134 blocks and 617,871 choices are left, the numbers of the paper
   bring exam2    -> data-raw/p4_exam2.csv: experiments 1, 3 and 4. Needs scipy (~/.venvs/read). Written on December 30, 2026, after "look inside" (output/p4/look_exam2_inside.txt: names of the parts and sizes) and before Test 3 was scored
-  list blind     Test 5 (Chavez-Sanchez et al., 2026, Mendeley Data 2pw2m39yct, version 1): the names and sizes of its files, nothing else. Only after everything else is scored. Its download and its reader are written then, in this script,
-                 for the choice files alone; the EEG files stay where they are
+  list blind     Test 5 (Chavez-Sanchez et al., 2026, Scientific Data, 10.1038/s41597-026-06662-0; Mendeley Data 2pw2m39yct, version 1, the version that the paper cites): the names and sizes of its files, nothing else. Only after
+                 everything else is scored
+  get blind      only the 59 choice files (s-01/IGT.csv to s-59/IGT.csv) and dataset-description.txt. The EEG files and the files about the people (participants, obstetrics, substance use) stay where they are. Only after the first test
+                 of the Minitaur paper is scored (script 102; output/p4/score/3_h8.txt), because script 103 asks for that file, and only after the registration of NOVA's match on these 59 people (its address in
+                 output/nova_rematch/registration.txt, committed): its rules must stand before anybody here has the data (Alejandro, December 31, 2026)
+  look blind     the form of the 59 files together: names of the columns, numbers of rows, which columns count the trials. The values themselves are shown only for a column whose name says deck, choice, card, win, loss, block or trial, and only
+                 if they are codes (at most six) or amounts (at most 40, all multiples of 5). For every other column it says only if there are numbers or words, also if a column holds one value for a whole person. Of empty cells it says only that there are some. The description is not shown:
+                 its authors may tell a result there. No counts, no order, no ranges, nothing about a person: how people chose is not seen before the scoring
+  bring blind    to be written after "look blind", before the scoring -> data-raw/p4_blind.csv for script 103: subj, trial, choice (1 to 4; empty = no choice), win, loss. It may only rename and copy
+                 Published exclusions: 66 people took part, and those who reported a psychological, neurological or psychiatric condition were left out by the authors; the 59 files are the people who stayed. So nobody is left out here,
+                 and the registered rule of script 103 follows: fewer than 80% valid choices
 The common form: person, options, round, trial, choice (1 to options; empty = missed), outcome (empty = not shown), free (1), left (empty: nobody is told)
 Exam 1: a choice that was not made has no action, or an action outside 0 to 3, and no points. It becomes an empty choice with an empty outcome. Blocks are rounds, in the order of their numbers. The step stops and writes nothing if
              a trial without an action from 0 to 3 has points, if one of the four actions never occurs (then the options may be counted from 1), if a trial has an action but 0 points, or if the points are not the ones
@@ -40,10 +49,10 @@ Every download is logged with date, size and SHA-256 in data-raw/download_log.tx
 
   python3 scripts/133_p4_new_games.py get exam1          # from the project folder. Needs curl. All steps need only Python 3
 """
-import collections, csv, datetime, glob, hashlib, importlib.util, os, subprocess, sys, zipfile
+import collections, csv, datetime, glob, hashlib, importlib.util, os, re, subprocess, sys, zipfile
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); RAW = os.path.join(ROOT, "data-raw"); P4 = os.path.join(ROOT, "output", "p4"); LOG = os.path.join(P4, "exam_data.txt")
 s_ = importlib.util.spec_from_file_location("getdata", os.path.join(HERE, "82_get_loss_data.py")); G = importlib.util.module_from_spec(s_); s_.loader.exec_module(G)
-FOLDER = {"exam1": os.path.join(RAW, "eckstein_2026"), "exam2": os.path.join(RAW, "zid_2026")}; COLUMNS = ("person", "options", "round", "trial", "choice", "outcome", "free", "left"); NEW, OLD = "openSourceRawDataset_v2.csv", "openSourceRawDataset.csv"
+FOLDER = {"exam1": os.path.join(RAW, "eckstein_2026"), "exam2": os.path.join(RAW, "zid_2026"), "blind": os.path.join(RAW, "chavez_2026")}; COLUMNS = ("person", "options", "round", "trial", "choice", "outcome", "free", "left"); NEW, OLD = "openSourceRawDataset_v2.csv", "openSourceRawDataset.csv"
 FOUR = "Experiment4_data/Experiment2/cardBandit{}arm.mat"; EXAM2 = [("experiment 1", "singleiti_202203011023_lightweight.mat", 2, 258), ("experiment 3", "Experiment3_data/volatilityLMH_newstates2025.mat", 3, 270)] + [("experiment 4", FOUR.format(K), K, 50) for K in (2, 3, 4)]; ONE_OPTION = {"experiment 1": 4, "experiment 3": 1, "experiment 4": 3}
 
 def committed(path): f = os.path.relpath(path, ROOT); g = lambda *a: subprocess.run(["git", *a], cwd=ROOT, capture_output=True).returncode == 0; return g("ls-files", "--error-unmatch", f) and g("diff", "--quiet", "HEAD", "--", f)
@@ -77,14 +86,65 @@ def get(what, old=False):
         for path, source, title, licence, version in G.figshare("32193990", to): note(path, source, f"{licence}, {version}")
 
 SCORED = [("exam", "2_six_games.txt"), ("score", "1_test_people.txt"), ("exam", "1_exam1.txt"), ("exam", "3_exam2.txt"), ("exam", "4_exam3.txt"), ("score", "1b_check_task.txt"), ("score", "2_igt.txt")]
-def list_blind():
+BLIND = "https://data.mendeley.com/public-api/datasets/2pw2m39yct"
+def blind_files():
+    """[(path, entry)] of version 1, from the public list of Mendeley Data."""
     left = ["/".join(x) for x in SCORED if not os.path.exists(os.path.join(P4, *x))]
     if left: sys.exit("The blind data come last. Still to score: " + ", ".join(left))
-    at = "https://data.mendeley.com/public-api/datasets/2pw2m39yct"; name = lambda x: x.get("filename") or x.get("name") or "?"
-    try: folders = G.api(f"{at}/folders/1"); up = {x["id"]: (x["name"], x.get("parent_id")) for x in folders}; files = [(w, x) for w in ["root", *up] for x in G.api(f"{at}/files?folder_id={w}&version=1")]
+    try: folders = G.api(f"{BLIND}/folders/1"); up = {x["id"]: (x["name"], x.get("parent_id")) for x in folders}; files = [(w, x) for w in ["root", *up] for x in G.api(f"{BLIND}/files?folder_id={w}&version=1")]
     except (G.Failed, KeyError, TypeError) as e: sys.exit(f"The list could not be read ({e}). Open https://data.mendeley.com/datasets/2pw2m39yct/1 in the browser and look at the names there; download nothing yet.")
     def path(w): return "" if w not in up else path(up[w][1]) + up[w][0] + "/"
-    out = [f"Files of Mendeley Data 2pw2m39yct, version 1, {datetime.datetime.now():%Y-%m-%d %H:%M}: names and sizes only"] + sorted(f"{path(w)}{name(x)}  {(x.get('content_details') or {}).get('size', x.get('size', 0)):,} bytes" for w, x in files); print("\n".join(out)); f = os.path.join(P4, "files_blind.txt"); open(f, "w").write("\n".join(out) + "\n"); print("->", os.path.relpath(f, ROOT))
+    return [(path(w) + (x.get("filename") or x.get("name") or "?"), x) for w, x in files]
+def list_blind():
+    out = [f"Files of Mendeley Data 2pw2m39yct, version 1, {datetime.datetime.now():%Y-%m-%d %H:%M}: names and sizes only"] + sorted(f"{p}  {(x.get('content_details') or {}).get('size', x.get('size', 0)):,} bytes" for p, x in blind_files()); print("\n".join(out)); f = os.path.join(P4, "files_blind.txt"); open(f, "w").write("\n".join(out) + "\n"); print("->", os.path.relpath(f, ROOT))
+def get_blind():
+    """The 59 choice files and the description, each with the checksum that Mendeley gives. What is there already is kept, if it is whole."""
+    small_law_first(); h8 = os.path.join(P4, "score", "3_h8.txt")
+    if not os.path.exists(h8) or not re.search(r"H8\. .* z = -?[\d.]+: H8 (holds|does not hold)", open(h8).read()): sys.exit("The first test of the Minitaur paper (script 102, score) comes before the blind data.")
+    r = os.path.join(ROOT, "output", "nova_rematch", "registration.txt")
+    if not os.path.exists(r) or not re.fullmatch(r"https://osf\.io/[a-z0-9]{5}", open(r).read().strip()) or not committed(r): sys.exit("NOVA's match on the 59 people is registered first: its address belongs into output/nova_rematch/registration.txt, committed.")
+    F = dict(blind_files()); want = [f"s-{i:02d}/IGT.csv" for i in range(1, 60)]; gone = [p for p in want + ["dataset-description.txt"] if p not in F]
+    if gone or sum(p.endswith("IGT.csv") for p in F) != 59: sys.exit(f"The list is not the one of output/p4/files_blind.txt: {len(gone)} files are missing{', for example ' + gone[0] if gone else ''}. Nothing was downloaded.")
+    to = FOLDER["blind"]; os.makedirs(to, exist_ok=True)
+    for p in want + ["dataset-description.txt"]:
+        d = F[p].get("content_details") or {}; url, sha = d.get("download_url"), (d.get("sha256_hash") or "").strip().lower(); out = os.path.join(to, p.replace("/IGT", ""))
+        if not url or not sha: sys.exit(f"Mendeley gives no address or no checksum for {p}. Nothing more was downloaded. Show this to Claude.")
+        if os.path.exists(out) and G.digest(out) == sha: continue
+        G.curl(url, out + ".part")
+        if G.digest(out + ".part") != sha: os.remove(out + ".part"); sys.exit(f"{p} arrived damaged: its checksum is not the one that Mendeley gives. Start this step again.")
+        os.replace(out + ".part", out); note(out, "https://data.mendeley.com/datasets/2pw2m39yct/1", "CC BY 4.0, version 1")
+    print(f"{len(glob.glob(os.path.join(to, 's-*.csv')))} choice files are there. Nothing was opened.")
+OPEN = ("deck", "mazo", "baraja", "carta", "card", "choice", "chosen", "selec", "elec", "elig", "decis", "win", "won", "gain", "gan", "reward", "premio", "loss", "lose", "lost", "perd", "penal", "punish", "castigo", "pago", "pay", "block", "bloque", "trial", "ensayo", "round", "ronda", "response", "respuesta", "option", "opcion", "key", "tecla", "button", "boton")
+SHUT = ("total", "credit", "saldo", "acum", "accum", "balance", "score", "punt", "time", "tiempo", "sample", "muestra", "eeg", "loan", "prest", "deuda", "debt", "count", "left", "rest", "sum", "net", "resultado", "result", "latenc", "durac", "reac", "react", "date", "fecha", "hora", "final", "cum", "running", "neto", "neta", "money", "dinero", "bank", "banco", "cash", "efectivo", "caja", "earn")
+def look_blind():
+    import unicodedata
+    plain = lambda k: "".join(c for c in unicodedata.normalize("NFD", k.lower()) if not unicodedata.combining(c)); there = os.path.join(FOLDER["blind"], "dataset-description.txt"); files = sorted(glob.glob(os.path.join(FOLDER["blind"], "s-*.csv"))); len(files) == 59 and os.path.exists(there) or sys.exit(f"{len(files)} of 59 files are there, or the description is missing. First: get blind")
+    out = []; say = lambda s="": (out.append(s), print(s)); say(f"The form of the 59 choice files of Test 5, {datetime.datetime.now():%Y-%m-%d %H:%M}. No counts, no order, no ranges, nothing about a person"); T, heads, seps, marks = [], collections.Counter(), collections.Counter(), collections.Counter()
+    for f in files:
+        raw = open(f, "rb").read()
+        try: text = raw.decode("utf-8-sig"); marks["utf-8"] += 1
+        except UnicodeDecodeError: text = raw.decode("latin-1"); marks["not utf-8, read as latin-1"] += 1
+        head = text.splitlines()[0]; sep = max(",;\t", key=head.count); rows = [r for r in csv.reader(text.splitlines(), delimiter=sep) if any(c.strip() for c in r)]; seps[{",": "comma", ";": "semicolon", "\t": "tab"}[sep]] += 1; names = tuple(c.strip() for c in rows[0])
+        if any(number(c.replace(",", ".")) is not None for c in names): heads[None] += 1          # no line with names: its first line is a person's first choice and is not shown
+        else: heads[names] += 1; T.append((names, rows[1:]))
+    count = lambda c: ", ".join(f"{k} ({n} files)" for k, n in c.most_common()); say("\nSeparator: " + count(seps) + ". Text: " + count(marks))
+    if heads[None]: say(f"{heads[None]} files have no line with names. Nothing of them is shown")
+    del heads[None]
+    if not heads: sys.exit("No file has a line with names. Nothing more is shown. Tell Claude.")
+    say(f"{len(heads)} kinds of first line"); top = heads.most_common(1)[0][0]; say(f"  the columns of {heads[top]} files: " + " | ".join(top)); others = {k for h in heads for k in h if len(h) > 1} - set(top); say("  names that only other files have: " + ", ".join(sorted(others)[:20])) if others else None
+    T = [rows for names, rows in T if names == top]; say("Rows below the first line: " + count(collections.Counter(len(t) for t in T)))
+    if any(len(r) != len(top) for t in T for r in t): say("Some rows have more or fewer cells than the first line")
+    for i, k in enumerate(top):
+        C = [[r[i].strip() if i < len(r) else "" for r in t] for t in T]; vals = {x for c in C for x in c}; empty = "" in vals; vals -= {""}; nums = {x: number(x.replace(",", ".")) for x in vals}; words = [x for x in vals if nums[x] is None]; whole = bool(vals) and not words and all(v == int(v) for v in nums.values()); V = [[nums.get(x) for x in c] for c in C if len(c) > 1]
+        steps = [[a is not None and b is not None and b == a + 1 for a, b in zip(v, v[1:])] for v in V]; up = steps and all(all(x) for x in steps); again = steps and all(x.count(False) == 1 and v[0] in (0, 1) and v[x.index(False) + 1] == v[0] for x, v in zip(steps, V)); p = plain(k); parts = re.split(r"[^a-z]+", p)
+        s = f"  {k[:30] or '(no name)':30s} " + ("whole numbers" if whole else "numbers, not all whole" if vals and not words else "words" if vals and len(words) == len(vals) else "words and numbers" if vals else "all empty"); person = sum(len(set(c) - {""}) == 1 for c in C) > len(C) / 2 and len(vals) > 1; show = not person and any(w in p for w in OPEN) and not any(w in parts or (len(w) > 3 and w in p) for w in SHUT) and (len(vals) <= 6 or whole and len(vals) <= 40 and all(v % 5 == 0 for v in nums.values()))
+        if up: s += "; counts up by one in every file"
+        elif again: s += "; counts up by one in every file, and begins again once"
+        elif vals and show: s += ": " + ", ".join(sorted(vals, key=lambda x: (nums[x] is None, nums[x] or 0, x)))
+        elif vals: s += "; the values are not shown"
+        say(s + ("; some cells are empty" if empty and vals else ""))
+    say("\ndataset-description.txt is there. It is not shown here, because its authors may tell a result in it")
+    f = os.path.join(P4, "look_blind.txt"); open(f, "w").write("\n".join(out) + "\n"); print("->", os.path.relpath(f, ROOT))
 
 def number(x):
     """None if there is no number; "nan" and "inf" are not numbers here."""
@@ -280,7 +340,9 @@ def main():
     a = sys.argv[1:]
     if a == ["list", "blind"]: list_blind(); return
     if a == ["look", "inside"]: inside(); return
-    if len(a) < 2 or a[0] not in ("get", "look", "bring") or a[1] not in FOLDER: sys.exit("Say get, look or bring, and then exam1 or exam2.")
+    if a[1:] == ["blind"] and a[0] in ("get", "look"): committed(os.path.abspath(__file__)) or sys.exit("Commit this script first."); (get_blind if a[0] == "get" else look_blind)(); return
+    if a == ["bring", "blind"]: sys.exit("The reader is written after look blind.")
+    if len(a) < 2 or a[0] not in ("get", "look", "bring") or a[1] not in ("exam1", "exam2"): sys.exit("Say get, look or bring, and then exam1 or exam2; or list, get or look, and then blind.")
     if a[0] == "get": get(a[1], "old" in a[2:])
     elif a[0] == "look": look(a[1])
     else: small_law_first(); committed(os.path.abspath(__file__)) or sys.exit("Commit this script first."); (bring1 if a[1] == "exam1" else bring2)()
