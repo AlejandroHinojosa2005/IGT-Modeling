@@ -1,0 +1,23 @@
+Paper 4, H8: a copy of Minitaur against a copy of people, 2027-01-01 18:19
+Registered: https://osf.io/v92jp
+
+397 players to learn from, 99 to choose the price with; outcomes divided by 277.0
+  from people    predicted above chance, by price (nats per choice): 0.0003: 0.4452, 0.001: 0.4335, 0.003: 0.4260, 0.01: 0.3840 -> price 0.0003
+  from Minitaur  predicted above chance, by price (nats per choice): 0.0003: 0.4121, 0.001: 0.4013, 0.003: 0.3938, 0.01: 0.3334 -> price 0.0003
+
+104 people, choices 2 to 100. Log-probability per choice (chance -1.3863)
+                                all   stays after a loss  leaves after a loss  after a gain
+  copy from people          -0.9243              -0.9863              -1.2652       -0.8765
+  copy from Minitaur        -0.9303              -0.9424              -1.2888       -0.8834
+  NOVA                      -1.0041              -1.2058              -1.2885       -0.9546
+  Minitaur itself           -0.8953              -0.8305              -1.2539       -0.8534
+
+H8. The copy from Minitaur minus the copy from people: -61.7 in all, -0.0060 per choice, better for 38% of the people, z = -2.40: H8 does not hold
+
+What each copy carries from trial to trial (exploratory): numbers of an option (h) and of the task (g) above 0.1 nats, in bits, and what they are updated with
+  from people, start 0: h1 5.34, h2 5.23, h3 6.27, h4 5.54, h5 5.84, h6 4.36, g1 4.55, g2 5.57, g3 4.38; from chosen, gain, loss, h1, h2, h3, h4, h5, h6, g1, g2, g3
+  from people, start 1: h1 4.91, h2 5.59, h3 5.33, h4 4.80, h5 5.36, h6 6.26, g1 4.25, g2 5.86, g3 4.69; from chosen, gain, loss, h1, h2, h3, h4, h5, h6, g1, g2, g3
+  from people, start 2: h1 3.43, h2 5.27, h3 6.18, h4 5.74, h5 5.93, h6 4.48, g1 4.18, g2 5.58, g3 4.85; from chosen, gain, loss, h1, h2, h3, h4, h5, h6, g1, g2, g3
+  from Minitaur, start 0: h1 6.12, h2 5.28, h3 4.08, h4 5.45, h5 5.07, h6 5.18, g1 4.87, g2 5.22, g3 3.78; from chosen, gain, loss, h1, h2, h3, h4, h5, h6, g1, g2, g3
+  from Minitaur, start 1: h1 4.59, h2 4.10, h3 6.25, h4 4.52, h5 6.21, h6 5.75, g1 3.39, g2 5.42, g3 4.75; from chosen, gain, loss, h2, h3, h4, h5, h6, g1, g2, g3
+  from Minitaur, start 2: h1 4.71, h2 1.96, h3 6.29, h4 5.41, h5 5.57, h6 2.82, g1 4.90, g2 5.78, g3 4.39; from chosen, loss, h1, h3, h4, h5, h6, g1, g2, g3

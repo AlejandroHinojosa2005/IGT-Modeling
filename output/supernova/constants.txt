@@ -1,0 +1,102 @@
+Supernova: which numbers are the same for everybody? 2027-01-01 11:26. The rules are at the top of scripts/155_constants.py
+400 open people
+
+1 HABIT LIKE THE OTHERS? 18 personal numbers
+    habit as a count                 -0.9541
+    habit as a slow step, speed 0.01  -0.9541   loses -0.0000 (upper limit +0.0005)   half of it is forgotten after 69 choices
+    habit as a slow step, speed 0.02  -0.9538   loses -0.0003 (upper limit +0.0003)   half of it is forgotten after 34 choices
+    habit as a slow step, speed 0.05  -0.9536   loses -0.0006 (upper limit +0.0002)   half of it is forgotten after 14 choices
+    habit as a slow step, speed 0.10  -0.9541   loses -0.0000 (upper limit +0.0009)   half of it is forgotten after 7 choices
+    -> HABIT IS LIKE THE OTHERS, with a speed of 0.05
+    THE MARK: 18 personal numbers, habit with a speed of 0.05, -0.9535. By chance alone its score moves by +0.0002
+    for comparison, NOVA with 14 personal numbers (script 154): -0.9647
+
+2 THE ORDER (quick, not learned again): which number is missed least if everybody has the same value?
+    17 personal numbers left: speed of the route                  the same for all,   0.16   -0.0002 against all 18
+    16 personal numbers left: curve on money                      the same for all,  0.184   -0.0005 against all 18
+    15 personal numbers left: learning speed after a loss         the same for all,  0.539   -0.0011 against all 18
+    14 personal numbers left: strength of the route               the same for all,   1.88   -0.0018 against all 18
+    13 personal numbers left: start value of EV                   the same for all,   1.21   -0.0024 against all 18
+    12 personal numbers left: pull of the gear                    the same for all,   4.16   -0.0033 against all 18
+    11 personal numbers left: strength of the two-step route      the same for all,  0.397   -0.0051 against all 18
+    10 personal numbers left: speed of momentum                   the same for all,  0.011   -0.0071 against all 18
+     9 personal numbers left: strength of momentum                the same for all,   2.27   -0.0082 against all 18
+     8 personal numbers left: fading of the recent pick (K)       the same for all,  0.317   -0.0102 against all 18
+     7 personal numbers left: learning speed after a gain         the same for all,  0.993   -0.0126 against all 18
+     6 personal numbers left: what EV keeps of decks not picked   the same for all,  0.841   -0.0147 against all 18
+     5 personal numbers left: getting out of the gear             the same for all,  0.231   -0.0183 against all 18
+     4 personal numbers left: strength of habit                   the same for all,   1.53   -0.0219 against all 18
+     3 personal numbers left: weight on money (e^w)               the same for all,   1.06   -0.0263 against all 18
+     2 personal numbers left: strength of the recent pick         the same for all,  -2.31   -0.0360 against all 18
+     1 personal numbers left: getting into the gear               the same for all, 0.0765   -0.0489 against all 18
+     0 personal numbers left: strength of win frequency           the same for all,  0.614   -0.0789 against all 18
+
+3 HOW FEW PERSONAL NUMBERS? Learned from the start, with the constants. Lost against the mark
+    16 personal numbers,  2 constants: -0.9538, loses +0.0004 (upper limit +0.0010)   no
+    14 personal numbers,  4 constants: -0.9551, loses +0.0016 (upper limit +0.0024)   no
+    12 personal numbers,  6 constants: -0.9562, loses +0.0027 (upper limit +0.0037)   no
+    10 personal numbers,  8 constants: -0.9589, loses +0.0054 (upper limit +0.0067)   no
+     8 personal numbers, 10 constants: -0.9615, loses +0.0080 (upper limit +0.0094)   no
+     6 personal numbers, 12 constants: -0.9654, loses +0.0119 (upper limit +0.0136)   no
+     4 personal numbers, 14 constants: -0.9696, loses +0.0161 (upper limit +0.0181)   no
+     2 personal numbers, 16 constants: -0.9816, loses +0.0282 (upper limit +0.0310)   no
+     0 personal numbers, 18 constants: -0.9948, loses +0.0413 (upper limit +0.0448)   no
+    17 personal numbers,  1 constants: -0.9534, loses -0.0000 (upper limit +0.0005)   enough
+    -> 17 PERSONAL NUMBERS: learning speed after a gain, learning speed after a loss, fading of the recent pick (K), curve on money, start value of EV, what EV keeps of decks not picked, speed of momentum, strength of win frequency, strength of the recent pick, strength of habit, strength of momentum, strength of the route, strength of the two-step route, pull of the gear, getting into the gear, getting out of the gear, weight on money (e^w)
+
+4 ONE SPEED for momentum, route and two-step route?
+    not asked: the speed of momentum or of the route is personal
+
+5 ROUND NUMBERS
+    one digit   -0.9538, loses +0.0003 (upper limit +0.0009); the round values that the five parts of the people give are those of all 400 in 80% of the cases
+    two digits  -0.9533, loses -0.0002 (upper limit +0.0004); the round values that the five parts of the people give are those of all 400 in 0% of the cases
+    as they are -0.9534, loses -0.0000 (upper limit +0.0005)
+    -> one digit
+
+THE SMALL SUPERNOVA: 17 personal numbers, 1 constants, -0.9538 per choice; loses +0.0003 (upper limit +0.0009) against the mark with 18 personal numbers
+  against NOVA with 14 personal numbers: +0.0109 (z  11.28, better for 73%)
+  CONSTANTS, the same for everybody
+    speed of the route                  0.2
+    speed of habit                      0.05
+    speed of the two-step route         0.3
+  PERSONAL NUMBERS, the middle person (and from 1 spread below to 1 above)
+    learning speed after a gain         0.984 (0.325 to 1)
+    learning speed after a loss         0.535 (0.252 to 0.8)
+    fading of the recent pick (K)       0.285 (0.122 to 0.639)
+    curve on money                      0.18 (0.0748 to 0.42)
+    start value of EV                   1.55 (-1.29 to 3.59)
+    what EV keeps of decks not picked   0.952 (0.618 to 0.996)
+    speed of momentum                   0.0311 (0.00248 to 0.294)
+    strength of win frequency           0.502 (-0.726 to 1.71)
+    strength of the recent pick         -3.9 (-5.97 to -1.35)
+    strength of habit                   1.52 (-0.789 to 3.68)
+    strength of momentum                1.76 (-2.17 to 5.2)
+    strength of the route               1.5 (0.746 to 2.24)
+    strength of the two-step route      0.453 (-0.315 to 1.22)
+    pull of the gear                    3.67 (2.27 to 5.33)
+    getting into the gear               0.0704 (0.0165 to 0.255)
+    getting out of the gear             0.0936 (0.0228 to 0.314)
+    weight on money (e^w)               1.15 (0.514 to 2.53)
+
+6 CAN THE NUMBERS BE READ NOW? 200 made-up people. r: true against found; in brackets how often the truth lies in the 80% range
+    getting into the gear                0.73 (84%)  can be read
+    strength of the recent pick          0.72 (75%)  can be read
+    time in the second gear              0.71 (80%)  can be read
+    strength of habit                    0.66 (70%)  partly
+    strength of the route                0.62 (82%)  partly
+    weight on money (e^w)                0.61 (70%)  partly
+    start value of EV                    0.59 (82%)  partly
+    strength of win frequency            0.59 (71%)  partly
+    learning speed after a loss          0.56 (83%)  partly
+    what EV keeps of decks not picked    0.50 (75%)  partly
+    strength of the two-step route       0.48 (76%)  no
+    learning speed after a gain          0.48 (78%)  no
+    pull of the gear                     0.45 (70%)  no
+    curve on money                       0.39 (84%)  no
+    getting out of the gear              0.35 (72%)  no
+    strength of momentum                 0.21 (72%)  no
+    fading of the recent pick (K)        0.11 (70%)  no
+    speed of momentum                    0.08 (65%)  no
+
+Frozen: output/supernova/supernova_small.pkl, SHA-256 2f610262ffc38b7bdba2af5d8235f4357b00aa1ba7ec1a0817737bd08a4e060f
+413 minutes.
